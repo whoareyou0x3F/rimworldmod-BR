@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_OrderEverydayShirtSkirt.label>兌換兔女郎襯衫短裙</BG_Recipe_OrderEverydayShirtSkirt.label>
+  <BG_Recipe_OrderEverydayShirtSkirt.description>向賭場聯盟訂購兔女郎襯衫短裙。使用你提供的布料或皮革製作。費用為1枚白籌碼。</BG_Recipe_OrderEverydayShirtSkirt.description>
+  <BG_Recipe_OrderEverydayShirtSkirt.jobString>正在訂購兔女郎襯衫短裙。</BG_Recipe_OrderEverydayShirtSkirt.jobString>
+
+  <BG_Recipe_OrderEverydayCoat.label>兌換兔女郎日常大衣</BG_Recipe_OrderEverydayCoat.label>
+  <BG_Recipe_OrderEverydayCoat.description>向賭場聯盟訂購兔女郎日常大衣。使用你提供的布料或皮革製作。費用為1枚白籌碼。</BG_Recipe_OrderEverydayCoat.description>
+  <BG_Recipe_OrderEverydayCoat.jobString>正在訂購兔女郎日常大衣。</BG_Recipe_OrderEverydayCoat.jobString>
+
+</LanguageData>

@@ -9,7 +9,7 @@ Bunnygirls are the former staff of a casino corporation that went bankrupt overn
 | Move speed | 4.8, and +0.4 from the fleet-footed gene |
 | Comfortable temperature | 11 to 28 °C |
 | Market value | 2,000 |
-| Outfits and hostess work | from 18 years of age |
+| Adult outfits and hostess work | from 18 years of age |
 
 ## Types and genes
 

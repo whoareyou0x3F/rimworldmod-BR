@@ -2,12 +2,12 @@
 
 [Wiki](README.md) · [한국어](../../ko/wiki/outfits.md)
 
-There are 89 pieces. Most are ordered as [full sets](prize-counter.md#full-sets) at the prize counter, and the Union's traders sell single pieces.
+There are 91 pieces. Most are ordered as [full sets](prize-counter.md#full-sets) at the prize counter, and the Union's traders sell single pieces. Basic pieces and everyday wear can also be crafted at tailoring benches, and everyday wear can be ordered individually at the prize counter.
 
 - Armor, value and bonuses are for normal quality. Beauty from clothes grows with quality, from half the listed value at awful to twice the value at legendary.
 - Psychic sensitivity is listed for good quality. It also grows with quality: a normal piece gives 83% of the listed bonus and a legendary one 150%.
 - Beauty raises hostess fees, the results of shows, and hotel room rates.
-- Outfits are limited to characters of 18 or older. Headgear is for everyone.
+- Adult-only outfits are limited to characters of 18 or older. Headgear, everyday wear, underwear, maid dresses, pantyhose and stockings can be worn from age 13 (non-children).
 
 ![Headwear in the game](../../images/headwear.png)
 
@@ -17,9 +17,11 @@ There are 89 pieces. Most are ordered as [full sets](prize-counter.md#full-sets)
 |---|---|---|---|---|---|
 | Bunny ear headband | headgear | 0% / 2% / 0% | - | - | 30 |
 | Fake bunny ears | headgear | 0% / 0% / 0% | - | social impact +3% | 25 |
+| Bunny blouse and miniskirt | middle | 4% / 3% / 2% | - | - | 80 |
 | Bunny gala dress | middle | 11% / 6% / 6% | +0.5 | social impact +9%, negotiation ability +4%, trade price improvement +2% | 140 |
 | Bunny leather dress | middle | 15% / 9% / 9% | +0.25 | social impact +4% | 90 |
 | Bunny leather suit | middle | 18% / 10% / 10% | +0.25 | - | 120 |
+| Bunny everyday coat | outer | 6% / 4% / 4% | - | - | 160 |
 | Bunny sheer cardigan | outer | 4% / 3% / 3% | +0.25 | social impact +2%, negotiation ability +2%, trade price improvement +1% | 112 |
 | Bunny bikini | on skin | 0% / 0% / 0% | - | - | 25 |
 | Bunny cloth stockings | on skin | 3% / 2% / 2% | - | - | 30 |

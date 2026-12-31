@@ -68,6 +68,22 @@
     <value><shaderType>CutoutComplex</shaderType></value>
   </Operation>
   <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="BG_Apparel_EverydayCoat"]/apparel</xpath>
+    <value><useWornGraphicMask>true</useWornGraphicMask></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="BG_Apparel_EverydayCoat"]/graphicData</xpath>
+    <value><shaderType>CutoutComplex</shaderType></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="BG_Apparel_EverydayShirtSkirt"]/apparel</xpath>
+    <value><useWornGraphicMask>true</useWornGraphicMask></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="BG_Apparel_EverydayShirtSkirt"]/graphicData</xpath>
+    <value><shaderType>CutoutComplex</shaderType></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[defName="BG_Apparel_FakeBunnyEars"]/apparel</xpath>
     <value><useWornGraphicMask>true</useWornGraphicMask></value>
   </Operation>

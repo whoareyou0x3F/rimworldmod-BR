@@ -2,14 +2,14 @@
 
 [한국어](../../ko/wiki/README.md) · [Back to the introduction](../../../README.md)
 
-Reference pages for Bunnygirl Race 0.0.5. The numbers come from the files of this version.
+Reference pages for Bunnygirl Race 0.0.5a. The numbers come from the files of this version.
 
 | Page | Contents |
 |---|---|
 | [Bunnygirls](bunnygirls.md) | The race, its genes, needs, moods, faces, and the bunny serum |
 | [Chips and gambling](chips-and-gambling.md) | Chips, exchange, minting, odds, hacking modules, pocket money, addiction |
 | [Prize counter](prize-counter.md) | Full sets, weapons, mending, mech repair |
-| [Outfits](outfits.md) | All 89 pieces with their bonuses |
+| [Outfits](outfits.md) | All 91 pieces with their bonuses |
 | [Weapons](weapons.md) | All 38 weapons |
 | [Hotel](hotel.md) | Guests, rooms, bills, star requirements, inspections |
 | [Hostesses and staff](hostesses-and-staff.md) | Stations, shows, contracts, head hunting |

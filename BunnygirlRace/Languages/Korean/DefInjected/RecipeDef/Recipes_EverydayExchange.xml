@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_OrderEverydayShirtSkirt.label>바니 블라우스 미니스커트 교환</BG_Recipe_OrderEverydayShirtSkirt.label>
+  <BG_Recipe_OrderEverydayShirtSkirt.description>바니 블라우스 미니스커트를 주문합니다. 보내 준 천이나 가죽으로 만듭니다. 비용은 흰 칩 1개입니다.</BG_Recipe_OrderEverydayShirtSkirt.description>
+  <BG_Recipe_OrderEverydayShirtSkirt.jobString>바니 블라우스 미니스커트 주문하는 중.</BG_Recipe_OrderEverydayShirtSkirt.jobString>
+
+  <BG_Recipe_OrderEverydayCoat.label>바니 평상복 코트 교환</BG_Recipe_OrderEverydayCoat.label>
+  <BG_Recipe_OrderEverydayCoat.description>바니 평상복 코트를 주문합니다. 보내 준 천이나 가죽으로 만듭니다. 비용은 흰 칩 1개입니다.</BG_Recipe_OrderEverydayCoat.description>
+  <BG_Recipe_OrderEverydayCoat.jobString>바니 평상복 코트 주문하는 중.</BG_Recipe_OrderEverydayCoat.jobString>
+
+</LanguageData>

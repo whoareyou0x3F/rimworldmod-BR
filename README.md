@@ -6,7 +6,7 @@
 
 A RimWorld mod about the staff of a casino corporation that collapsed overnight. Its bunnygirls got out through the service tunnels with a roulette wheel, a sack of silver and one rule: the house always wins. Play them as a race of their own and build the next casino hotel on the rim.
 
-Version 0.0.5 (alpha) · [Download](https://github.com/whoareyou0x3F/rimworldmod-BR/releases) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3823473741) · [Wiki](docs/en/wiki/README.md)
+Version 0.0.5a (alpha) · [Download](https://github.com/whoareyou0x3F/rimworldmod-BR/releases) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3823473741) · [Wiki](docs/en/wiki/README.md)
 
 ## What it adds
 
@@ -46,7 +46,7 @@ Version 0.0.5 (alpha) · [Download](https://github.com/whoareyou0x3F/rimworldmod
 ## Install
 
 1. Install Harmony and Humanoid Alien Races.
-2. Download `BunnygirlRace_0.0.5.zip` from [Releases](https://github.com/whoareyou0x3F/rimworldmod-BR/releases) and unzip it into RimWorld's `Mods` folder, so that you have `Mods/BunnygirlRace/About/About.xml`.
+2. Download `BunnygirlRace_0.0.5a.zip` from [Releases](https://github.com/whoareyou0x3F/rimworldmod-BR/releases) and unzip it into RimWorld's `Mods` folder, so that you have `Mods/BunnygirlRace/About/About.xml`.
 3. Turn the mods on in this order: Harmony, Core and the DLCs, Humanoid Alien Races, Bunnygirl Race.
 
 When you update by hand, delete the old `BunnygirlRace` folder first. Do not keep a Workshop copy and a manual copy at the same time.
@@ -54,7 +54,7 @@ When you update by hand, delete the old `BunnygirlRace` folder first. Do not kee
 ## State of this version
 
 - This is an alpha. Back up your saves before you install or update.
-- 0.0.5 was tested in RimWorld 1.7 and 1.6.
+- 0.0.5a was tested in RimWorld 1.7 (1.6 DLL compiled; 0.0.5 was tested in RimWorld 1.7 and 1.6).
 - The psycasts have not been fully tested.
 
 ## What is in this repository
@@ -67,6 +67,6 @@ When you update by hand, delete the old `BunnygirlRace` folder first. Do not kee
 - Mod by Whoareyou.
 - The bunnygirl body textures are based on [[NL] Realistic Body](https://steamcommunity.com/sharedfiles/filedetails/?id=2820615654) by Nals.
 - Artwork: GPT, Gemini. Translations: GPT, Gemini. Coding: Claude.
-- Every character shown in glamour outfits is an adult (18+). In the game, the outfits and hostess work are limited to characters of 18 or older.
+- Every character shown in glamour outfits is an adult (18+). In the game, adult-only outfits and hostess work are limited to characters of 18 or older.
 
 RimWorld is a game by Ludeon Studios. This is an unofficial fan-made mod.

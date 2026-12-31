@@ -26,6 +26,8 @@ A full set contains headgear, legwear, underwear, an outfit and an outer piece. 
 
 The jirai-kei outfits cannot be ordered. The Union sells them to a House Matriarch or higher, and with Ideology there is a small chance to find one in ancient complexes.
 
+Everyday wear (bunny blouse and miniskirt, bunny everyday coat) can also be ordered individually at the prize counter for 45 or 75 fabric/leather plus 1 white chip, or crafted at tailoring benches.
+
 Clothes bought with chips sell for 15% of their value, hacking modules for 40% and casino decor for 35%.
 
 ## Weapons and modules

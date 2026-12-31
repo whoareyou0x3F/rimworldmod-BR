@@ -139,6 +139,127 @@
     </modExtensions>
   </ThingDef>
 
+  <!-- Everyday blouse & miniskirt: main outfit slot (Middle), fabric only, always crisp white blouse + black skirt -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_EverydayShirtSkirt</defName>
+    <label>bunny blouse and miniskirt</label>
+    <description>A crisp white blouse paired with a pleated black miniskirt. Comfortable, neat everyday wear for off-duty bunnygirls.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/EverydayShirtSkirt/EverydayShirtSkirt</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <statBases>
+      <Beauty>0</Beauty>
+      <WorkToMake>2800</WorkToMake>
+      <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>80</MarketValue>
+      <Mass>0.8</Mass>
+      <ArmorRating_Blunt>0.03</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.04</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.02</ArmorRating_Heat>
+      <Insulation_Cold>4</Insulation_Cold>
+      <Insulation_Heat>3</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.20</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>45</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/EverydayShirtSkirt/EverydayShirtSkirt</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NeoApparel</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+      <recipeUsers Inherit="False">
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel" />
+    </modExtensions>
+  </ThingDef>
+
+  <!-- Everyday normal coat: outer layer (Shell), default craftable at tailoring benches from fabric or leather, dyeable -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_EverydayCoat</defName>
+    <label>bunny everyday coat</label>
+    <description>A tailored long coat worn open over everyday clothes. Keeps off rain, wind, and cold.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/EverydayCoat/EverydayCoat</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <statBases>
+      <Beauty>0</Beauty>
+      <WorkToMake>8000</WorkToMake>
+      <MaxHitPoints>180</MaxHitPoints>
+      <MarketValue>160</MarketValue>
+      <Mass>1.8</Mass>
+      <ArmorRating_Blunt>0.04</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.06</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.04</ArmorRating_Heat>
+      <Insulation_Cold>8</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.85</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.45</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>2.5</EquipDelay>
+    </statBases>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>75</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/EverydayCoat/EverydayCoat</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <shellRenderedBehindHead>true</shellRenderedBehindHead>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NeoApparel</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+      <recipeUsers Inherit="False">
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
   <!-- Stockings: Inner layer, Legs -->
   <ThingDef ParentName="ApparelBase">
     <defName>BG_Apparel_NeoClothStockings</defName>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Everyday apparel individual orders at the prize counter (PrizeCounter.cs): also craftable at tailoring benches
+       (Apparel_Neo.xml). Separate RecipeDefs keep the tailoring-bench recipes as normal sewing while these become
+       24-hour Union orders at the prize counter (same fabric/leather + 1 white chip, skill-10 quality roll). -->
+
+  <RecipeDef>
+    <defName>BG_Recipe_OrderEverydayShirtSkirt</defName>
+    <label>exchange for bunny blouse and miniskirt</label>
+    <description>Order a bunny blouse and miniskirt from the Casino Union. Made from the fabric or leather you provide. Costs 1 white chip.</description>
+    <jobString>Placing an order for bunny blouse and miniskirt.</jobString>
+    <workAmount>300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <allowMixingIngredients>false</allowMixingIngredients>
+    <ingredients>
+      <li>
+        <filter>
+          <stuffCategoriesToAllow>
+            <li>Fabric</li>
+            <li>Leathery</li>
+          </stuffCategoriesToAllow>
+        </filter>
+        <count>45</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>BG_Item_ChipWhite</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <stuffCategoriesToAllow>
+        <li>Fabric</li>
+        <li>Leathery</li>
+      </stuffCategoriesToAllow>
+      <thingDefs>
+        <li>BG_Item_ChipWhite</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Apparel_EverydayShirtSkirt>1</BG_Apparel_EverydayShirtSkirt>
+    </products>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_OrderEverydayCoat</defName>
+    <label>exchange for bunny everyday coat</label>
+    <description>Order a bunny everyday coat from the Casino Union. Made from the fabric or leather you provide. Costs 1 white chip.</description>
+    <jobString>Placing an order for bunny everyday coat.</jobString>
+    <workAmount>300</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <allowMixingIngredients>false</allowMixingIngredients>
+    <ingredients>
+      <li>
+        <filter>
+          <stuffCategoriesToAllow>
+            <li>Fabric</li>
+            <li>Leathery</li>
+          </stuffCategoriesToAllow>
+        </filter>
+        <count>75</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>BG_Item_ChipWhite</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <stuffCategoriesToAllow>
+        <li>Fabric</li>
+        <li>Leathery</li>
+      </stuffCategoriesToAllow>
+      <thingDefs>
+        <li>BG_Item_ChipWhite</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Apparel_EverydayCoat>1</BG_Apparel_EverydayCoat>
+    </products>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+  </RecipeDef>
+
+</Defs>

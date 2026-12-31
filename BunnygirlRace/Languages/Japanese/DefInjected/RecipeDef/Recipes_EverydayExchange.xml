@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_OrderEverydayShirtSkirt.label>バニーブラウス＆ミニスカートと交換</BG_Recipe_OrderEverydayShirtSkirt.label>
+  <BG_Recipe_OrderEverydayShirtSkirt.description>バニーブラウス＆ミニスカートを注文します。持ち込んだ布や革で作られます。料金は白チップ1枚です。</BG_Recipe_OrderEverydayShirtSkirt.description>
+  <BG_Recipe_OrderEverydayShirtSkirt.jobString>バニーブラウス＆ミニスカートを注文中。</BG_Recipe_OrderEverydayShirtSkirt.jobString>
+
+  <BG_Recipe_OrderEverydayCoat.label>バニー普段着コートと交換</BG_Recipe_OrderEverydayCoat.label>
+  <BG_Recipe_OrderEverydayCoat.description>バニー普段着コートを注文します。持ち込んだ布や革で作られます。料金は白チップ1枚です。</BG_Recipe_OrderEverydayCoat.description>
+  <BG_Recipe_OrderEverydayCoat.jobString>バニー普段着コートを注文中。</BG_Recipe_OrderEverydayCoat.jobString>
+
+</LanguageData>

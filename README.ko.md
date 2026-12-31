@@ -6,7 +6,7 @@
 
 하룻밤 사이에 무너진 카지노 기업의 직원들을 다루는 RimWorld 모드입니다. 바니걸들은 룰렛 휠 하나와 은 한 자루, 그리고 "하우스는 언제나 이긴다"는 철칙 하나만 챙겨 직원용 통로로 빠져나왔습니다. 바니걸 종족으로 플레이하며 변방계에 새 카지노 호텔을 세워 보세요.
 
-버전 0.0.5 (알파) · [내려받기](https://github.com/whoareyou0x3F/rimworldmod-BR/releases) · [Steam 창작마당](https://steamcommunity.com/sharedfiles/filedetails/?id=3823473741) · [위키](docs/ko/wiki/README.md)
+버전 0.0.5a (알파) · [내려받기](https://github.com/whoareyou0x3F/rimworldmod-BR/releases) · [Steam 창작마당](https://steamcommunity.com/sharedfiles/filedetails/?id=3823473741) · [위키](docs/ko/wiki/README.md)
 
 ## 주요 내용
 
@@ -46,7 +46,7 @@
 ## 설치
 
 1. Harmony와 Humanoid Alien Races를 설치합니다.
-2. [릴리스](https://github.com/whoareyou0x3F/rimworldmod-BR/releases)에서 `BunnygirlRace_0.0.5.zip`을 내려받아 RimWorld의 `Mods` 폴더에 압축을 풉니다. `Mods/BunnygirlRace/About/About.xml`이 있으면 맞습니다.
+2. [릴리스](https://github.com/whoareyou0x3F/rimworldmod-BR/releases)에서 `BunnygirlRace_0.0.5a.zip`을 내려받아 RimWorld의 `Mods` 폴더에 압축을 풉니다. `Mods/BunnygirlRace/About/About.xml`이 있으면 맞습니다.
 3. 모드를 다음 순서로 켭니다: Harmony, Core와 DLC, Humanoid Alien Races, Bunnygirl Race.
 
 직접 업데이트할 때는 이전 `BunnygirlRace` 폴더를 먼저 지우세요. 창작마당 버전과 수동 설치 버전을 함께 두지 마세요.
@@ -54,7 +54,7 @@
 ## 이 버전의 상태
 
 - 알파 버전입니다. 설치하거나 업데이트하기 전에 세이브를 백업하세요.
-- 0.0.5는 RimWorld 1.7과 1.6에서 테스트했습니다.
+- 0.0.5a는 RimWorld 1.7에서 테스트했습니다(1.6 DLL 빌드 완료; 0.0.5는 RimWorld 1.7과 1.6에서 테스트했습니다).
 - 초능력은 충분한 테스트를 거치지 않았습니다.
 
 ## 저장소 구성
@@ -67,6 +67,6 @@
 - 모드 제작: Whoareyou
 - 바니걸 몸 텍스처는 Nals의 [[NL] Realistic Body](https://steamcommunity.com/sharedfiles/filedetails/?id=2820615654)를 바탕으로 만들었습니다.
 - 그림: GPT, Gemini. 번역: GPT, Gemini. 코딩: Claude.
-- 글래머 의상을 입은 캐릭터는 모두 18세 이상의 성인입니다. 게임에서도 의상 착용과 호스티스 일은 18세 이상만 할 수 있습니다.
+- 글래머 의상을 입은 캐릭터는 모두 18세 이상의 성인입니다. 게임에서도 성인 전용 의상 착용과 호스티스 일은 18세 이상만 할 수 있습니다.
 
 RimWorld는 Ludeon Studios의 게임입니다. 이 모드는 비공식 팬 제작 모드입니다.
