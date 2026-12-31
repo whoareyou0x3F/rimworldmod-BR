@@ -54,7 +54,7 @@ When you update by hand, delete the old `BunnygirlRace` folder first. Do not kee
 ## State of this version
 
 - This is an alpha. Back up your saves before you install or update.
-- 0.0.5 was tested in RimWorld 1.7. The 1.6 build is included, but it has not yet been run in RimWorld 1.6.
+- 0.0.5 was tested in RimWorld 1.7 and 1.6.
 - The psycasts have not been fully tested.
 
 ## What is in this repository
