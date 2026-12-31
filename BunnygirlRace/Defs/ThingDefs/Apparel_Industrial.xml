@@ -82,12 +82,12 @@
       <ArmorRating_Heat>0.13</ArmorRating_Heat>
       <Insulation_Cold>3</Insulation_Cold>
       <Insulation_Heat>5</Insulation_Heat>
-      <PsychicSensitivity>0.15</PsychicSensitivity>
       <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
       <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
       <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
     </statBases>
     <equippedStatOffsets>
+      <PsychicSensitivityOffset>0.15</PsychicSensitivityOffset>
       <PawnBeauty>0.5</PawnBeauty>
       <SocialImpact>0.08</SocialImpact>
       <NegotiationAbility>0.05</NegotiationAbility>
@@ -371,12 +371,12 @@
       <ArmorRating_Heat>0.09</ArmorRating_Heat>
       <Insulation_Cold>3</Insulation_Cold>
       <Insulation_Heat>5</Insulation_Heat>
-      <PsychicSensitivity>0.15</PsychicSensitivity>
       <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
       <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
       <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
     </statBases>
     <equippedStatOffsets>
+      <PsychicSensitivityOffset>0.15</PsychicSensitivityOffset>
       <PawnBeauty>0.75</PawnBeauty>
       <SocialImpact>0.15</SocialImpact>
       <NegotiationAbility>0.12</NegotiationAbility>

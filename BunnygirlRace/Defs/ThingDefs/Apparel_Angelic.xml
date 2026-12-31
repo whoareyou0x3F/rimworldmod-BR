@@ -82,9 +82,9 @@
       <ArmorRating_Heat>0.46</ArmorRating_Heat>
       <Insulation_Cold>7</Insulation_Cold>
       <Insulation_Heat>7</Insulation_Heat>
-      <PsychicSensitivity>0.20</PsychicSensitivity>
     </statBases>
     <equippedStatOffsets>
+      <PsychicSensitivityOffset>0.20</PsychicSensitivityOffset>
       <PawnBeauty>1</PawnBeauty>
       <SocialImpact>0.14</SocialImpact>
       <NegotiationAbility>0.08</NegotiationAbility>
@@ -238,9 +238,9 @@
       <ArmorRating_Sharp>0.21</ArmorRating_Sharp>
       <ArmorRating_Blunt>0.19</ArmorRating_Blunt>
       <ArmorRating_Heat>0.11</ArmorRating_Heat>
-      <PsychicSensitivity>0.12</PsychicSensitivity>
     </statBases>
     <equippedStatOffsets>
+      <PsychicSensitivityOffset>0.12</PsychicSensitivityOffset>
       <PawnBeauty>0.5</PawnBeauty>
     </equippedStatOffsets>
     <stuffCategories>
@@ -356,9 +356,9 @@
       <ArmorRating_Heat>0.33</ArmorRating_Heat>
       <Insulation_Cold>7</Insulation_Cold>
       <Insulation_Heat>7</Insulation_Heat>
-      <PsychicSensitivity>0.20</PsychicSensitivity>
     </statBases>
     <equippedStatOffsets>
+      <PsychicSensitivityOffset>0.20</PsychicSensitivityOffset>
       <PawnBeauty>1.25</PawnBeauty>
       <SocialImpact>0.21</SocialImpact>
       <NegotiationAbility>0.20</NegotiationAbility>

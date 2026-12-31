@@ -27,12 +27,12 @@
       <ArmorRating_Heat>0.07</ArmorRating_Heat>
       <Insulation_Cold>2</Insulation_Cold>
       <Insulation_Heat>4</Insulation_Heat>
-      <PsychicSensitivity>0.10</PsychicSensitivity>
       <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
       <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
       <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
     </statBases>
     <equippedStatOffsets>
+      <PsychicSensitivityOffset>0.10</PsychicSensitivityOffset>
       <PawnBeauty>0.5</PawnBeauty>
       <SocialImpact>0.09</SocialImpact>
       <ConversionPower MayRequire="Ludeon.RimWorld.Ideology">0.15</ConversionPower>
@@ -161,12 +161,12 @@
       <ArmorRating_Heat>0.13</ArmorRating_Heat>
       <Insulation_Cold>3</Insulation_Cold>
       <Insulation_Heat>4</Insulation_Heat>
-      <PsychicSensitivity>0.15</PsychicSensitivity>
       <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
       <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
       <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
     </statBases>
     <equippedStatOffsets>
+      <PsychicSensitivityOffset>0.15</PsychicSensitivityOffset>
       <PawnBeauty>0.75</PawnBeauty>
       <SocialImpact>0.14</SocialImpact>
       <ConversionPower MayRequire="Ludeon.RimWorld.Ideology">0.25</ConversionPower>
@@ -229,12 +229,12 @@
       <ArmorRating_Heat>0.16</ArmorRating_Heat>
       <Insulation_Cold>3</Insulation_Cold>
       <Insulation_Heat>4</Insulation_Heat>
-      <PsychicSensitivity>0.20</PsychicSensitivity>
       <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
       <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
       <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
     </statBases>
     <equippedStatOffsets>
+      <PsychicSensitivityOffset>0.20</PsychicSensitivityOffset>
       <PawnBeauty>1</PawnBeauty>
       <SocialImpact>0.18</SocialImpact>
       <ConversionPower MayRequire="Ludeon.RimWorld.Ideology">0.35</ConversionPower>

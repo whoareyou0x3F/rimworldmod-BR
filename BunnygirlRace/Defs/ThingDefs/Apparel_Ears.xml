@@ -213,12 +213,12 @@
       <ArmorRating_Blunt>0.17</ArmorRating_Blunt>
       <ArmorRating_Sharp>0.32</ArmorRating_Sharp>
       <Insulation_Cold>3</Insulation_Cold>
-      <PsychicSensitivity>0.10</PsychicSensitivity>
       <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
       <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
       <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
     </statBases>
     <equippedStatOffsets>
+      <PsychicSensitivityOffset>0.10</PsychicSensitivityOffset>
       <PawnBeauty>0.5</PawnBeauty>
     </equippedStatOffsets>
     <stuffCategories>

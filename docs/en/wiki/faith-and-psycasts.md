@@ -49,3 +49,5 @@ The 14 bunny psycasts are learned like any others, with a psylink of the same le
 | 5 | Tranquilizer | 4% | 50 | Disrupt a nearby target's nervous system, inducing a deep coma for one or two hours. Requires point-blank range. Ineffective against mechanoids and psychically deaf targets. |
 | 6 | Center stage | 5% | 58 | Put allies near the target point into a heightened psychic state. They move faster, fight more accurately and feel less pain for a short time. Physical and emotional exhaustion follows once the effect ends. |
 | 6 | Ghost protocol | 12% | 85 | Conceal allies in the target area from enemy perception for a few seconds. They can use the brief interval to withdraw or prepare an ambush. |
+
+Eltex [outfits](outfits.md) help psycasters: they raise psychic sensitivity and speed up psyfocus gain while meditating.

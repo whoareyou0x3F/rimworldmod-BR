@@ -6,7 +6,7 @@ The prize counter orders goods from the Casino Union in exchange for chips and m
 
 ## Full sets
 
-A full set contains headgear, legwear, underwear, an outfit and an outer piece. Each piece is drawn at random from the choices for its slot, and all of them are made of the fabric you send. Eltex sets contain the eltex pieces of the same family.
+A full set contains headgear, legwear, underwear, an outfit and an outer piece. Each piece is drawn at random from the choices for its slot, and all of them are made of the fabric you send. Eltex sets contain the eltex pieces of the same family, which raise psychic sensitivity.
 
 | Set | Cost | Research |
 |---|---|---|
