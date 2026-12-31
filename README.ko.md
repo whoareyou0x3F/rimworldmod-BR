@@ -6,7 +6,7 @@
 
 하룻밤 사이에 무너진 카지노 기업의 직원들을 다루는 RimWorld 모드입니다. 바니걸들은 룰렛 휠 하나와 은 한 자루, 그리고 "하우스는 언제나 이긴다"는 철칙 하나만 챙겨 직원용 통로로 빠져나왔습니다. 바니걸 종족으로 플레이하며 변방계에 새 카지노 호텔을 세워 보세요.
 
-버전 0.0.5 (알파) · [내려받기](https://github.com/whoareyou0x3F/rimworldmod-BR/releases) · [Steam 창작마당](https://steamcommunity.com/sharedfiles/filedetails/?id=3823473741) · [플레이 가이드](docs/ko/guide.md) · [위키](docs/ko/wiki/README.md)
+버전 0.0.5 (알파) · [내려받기](https://github.com/whoareyou0x3F/rimworldmod-BR/releases) · [Steam 창작마당](https://steamcommunity.com/sharedfiles/filedetails/?id=3823473741) · [위키](docs/ko/wiki/README.md)
 
 ## 주요 내용
 
@@ -49,7 +49,7 @@
 2. [릴리스](https://github.com/whoareyou0x3F/rimworldmod-BR/releases)에서 `BunnygirlRace_0.0.5.zip`을 내려받아 RimWorld의 `Mods` 폴더에 압축을 풉니다. `Mods/BunnygirlRace/About/About.xml`이 있으면 맞습니다.
 3. 모드를 다음 순서로 켭니다: Harmony, Core와 DLC, Humanoid Alien Races, Bunnygirl Race.
 
-자세한 방법과 첫 카지노를 여는 과정은 [플레이 가이드](docs/ko/guide.md)에 있습니다.
+직접 업데이트할 때는 이전 `BunnygirlRace` 폴더를 먼저 지우세요. 창작마당 버전과 수동 설치 버전을 함께 두지 마세요.
 
 ## 이 버전의 상태
 
@@ -60,7 +60,7 @@
 ## 저장소 구성
 
 - [`BunnygirlRace/`](BunnygirlRace): 배포판과 똑같은 모드 파일입니다.
-- [`docs/`](docs): 한국어와 영어로 된 플레이 가이드와 위키입니다.
+- [`docs/`](docs): 한국어와 영어로 된 위키입니다.
 
 ## 제작
 

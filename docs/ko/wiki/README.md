@@ -1,6 +1,6 @@
 # 위키
 
-[English](../../en/wiki/README.md) · [플레이 가이드](../guide.md) · [소개로 돌아가기](../../../README.ko.md)
+[English](../../en/wiki/README.md) · [소개로 돌아가기](../../../README.ko.md)
 
 바니걸 종족 0.0.5의 참고 자료입니다. 수치는 이 버전의 파일에서 가져왔습니다.
 

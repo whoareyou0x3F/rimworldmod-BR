@@ -1,6 +1,6 @@
 # Wiki
 
-[한국어](../../ko/wiki/README.md) · [Play guide](../guide.md) · [Back to the introduction](../../../README.md)
+[한국어](../../ko/wiki/README.md) · [Back to the introduction](../../../README.md)
 
 Reference pages for Bunnygirl Race 0.0.5. The numbers come from the files of this version.
 

@@ -6,7 +6,7 @@
 
 A RimWorld mod about the staff of a casino corporation that collapsed overnight. Its bunnygirls got out through the service tunnels with a roulette wheel, a sack of silver and one rule: the house always wins. Play them as a race of their own and build the next casino hotel on the rim.
 
-Version 0.0.5 (alpha) · [Download](https://github.com/whoareyou0x3F/rimworldmod-BR/releases) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3823473741) · [Play guide](docs/en/guide.md) · [Wiki](docs/en/wiki/README.md)
+Version 0.0.5 (alpha) · [Download](https://github.com/whoareyou0x3F/rimworldmod-BR/releases) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3823473741) · [Wiki](docs/en/wiki/README.md)
 
 ## What it adds
 
@@ -49,7 +49,7 @@ Version 0.0.5 (alpha) · [Download](https://github.com/whoareyou0x3F/rimworldmod
 2. Download `BunnygirlRace_0.0.5.zip` from [Releases](https://github.com/whoareyou0x3F/rimworldmod-BR/releases) and unzip it into RimWorld's `Mods` folder, so that you have `Mods/BunnygirlRace/About/About.xml`.
 3. Turn the mods on in this order: Harmony, Core and the DLCs, Humanoid Alien Races, Bunnygirl Race.
 
-The [play guide](docs/en/guide.md) has the details and walks you through the first casino.
+When you update by hand, delete the old `BunnygirlRace` folder first. Do not keep a Workshop copy and a manual copy at the same time.
 
 ## State of this version
 
@@ -60,7 +60,7 @@ The [play guide](docs/en/guide.md) has the details and walks you through the fir
 ## What is in this repository
 
 - [`BunnygirlRace/`](BunnygirlRace): the mod, exactly as released.
-- [`docs/`](docs): the play guide and the wiki, in English and Korean.
+- [`docs/`](docs): the wiki, in English and Korean.
 
 ## Credits
 
