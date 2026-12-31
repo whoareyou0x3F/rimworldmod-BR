@@ -130,10 +130,11 @@
   <ThingDef ParentName="ApparelBase">
     <defName>BG_Apparel_RoyalStockings</defName>
     <label>royal bunny stockings</label>
-    <description>Geometrically patterned over-the-knee stockings with a light ballistic weave beneath the surface.</description>
+    <description>Fishnet thighhighs with a satin band and a small navy bow. A light ballistic weave runs through the threads. Everything between the threads is on its own.</description>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/RoyalStockings/RoyalStockings</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplexBlend</shaderType>
     </graphicData>
     <smeltable>false</smeltable>
     <statBases>
@@ -172,6 +173,12 @@
         <li>RoyalApparel</li>
       </tags>
     </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.TranslucentApparel">   <!-- fishnet: its own RGBA masks (tools/fishnet_web.py), like the pantyhose -->
+        <tinted>true</tinted>
+        <trims>true</trims>
+      </li>
+    </modExtensions>
   </ThingDef>
 
   <!-- Bulletproof bodysuit: main outfit slot (Middle) -->

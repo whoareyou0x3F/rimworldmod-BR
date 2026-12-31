@@ -148,14 +148,6 @@
     <value><shaderType>CutoutComplex</shaderType></value>
   </Operation>
   <Operation Class="PatchOperationAdd">
-    <xpath>Defs/ThingDef[defName="BG_Apparel_HighQueenPhaseStockings"]/apparel</xpath>
-    <value><useWornGraphicMask>true</useWornGraphicMask></value>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
-    <xpath>Defs/ThingDef[defName="BG_Apparel_HighQueenPhaseStockings"]/graphicData</xpath>
-    <value><shaderType>CutoutComplex</shaderType></value>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[defName="BG_Apparel_HighQueenPhaseSuit"]/apparel</xpath>
     <value><useWornGraphicMask>true</useWornGraphicMask></value>
   </Operation>
@@ -348,14 +340,6 @@
     <value><shaderType>CutoutComplex</shaderType></value>
   </Operation>
   <Operation Class="PatchOperationAdd">
-    <xpath>Defs/ThingDef[defName="BG_Apparel_QueenStockings"]/apparel</xpath>
-    <value><useWornGraphicMask>true</useWornGraphicMask></value>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
-    <xpath>Defs/ThingDef[defName="BG_Apparel_QueenStockings"]/graphicData</xpath>
-    <value><shaderType>CutoutComplex</shaderType></value>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[defName="BG_Apparel_QueenSwimwear"]/apparel</xpath>
     <value><useWornGraphicMask>true</useWornGraphicMask></value>
   </Operation>
@@ -417,14 +401,6 @@
   </Operation>
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[defName="BG_Apparel_RoyalSecurityHat"]/graphicData</xpath>
-    <value><shaderType>CutoutComplex</shaderType></value>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
-    <xpath>Defs/ThingDef[defName="BG_Apparel_RoyalStockings"]/apparel</xpath>
-    <value><useWornGraphicMask>true</useWornGraphicMask></value>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
-    <xpath>Defs/ThingDef[defName="BG_Apparel_RoyalStockings"]/graphicData</xpath>
     <value><shaderType>CutoutComplex</shaderType></value>
   </Operation>
   <Operation Class="PatchOperationAdd">

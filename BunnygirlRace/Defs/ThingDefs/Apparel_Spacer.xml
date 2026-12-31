@@ -131,10 +131,11 @@
   <ThingDef ParentName="ApparelBase">
     <defName>BG_Apparel_QueenStockings</defName>
     <label>queen bunny stockings</label>
-    <description>Over-the-knee stockings crowned with a satin band and crystal charm, spun from high-tensile fibers tough enough to turn a knife blade without losing their sheen.</description>
+    <description>Fishnet over a sheer layer, held by a dark satin band with a white spade on each thigh. The high-tensile fibers are tough enough to turn a knife blade without losing their sheen.</description>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/QueenStockings/QueenStockings</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplexBlend</shaderType>
     </graphicData>
     <smeltable>false</smeltable>
     <statBases>
@@ -173,6 +174,12 @@
         <li>QueenApparel</li>
       </tags>
     </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.TranslucentApparel">   <!-- fishnet: its own RGBA masks (tools/fishnet_web.py), like the pantyhose -->
+        <tinted>true</tinted>
+        <trims>true</trims>
+      </li>
+    </modExtensions>
   </ThingDef>
 
   <!-- Armored bodysuit: main outfit slot (Middle) -->

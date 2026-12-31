@@ -123,10 +123,11 @@
   <ThingDef ParentName="ApparelBase">
     <defName>BG_Apparel_HighQueenPhaseStockings</defName>
     <label>empress bunny phase stockings</label>
-    <description>Over-the-knee stockings crowned with metal-filigree bands. Woven with phase-shifted threads, they disperse the force of incoming strikes into harmless dimensional static.</description>
+    <description>Fishnet thighhighs with a crown pressed into the satin band and one fine gold line below it. Woven with phase-shifted threads, they disperse the force of incoming strikes into harmless dimensional static.</description>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/HighQueenPhaseStockings/HighQueenPhaseStockings</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplexBlend</shaderType>
     </graphicData>
     <smeltable>false</smeltable>
     <statBases>
@@ -165,6 +166,12 @@
         <li>HighQueenApparel</li>
       </tags>
     </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.TranslucentApparel">   <!-- fishnet: its own RGBA masks (tools/fishnet_web.py), like the pantyhose -->
+        <tinted>true</tinted>
+        <trims>true</trims>
+      </li>
+    </modExtensions>
   </ThingDef>
 
   <!-- Singularity breastplate: main outfit slot (Middle) -->

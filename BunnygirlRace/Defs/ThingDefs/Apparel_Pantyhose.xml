@@ -5,8 +5,9 @@
   <!-- Against the thighhighs of the same tier: about 60% of the armor and 70% of the hit points (they ladder), half as warm
        again (waist to toe), and looks: a little PawnBeauty and SocialImpact, about half of the tier's sheer coat. Same slot
        (OnSkin, legs), chips and fabric; fabric only. Ordered as the legs piece of a full set (tools/gen_full_sets.py).
-       Plain or back-seamed, no patterns (the user, 2026-12-26): the tiers differ in sheerness, gloss, waistband and seam.
-       Drawn see-through with coloured parts, like the empress's gold, in their own colours (TranslucentApparel, trims): every texture needs its RGBA mask
+       Neo, noble, wa and angelic: plain or back-seamed (the user, 2026-12-26). Royal, queen and empress: fishnet, like their
+       thighhighs, without pearls and with no more gold than one line (the user, 2026-12-31).
+       Drawn see-through with coloured parts, like the empress's gold line, in their own colours (TranslucentApparel, trims): every texture needs its RGBA mask
        <texture>m.png (tools/pantyhose_web.py writes them; dye_masks.py leaves these items alone). -->
 
   <!-- Neo: plain and sheer; made at the tailoring benches like the cloth stockings -->
@@ -130,11 +131,11 @@
     </modExtensions>
   </ThingDef>
 
-  <!-- Royal: sheer, black back seam -->
+  <!-- Royal: open fishnet, satin waistband -->
   <ThingDef ParentName="ApparelBase">
     <defName>BG_Apparel_RoyalPantyhose</defName>
     <label>royal bunny pantyhose</label>
-    <description>Sheer pantyhose with a black seam up the back of each leg. It is the one straight in the casino that looks best while leaving the table.</description>
+    <description>Classic fishnet pantyhose with a smooth satin waistband. They consist mostly of holes, and they cost more than a pair without any.</description>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/RoyalPantyhose/RoyalPantyhose</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
@@ -244,11 +245,11 @@
     </modExtensions>
   </ThingDef>
 
-  <!-- Queen: plain, extra glossy -->
+  <!-- Queen: fishnet over a sheer layer, dark waistband with a white spade -->
   <ThingDef ParentName="ApparelBase">
     <defName>BG_Apparel_QueenPantyhose</defName>
     <label>queen bunny pantyhose</label>
-    <description>Perfectly plain pantyhose with a mirror gloss. The tough fiber shrugs off sparks, spilled cocktails and most fingernails. Dealers ask the wearer not to stand behind the players, in case somebody reads a hand in the shine.</description>
+    <description>Fishnet over a sheer, glossy layer, with a white spade on the dark satin waistband. The tough fiber shrugs off sparks, spilled cocktails and most fingernails. Dealers ask the wearer not to stand behind the players, in case somebody reads a hand in the shine.</description>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/QueenPantyhose/QueenPantyhose</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
@@ -357,11 +358,11 @@
     </modExtensions>
   </ThingDef>
 
-  <!-- Empress: gold waistband and back seam -->
+  <!-- Empress: fishnet over a sheer layer, one gold line below the waistband -->
   <ThingDef ParentName="ApparelBase">
     <defName>BG_Apparel_HighQueenPhasePantyhose</defName>
     <label>empress bunny phase pantyhose</label>
-    <description>Sheer pantyhose with a golden seam up the back of each leg, woven from phase-shifted thread. When something sharp comes near, the weave is briefly somewhere else. It is the only hosiery in known space that has never had a ladder.</description>
+    <description>Fishnet over a sheer layer, woven from phase-shifted thread, with a crown pressed into the waistband and one fine gold line below it. When something sharp comes near, the weave is briefly somewhere else. It is the only hosiery in known space that has never had a ladder.</description>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/HighQueenPhasePantyhose/HighQueenPhasePantyhose</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
