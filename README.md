@@ -10,16 +10,29 @@ Version 0.0.5 (alpha) · [Download](https://github.com/whoareyou0x3F/rimworldmod
 
 ## What it adds
 
-- **A playable race.** Bunnygirls are quick, charming and fond of carrots, and they dislike extreme weather. They come with their own hairstyles, faces, expressions and small movements, a start scenario, and two factions: the Bunnygirl Casino Union and the hostile Splinter Bunny Gang.
-- **A casino with its own money.** Five colors of chips, four roulettes, a card table, hacking modules for players who dislike fair odds, and gambling addiction for players who like them too much.
-- **A hotel.** Guests check in, eat, drink, gamble and pay in chips. Pass the Union's inspections to climb from a one-star guesthouse to a five-star grand hotel, and then claim the Grand Casino.
-- **Hostess work.** Maid café tables, a neon bunny bar and VIP tables, with toasts, card tricks and champagne towers that sometimes fall over.
-- **89 outfit pieces and 38 weapons**, ordered with chips at the prize counter. Carrots can be eaten, distilled or sharpened.
-- **Nine bunny mechs**, Union staff contracts, head hunting, horse racing, Casino Union titles and permits, 14 psycasts, and an ideoligion called Faith of the House (with the Ideology DLC).
+[![Welcome to the House of Bunnygirls. Turn the brutal RimWorld frontier into a glittering oasis of fortune and luxury. Build your dream casino hotel alongside charming bunnygirls—where champagne flows, chips stack sky-high, and the House always wins.](docs/images/feature/en/cover.webp)](docs/images/feature/full/hall.jpg)
 
-![The bunny bar in the game](docs/images/bunny-bar.png)
+[![Meet the Bunnygirls. Once the star staff of a casino empire that collapsed overnight, these survivors have arrived on the Rim searching for a new stage. Swift on their feet and gifted with a silver tongue, they charm guests and traders alike—just never let the fresh carrots run dry, or those sunny smiles won't last long.](docs/images/feature/en/characters.webp)](docs/images/feature/full/cast.jpg)
 
-![Headwear in the game](docs/images/headwear.png)
+[![Dressed to Dazzle—and Profit. Glamour is your best investment. Visit the prize counter to order head-to-toe signature collections for your girls. The more stunning your staff looks, the higher their hostess fees climb—and the more guests will gladly pay for a night at your hotel.](docs/images/feature/en/outfits.webp)](docs/images/feature/full/wardrobe.jpg)
+
+[![Spaces That Cast a Spell. Craft an unforgettable atmosphere across every corner of your resort. Whether you envision neon-drenched casino glamour, serene Wa-style elegance, or old-world medieval grandeur, bespoke furniture, warm mood lighting, and lavish decor bring your fantasy to life.](docs/images/feature/en/interiors.webp)](docs/images/feature/full/room_wa.jpg)
+
+[![From Humble Hideaway to Crown Jewel of the Rim. Welcome weary travelers for restful stays where lavish suites, gourmet dining, and late-night drinks are all paid in gleaming chips. Impress the strict inspectors of the Casino Union to earn higher star ratings and build the most prestigious grand hotel on the planet.](docs/images/feature/en/hotel.webp)](docs/images/feature/full/hotel.jpg)
+
+![Steal the Spotlight—and Their Tips. From playful maid café charms to sleek bunny bar flair and sparkling VIP champagne towers, your hostesses turn every table into a stage. Hold your breath as they perform: an adorable fumble might end in a blush, while a showstopping finale makes generous tips rain down!](docs/images/feature/en/hostesses.webp)
+
+[![High Stakes, Forbidden Chips, Dangerous Thrills. Silver gets you onto the floor with white, red, and green chips—but the coveted black and gold chips can never be bought with silver. They come from wealthy guests, quests, and Union exchanges. Spin the roulettes and deal the cards, just watch your own colonists closely… once gambling fever takes hold, walking away isn't easy.](docs/images/feature/en/chips.webp)](docs/images/feature/full/hall.jpg)
+
+[![Forged from Fortune: Bunny Mechs. Put your house winnings to work—literally. Mechanitors can infuse gleaming casino chips into steel to craft an adorable lineup of mechanical bunny attendants, from tireless maids keeping your marble floors spotless to loyal guardians of the House.](docs/images/feature/en/mechs.webp)](docs/images/feature/full/mechs.jpg)
+
+[![Cash In Your Chips for Firepower. Even a neon paradise needs teeth on the Rim. Trade your hard-won chips and materials at the prize counter for an eclectic arsenal—from playful entry-level weapons literally crafted out of carrots to devastating gear worthy of a true high roller.](docs/images/feature/en/weapons.webp)](docs/images/feature/full/weapons.jpg)
+
+![Bunnygirls holding the line against mechanoids](docs/images/feature/fight.webp)
+
+![Breathing Life into Every Moment. Watch your colony come alive right before your eyes. Softly blinking eyes, gentle breaths, perky twitching ears, and swaying hair give every bunnygirl irresistible charm.](docs/images/feature/en/movement.webp)
+
+[![Faith of the House: Bow to Lady Luck. When the casino becomes a way of life, fortune itself becomes divine. Gather the faithful for the Grand Gamble—a heart-pounding sacred ritual where your colony wagers real chips straight from its vault to court Lady Luck's blessing… or face her whim. (Requires Ideology DLC)](docs/images/feature/en/faith.webp)](docs/images/feature/full/faith.jpg)
 
 ## Requirements
 
