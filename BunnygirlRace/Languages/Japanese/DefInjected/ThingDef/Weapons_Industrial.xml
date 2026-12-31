@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_RoyalPistol.label>ロイヤルバニーピストル</BG_Weapon_RoyalPistol.label>
+  <BG_Weapon_RoyalPistol.description>グリップパネルに金のスペードがあしらわれた、緑と金の自動拳銃。抜き撃ちのキレが良くネオンの下で美しく映えるため、ユニオンのフロア幹部全員がホルスターに収めている。</BG_Weapon_RoyalPistol.description>
+  <BG_Weapon_RoyalSMG.label>ロイヤルバニーSMG</BG_Weapon_RoyalSMG.label>
+  <BG_Weapon_RoyalSMG.description>金庫室の警備員やVIPの護衛向けに作られた折り畳み銃床の短機関銃で、マズルコンペンセイターがウサギの耳のシルエットにくり抜かれている。狭い廊下でも猛烈な連射速度で瞬く間に血路を開く。</BG_Weapon_RoyalSMG.description>
+  <BG_Weapon_RoyalAssaultRifle.label>ロイヤルバニーアサルトライフル</BG_Weapon_RoyalAssaultRifle.label>
+  <BG_Weapon_RoyalAssaultRifle.description>カードテーブルの緑とハウスゴールドで仕上げられたガス圧作動式のアサルトライフルで、カジノ・ユニオン武装対応チームの主力火器。砂塵や硝煙、割れたガラスが舞う現場でも確実に作動し、中距離で安定したバースト射撃を叩き込む。</BG_Weapon_RoyalAssaultRifle.description>
+  <BG_Weapon_RoyalSniperRifle.label>ロイヤルバニースナイパーライフル</BG_Weapon_RoyalSniperRifle.label>
+  <BG_Weapon_RoyalSniperRifle.description>ユニオンの屋上警備隊が使う重銃身の精密ライフル。緑のラッカー仕上げの銃床に真鍮のルーレット模様が入っている。</BG_Weapon_RoyalSniperRifle.description>
+  <BG_Weapon_RoyalMinigun.label>ロイヤルバニーミニガン</BG_Weapon_RoyalMinigun.label>
+  <BG_Weapon_RoyalMinigun.description>強盗騒ぎが籠城戦に発展した際に引っ張り出される6銃身のガトリング砲。モーターが甲高い音を立てて最高回転に達すれば、壁もテーブルも装甲を着た襲撃者もまとめて蜂の巣にし、カジノのコンコースを薬莢と鉛の嵐に変える。</BG_Weapon_RoyalMinigun.description>
+  <BG_Weapon_RoyalBaton.label>ロイヤルバニー警棒</BG_Weapon_RoyalBaton.label>
+  <BG_Weapon_RoyalBaton.description>カーペットを血で汚さずに揉め事を収めるため、フロアの用心棒たちが携行する重みのある鋼鉄製の警棒。カードカウンティングの常習犯や負け惜しみで暴れる客は、たいてい裏階段でまずこいつの洗礼を受ける。</BG_Weapon_RoyalBaton.description>
+  <BG_Weapon_RoyalPlayingCard.label>ロイヤルバニープレイングカード</BG_Weapon_RoyalPlayingCard.label>
+  <BG_Weapon_RoyalPlayingCard.description>極細のエルテックス糸を織り込み、カジノ規格の精度でプレスされた剃刀のように硬いプレイングカード。感応力のあるディーラーが手に取れば、微かなサイキックの共鳴が手首を安定させ、投げたカードが標的の防備の隙間へと吸い込まれるように弧を描く。</BG_Weapon_RoyalPlayingCard.description>
+  <BG_Weapon_RoyalPistol.tools.grip.label>グリップ</BG_Weapon_RoyalPistol.tools.grip.label>
+  <BG_Weapon_RoyalSMG.tools.stock.label>銃床</BG_Weapon_RoyalSMG.tools.stock.label>
+  <BG_Weapon_RoyalAssaultRifle.tools.stock.label>銃床</BG_Weapon_RoyalAssaultRifle.tools.stock.label>
+  <BG_Weapon_RoyalSniperRifle.tools.stock.label>銃床</BG_Weapon_RoyalSniperRifle.tools.stock.label>
+  <BG_Weapon_RoyalMinigun.tools.barrel.label>銃身</BG_Weapon_RoyalMinigun.tools.barrel.label>
+  <BG_Weapon_RoyalBaton.tools.handle.label>柄</BG_Weapon_RoyalBaton.tools.handle.label>
+  <BG_Weapon_RoyalBaton.tools.tip.label>先端</BG_Weapon_RoyalBaton.tools.tip.label>
+  <BG_Weapon_RoyalPlayingCard.tools.edge.label>縁</BG_Weapon_RoyalPlayingCard.tools.edge.label>
+  <BG_Weapon_RoyalPistol.verbs.Verb_Shoot.label>ロイヤルバニーピストル</BG_Weapon_RoyalPistol.verbs.Verb_Shoot.label>
+  <BG_Weapon_RoyalSMG.verbs.Verb_Shoot.label>ロイヤルバニーSMG</BG_Weapon_RoyalSMG.verbs.Verb_Shoot.label>
+  <BG_Weapon_RoyalAssaultRifle.verbs.Verb_Shoot.label>ロイヤルバニーアサルトライフル</BG_Weapon_RoyalAssaultRifle.verbs.Verb_Shoot.label>
+  <BG_Weapon_RoyalSniperRifle.verbs.Verb_Shoot.label>ロイヤルバニースナイパーライフル</BG_Weapon_RoyalSniperRifle.verbs.Verb_Shoot.label>
+  <BG_Weapon_RoyalMinigun.verbs.Verb_Shoot.label>ロイヤルバニーミニガン</BG_Weapon_RoyalMinigun.verbs.Verb_Shoot.label>
+  <BG_Weapon_RoyalPlayingCard.verbs.Verb_Shoot.label>ロイヤルバニープレイングカード</BG_Weapon_RoyalPlayingCard.verbs.Verb_Shoot.label>
+
+</LanguageData>

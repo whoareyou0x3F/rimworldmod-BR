@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 어린 시절 -->
+  <BG_Childhood_CasinoHeir.title>카지노 상속녀</BG_Childhood_CasinoHeir.title>
+  <BG_Childhood_CasinoHeir.titleShort>상속녀</BG_Childhood_CasinoHeir.titleShort>
+  <BG_Childhood_CasinoHeir.description>[PAWN_nameDef](은)는 카지노 유니온의 내부 구역에서 자랐다. 예법과 협상을 배우며, 곤란한 상황에서도 미소를 거두지 않는 습관이 들었다.</BG_Childhood_CasinoHeir.description>
+
+  <BG_Childhood_WarrenChild.title>굴 아이</BG_Childhood_WarrenChild.title>
+  <BG_Childhood_WarrenChild.titleShort>굴 아이</BG_Childhood_WarrenChild.titleShort>
+  <BG_Childhood_WarrenChild.description>[PAWN_nameDef](은)는 카지노 아래의 비좁은 직원 통로에서 자랐다. 환기구를 놀이터 삼았고, 머리 위로 경비병의 발소리가 들리면 숨죽여 기다렸다.</BG_Childhood_WarrenChild.description>
+
+  <BG_Childhood_DealerApprentice.title>견습 딜러</BG_Childhood_DealerApprentice.title>
+  <BG_Childhood_DealerApprentice.titleShort>견습생</BG_Childhood_DealerApprentice.titleShort>
+  <BG_Childhood_DealerApprentice.description>[PAWN_nameDef](은)는 카드를 쥘 나이가 되자 늙은 타짜의 도제가 되었다. 어린 시절 내내 속임수 셔플을 연습하고, 확률을 계산하고, 상대의 표정을 읽었다. 그때 배운 솜씨가 지금도 남아 있다.</BG_Childhood_DealerApprentice.description>
+
+  <BG_Childhood_StrayBunny.title>떠돌이 바니</BG_Childhood_StrayBunny.title>
+  <BG_Childhood_StrayBunny.titleShort>떠돌이</BG_Childhood_StrayBunny.titleShort>
+  <BG_Childhood_StrayBunny.description>갱단의 습격으로 부모를 잃은 [PAWN_nameDef](은)는 유니온에서 멀리 떨어진 변방 정착민들의 손에 자랐다. 끼니를 두고 다투는 일이 흔했고, 짐은 혼자 들고 떠날 수 있을 만큼만 두었다.</BG_Childhood_StrayBunny.description>
+
+  <BG_Childhood_PerformerProdigy.title>무대 신동</BG_Childhood_PerformerProdigy.title>
+  <BG_Childhood_PerformerProdigy.titleShort>신동</BG_Childhood_PerformerProdigy.titleShort>
+  <BG_Childhood_PerformerProdigy.description>[PAWN_nameDef](은)는 박자를 제대로 맞추기도 전에 유니온 연예부의 무대에 올랐다. 박수 소리에 익숙해지고 어떤 관객이든 사로잡는 법을 익혔다. 지금도 공연이 끝난 뒤 텅 빈 극장에 남는 것은 힘들다.</BG_Childhood_PerformerProdigy.description>
+
+  <BG_Childhood_SecurityBrat.title>경비대 아이</BG_Childhood_SecurityBrat.title>
+  <BG_Childhood_SecurityBrat.titleShort>경비대 아이</BG_Childhood_SecurityBrat.titleShort>
+  <BG_Childhood_SecurityBrat.description>[PAWN_nameDef](은)는 카지노 경비대 막사에서 자랐다. 베테랑 경비대장이었던 어머니의 훈육은 엄했다. 글을 읽기 전에 권총을 분해하고 외곽을 순찰하는 법부터 배웠다.</BG_Childhood_SecurityBrat.description>
+
+  <!-- 성인기 -->
+  <BG_Adulthood_CasinoSurvivor.title>카지노 생존자</BG_Adulthood_CasinoSurvivor.title>
+  <BG_Adulthood_CasinoSurvivor.titleShort>생존자</BG_Adulthood_CasinoSurvivor.titleShort>
+  <BG_Adulthood_CasinoSurvivor.description>[PAWN_nameDef](은)는 카지노 플로어에서 쌓은 경험 말고는 거의 아무것도 건지지 못한 채 유니온의 붕괴를 빠져나왔다. 거액이 오가던 방에서 손님을 상대하고 장부를 맞추며, 위기에도 침착하게 일하는 법을 배웠다.</BG_Adulthood_CasinoSurvivor.description>
+
+  <BG_Adulthood_FloorDealer.title>플로어 딜러</BG_Adulthood_FloorDealer.title>
+  <BG_Adulthood_FloorDealer.titleShort>딜러</BG_Adulthood_FloorDealer.titleShort>
+  <BG_Adulthood_FloorDealer.description>[PAWN_nameDef](은)는 여러 해 동안 카드를 나누며 손님의 긴장한 버릇을 살폈다. 낯선 사람이 얼마까지 잃어도 괜찮을지 가늠하는 눈이 생겼지만, 자기 생각은 익숙한 미소 뒤에 감추었다.</BG_Adulthood_FloorDealer.description>
+
+  <BG_Adulthood_SecurityVeteran.title>카지노 경비 베테랑</BG_Adulthood_SecurityVeteran.title>
+  <BG_Adulthood_SecurityVeteran.titleShort>경비 베테랑</BG_Adulthood_SecurityVeteran.titleShort>
+  <BG_Adulthood_SecurityVeteran.description>[PAWN_nameDef](은)는 십 년 넘게 취객을 내보내고 카지노 금고를 지켰다. 막다른 길에 몰린 도박사가 무슨 짓을 하는지 잘 안다. 제복에 가린 흉터도 그때 생긴 것이다.</BG_Adulthood_SecurityVeteran.description>
+
+  <BG_Adulthood_ShowgirlStar.title>쇼걸 스타</BG_Adulthood_ShowgirlStar.title>
+  <BG_Adulthood_ShowgirlStar.titleShort>쇼걸</BG_Adulthood_ShowgirlStar.titleShort>
+  <BG_Adulthood_ShowgirlStar.description>[PAWN_nameDef](은)는 한때 카지노 쇼의 간판스타였다. 이름만으로 다른 구역의 부유한 손님을 끌어왔지만, 계약에 묶여 자유는 없었다. 유니온이 무너진 뒤에는 돈을 주는 변방 무대라면 어디서든 노래했다.</BG_Adulthood_ShowgirlStar.description>
+
+  <BG_Adulthood_BackAlleyRunner.title>뒷골목 운반책</BG_Adulthood_BackAlleyRunner.title>
+  <BG_Adulthood_BackAlleyRunner.titleShort>운반책</BG_Adulthood_BackAlleyRunner.titleShort>
+  <BG_Adulthood_BackAlleyRunner.description>[PAWN_nameDef](은)는 카지노와 변방의 암흑가 사이에서 봉인된 가방, 장부에 없는 칩, 밀수품을 날랐다. 배달이 꼬였을 때 살아남을 수 있었던 건 빠른 발과 그럴듯한 말솜씨 덕분이었다.</BG_Adulthood_BackAlleyRunner.description>
+
+  <BG_Adulthood_PitBossVeteran.title>베테랑 피트 보스</BG_Adulthood_PitBossVeteran.title>
+  <BG_Adulthood_PitBossVeteran.titleShort>피트 보스</BG_Adulthood_PitBossVeteran.titleShort>
+  <BG_Adulthood_PitBossVeteran.description>[PAWN_nameDef](은)는 카지노 구역 하나를 책임지며 딜러를 교육하고 카드 카운터를 찾아냈다. 경비가 오기 전에 분쟁을 정리하는 일이 많았고, 목소리를 높일 필요도 거의 없었다.</BG_Adulthood_PitBossVeteran.description>
+
+  <BG_Adulthood_ExiledEnforcer.title>추방된 해결사</BG_Adulthood_ExiledEnforcer.title>
+  <BG_Adulthood_ExiledEnforcer.titleShort>해결사</BG_Adulthood_ExiledEnforcer.titleShort>
+  <BG_Adulthood_ExiledEnforcer.description>[PAWN_nameDef](은)는 스플린터 바니 갱단의 빚을 받아 내며 살았다. 어느 일에서 선을 넘은 뒤 조직을 떠나고 낙인도 불로 지웠다. 몸에 밴 근접전 습관까지 지울 수는 없었다.</BG_Adulthood_ExiledEnforcer.description>
+
+  <BG_Adulthood_CarrotFarmer.title>당근 농부</BG_Adulthood_CarrotFarmer.title>
+  <BG_Adulthood_CarrotFarmer.titleShort>농부</BG_Adulthood_CarrotFarmer.titleShort>
+  <BG_Adulthood_CarrotFarmer.description>[PAWN_nameDef](은)는 카지노 일을 그만두고 변방에서 조용히 당근을 길렀다. 스플린터 약탈자들이 창고에 불을 지른 뒤 다시 길 위로 나서야 했다.</BG_Adulthood_CarrotFarmer.description>
+
+  <BG_Adulthood_CasinoMedic.title>카지노 의무관</BG_Adulthood_CasinoMedic.title>
+  <BG_Adulthood_CasinoMedic.titleShort>의무관</BG_Adulthood_CasinoMedic.titleShort>
+  <BG_Adulthood_CasinoMedic.description>[PAWN_nameDef](은)는 유니온 카지노의 의무실에서 과음한 VIP와 다친 경비병을 돌봤다. 다음 교대가 오기 전에 처치를 끝내고, 환자에게서 들은 이야기는 밖으로 옮기지 않았다.</BG_Adulthood_CasinoMedic.description>
+
+  <BG_Adulthood_ChipArtisan.title>칩 장인</BG_Adulthood_ChipArtisan.title>
+  <BG_Adulthood_ChipArtisan.titleShort>장인</BG_Adulthood_ChipArtisan.titleShort>
+  <BG_Adulthood_ChipArtisan.description>[PAWN_nameDef](은)는 유니온의 보안 공방에서 칩을 새기고 엘텍스 실을 넣은 예복을 만들었다. 작은 오차도 허용되지 않는 일이었다. 지금도 보석 세공 도구를 벨벳에 말아 가지고 다닌다.</BG_Adulthood_ChipArtisan.description>
+
+</LanguageData>

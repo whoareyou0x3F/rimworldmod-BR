@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Thought_GrandGamble_Bust.stages.0.label>豪赌盛典血本无归</BG_Thought_GrandGamble_Bust.stages.0.label>
+  <BG_Thought_GrandGamble_Bust.stages.0.description>那么多筹码一把就全没了。那些筹码本来能买多少胡萝卜啊。</BG_Thought_GrandGamble_Bust.stages.0.description>
+  <BG_Thought_GrandGamble_HouseWins.stages.0.label>庄家赢了</BG_Thought_GrandGamble_HouseWins.stages.0.label>
+  <BG_Thought_GrandGamble_HouseWins.stages.0.description>庄家赢了。可我们自己不就是庄家吗，那筹码到底去哪儿了？</BG_Thought_GrandGamble_HouseWins.stages.0.description>
+  <BG_Thought_GrandGamble_EvenMoney.stages.0.label>豪赌盛典</BG_Thought_GrandGamble_EvenMoney.stages.0.label>
+  <BG_Thought_GrandGamble_EvenMoney.stages.0.description>我们押上了所有敢押的筹码，跳了个痛快，最后还全拿回来了。真是美妙的夜晚。</BG_Thought_GrandGamble_EvenMoney.stages.0.description>
+  <BG_Thought_GrandGamble_Jackpot.stages.0.label>豪赌盛典中头奖</BG_Thought_GrandGamble_Jackpot.stages.0.label>
+  <BG_Thought_GrandGamble_Jackpot.stages.0.description>我们一起中了头奖！幸运女神就在屋里，我觉得她刚才朝我眨眼了。</BG_Thought_GrandGamble_Jackpot.stages.0.description>
+
+</LanguageData>

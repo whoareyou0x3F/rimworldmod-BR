@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Thought_Gambled_Abhorrent.stages.0.label>도박함</BG_Thought_Gambled_Abhorrent.stages.0.label>
+  <BG_Thought_Gambled_Abhorrent.stages.0.description>도박을 했다. 흔한 중독자처럼 운에 굴복하고 말았다.</BG_Thought_Gambled_Abhorrent.stages.0.description>
+  <BG_Thought_Gambled_Know_Abhorrent.stages.0.label>누군가 도박함</BG_Thought_Gambled_Know_Abhorrent.stages.0.label>
+  <BG_Thought_Gambled_Know_Abhorrent.stages.0.description>여기 누군가가 도박을 하고 있다. 그건 병이야.</BG_Thought_Gambled_Know_Abhorrent.stages.0.description>
+  <BG_Thought_Gambled_Disapproved.stages.0.label>도박함</BG_Thought_Gambled_Disapproved.stages.0.label>
+  <BG_Thought_Gambled_Disapproved.stages.0.description>하지 말았어야 했는데. 나쁜 습관이야.</BG_Thought_Gambled_Disapproved.stages.0.description>
+  <BG_Thought_Gambled_Respected.stages.0.label>테이블에서 한 판</BG_Thought_Gambled_Respected.stages.0.label>
+  <BG_Thought_Gambled_Respected.stages.0.description>좋은 승부였어. 레이디 럭이 지켜보고 있었지.</BG_Thought_Gambled_Respected.stages.0.description>
+  <BG_Thought_Gambled_Sacred.stages.0.label>테이블에서 기도함</BG_Thought_Gambled_Sacred.stages.0.label>
+  <BG_Thought_Gambled_Sacred.stages.0.description>룰렛이 돌 때마다 기도하는 거야. 오늘 레이디 럭과 이야기를 나눴어.</BG_Thought_Gambled_Sacred.stages.0.description>
+  <BG_Thought_WonBet_Blessed.stages.0.label>레이디 럭의 축복</BG_Thought_WonBet_Blessed.stages.0.label>
+  <BG_Thought_WonBet_Blessed.stages.0.description>룰렛이 내게 답해 줬어. 행운은 내 편이야.</BG_Thought_WonBet_Blessed.stages.0.description>
+  <BG_Thought_NoOnePlays.stages.0.label>침묵한 하우스</BG_Thought_NoOnePlays.stages.0.label>
+  <BG_Thought_NoOnePlays.stages.0.description>며칠째 아무도 테이블에서 판을 벌이지 않았어. 레이디 럭이 우리가 자기를 잊었다고 생각할 거야.</BG_Thought_NoOnePlays.stages.0.description>
+  <BG_Thought_HostessServed_Disrespected.stages.0.label>미소를 팔았다</BG_Thought_HostessServed_Disrespected.stages.0.label>
+  <BG_Thought_HostessServed_Disrespected.stages.0.description>낯선 사람들 돈을 받으려고 비위를 맞추며 시간을 보냈어. 굴욕적이야.</BG_Thought_HostessServed_Disrespected.stages.0.description>
+  <BG_Thought_HostessServed_Honorable.stages.0.label>우아한 접대</BG_Thought_HostessServed_Honorable.stages.0.label>
+  <BG_Thought_HostessServed_Honorable.stages.0.description>손님이 웃으면서 돌아갔어. 정직한 일을 잘 해낸 거야.</BG_Thought_HostessServed_Honorable.stages.0.description>
+  <BG_Thought_HostessServed_Sacred.stages.0.label>정성 어린 접대</BG_Thought_HostessServed_Sacred.stages.0.label>
+  <BG_Thought_HostessServed_Sacred.stages.0.description>손님에게 완벽한 저녁을 선사했어. 행운은 이렇게 나누는 거야.</BG_Thought_HostessServed_Sacred.stages.0.description>
+  <BG_Thought_ClubEmpty.stages.0.label>텅 빈 클럽</BG_Thought_ClubEmpty.stages.0.label>
+  <BG_Thought_ClubEmpty.stages.0.description>며칠째 플로어에 나선 호스티스가 없어. 클럽은 어둡고, 그건 우리 모두의 수치야.</BG_Thought_ClubEmpty.stages.0.description>
+  <BG_Thought_GuestLeftHappy_Respected.stages.0.label>손님이 만족하고 떠남</BG_Thought_GuestLeftHappy_Respected.stages.0.label>
+  <BG_Thought_GuestLeftHappy_Respected.stages.0.description>호텔 손님 한 명이 웃으며 떠났어. 하우스는 이렇게 굴러가야지.</BG_Thought_GuestLeftHappy_Respected.stages.0.description>
+  <BG_Thought_GuestLeftHappy_Sacred.stages.0.label>축복받고 떠난 손님</BG_Thought_GuestLeftHappy_Sacred.stages.0.label>
+  <BG_Thought_GuestLeftHappy_Sacred.stages.0.description>손님이 행복하게 우리 하우스를 떠났어. 그들의 기쁨은 우리의 축복이야.</BG_Thought_GuestLeftHappy_Sacred.stages.0.description>
+  <BG_Thought_GuestDied_Respected.stages.0.label>손님 사망</BG_Thought_GuestDied_Respected.stages.0.label>
+  <BG_Thought_GuestDied_Respected.stages.0.description>우리 지붕 아래에서 손님이 죽었어. 지켜 주지 못했어.</BG_Thought_GuestDied_Respected.stages.0.description>
+  <BG_Thought_GuestDied_Sacred.stages.0.label>손님 사망</BG_Thought_GuestDied_Sacred.stages.0.label>
+  <BG_Thought_GuestDied_Sacred.stages.0.description>우리 지붕 아래에서 손님이 죽었어. 하우스에 이보다 큰 수치는 없어.</BG_Thought_GuestDied_Sacred.stages.0.description>
+  <BG_Thought_AteCarrot_Preferred.stages.0.label>축복받은 당근</BG_Thought_AteCarrot_Preferred.stages.0.label>
+  <BG_Thought_AteCarrot_Preferred.stages.0.description>식사에 당근이 들어 있었어. 작은 축복이야.</BG_Thought_AteCarrot_Preferred.stages.0.description>
+  <BG_Thought_AteCarrot_Required.stages.0.label>신성한 당근</BG_Thought_AteCarrot_Required.stages.0.label>
+  <BG_Thought_AteCarrot_Required.stages.0.description>신앙이 바라는 대로 먹었어. 신성한 음식, 당근을.</BG_Thought_AteCarrot_Required.stages.0.description>
+  <BG_Thought_AteNonCarrotMeal.stages.0.label>당근 없는 식사</BG_Thought_AteNonCarrotMeal.stages.0.label>
+  <BG_Thought_AteNonCarrotMeal.stages.0.description>방금 식사엔 당근이 없었어. 부정한 느낌이야.</BG_Thought_AteNonCarrotMeal.stages.0.description>
+  <BG_Thought_Bunnified_Abhorrent.stages.0.label>바니 혈청을 사용함</BG_Thought_Bunnified_Abhorrent.stages.0.label>
+  <BG_Thought_Bunnified_Abhorrent.stages.0.description>그 혈청으로 사람을 뒤바꿔 버렸어. 그 사람의 예전 모습은 나 때문에 사라졌어.</BG_Thought_Bunnified_Abhorrent.stages.0.description>
+  <BG_Thought_Bunnified_Know_Abhorrent.stages.0.label>누군가 바니화됨</BG_Thought_Bunnified_Know_Abhorrent.stages.0.label>
+  <BG_Thought_Bunnified_Know_Abhorrent.stages.0.description>여기서 누군가가 바니 혈청으로 뒤바뀌었어. 끔찍한 짓이야.</BG_Thought_Bunnified_Know_Abhorrent.stages.0.description>
+  <BG_Thought_Bunnified_Honorable.stages.0.label>새 자매를 맞이함</BG_Thought_Bunnified_Honorable.stages.0.label>
+  <BG_Thought_Bunnified_Honorable.stages.0.description>또 한 명의 바니가 우리 굴에 들어왔어. 내가 그 선물을 줬어.</BG_Thought_Bunnified_Honorable.stages.0.description>
+  <BG_Thought_Bunnified_Know_Honorable.stages.0.label>새 자매</BG_Thought_Bunnified_Know_Honorable.stages.0.label>
+  <BG_Thought_Bunnified_Know_Honorable.stages.0.description>또 한 명의 바니가 우리 굴에 들어왔어. 어서 와, 자매.</BG_Thought_Bunnified_Know_Honorable.stages.0.description>
+  <BG_Thought_BunnyAttire_Desired.stages.0.label>바니 차림</BG_Thought_BunnyAttire_Desired.stages.0.label>
+  <BG_Thought_BunnyAttire_Desired.stages.0.description>바니 의상을 입고 있어. 이게 맞는 느낌이야.</BG_Thought_BunnyAttire_Desired.stages.0.description>
+  <BG_Thought_BunnyAttire_Required.stages.0.label>바니 차림</BG_Thought_BunnyAttire_Required.stages.0.label>
+  <BG_Thought_BunnyAttire_Required.stages.0.description>신자답게 바니 의상을 입고 있어.</BG_Thought_BunnyAttire_Required.stages.0.description>
+  <BG_Thought_BunnyAttire_Required.stages.1.label>바니 차림이 아님</BG_Thought_BunnyAttire_Required.stages.1.label>
+  <BG_Thought_BunnyAttire_Required.stages.1.description>바니 의상을 입고 있지 않아. 내가 누구인지 잊어버린 기분이야.</BG_Thought_BunnyAttire_Required.stages.1.description>
+
+</LanguageData>

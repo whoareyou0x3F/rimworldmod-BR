@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Wearing jirai-kei apparel (tag BG_JiraiKei): +5 mood, +12 for a menhera, who wears it like armor (JiraiKei.cs) -->
+  <ThoughtDef>
+    <defName>BG_Thought_JiraiKei</defName>
+    <workerClass>BunnygirlRace.ThoughtWorker_JiraiKei</workerClass>
+    <stages>
+      <li>
+        <label>jirai-kei outfit</label>
+        <description>I like the black lace and pink ribbons. I feel pretty in this.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+      <li>
+        <label>jirai-kei armor</label>
+        <description>It's the outfit I like, with armor underneath. I feel safer wearing it.</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

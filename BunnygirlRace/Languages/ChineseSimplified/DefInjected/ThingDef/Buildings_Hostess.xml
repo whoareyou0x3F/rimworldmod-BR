@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_MaidCafeTable.label>女仆咖啡桌</BG_Building_MaidCafeTable.label>
+  <BG_Building_MaidCafeTable.description>铺着蕾丝、备有茶水和胡萝卜蛋糕的双人桌。陪侍为客人端茶送点心，也陪着聊天。不要求最低社交技能。</BG_Building_MaidCafeTable.description>
+  <BG_Building_Bar.label>兔女郎酒吧</BG_Building_Bar.label>
+  <BG_Building_Bar.description>备有胡萝卜烈酒和调酒壶的吧台。社交技能至少为6的陪侍才能在此调酒，并在夜间招待客人。</BG_Building_Bar.description>
+  <BG_Building_HostessTable.label>VIP陪侍桌</BG_Building_HostessTable.label>
+  <BG_Building_HostessTable.description>天鹅绒私座旁用冰桶镇着香槟。社交技能至少为10的陪侍专门招待一名客人，收费高于其他场所，也能留下更深的印象。</BG_Building_HostessTable.description>
+
+</LanguageData>

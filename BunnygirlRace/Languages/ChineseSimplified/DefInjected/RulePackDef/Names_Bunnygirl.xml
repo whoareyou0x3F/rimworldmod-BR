@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <NamerPersonBunnygirl_Male.rulePack.rulesStrings>
+    <li>r_name(p=3)-&gt;[BunnyFirstMale] [BunnyLast]</li>
+    <li>r_name-&gt;[BunnyFirstMale] '[BunnyNick]' [BunnyLast]</li>
+  </NamerPersonBunnygirl_Male.rulePack.rulesStrings>
+  <NamerPersonBunnygirl_Female.rulePack.rulesStrings>
+    <li>r_name(p=3)-&gt;[BunnyFirstFemale] [BunnyLast]</li>
+    <li>r_name-&gt;[BunnyFirstFemale] '[BunnyNick]' [BunnyLast]</li>
+  </NamerPersonBunnygirl_Female.rulePack.rulesStrings>
+
+</LanguageData>

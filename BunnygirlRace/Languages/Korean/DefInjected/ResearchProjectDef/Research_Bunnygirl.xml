@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 신석기 -->
+  <BG_Research_Roulette.label>카지노 칩</BG_Research_Roulette.label>
+  <BG_Research_Roulette.description>카지노 홀의 주춧돌을 놓습니다. 은을 흰 칩으로 환전하거나 딴 칩을 현금으로 바꾸는 칩 교환소, 그리고 흰 칩을 걸고 돌리는 기본 룰렛을 건설할 수 있습니다.</BG_Research_Roulette.description>
+
+  <BG_Research_CarrotCrop.label>당근 재배</BG_Research_CarrotCrop.label>
+  <BG_Research_CarrotCrop.description>바니걸 하우스 곳곳에서 사랑받는 달콤하고 단단한 주황색 당근을 재배합니다. 수확한 당근은 식재료와 증류주 밑술은 물론, 단단하게 깎아 만드는 당근 무기의 재료로도 쓰입니다.</BG_Research_CarrotCrop.description>
+
+  <!-- 중세 -->
+  <BG_Research_NobleRoulette.label>노블 룰렛</BG_Research_NobleRoulette.label>
+  <BG_Research_NobleRoulette.description>빨간 칩 판돈이 오가는 도금된 노블 룰렛을 건설하고, 칩 교환소에서 은으로 빨간 칩을 거래할 수 있게 합니다.</BG_Research_NobleRoulette.description>
+
+  <BG_Research_CardTable.label>카드 테이블</BG_Research_CardTable.label>
+  <BG_Research_CardTable.description>해금된 모든 칩으로 하우스와 일대일 승부를 벌이는 녹색 라사 카드 테이블을 건설합니다. 순전히 운에 맡기는 룰렛과 달리, 사교 기술이 높을수록 승률이 올라갑니다.</BG_Research_CardTable.description>
+
+  <BG_Research_CarrotWeapons.label>당근 무기</BG_Research_CarrotWeapons.label>
+  <BG_Research_CarrotWeapons.description>경품 교환소에서 당근과 빨간 칩으로 교환하는 당근 무기(당근 장창, 당근 대검, 당근 채찍)를 해금합니다.</BG_Research_CarrotWeapons.description>
+
+  <BG_Research_BunnyAlcohol.label>바니 칵테일</BG_Research_BunnyAlcohol.label>
+  <BG_Research_BunnyAlcohol.description>당근을 발효하고 증류해 바에서 내놓을 주류를 빚는 기술을 익힙니다. 당근 술, 바니 펀치, 당근 칵테일, 딜러 스페셜 제조법을 해금합니다.</BG_Research_BunnyAlcohol.description>
+
+  <BG_Research_PrizeCounter.label>경품 교환소</BG_Research_PrizeCounter.label>
+  <BG_Research_PrizeCounter.description>바니 무기와 의상 세트를 주문하는 유니온 경품 교환소를 건설합니다. 초기 당근 무기는 재료만 필요하며, 의상 세트에는 칩 5개가 듭니다. 기본 바니 의상은 재봉 작업대에서 한 점씩 만들 수도 있습니다.</BG_Research_PrizeCounter.description>
+
+  <!-- 산업 -->
+  <BG_Research_RoyalRoulette.label>로얄 룰렛</BG_Research_RoyalRoulette.label>
+  <BG_Research_RoyalRoulette.description>초록 칩이 오가는 전동 로얄 룰렛을 설치하고 칩 교환소에서 은으로 초록 칩을 매입할 수 있게 합니다.</BG_Research_RoyalRoulette.description>
+
+  <BG_Research_RoyalApparel.label>로얄 바니 복장</BG_Research_RoyalApparel.label>
+  <BG_Research_RoyalApparel.description>경품 교환소에서 초록 칩으로 교환하는 로얄 바니 복장(로얄 바니 수트, 메이드 드레스, 스타킹, 방탄 바디수트, 경호 모자, 귀 머리띠)을 해금합니다.</BG_Research_RoyalApparel.description>
+
+  <BG_Research_RoyalMelee.label>로얄 근접 무기</BG_Research_RoyalMelee.label>
+  <BG_Research_RoyalMelee.description>카지노 유니온 홀 경비대가 제식 무장으로 사용하는 진압봉을 비롯하여, 경품 교환소에서 교환하는 로얄 바니 근접 무기를 해금합니다.</BG_Research_RoyalMelee.description>
+
+  <BG_Research_BunnyFirearms.label>바니 화기</BG_Research_BunnyFirearms.label>
+  <BG_Research_BunnyFirearms.description>경품 교환소에서 초록 칩으로 교환하는 하우스 제식 규격의 로얄 바니 화기(권총, SMG, 돌격소총, 저격소총, 미니건)를 해금합니다.</BG_Research_BunnyFirearms.description>
+
+  <BG_Research_RoyalEltex.label>로얄 엘텍스 아이템</BG_Research_RoyalEltex.label>
+  <BG_Research_RoyalEltex.description>초능력 집중을 돕는 엘텍스 섬유를 로얄 의상과 무기에 접목합니다. 경품 교환소에서 로얄 엘텍스 드레스와 로얄 플레잉 카드 무기를 해금합니다.</BG_Research_RoyalEltex.description>
+
+  <BG_Research_MechMaid.label>바니 메이드 메크</BG_Research_MechMaid.label>
+  <BG_Research_MechMaid.description>카지노 유니온의 홀을 쓸고 닦으며 창고 물자를 나르는 지칠 줄 모르는 가사 안드로이드, 바니 메이드 메크를 설계하고 제작합니다.</BG_Research_MechMaid.description>
+
+  <BG_Research_MechGuard.label>카지노 경비 메크</BG_Research_MechGuard.label>
+  <BG_Research_MechGuard.description>자동화된 카지노 경비대의 1선 기체를 배치합니다. 2연사 권총으로 홀을 순찰하는 경장갑 바니 에이스 메크와, 대구경 산탄총으로 근접 난동을 진압하는 바니 브리처 메크를 제작합니다.</BG_Research_MechGuard.description>
+
+  <!-- 스페이서 -->
+  <BG_Research_QueenRoulette.label>퀸 룰렛</BG_Research_QueenRoulette.label>
+  <BG_Research_QueenRoulette.description>검은 칩을 거는 퀸 룰렛을 건설합니다. 칩 교환소에서 유니온 환전 허가증을 써서 초록 칩을 검은 칩으로 바꿀 수도 있습니다. 황금 칩 연구를 마치면 황금 칩 베팅도 가능합니다.</BG_Research_QueenRoulette.description>
+
+  <BG_Research_QueenFirearms.label>퀸 에너지 화기</BG_Research_QueenFirearms.label>
+  <BG_Research_QueenFirearms.description>경품 교환소에서 검은 칩으로 교환하는 퀸 바니 에너지 화기(레이저 피스톨, 차지 SMG, 차지 라이플, 레일 스나이퍼)를 해금합니다.</BG_Research_QueenFirearms.description>
+
+  <BG_Research_QueenMelee.label>퀸 근접 무기</BG_Research_QueenMelee.label>
+  <BG_Research_QueenMelee.description>VIP 플로어 보안 요원들이 휴대하는 고전압 에너지 바톤을 비롯하여, 퀸 바니 근접 무기를 해금합니다.</BG_Research_QueenMelee.description>
+
+  <BG_Research_QueenApparel.label>퀸 바니 복장</BG_Research_QueenApparel.label>
+  <BG_Research_QueenApparel.description>경품 교환소에서 검은 칩으로 교환하는 퀸 바니 의상(퀸 바니 수트, 메이드 드레스, 스타킹, 바디수트, 귀 머리띠)을 해금합니다.</BG_Research_QueenApparel.description>
+
+  <BG_Research_QueenEltex.label>퀸 엘텍스 아이템</BG_Research_QueenEltex.label>
+  <BG_Research_QueenEltex.description>경품 교환소에서 초능력 공명을 극대화한 호스트 드레스와 퀸 플레잉 카드 무기를 포함한 퀸 바니 엘텍스 장비를 해금합니다.</BG_Research_QueenEltex.description>
+
+
+  <!-- 울트라 -->
+  <BG_Research_UltraChip.label>황금 칩</BG_Research_UltraChip.label>
+  <BG_Research_UltraChip.description>유니온에서 액면가가 가장 높은 황금 카지노 칩을 해금합니다. 환전 허가증으로 검은 칩을 바꾸어 얻을 수 있으며, 퀸 룰렛과 카드 테이블의 판돈이나 엠프레스 장비 주문에 사용합니다.</BG_Research_UltraChip.description>
+
+  <BG_Research_HighQueenFirearms.label>엠프레스 화기</BG_Research_HighQueenFirearms.label>
+  <BG_Research_HighQueenFirearms.description>경품 교환소에서 황금 칩으로 교환하는 엠프레스 원거리 화기(플라즈마 피스톨, 펄스 카빈, 분해 소총, 중입자 랜스)를 해금합니다.</BG_Research_HighQueenFirearms.description>
+
+  <BG_Research_HighQueenMelee.label>엠프레스 근접 무기</BG_Research_HighQueenMelee.label>
+  <BG_Research_HighQueenMelee.description>엠프레스 직속 집행자들의 상징적인 무장인 위상 채찍을 해금합니다. 위상 변이 기술이 적용된 채찍 날은 일반 장갑판을 그대로 통과해 타격합니다.</BG_Research_HighQueenMelee.description>
+
+  <BG_Research_HighQueenApparel.label>엠프레스 복장</BG_Research_HighQueenApparel.label>
+  <BG_Research_HighQueenApparel.description>경품 교환소에서 황금 칩으로 교환하는 엠프레스 바니 복장(위상 수트, 위상 스타킹, 레오타드, 메이드 드레스, 특이점 흉갑)을 해금합니다.</BG_Research_HighQueenApparel.description>
+
+  <BG_Research_HighQueenEltex.label>엠프레스 엘텍스 아이템</BG_Research_HighQueenEltex.label>
+  <BG_Research_HighQueenEltex.description>경품 교환소에서 카지노 유니온 장인 기술의 정점을 해금합니다. 엘텍스 원사로 직조한 엠프레스 지휘 드레스와 궁극의 플레잉 카드 무기를 황금 칩으로 교환할 수 있습니다.</BG_Research_HighQueenEltex.description>
+
+  <BG_Research_NobleGear.label>노블 바니 장비</BG_Research_NobleGear.label>
+  <BG_Research_NobleGear.description>경품 교환소에서 빨간 칩으로 교환하는 노블 바니 의상과 무기(코르셋 수트, 노블 드레스, 메이드 드레스, 실크 스타킹, 장식 모자, 귀 머리띠, 의장 레이피어, 카드 투척기, 엘텍스 플레잉 카드)를 해금합니다.</BG_Research_NobleGear.description>
+  <BG_Research_AngelicApparel.label>엔젤릭 바니 의상</BG_Research_AngelicApparel.label>
+  <BG_Research_AngelicApparel.description>경품 교환소에서 검은 칩으로 교환하는 하양, 검정, 분홍이 어우러진 엔젤릭 바니 컬렉션(수트, 드레스, 메이드 드레스, 스타킹, 헤일로, 귀 머리띠)을 해금합니다.</BG_Research_AngelicApparel.description>
+
+  <BG_Research_BlowCarrot.label>블로우 당근 재배</BG_Research_BlowCarrot.label>
+  <BG_Research_BlowCarrot.description>숙련된 농부(원예 10)만 파종할 수 있는 푸른빛의 고급 작물, 블로우 당근을 재배합니다. 호텔 투숙객들이 매일 밤 후한 값을 치르고 주문하는 파티 요리와, 약물 연구대에서 블로우 파우더로 빻아 4회분을 야요 1개로 정제하는 공정(환각성분 정제 필요)을 해금합니다.</BG_Research_BlowCarrot.description>
+
+  <BG_Research_ChipMint.label>칩 주조</BG_Research_ChipMint.label>
+  <BG_Research_ChipMint.description>강철, 플라스틸과 부품으로 흰·빨간·초록 카지노 칩을 찍어 내는 전동 주조기를 건설합니다. 은이 부족한 정착지에서도 칩을 마련할 수 있습니다. 검은 칩과 황금 칩의 보안 장치는 자체적으로 재현할 수 없습니다.</BG_Research_ChipMint.description>
+
+  <BG_Research_MechHeavySecurity.label>중장 경비 메크</BG_Research_MechHeavySecurity.label>
+  <BG_Research_MechHeavySecurity.description>중무장 경비 메크를 배치합니다. 벨트 급탄식 기관총으로 화력망을 펼치는 바니 서프레서 메크와, 장거리 조준경 소총으로 표적을 저격하는 바니 오버워치 메크를 제작합니다.</BG_Research_MechHeavySecurity.description>
+  <BG_Research_MechQueensBlade.label>퀸즈 블레이드 메크</BG_Research_MechQueensBlade.label>
+  <BG_Research_MechQueensBlade.description>유니온 경비 전력의 정점에 선 퀸즈 블레이드 메크를 제작합니다. 중장갑과 복면을 두르고 단분자검을 휘두르는 안드로이드 자객입니다.</BG_Research_MechQueensBlade.description>
+
+  <BG_Research_MechHeadMaid.label>헤드 메이드 메크</BG_Research_MechHeadMaid.label>
+  <BG_Research_MechHeadMaid.description>일상적인 청소와 운반은 물론 주방 요리까지 능숙하게 해내는 상급 가사 기체, 바니 헤드 메이드 메크를 제작합니다.</BG_Research_MechHeadMaid.description>
+  <BG_Research_MechSecret.label>시크릿 메크</BG_Research_MechSecret.label>
+  <BG_Research_MechSecret.description>바니 바와 VIP 호스티스 부스에서 기품 있게 손님을 응대하는 안드로이드 호스티스, 바니 시크릿 메크를 제작합니다. 맵에 가동 중인 시크릿 메크 한 기마다 호텔 객실 요금이 10%씩, 최대 3기(30%)까지 상승합니다.</BG_Research_MechSecret.description>
+
+  <BG_Research_MechSecretAgent.label>시크릿 에이전트 메크</BG_Research_MechSecretAgent.label>
+  <BG_Research_MechSecretAgent.description>시크릿 호스티스의 무장 쌍둥이 기체인 바니 시크릿 에이전트 메크를 제작합니다. 소음기가 장착된 권총을 다루는 날렵한 정예 총잡이입니다.</BG_Research_MechSecretAgent.description>
+
+  <BG_Research_BunnySerum.label>바니 혈청</BG_Research_BunnySerum.label>
+  <BG_Research_BunnySerum.description>옛 유니온이 가장 깊숙이 감춰 두었던 비전을 복원합니다. 약물 연구대에서 합성하는 이 블로우 당근 유전자 혈청은 인간의 인종형을 바니걸로 영구히 재구성하지만, 투여받은 이는 평생 블로우 당근 의존증과 당근을 향한 갈망에서 벗어날 수 없게 됩니다.</BG_Research_BunnySerum.description>
+</LanguageData>

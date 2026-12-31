@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_NeoShuriken.label>バニー手裏剣</BG_Weapon_NeoShuriken.label>
+  <BG_Weapon_NeoShuriken.description>打ち抜き鋼で作られた飾り気のない手裏剣の革袋。軽くてかさばらず、バニースーツの裏地に忍ばせておけば、暗い路地でも素早く抜き放てる。</BG_Weapon_NeoShuriken.description>
+  <BG_Weapon_NeoShuriken.tools.edge.label>刃</BG_Weapon_NeoShuriken.tools.edge.label>
+  <BG_Shuriken_Neo.label>バニー手裏剣</BG_Shuriken_Neo.label>
+  <BG_Weapon_NeoCombatKnife.label>バニーコンバットナイフ</BG_Weapon_NeoCombatKnife.label>
+  <BG_Weapon_NeoCombatKnife.description>柄に紐を巻いた実用本位の鋼鉄製コンバットナイフ。ブーツの内側に収まるほど短く、銃をホルスターから抜く暇もない至近距離の乱戦で頼りになる。</BG_Weapon_NeoCombatKnife.description>
+  <BG_Weapon_NeoCombatKnife.tools.blade.label>刃</BG_Weapon_NeoCombatKnife.tools.blade.label>
+  <BG_Weapon_NeoCombatKnife.tools.point.label>切っ先</BG_Weapon_NeoCombatKnife.tools.point.label>
+  <BG_Weapon_MedShuriken.label>ノーブルバニー手裏剣</BG_Weapon_MedShuriken.label>
+  <BG_Weapon_MedShuriken.description>中央の輪に金の象嵌を施した、絶妙なバランスの鋼鉄製手裏剣。ノーブルバニー家の護衛たちに好まれ、燭台の灯る回廊を音もなく水平に駆け抜ける。</BG_Weapon_MedShuriken.description>
+  <BG_Weapon_MedShuriken.tools.edge.label>刃</BG_Weapon_MedShuriken.tools.edge.label>
+  <BG_Shuriken_Med.label>ノーブルバニー手裏剣</BG_Shuriken_Med.label>
+  <BG_Weapon_MedCombatKnife.label>ノーブルバニーコンバットナイフ</BG_Weapon_MedCombatKnife.label>
+  <BG_Weapon_MedCombatKnife.description>後ろへ反った金の鍔を持つ鋭い短剣。ノーブルのハウスの従者は、混んだ部屋でも抜けるよう腰の後ろに差している。</BG_Weapon_MedCombatKnife.description>
+  <BG_Weapon_MedCombatKnife.tools.blade.label>刃</BG_Weapon_MedCombatKnife.tools.blade.label>
+  <BG_Weapon_MedCombatKnife.tools.point.label>切っ先</BG_Weapon_MedCombatKnife.tools.point.label>
+  <BG_Weapon_RoyalShuriken.label>ロイヤルバニー手裏剣</BG_Weapon_RoyalShuriken.label>
+  <BG_Weapon_RoyalShuriken.description>カジノのシャンデリアの光を反射しないよう艶消しの塗装を施した、黒い刃の緑色の警備用手裏剣。熟練の手首のスナップひとつで、標的の死角へと風を切って飛んでいく。</BG_Weapon_RoyalShuriken.description>
+  <BG_Weapon_RoyalShuriken.tools.edge.label>刃</BG_Weapon_RoyalShuriken.tools.edge.label>
+  <BG_Shuriken_Royal.label>ロイヤルバニー手裏剣</BG_Shuriken_Royal.label>
+  <BG_Weapon_RoyalCombatKnife.label>ロイヤルバニーコンバットナイフ</BG_Weapon_RoyalCombatKnife.label>
+  <BG_Weapon_RoyalCombatKnife.description>マットブラックの刀身に白銀の刃が光るタクティカルナイフ。カジノ・ユニオンのフロア執行官に支給され、混雑した廊下で騒ぎを立てずに処理するために使われる。</BG_Weapon_RoyalCombatKnife.description>
+  <BG_Weapon_RoyalCombatKnife.tools.blade.label>刃</BG_Weapon_RoyalCombatKnife.tools.blade.label>
+  <BG_Weapon_RoyalCombatKnife.tools.point.label>切っ先</BG_Weapon_RoyalCombatKnife.tools.point.label>
+  <BG_Weapon_QueenShuriken.label>クイーンバニー手裏剣</BG_Weapon_QueenShuriken.label>
+  <BG_Weapon_QueenShuriken.description>鏡面仕上げの刀身に、クリスタルブルーに輝く単分子の刃をつけた手裏剣。指の間から2枚同時に放たれ、防弾ベストも外骨格もきれいに貫く。</BG_Weapon_QueenShuriken.description>
+  <BG_Weapon_QueenShuriken.tools.edge.label>刃</BG_Weapon_QueenShuriken.tools.edge.label>
+  <BG_Shuriken_Queen.label>クイーンバニー手裏剣</BG_Shuriken_Queen.label>
+  <BG_Weapon_QueenCombatKnife.label>クイーンバニーコンバットナイフ</BG_Weapon_QueenCombatKnife.label>
+  <BG_Weapon_QueenCombatKnife.description>礼装用のように磨き上げられたコンバットナイフ。クリスタルブルーの刃が微かな分子振動を帯びており、装甲板の隙間へメスのような滑らかさで滑り込む。</BG_Weapon_QueenCombatKnife.description>
+  <BG_Weapon_QueenCombatKnife.tools.blade.label>刃</BG_Weapon_QueenCombatKnife.tools.blade.label>
+  <BG_Weapon_QueenCombatKnife.tools.point.label>切っ先</BG_Weapon_QueenCombatKnife.tools.point.label>
+  <BG_Weapon_HighQueenShuriken.label>エンプレスバニー手裏剣</BG_Weapon_HighQueenShuriken.label>
+  <BG_Weapon_HighQueenShuriken.description>中心に赤い宝石を据えた金象嵌の手裏剣。エンプレスの近衛隊向けに作られ、2枚ずつ投げて装甲の隙間を狙えるよう精密に重心を調整してある。</BG_Weapon_HighQueenShuriken.description>
+  <BG_Weapon_HighQueenShuriken.tools.edge.label>刃</BG_Weapon_HighQueenShuriken.tools.edge.label>
+  <BG_Shuriken_HighQueen.label>エンプレスバニー手裏剣</BG_Shuriken_HighQueen.label>
+  <BG_Weapon_HighQueenCombatKnife.label>エンプレスバニーコンバットナイフ</BG_Weapon_HighQueenCombatKnife.label>
+  <BG_Weapon_HighQueenCombatKnife.description>柄頭に真紅の宝石を据え、金の象嵌をあしらったスティレット。宮廷の装飾品のような華やかさの裏に、手首の勢いを殺すことなく重装甲を断ち切る超高密度の刃を秘めている。</BG_Weapon_HighQueenCombatKnife.description>
+  <BG_Weapon_HighQueenCombatKnife.tools.blade.label>刃</BG_Weapon_HighQueenCombatKnife.tools.blade.label>
+  <BG_Weapon_HighQueenCombatKnife.tools.point.label>切っ先</BG_Weapon_HighQueenCombatKnife.tools.point.label>
+
+</LanguageData>

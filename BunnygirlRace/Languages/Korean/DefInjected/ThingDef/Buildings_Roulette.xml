@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_Roulette.label>룰렛</BG_Building_Roulette.label>
+  <BG_Building_Roulette.description>흰 칩을 거는 목제 룰렛. 당첨되면 판돈의 2배, 3배, 7배를 받지만 대부분은 잃는다. 도박사의 기술은 결과에 영향을 주지 않는다.</BG_Building_Roulette.description>
+
+  <BG_Building_NobleRoulette.label>노블 룰렛</BG_Building_NobleRoulette.label>
+  <BG_Building_NobleRoulette.description>빨간 칩을 거는 금박 룰렛. 당첨되면 판돈의 2배, 3배, 8배를 받는다. 나머지는 하우스가 가져간다.</BG_Building_NobleRoulette.description>
+
+  <BG_Building_RoyalRoulette.label>로얄 룰렛</BG_Building_RoyalRoulette.label>
+  <BG_Building_RoyalRoulette.description>초록 칩이 오가는 전동식 정밀 룰렛. 구형 테이블보다 당첨 확률은 한층 까다로워졌지만, 공이 원하는 칸에 안착했을 때 돌아오는 배당금은 훨씬 달콤하다. 작동에 전력이 필요하다.</BG_Building_RoyalRoulette.description>
+
+  <BG_Building_QueenRoulette.label>퀸 룰렛</BG_Building_QueenRoulette.label>
+  <BG_Building_QueenRoulette.description>검은 칩을 거는 전동 홀로그램 룰렛. 황금 칩 연구를 마치면 황금 칩도 받는다. 당첨은 드물지만 황금 칩의 최고 배당은 판돈의 10배다.</BG_Building_QueenRoulette.description>
+
+</LanguageData>

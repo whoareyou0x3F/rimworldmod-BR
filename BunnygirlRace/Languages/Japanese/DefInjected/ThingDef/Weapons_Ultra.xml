@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_HighQueenPlasmaPistol.label>エンプレスバニープラズマピストル</BG_Weapon_HighQueenPlasmaPistol.label>
+  <BG_Weapon_HighQueenPlasmaPistol.description>金細工と深紅の集束レンズを備えた小型プラズマピストル。エンプレスの執行官が携行し、軽装甲を溶かす高熱の弾を放つ。</BG_Weapon_HighQueenPlasmaPistol.description>
+  <BG_Weapon_HighQueenPulseCarbine.label>エンプレスバニーパルスカービン</BG_Weapon_HighQueenPulseCarbine.label>
+  <BG_Weapon_HighQueenPulseCarbine.description>エンプレスの強襲部隊が使う金飾りのパルスカービン。低く一定の駆動音とともに、位相エネルギーを密な短連射で放つ。パワーアーマーにも有効。</BG_Weapon_HighQueenPulseCarbine.description>
+  <BG_Weapon_HighQueenDisintegratorRifle.label>エンプレスバニー分解ライフル</BG_Weapon_HighQueenDisintegratorRifle.label>
+  <BG_Weapon_HighQueenDisintegratorRifle.description>金チップの共鳴コイルが細い光線に沿って原子結合を断つ、装飾的なライフル。直撃した場所には元の組織がほとんど残らず、温かな細かい灰が散る。</BG_Weapon_HighQueenDisintegratorRifle.description>
+  <BG_Weapon_HighQueenHeavyLance.label>エンプレスバニー重粒子ランス</BG_Weapon_HighQueenHeavyLance.label>
+  <BG_Weapon_HighQueenHeavyLance.description>エンプレスの宮廷近衛隊に支給される、金張りの肩撃ち粒子砲。充電したコンデンサを細い放射器から放電する。金庫の防壁や重いメカのシールドを破るための装備。</BG_Weapon_HighQueenHeavyLance.description>
+  <BG_Weapon_HighQueenPhaseWhip.label>エンプレスバニーフェイズウィップ</BG_Weapon_HighQueenPhaseWhip.label>
+  <BG_Weapon_HighQueenPhaseWhip.description>宝石をはめた金の柄から、しなる位相光の糸を伸ばす鞭。エンプレスの宮廷処刑人は、糸を固い装甲に通し、その内側で物理的な接触を取り戻させる。</BG_Weapon_HighQueenPhaseWhip.description>
+  <BG_Weapon_HighQueenPlayingCard.label>エンプレスバニープレイングカード</BG_Weapon_HighQueenPlayingCard.label>
+  <BG_Weapon_HighQueenPlayingCard.description>結晶質エルテックスを削り、超伝導の金で覆ったカード。束から離すとかすかな共鳴音がする。サイキックに敏感な投げ手なら、遮蔽物を回り込んで標的へ導ける。</BG_Weapon_HighQueenPlayingCard.description>
+  <BG_Bullet_HighQueenPlasma.label>プラズマ弾</BG_Bullet_HighQueenPlasma.label>
+  <BG_Bullet_HighQueenPulse.label>パルスショット</BG_Bullet_HighQueenPulse.label>
+  <BG_Bullet_HighQueenDisintegrator.label>分解ビーム</BG_Bullet_HighQueenDisintegrator.label>
+  <BG_Bullet_HighQueenLance.label>粒子ランスのビーム</BG_Bullet_HighQueenLance.label>
+  <BG_Weapon_HighQueenPlasmaPistol.tools.grip.label>グリップ</BG_Weapon_HighQueenPlasmaPistol.tools.grip.label>
+  <BG_Weapon_HighQueenPulseCarbine.tools.stock.label>銃床</BG_Weapon_HighQueenPulseCarbine.tools.stock.label>
+  <BG_Weapon_HighQueenDisintegratorRifle.tools.stock.label>銃床</BG_Weapon_HighQueenDisintegratorRifle.tools.stock.label>
+  <BG_Weapon_HighQueenHeavyLance.tools.frame.label>本体</BG_Weapon_HighQueenHeavyLance.tools.frame.label>
+  <BG_Weapon_HighQueenPhaseWhip.tools.lash.label>鞭の先</BG_Weapon_HighQueenPhaseWhip.tools.lash.label>
+  <BG_Weapon_HighQueenPhaseWhip.tools.handle.label>柄</BG_Weapon_HighQueenPhaseWhip.tools.handle.label>
+  <BG_Weapon_HighQueenPlayingCard.tools.edge.label>縁</BG_Weapon_HighQueenPlayingCard.tools.edge.label>
+  <BG_Weapon_HighQueenPlasmaPistol.verbs.Verb_Shoot.label>エンプレスバニープラズマピストル</BG_Weapon_HighQueenPlasmaPistol.verbs.Verb_Shoot.label>
+  <BG_Weapon_HighQueenPulseCarbine.verbs.Verb_Shoot.label>エンプレスバニーパルスカービン</BG_Weapon_HighQueenPulseCarbine.verbs.Verb_Shoot.label>
+  <BG_Weapon_HighQueenDisintegratorRifle.verbs.Verb_Shoot.label>エンプレスバニー分解ライフル</BG_Weapon_HighQueenDisintegratorRifle.verbs.Verb_Shoot.label>
+  <BG_Weapon_HighQueenHeavyLance.verbs.Verb_Shoot.label>エンプレスバニー重粒子ランス</BG_Weapon_HighQueenHeavyLance.verbs.Verb_Shoot.label>
+  <BG_Weapon_HighQueenPlayingCard.verbs.Verb_Shoot.label>エンプレスバニープレイングカード</BG_Weapon_HighQueenPlayingCard.verbs.Verb_Shoot.label>
+
+</LanguageData>

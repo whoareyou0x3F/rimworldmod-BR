@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_MaidCafeTable.label>メイドカフェのテーブル</BG_Building_MaidCafeTable.label>
+  <BG_Building_MaidCafeTable.description>レースを掛け、お茶とニンジンケーキを並べた2人用テーブル。接客係が給仕し、デザートを食べる客の話し相手になる。社交スキルの下限はない。</BG_Building_MaidCafeTable.description>
+  <BG_Building_Bar.label>バニーバー</BG_Building_Bar.label>
+  <BG_Building_Bar.description>ニンジンの蒸留酒とシェーカーを揃えたカウンター。社交6以上の接客係が酒を作り、夜の客の相手をする。</BG_Building_Bar.description>
+  <BG_Building_HostessTable.label>VIPホステステーブル</BG_Building_HostessTable.label>
+  <BG_Building_HostessTable.description>氷のバケツにシャンパンを冷やした、ベルベット張りの個室席。社交10以上の接客係が1人の客に付ききりで応対する。ほかの接客施設より料金は高いが、客にも強く印象が残る。</BG_Building_HostessTable.description>
+
+</LanguageData>

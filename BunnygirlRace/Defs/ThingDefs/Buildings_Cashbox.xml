@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== 금고 (Cashbox) — the house's takings ===== -->
+  <!-- A small safe that stores only silver, gold and casino chips (6 stacks in one cell). Fees from fun games and hostess
+       visits are put straight into the nearest cashbox with room (CasinoCashbox in CasinoFun.cs) instead of being
+       dropped on the floor. It is ordinary storage, so the silver in it also pays the daily pocket-money allowance
+       and counts for trade. -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_Cashbox</defName>
+    <label>cashbox</label>
+    <description>A strongbox for up to six stacks of silver, gold or casino chips. Table and hostess fees go to the nearest cashbox with space. Colonists draw their daily pocket money from the silver kept inside.</description>
+    <thingClass>Building_Storage</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/Cashbox</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated> <!-- placed facing south by default, which turned its one picture upside down -->
+      <drawSize>(1.16,1.16)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.5</fillPercent>
+    <pathCost>50</pathCost>
+    <castEdgeShadows>true</castEdgeShadows>
+    <surfaceType>Item</surfaceType>
+    <canOverlapZones>false</canOverlapZones>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>1500</WorkToBuild>
+      <Mass>40</Mass>
+      <Flammability>0.2</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <size>(1,1)</size>
+    <costList>
+      <Steel>30</Steel>
+      <Silver>100</Silver>
+    </costList>
+    <building>
+      <preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+      <ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+      <maxItemsInCell>6</maxItemsInCell>
+      <blueprintClass>Blueprint_Storage</blueprintClass>
+      <fixedStorageSettings>
+        <filter>
+          <thingDefs>
+            <li>Silver</li>
+            <li>Gold</li>
+            <li>BG_Item_ChipWhite</li>
+            <li>BG_Item_ChipRed</li>
+            <li>BG_Item_ChipGreen</li>
+            <li>BG_Item_ChipBlack</li>
+            <li>BG_Item_ChipGold</li>
+          </thingDefs>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Important</priority>
+        <filter>
+          <thingDefs>
+            <li>Silver</li>
+            <li>Gold</li>
+            <li>BG_Item_ChipWhite</li>
+            <li>BG_Item_ChipRed</li>
+            <li>BG_Item_ChipGreen</li>
+            <li>BG_Item_ChipBlack</li>
+            <li>BG_Item_ChipGold</li>
+          </thingDefs>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <inspectorTabs>
+      <li>ITab_Storage</li>
+    </inspectorTabs>
+    <researchPrerequisites>
+      <li>BG_Research_Roulette</li>
+    </researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+    <uiOrder>2098</uiOrder>
+    <comps>
+      <!-- the Grand Casino ending: fortune progress and the "buy back" button (GrandCasino.cs) -->
+      <li Class="BunnygirlRace.CompProperties_GrandCasino" />
+    </comps>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Job_HotelSleep.reportString>客室で眠っている。</BG_Job_HotelSleep.reportString>
+  <BG_Job_HotelDine.reportString>食堂で食事をしている。</BG_Job_HotelDine.reportString>
+  <BG_Job_HotelBar.reportString>バーで一杯やっている。</BG_Job_HotelBar.reportString>
+  <BG_Job_HotelLounge.reportString>娯楽室でくつろいでいる。</BG_Job_HotelLounge.reportString>
+  <BG_Job_HotelLobby.reportString>ロビーでくつろいでいる。</BG_Job_HotelLobby.reportString>
+  <BG_Job_HotelRoom.reportString>客室で休んでいる。</BG_Job_HotelRoom.reportString>
+  <BG_Job_HotelStroll.reportString>散歩している。</BG_Job_HotelStroll.reportString>
+
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Gambled.label>参与赌博</BG_Gambled.label>
+  <BG_WonBet.label>赢得赌局</BG_WonBet.label>
+  <BG_HostessServed.label>担任陪侍</BG_HostessServed.label>
+  <BG_GuestLeftHappy.label>酒店客人满意离开</BG_GuestLeftHappy.label>
+  <BG_GuestDied.label>酒店客人死亡</BG_GuestDied.label>
+  <BG_AteCarrotFood.label>食用含胡萝卜食物</BG_AteCarrotFood.label>
+  <BG_AteNonCarrotMeal.label>食用无胡萝卜餐食</BG_AteNonCarrotMeal.label>
+  <BG_Bunnified.label>将他人转化为兔女郎</BG_Bunnified.label>
+
+</LanguageData>

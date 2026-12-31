@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== CASINO FUN — off-duty pawns play at the roulettes and card table for recreation ===== -->
+  <!-- Each game costs the play fee (mod settings, default 5 silver) from the pawn's pocket money; it goes into the
+       nearest cashbox. Winnings are paid out of stored silver. Pawns without enough pocket money don't play. See CasinoFun.cs. -->
+
+  <JoyKindDef>
+    <defName>BG_Gambling</defName>
+    <label>gambling</label>
+  </JoyKindDef>
+
+  <JobDef>
+    <defName>BG_Job_PlayCasinoGame</defName>
+    <driverClass>BunnygirlRace.JobDriver_PlayCasinoGame</driverClass>
+    <reportString>playing a casino game.</reportString>
+    <joyDuration>2500</joyDuration>
+    <joyMaxParticipants>1</joyMaxParticipants>
+    <joyKind>BG_Gambling</joyKind>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JoyGiverDef>
+    <defName>BG_Joy_CasinoGame</defName>
+    <giverClass>BunnygirlRace.JoyGiver_CasinoGame</giverClass>
+    <baseChance>3.5</baseChance>
+    <thingDefs>
+      <li>BG_Building_Roulette</li>
+      <li>BG_Building_NobleRoulette</li>
+      <li>BG_Building_RoyalRoulette</li>
+      <li>BG_Building_QueenRoulette</li>
+      <li>BG_Building_CardTable</li>
+    </thingDefs>
+    <jobDef>BG_Job_PlayCasinoGame</jobDef>
+    <joyKind>BG_Gambling</joyKind>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </JoyGiverDef>
+
+</Defs>

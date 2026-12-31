@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Research_Hospitality.label>바니 접객</BG_Research_Hospitality.label>
+  <BG_Research_Hospitality.description>접객 호스티스를 양성하고, 휴식 중인 정착민에게 차와 케이크, 다정한 대화를 대접하는 메이드 카페 테이블을 엽니다. 바니 칵테일 연구를 마쳤다면 바니 바도 함께 해금됩니다.</BG_Research_Hospitality.description>
+
+  <BG_Research_VIPLounge.label>VIP 라운지</BG_Research_VIPLounge.label>
+  <BG_Research_VIPLounge.description>하우스에서 가장 매혹적인 호스티스가 단 한 명의 귀빈만을 전담하여 모시는 벨벳 부스, VIP 호스티스 테이블을 건설합니다. 카지노 접객 서비스의 정점입니다.</BG_Research_VIPLounge.description>
+
+  <BG_Research_HotelInteriors.label>호텔 인테리어</BG_Research_HotelInteriors.label>
+  <BG_Research_HotelInteriors.description>은은한 황동 바니 랜턴으로 복도를 밝히고 거울처럼 닦아낸 카지노 실버 바닥을 홀에 깔아, 유니온 특유의 양식으로 호텔을 단장합니다. 2성급 이상의 숙소라면 마땅히 갖춰야 할 기본 설비입니다.</BG_Research_HotelInteriors.description>
+
+  <BG_Research_CasinoFlorals.label>카지노 플로럴</BG_Research_CasinoFlorals.label>
+  <BG_Research_CasinoFlorals.description>하우스 고유의 색감으로 맞춘 싱그러운 생화 화환 스탠드를 호텔 홀에 세웁니다. 3성급 이상의 호텔을 상징하는 품격 있는 장식입니다.</BG_Research_CasinoFlorals.description>
+
+  <BG_Research_ChampagneService.label>샴페인 서비스</BG_Research_ChampagneService.label>
+  <BG_Research_ChampagneService.description>밤새도록 거품이 끊이지 않게 채워 두는 크리스털 잔의 피라미드, 반짝이는 샴페인 타워를 세웁니다. 4성급 리조트의 중심을 빛내는 화려한 상징입니다.</BG_Research_ChampagneService.description>
+
+  <BG_Research_GoldenStatuary.label>황금 조각</BG_Research_GoldenStatuary.label>
+  <BG_Research_GoldenStatuary.description>5성급 유니온 그랜드 호텔의 로비를 장식하는 왕관 쓴 바니걸의 등신대 황금 조각상을 주조합니다. 주조 거푸집은 유니온의 일급비밀로 관리되므로 기술청사진이 필요합니다.</BG_Research_GoldenStatuary.description>
+
+</LanguageData>

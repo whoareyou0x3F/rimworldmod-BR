@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_NamerRitualGrandGamble.rulePack.rulesStrings>
+    <li>r_ritualName(p=3)-&gt;그랜드 갬블</li>
+    <li>r_ritualName-&gt;[keyDeity]의 그랜드 갬블</li>
+    <li>r_ritualName-&gt;[keyDeity]의 대승부의 밤</li>
+    <li>r_ritualName-&gt;[memeAdjective] 룰렛의 밤</li>
+    <li>r_ritualName-&gt;[memeAdjective] 한판 승부</li>
+    <li>r_ritualName-&gt;더블 오어 낫싱</li>
+  </BG_NamerRitualGrandGamble.rulePack.rulesStrings>
+
+</LanguageData>

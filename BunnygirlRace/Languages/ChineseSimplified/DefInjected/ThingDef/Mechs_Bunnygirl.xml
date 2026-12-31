@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Race_MechMaid.label>兔女仆机械体</BG_Race_MechMaid.label>
+  <BG_Race_MechMaid.description>粉色双马尾、黑白女仆裙的家务仿生人，昼夜清扫和搬运。烹饪则留给女仆长型号负责。</BG_Race_MechMaid.description>
+  <BG_Race_MechMaid.tools.head.label>头部</BG_Race_MechMaid.tools.head.label>
+  <BG_Race_MechHeadMaid.label>兔女仆长机械体</BG_Race_MechHeadMaid.label>
+  <BG_Race_MechHeadMaid.description>银紫编发、深蓝女仆裙，腰间挂着钥匙串的高级家务仿生人。能清扫、搬运，也会做精致食物，占用普通女仆机械体两倍的带宽。</BG_Race_MechHeadMaid.description>
+  <BG_Race_MechHeadMaid.tools.head.label>头部</BG_Race_MechHeadMaid.tools.head.label>
+  <BG_Race_MechSecret.label>兔女郎秘密机械体</BG_Race_MechSecret.label>
+  <BG_Race_MechSecret.description>酒红卷发、黑蕾丝连体衣，戴着鸡尾酒杯发饰的陪侍仿生人，在兔女郎酒吧和VIP席服务。地图上每台活动中的机体使酒店房价提高10%，最多三台，合计30%。</BG_Race_MechSecret.description>
+  <BG_Race_MechSecret.tools.head.label>头部</BG_Race_MechSecret.tools.head.label>
+
+</LanguageData>

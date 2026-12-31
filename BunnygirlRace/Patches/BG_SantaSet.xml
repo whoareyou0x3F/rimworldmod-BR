@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- The Santa set (Defs/ThingDefs/Apparel_Santa.xml): only bunnygirls wear the outfits, stockings and capelet; the hat fits
+       anyone, so it is not in this list. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="BG_Race_Bunnygirl"]/alienRace/raceRestriction/apparelList</xpath>
+    <value>
+      <li>BG_Apparel_SantaDress</li>
+      <li>BG_Apparel_SantaTwoPiece</li>
+      <li>BG_Apparel_SantaStockings</li>
+      <li>BG_Apparel_SantaCapelet</li>
+    </value>
+  </Operation>
+
+  <!-- The hat as a bunnygirl wears it has gaps where her ears come up in front of it; everyone else wears the closed one. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="BG_Race_Bunnygirl"]/alienRace/graphicPaths</xpath>
+    <value>
+      <apparel>
+        <individualPaths>
+          <li>
+            <key>BG_Apparel_SantaHat</key>
+            <value>Things/Pawn/Humanlike/Apparel/SantaHatEars/SantaHatEars</value>
+          </li>
+        </individualPaths>
+      </apparel>
+    </value>
+  </Operation>
+
+  <!-- The Union caravans' and towns' small things (the lists with the party ears) can hold the hat or the stockings. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef[defName="BG_Trader_CasinoCaravan" or defName="BG_Trader_UnionSettlement"]/stockGenerators/li[thingDefs/li="BG_Apparel_FakeBunnyEars"]/thingDefs</xpath>
+    <value>
+      <li>BG_Apparel_SantaHat</li>
+      <li>BG_Apparel_SantaStockings</li>
+    </value>
+  </Operation>
+
+</Patch>

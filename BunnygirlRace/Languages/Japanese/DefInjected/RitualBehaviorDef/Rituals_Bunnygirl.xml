@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_RitualBehavior_GrandGamble.roles.0.label>ハイディーラー</BG_RitualBehavior_GrandGamble.roles.0.label>
+  <BG_RitualBehavior_GrandGamble.spectatorsLabel>プレイヤー</BG_RitualBehavior_GrandGamble.spectatorsLabel>
+  <BG_RitualBehavior_GrandGamble.spectatorGerund>参加</BG_RitualBehavior_GrandGamble.spectatorGerund>
+  <BG_RitualBehavior_GrandGamble.stages.0.failTriggers.0.desc>テーブルがなくなりました。</BG_RitualBehavior_GrandGamble.stages.0.failTriggers.0.desc>
+  <BG_RitualBehavior_GrandGamble.stages.0.postAction.text>{0}：ベット終了！ ホイールが回り始めました。</BG_RitualBehavior_GrandGamble.stages.0.postAction.text>
+  <BG_RitualBehavior_GrandGamble.stages.1.failTriggers.0.desc>テーブルがなくなりました。</BG_RitualBehavior_GrandGamble.stages.1.failTriggers.0.desc>
+  <BG_RitualBehavior_GrandGamble.stages.2.failTriggers.0.desc>テーブルがなくなりました。</BG_RitualBehavior_GrandGamble.stages.2.failTriggers.0.desc>
+
+</LanguageData>

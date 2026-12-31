@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_PrizeCounter.label>奖品柜台</BG_Building_PrizeCounter.label>
+  <BG_Building_PrizeCounter.description>赌场联盟的柜台，受理兔女郎武器、成套服装订购以及机械族检修与服装修补。备齐材料下单，24小时后成品便送至柜台旁。制作由星外联盟工匠完成，下单者的制作技能不影响品质。\n\n成套服装需5枚筹码，机械族检修2枚，修补1枚，匠师修补2枚，筹码颜色因物品而异。每次只处理一份订单。\n\n死者衣物仅支持匠师修补；基础兔女郎衣物也可在普通裁缝台单件缝制。</BG_Building_PrizeCounter.description>
+
+</LanguageData>

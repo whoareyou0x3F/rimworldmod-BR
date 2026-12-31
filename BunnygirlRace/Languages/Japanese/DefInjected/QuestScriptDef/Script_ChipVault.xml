@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Quest_ChipVault.questNameRules.rulesStrings>
+    <li>questName-&gt;[gang]の[vault]</li>
+    <li>questName-&gt;[vault]襲撃</li>
+    <li>questName-&gt;[vault]での強奪</li>
+    <li>vault-&gt;チップ金庫</li>
+    <li>vault-&gt;チップの隠し場所</li>
+    <li>vault-&gt;集計室</li>
+    <li>vault-&gt;奥の部屋</li>
+    <li>gang-&gt;スプリンター・バニー</li>
+    <li>gang-&gt;ギャング</li>
+    <li>gang-&gt;カードシャーク</li>
+  </BG_Quest_ChipVault.questNameRules.rulesStrings>
+  <BG_Quest_ChipVault.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;ギャングの暗号通信を傍受しました。[chipVaultFaction]が、[map_definite]からそう遠くない守りの固い前哨地に、[chipVaultValue]相当のカジノチップを溜め込んでいます。確認された内訳は次の通りです:\n\n[chipVaultContents]\n\nチップは野営地の中央奥に封じられており、武装したバニーたちが銃を構えて目を光らせているはずです。正面から踏み込んでチップを運び出せば、その山はまるごと私たちのものになります。</li>
+  </BG_Quest_ChipVault.questDescriptionRules.rulesStrings>
+  <BG_Quest_ChipVault.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>クエスト期限切れ: [resolvedQuestName]</BG_Quest_ChipVault.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+  <BG_Quest_ChipVault.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>ギャングは集計台をたたみ、チップの山を別の隠れ家へと移しました。クエスト「[resolvedQuestName]」は期限切れになりました。</BG_Quest_ChipVault.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Item_BunnySerum.label>兔女郎血清</BG_Item_BunnySerum.label>
+  <BG_Item_BunnySerum.description>旧赌场企业遗传学家以嗨萝卜研发的一次性基因改造注射器。对尚未成为兔女郎的人类使用，会将其重塑为女性兔女郎，再生残肢并治愈伤病疤痕，同时清除近期情绪记忆、囚犯抵抗、奴隶意志与文化认可度。使用后不会昏迷，但无法消除死忠。\n\n使用后会留下永久的嗨萝卜依赖与频繁的胡萝卜渴求，唯有治愈机械液一类的特殊手段才能根除。</BG_Item_BunnySerum.description>
+  <BG_Item_BunnySerum.comps.CompUsable.useLabel>注射{0_label}</BG_Item_BunnySerum.comps.CompUsable.useLabel>
+
+</LanguageData>

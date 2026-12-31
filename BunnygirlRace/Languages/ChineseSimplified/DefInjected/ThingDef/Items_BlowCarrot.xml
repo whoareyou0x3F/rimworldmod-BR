@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Plant_BlowCarrot.label>嗨萝卜</BG_Plant_BlowCarrot.label>
+  <BG_Plant_BlowCarrot.description>联盟植物学家秘密培育的蓝色胡萝卜，需要肥沃土壤，成熟缓慢。甜根既用于昂贵甜点，也可干燥磨粉，供制作呀呦粉使用。</BG_Plant_BlowCarrot.description>
+  <BG_Item_BlowCarrot.label>嗨萝卜</BG_Item_BlowCarrot.label>
+  <BG_Item_BlowCarrot.description>刚收获的胡萝卜，泛着晶蓝光泽。生吃味甜，有轻微成瘾性。厨师用它做豪客宴席，药物实验台则能将一根磨成四份嗨粉。</BG_Item_BlowCarrot.description>
+  <BG_Item_BlowPowder.label>嗨粉</BG_Item_BlowPowder.label>
+  <BG_Item_BlowPowder.description>干燥嗨萝卜磨成的细蓝粉，暗处会微微发光。不能直接使用，四份可在药物实验台精炼成一剂呀呦粉。</BG_Item_BlowPowder.description>
+  <BG_Item_BlowCarrotCanape.label>嗨萝卜小点</BG_Item_BlowCarrotCanape.label>
+  <BG_Item_BlowCarrotCanape.description>小圆酥点上放着糖衣蓝胡萝卜，排在银托盘中。酒店晚间提供给客人，售价比原料成本高出不少。</BG_Item_BlowCarrotCanape.description>
+  <BG_Item_BlowCarrotPlatter.label>豪客派对拼盘</BG_Item_BlowCarrotPlatter.label>
+  <BG_Item_BlowCarrotPlatter.description>由嗨萝卜小挞、蜜饯根茎和蓝色甜点组成的宴席拼盘，需要名厨制作。富裕住客愿意付出高价，请人在晚间派对上端来。</BG_Item_BlowCarrotPlatter.description>
+  <BG_Item_GlazedBlowCarrot.label>糖渍嗨萝卜</BG_Item_GlazedBlowCarrot.label>
+  <BG_Item_GlazedBlowCarrot.description>嗨萝卜与普通胡萝卜裹着焦糖慢炖而成。加热分解了成瘾的生物碱，同时保留蓝胡萝卜带来的愉悦感。</BG_Item_GlazedBlowCarrot.description>
+  <BG_Item_BlueCigarette.label>蓝色卷烟</BG_Item_BlueCigarette.label>
+  <BG_Item_BlueCigarette.description>撒有嗨粉的手卷大麻烟，燃烧时冒蓝烟，兼有大麻的镇静和嗨萝卜的愉悦效果。成瘾风险高，也会迅速积累大麻耐受。</BG_Item_BlueCigarette.description>
+  <BG_Item_BlueCigarette.ingestible.ingestCommandString>吸食{0}</BG_Item_BlueCigarette.ingestible.ingestCommandString>
+  <BG_Item_BlueCigarette.ingestible.ingestReportString>正在吸食{0}。</BG_Item_BlueCigarette.ingestible.ingestReportString>
+  <BG_Item_BlueCigarette.ingestible.ingestReportStringEat>正在食用{0}。</BG_Item_BlueCigarette.ingestible.ingestReportStringEat>
+
+</LanguageData>

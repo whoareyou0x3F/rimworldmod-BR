@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_SplinterTitle_StreetBunny.label>스트리트 바니</BG_SplinterTitle_StreetBunny.label>
+  <BG_SplinterTitle_Runner.label>러너</BG_SplinterTitle_Runner.label>
+  <BG_SplinterTitle_CardShark.label>타짜</BG_SplinterTitle_CardShark.label>
+  <BG_SplinterTitle_Enforcer.label>해결사</BG_SplinterTitle_Enforcer.label>
+  <BG_SplinterTitle_Lieutenant.label>간부</BG_SplinterTitle_Lieutenant.label>
+  <BG_SplinterTitle_Underboss.label>부두목</BG_SplinterTitle_Underboss.label>
+  <BG_SplinterTitle_GangBoss.label>두목</BG_SplinterTitle_GangBoss.label>
+  <BG_SplinterTitle_StreetBunny.description>갱단의 보호를 받는 바니입니다. 심부름을 맡기거나 길목을 지키게 할 수 있고, 입이 무겁습니다.</BG_SplinterTitle_StreetBunny.description>
+  <BG_SplinterTitle_Runner.description>갱단의 소굴 사이를 오가는 전달책입니다. 칩과 차용증, 경고장을 들고 변방을 누빕니다.</BG_SplinterTitle_Runner.description>
+  <BG_SplinterTitle_CardShark.description>갱단의 뒷방 도박판을 맡은 타짜입니다. 손님을 속여 돈을 따고 하우스 몫에도 손을 대지만, 좀처럼 들키지 않습니다.</BG_SplinterTitle_CardShark.description>
+  <BG_SplinterTitle_Enforcer.description>빚을 제때 갚지 않은 사람에게 보내는 바니입니다. 두 번 찾아갈 일은 드뭅니다.</BG_SplinterTitle_Enforcer.description>
+  <BG_SplinterTitle_Lieutenant.description>자기 부하들을 거느리는 갱단 간부입니다. 두목에게 직접 보고할 만큼 신임을 받습니다.</BG_SplinterTitle_Lieutenant.description>
+  <BG_SplinterTitle_Underboss.description>두목을 보좌하는 이인자입니다. 조직원들을 단속하고 각 조직에서 상납금을 거둡니다.</BG_SplinterTitle_Underboss.description>
+  <BG_SplinterTitle_GangBoss.description>스플린터 바니 갱단의 수장입니다. 산하 조직과 은신처, 암시장 칩 거래를 총괄합니다.</BG_SplinterTitle_GangBoss.description>
+</LanguageData>

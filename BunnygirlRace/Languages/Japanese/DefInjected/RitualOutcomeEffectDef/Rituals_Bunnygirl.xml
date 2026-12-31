@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_RitualOutcome_GrandGamble.description>儀式の質に応じて、参加者は{MOODDAYS}日間{MINMOOD}〜{MAXMOOD}の心情ボーナスを得ます。</BG_RitualOutcome_GrandGamble.description>
+  <BG_RitualOutcome_GrandGamble.comps.0.label>テーブルに立つハイディーラー</BG_RitualOutcome_GrandGamble.comps.0.label>
+  <BG_RitualOutcome_GrandGamble.comps.1.label>参加者数</BG_RitualOutcome_GrandGamble.comps.1.label>
+  <BG_RitualOutcome_GrandGamble.comps.2.label>部屋の見栄え</BG_RitualOutcome_GrandGamble.comps.2.label>
+  <BG_RitualOutcome_GrandGamble.comps.3.label>ロイヤルまたはクイーンルーレットで開催</BG_RitualOutcome_GrandGamble.comps.3.label>
+  <BG_RitualOutcome_GrandGamble.comps.3.expectedThingLabelTip>ロイヤルまたはクイーンルーレット</BG_RitualOutcome_GrandGamble.comps.3.expectedThingLabelTip>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.0.label>大外れ</BG_RitualOutcome_GrandGamble.outcomeChances.0.label>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.0.description>{0}は大外れに終わりました。玉は誰も賭けていないたった一つの数字に止まり、ハイディーラーはすでにシャンパンを注文したあとでした。</BG_RitualOutcome_GrandGamble.outcomeChances.0.description>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.0.potentialExtraOutcomeDesc>ハウスが賭け金を没収します。</BG_RitualOutcome_GrandGamble.outcomeChances.0.potentialExtraOutcomeDesc>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.1.label>ハウスの勝ち</BG_RitualOutcome_GrandGamble.outcomeChances.1.label>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.1.description>{0}はハウスの勝ちでした。いつものことです。誰もが惜しかったと言い合いましたが、実際には少しも惜しくありませんでした。</BG_RitualOutcome_GrandGamble.outcomeChances.1.description>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.1.potentialExtraOutcomeDesc>ハウスが賭け金を没収します。</BG_RitualOutcome_GrandGamble.outcomeChances.1.potentialExtraOutcomeDesc>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.2.label>引き分け</BG_RitualOutcome_GrandGamble.outcomeChances.2.label>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.2.description>{0}は引き分けで終わりました。レディ・ラックがチップをそのまま返してくれ、何も勝てなかったのにこれほど喜んだ人々はかつていません。</BG_RitualOutcome_GrandGamble.outcomeChances.2.description>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.2.potentialExtraOutcomeDesc>賭け金が返還されます。</BG_RitualOutcome_GrandGamble.outcomeChances.2.potentialExtraOutcomeDesc>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.3.label>ジャックポット</BG_RitualOutcome_GrandGamble.outcomeChances.3.label>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.3.description>ジャックポット！ 玉はハイディーラーの指したまさにその位置に落ち、{0}はウサ耳とチップとハグが入り乱れる大騒ぎになりました。</BG_RitualOutcome_GrandGamble.outcomeChances.3.description>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.3.potentialExtraOutcomeDesc>賭け金の3倍が払い出され、参加者は3日間「幸運の波」を得ます。</BG_RitualOutcome_GrandGamble.outcomeChances.3.potentialExtraOutcomeDesc>
+
+</LanguageData>

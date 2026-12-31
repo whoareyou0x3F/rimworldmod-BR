@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Psy_PokerFace.label>撲克臉</BG_Psy_PokerFace.label>
+  <BG_Psy_PokerFace.description>心靈能力使表情保持平穩，也更容易看出他人緊張時的小動作。</BG_Psy_PokerFace.description>
+  <BG_Psy_Marked.label>已被標記</BG_Psy_Marked.label>
+  <BG_Psy_Marked.description>心靈目標鎖定讓裝甲的每條縫隙都暴露無遺，引導刀刃和子彈直取要害。</BG_Psy_Marked.description>
+  <BG_Psy_Tranquilized.label>心靈鎮靜</BG_Psy_Tranquilized.label>
+  <BG_Psy_Tranquilized.description>被心靈鎮靜脈衝擊倒，感官沉入無夢的深眠。</BG_Psy_Tranquilized.description>
+
+</LanguageData>

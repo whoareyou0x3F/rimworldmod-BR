@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Item_ChipWhite.label>白籌碼</BG_Item_ChipWhite.label>
+  <BG_Item_ChipWhite.description>在兌換處用白銀買入的低面額白色賭場籌碼。可用於基礎輪盤、牌桌的休閒賭局，也能重新兌成白銀。</BG_Item_ChipWhite.description>
+  <BG_Item_ChipRed.label>紅籌碼</BG_Item_ChipRed.label>
+  <BG_Item_ChipRed.description>從兌換處買入、適用於中等賭注的紅色籌碼。貴族級輪盤與牌桌下注，以及在獎品櫃檯訂購貴族級兔女郎裝備時都需要它。</BG_Item_ChipRed.description>
+  <BG_Item_ChipGreen.label>綠籌碼</BG_Item_ChipGreen.label>
+  <BG_Item_ChipGreen.description>賭場兌換處發行的高面額綠色籌碼。用於皇家級輪盤與牌桌下注，也用於在獎品櫃檯訂購皇家級兔女郎裝備。</BG_Item_ChipGreen.description>
+  <BG_Item_ChipBlack.label>黑籌碼</BG_Item_ChipBlack.label>
+  <BG_Item_ChipBlack.description>嵌有聯盟防偽標記的厚重黑色VIP籌碼，不能用白銀購買。可從上流住客、聯盟任務或金庫撥款中獲得，也能憑許可證由綠籌碼兌換。用於女王級輪盤下注、牌局和女王級裝備訂單。</BG_Item_ChipBlack.description>
+  <BG_Item_ChipGold.label>金籌碼</BG_Item_ChipGold.label>
+  <BG_Item_ChipGold.description>聯盟面值最高的賭場籌碼，不能用白銀購買。可從最富有的飯店客人手中獲得，或在研究金籌碼後，憑許可證用黑籌碼兌換。用於輪盤與牌桌的最高額賭局，以及女皇級裝備訂單。</BG_Item_ChipGold.description>
+  <BG_Item_ExchangePermit.label>聯盟兌換許可證</BG_Item_ExchangePermit.label>
+  <BG_Item_ExchangePermit.description>蓋有賭場聯盟印章、以紅蠟封緘的許可證。在兌換窗口換取較大面額的籌碼時消耗。可通過聯盟商人、任務和金庫撥款獲得。</BG_Item_ExchangePermit.description>
+
+</LanguageData>

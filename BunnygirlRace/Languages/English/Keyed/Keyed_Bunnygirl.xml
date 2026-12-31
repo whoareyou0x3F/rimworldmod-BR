@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Race labels -->
+  <Bunnygirl_RaceLabel>bunnygirl</Bunnygirl_RaceLabel>
+  <Bunnygirl_PluralLabel>bunnygirls</Bunnygirl_PluralLabel>
+
+  <!-- Faction labels -->
+  <BG_Faction_CasinoUnion_label>Bunnygirl Casino Union</BG_Faction_CasinoUnion_label>
+  <BG_Faction_SplinterGang_label>Splinter Bunny Gang</BG_Faction_SplinterGang_label>
+
+  <!-- Gambling results (Gambling.cs). {0} = chip count, {1} = chip label -->
+  <BG_Gamble_Won>Won {0} {1}!</BG_Gamble_Won>
+  <BG_Gamble_Lost>Lost {0} {1}</BG_Gamble_Lost>
+  <BG_Gamble_Push>Push</BG_Gamble_Push>
+  <BG_Gamble_Jackpot>Jackpot! {0} raked in {1} {2}!</BG_Gamble_Jackpot>
+
+  <!-- Research tab -->
+  <BG_ResearchTab_Casino_label>Casino Union</BG_ResearchTab_Casino_label>
+
+  <!-- Casino fun and pocket money (CasinoFun.cs) -->
+  <BG_PocketMoney>Pocket money: {0} silver</BG_PocketMoney>
+  <BG_Fun_Won>Won {0} silver!</BG_Fun_Won>
+  <BG_GamblingAddicted_Label>Gambling addiction: {PAWN_labelShort}</BG_GamblingAddicted_Label>
+  <BG_GamblingAddicted_Text>{PAWN_labelShort} has developed a gambling addiction. {PAWN_labelShort} now needs regular games to avoid withdrawal.\n\nWithout them, {PAWN_pronoun} will become irritable and distracted. Provide pocket money to sustain the habit, or keep {PAWN_objective} away from gambling for about a month to recover.</BG_GamblingAddicted_Text>
+
+  <!-- Mod settings -->
+  <BG_Settings_Category>Bunnygirl Race</BG_Settings_Category>
+  <BG_Settings_Allowance>Daily pocket money per colonist: {0} silver (drawn from stored silver each morning)</BG_Settings_Allowance>
+  <BG_Settings_PocketCap>Pocket money savings cap: {0} silver</BG_Settings_PocketCap>
+  <BG_Settings_PlayFee>Recreational game fee at roulette or card tables: {0} silver</BG_Settings_PlayFee>
+  <BG_Settings_Addiction>Gambling addiction</BG_Settings_Addiction>
+  <BG_Settings_AddictionTip>Frequent gamblers risk developing an addiction and suffering withdrawal when kept away from the tables.</BG_Settings_AddictionTip>
+  <BG_Settings_CarrotMeals>Carrot meals are bunny food</BG_Settings_CarrotMeals>
+  <BG_Settings_CarrotMealsTip>Only carrot lovers (bunnygirls) enjoy carrot meals. Everyone else gets a small mood penalty from them and picks other meals first, leaving the carrot dishes to the bunnies. Carrot drinks and snacks are not affected.</BG_Settings_CarrotMealsTip>
+  <BG_Settings_Sharper>Sharper bunnygirls</BG_Settings_Sharper>
+  <BG_Settings_SharperTip>Bunnygirls and their outfits are drawn with crisper outlines. Turn this off if thin lines shimmer on your screen. Takes effect after restarting the game.</BG_Settings_SharperTip>
+  <BG_Settings_Marks>Emotion marks</BG_Settings_Marks>
+  <BG_Settings_MarksTip>A small symbol appears beside a bunnygirl's head when something moves her: a heart, a music note, tears. Turn this off to see emotions on their faces only.</BG_Settings_MarksTip>
+  <BG_Settings_Blink>Blinking eyes</BG_Settings_Blink>
+  <BG_Settings_BlinkTip>Bunnygirls blink now and then, and close their eyes when they sleep. You can see it when the camera is close.</BG_Settings_BlinkTip>
+
+  <!-- Hostess work (Hostess.cs) -->
+  <BG_Hostess_NeedSocial>requires Social {0}</BG_Hostess_NeedSocial>
+
+  <!-- Roulette hacking (Hacking.cs) -->
+  <BG_Hack_Tier0>rigged ball kit</BG_Hack_Tier0>
+  <BG_Hack_Tier1>noble loaded-wheel kit</BG_Hack_Tier1>
+  <BG_Hack_Tier2>royal hacking module</BG_Hack_Tier2>
+  <BG_Hack_Tier3>queen hacking module</BG_Hack_Tier3>
+  <BG_Hack_Tier4>empress quantum hacking module</BG_Hack_Tier4>
+  <BG_Hack_Status>Hacking module: {0} ({1} spins remaining)</BG_Hack_Status>
+  <BG_Hack_None>No hacking module installed (requires {0} or better)</BG_Hack_None>
+  <BG_Hack_Installed>{0} installed</BG_Hack_Installed>
+  <BG_Hack_BurnedOut>Hacking module burned out</BG_Hack_BurnedOut>
+  <BG_Hack_NoModule>no {0} or higher-tier module in stock</BG_Hack_NoModule>
+  <BG_Hack_AutoLabel>Auto-install modules</BG_Hack_AutoLabel>
+  <BG_Hack_AutoDesc>When enabled, gamblers automatically fit a fresh hacking module ({0} or better) into this roulette wheel when its remaining spins run low.</BG_Hack_AutoDesc>
+
+  <!-- Chip trader (ChipTrader.cs) -->
+  <BG_ChipTrader_Request>Call a chip trader ({0} silver)</BG_ChipTrader_Request>
+  <BG_ChipTrader_Requested>"A chip trader will be at your gates within the day. Have your stacks counted—we don't take silver."</BG_ChipTrader_Requested>
+  <BG_ChipTrader_OnTheWay>a chip trader is already on the way</BG_ChipTrader_OnTheWay>
+  <BG_ChipTrader_NeedSilver>requires {0} stored silver</BG_ChipTrader_NeedSilver>
+  <BG_ChipTrader_Hostile>the Casino Union is hostile</BG_ChipTrader_Hostile>
+  <BG_ChipTrader_OnlyChips>Chip traders deal strictly in casino chips. Put away the silver and pay with chips.</BG_ChipTrader_OnlyChips>
+  <BG_ChipTrader_KeepsChange>The trader keeps the change: chips worth {0} silver. No change given at this counter.</BG_ChipTrader_KeepsChange>
+
+  <!-- horse racing (HorseRacing.cs) -->
+  <BG_HorseNames>Carrot Comet, Lucky Clover, Velvet Ears, Double Down, Royal Flush, Snake Eyes, House Edge, Midnight Hop, Gold Rush, Jackpot Jill, Easy Money, Last Chip, Dust Devil, Silk Garter, Neon Dancer, Big Blind, Lady Luck, Rim Runner, Moonshine Mary, High Roller, Long Shot Larry, Thunder Tail, Little Bet, Rosy Odds</BG_HorseNames>
+  <BG_HorseTrack_Visit>Bet on the races at {0}</BG_HorseTrack_Visit>
+  <BG_HorseTrack_Travelling>Traveling to {0}</BG_HorseTrack_Travelling>
+  <BG_HorseTrack_Bet>Bet on the races</BG_HorseTrack_Bet>
+  <BG_HorseTrack_BetDesc>Check the race card and bet your caravan's casino chips on a runner. Maximum stake: {0} per race.</BG_HorseTrack_BetDesc>
+  <BG_HorseTrack_RacesLeft>Races remaining: {0}. Max stake: {1} per race, casino chips only.</BG_HorseTrack_RacesLeft>
+  <BG_HorseTrack_MeetOver>The last race at {0} has crossed the wire. The bookies are packing up.</BG_HorseTrack_MeetOver>
+  <BG_HorseTrack_RaceNo>race {0} of {1}</BG_HorseTrack_RaceNo>
+  <BG_HorseTrack_FormNote>Choose a horse and set your stake. Form is assessed with Animals {0}; higher skill gives a more accurate assessment.</BG_HorseTrack_FormNote>
+  <BG_HorseTrack_Form>form</BG_HorseTrack_Form>
+  <BG_HorseTrack_Held>held: {0}</BG_HorseTrack_Held>
+  <BG_HorseTrack_Max>all</BG_HorseTrack_Max>
+  <BG_HorseTrack_NoChips>Your caravan has no casino chips to bet.</BG_HorseTrack_NoChips>
+  <BG_HorseTrack_Stake>Stake: {0} (limit {1})</BG_HorseTrack_Stake>
+  <BG_HorseTrack_Pays>Payout if {0} wins: {1}</BG_HorseTrack_Pays>
+  <BG_HorseTrack_Start>Confirm bet and start race</BG_HorseTrack_Start>
+  <BG_HorseTrack_Skip>Skip to finish</BG_HorseTrack_Skip>
+  <BG_HorseTrack_Winner>{0}. {1} wins!</BG_HorseTrack_Winner>
+  <BG_HorseTrack_YouWon>Your horse came in first! Payout: {0} in chips (net profit: {1}).</BG_HorseTrack_YouWon>
+  <BG_HorseTrack_YouLost>Your horse lost. Your stake of {0} in chips goes to the house.</BG_HorseTrack_YouLost>
+  <BG_HorseTrack_NextRace>Next race</BG_HorseTrack_NextRace>
+  <BG_HorseTrack_Leave>Leave the track</BG_HorseTrack_Leave>
+
+  <!-- hotel (Hotel.cs) -->
+  <BG_Hotel_Open>Hotel open</BG_Hotel_Open>
+  <BG_Hotel_OpenDesc>Open or close the front desk to travelers. While open, visitors from friendly factions will check into available guest beds. Closing the doors stops new arrivals, while current guests stay until checkout.</BG_Hotel_OpenDesc>
+  <BG_Hotel_StateOpen>open</BG_Hotel_StateOpen>
+  <BG_Hotel_StateClosed>closed</BG_Hotel_StateClosed>
+  <BG_Hotel_Inspect>Hotel {0} | Guests: {1} | Vacant beds: {2} | Reputation: {3}/100 | Total revenue: {4}</BG_Hotel_Inspect>
+  <BG_Hotel_ForGuests>For guests</BG_Hotel_ForGuests>
+  <BG_Hotel_ForGuestsDesc>Reserve this bed for paying hotel guests. Colonists will vacate it, and each reserved bed opens a slot for another guest to check in.</BG_Hotel_ForGuestsDesc>
+  <BG_Hotel_BedFree>Guest bed: vacant</BG_Hotel_BedFree>
+  <BG_Hotel_BedTaken>Guest bed: {0}</BG_Hotel_BedTaken>
+  <BG_Hotel_CantArrive>Cannot receive guests. Requires an open front desk, at least one vacant guest bed, and a friendly faction.</BG_Hotel_CantArrive>
+  <BG_Hotel_AidWarning>Hotel guests from {1} are staying here, and {0} is at war with them. The troops will attack your guests on sight. Guests who flee pay nothing and hurt the hotel's reputation, and every guest killed costs reputation and goodwill with their faction.
+
+Call them anyway?</BG_Hotel_AidWarning>
+  <BG_Hotel_GuestsArrive>Hotel guests checking in</BG_Hotel_GuestsArrive>
+  <BG_Hotel_GuestsArriveText>A party of {0} from {1} has checked in for {2} night(s).
+
+Guests relax, eat from your meal stock, and spend their pocket money at the casino and hostess stations. The bar opens at 20:00, and from 3 stars each guest also orders a blow carrot party dish if you have one in stock. Treat them well and they'll leave a handsome bill and tip at checkout.</BG_Hotel_GuestsArriveText>
+  <BG_Hotel_VipArrive>VIP hotel guests</BG_Hotel_VipArrive>
+  <BG_Hotel_VipArriveText>An entourage of {0} VIP guest(s) from {1} has booked a {2}-night stay at your hotel!
+
+VIPs pay nearly three times the standard room rate and bring fat wallets to the casino floor, but their standards are unforgiving. They expect lavish suites, fine dining, and top-shelf entertainment. Send a VIP home happy and word will spread fast; disappoint them and your hotel's reputation will pay the price.</BG_Hotel_VipArriveText>
+  <BG_Hotel_Checkout>{0} checked out and settled a bill of {1} in casino chips (satisfaction: {2}%).</BG_Hotel_Checkout>
+  <BG_Hotel_Fled>{0} bolted from the hotel without paying. Word of the fiasco hurts the house's reputation.</BG_Hotel_Fled>
+
+  <!-- the Grand Casino ending (GrandCasino.cs) -->
+  <BG_GrandCasino_Progress>Grand Casino: five-star hotel {0}, final assault {1}</BG_GrandCasino_Progress>
+  <BG_GrandCasino_Confirm>Claim the Grand Casino for {0}?\n\n{0} will lead both the Casino Union and the Splinter Bunny Gang. Every colonist will gain honor with both factions. The end credits will roll, and you can continue playing afterwards.</BG_GrandCasino_Confirm>
+  <BG_GrandCasino_EndIntro>The Grand Casino is yours once more!</BG_GrandCasino_EndIntro>
+  <BG_GrandCasino_EndText>On the steps of the old flagship casino, the Union's courier handed {0} the palace keys. The defeated Splinter bosses knelt, then returned to the posts they had once abandoned.\n\nBy the end of the season, the dust covers were off the crystal chandeliers. Roulette wheels spun again, high rollers gathered at the velvet tables, and champagne glasses rose in a tower beneath the dome. Travelers came from across the rim to see the palace the bunnies had restored. This time, the people working its floors owned it.</BG_GrandCasino_EndText>
+  <BG_GrandCasino_StartLabel>The Splinter gang's final assault</BG_GrandCasino_StartLabel>
+  <BG_GrandCasino_StartText>Your hotel has earned {0} stars. The Grand Casino is almost yours.\n\nThe Splinter Bunny Gang has heard the news. They are gathering every crew for a final assault on your hotel, expected in about two days.\n\nRepel the attack and keep your hotel at {0} stars. You can then claim the Grand Casino at any cashbox.</BG_GrandCasino_StartText>
+  <BG_GrandCasino_DefendedLabel>The Splinter assault repelled</BG_GrandCasino_DefendedLabel>
+  <BG_GrandCasino_DefendedText>The Splinter Bunny Gang's final assault has been repelled. Union houses across the rim have already heard the news.\n\nTo take possession of the Grand Casino, keep your hotel at five stars and select "Claim the Grand Casino" at any cashbox. The Union and the defeated gang will both recognize its new owner.</BG_GrandCasino_DefendedText>
+  <BG_GrandCasino_Claim>Claim the Grand Casino</BG_GrandCasino_Claim>
+  <BG_GrandCasino_ClaimDesc>Take possession of the Grand Casino. Requires a {0}-star hotel and victory over the Splinter Bunny Gang's final assault.\n\nThe chosen colonist receives the highest title in both the Casino Union and the Splinter Bunny Gang. Every colonist gains {1} honor with each faction, the gang makes peace, and the Union delivers the palace's grand sculpture, the Glory of the Grand Casino. The end credits will roll, and play can continue afterwards.</BG_GrandCasino_ClaimDesc>
+  <BG_GrandCasino_NotDefended>The Splinter Bunny Gang's final assault has not yet been repelled.</BG_GrandCasino_NotDefended>
+  <BG_GrandCasino_NeedStars>Your hotel needs {0} stars to claim it.</BG_GrandCasino_NeedStars>
+  <BG_GrandCasino_Claimed>The Grand Casino is already yours.</BG_GrandCasino_Claimed>
+  <BG_GrandCasino_ChooseHeir>Who takes the keys to the Grand Casino?</BG_GrandCasino_ChooseHeir>
+  <BG_GrandCasino_AssaultComing>expected in {0}</BG_GrandCasino_AssaultComing>
+  <BG_GrandCasino_AssaultHere>under way</BG_GrandCasino_AssaultHere>
+  <BG_GrandCasino_AssaultBeaten>repelled</BG_GrandCasino_AssaultBeaten>
+  <BG_GrandCasino_QuestName>The Grand Casino</BG_GrandCasino_QuestName>
+  <BG_GrandCasino_QuestStory>Before the Great Collapse, the Grand Casino was the old conglomerate's flagship: a palace beneath a crystal dome, where bunny staff dealt cards and poured champagne for the sector's wealthiest gamblers. When the company fell, its employees scattered. Some formed the Bunnygirl Casino Union. Others looted the vaults and became the Splinter Bunny Gang.\n\nThe palace is still sealed, and the Union holds its deed. News of your three-star hotel has reached the House Queen. She is willing to hand the Grand Casino over to a house that can run a five-star hotel.</BG_GrandCasino_QuestStory>
+  <BG_GrandCasino_QuestGoals>Goals:</BG_GrandCasino_QuestGoals>
+  <BG_GrandCasino_QuestGoalStars>Raise a hotel to {0} stars (best now: {1} stars).</BG_GrandCasino_QuestGoalStars>
+  <BG_GrandCasino_QuestGoalAssault>Repel the Splinter Bunny Gang's final assault: {0}.</BG_GrandCasino_QuestGoalAssault>
+  <BG_GrandCasino_QuestGoalClaim>Claim the Grand Casino at a cashbox.</BG_GrandCasino_QuestGoalClaim>
+  <BG_GrandCasino_AssaultNotYet>comes once a hotel holds {0} stars</BG_GrandCasino_AssaultNotYet>
+  <BG_GrandCasino_GloryArrived>The Casino Union has delivered the Glory of the Grand Casino, the palace's grand sculpture, next to the cashbox. Install it anywhere in the colony.</BG_GrandCasino_GloryArrived>
+  <BG_GrandCasino_EndTagline>The house always wins. And this time, they are the house.</BG_GrandCasino_EndTagline>
+  <BG_GrandCasino_EndOwners>\n\nThe proprietors of the Grand Casino:\n\n{0}</BG_GrandCasino_EndOwners>
+
+  <!-- a missing bunnygirl faction joins the world (BunnyFactions.cs) -->
+  <BG_FactionArrived>{0} on the rim</BG_FactionArrived>
+  <BG_FactionArrivedText>{0} ({1}) has established a presence on this world, and their settlements are now marked on your map.\n\nWherever bunnygirls gather on the rim, two rival outfits inevitably take root: the Bunnygirl Casino Union, who run legitimate trade and the turf club races, and the Splinter Bunny Gang, who prefer taking their cut at gunpoint.</BG_FactionArrivedText>
+
+  <!-- apparel policy (Assign tab) -->
+  <BG_ApparelPolicyBunnygirl>Bunnygirl</BG_ApparelPolicyBunnygirl>
+  <BG_Apparel_AdultsOnly>only for adults (18 or older)</BG_Apparel_AdultsOnly>
+  <BG_Apparel_PolicyAdultsOnly>{0} is under 18 and can't use the "{1}" apparel policy.</BG_Apparel_PolicyAdultsOnly>
+
+
+  <!-- hotel stars (HotelStars.cs) -->
+  <BG_Hotel_Stars>{0}-star {1}</BG_Hotel_Stars>
+  <BG_Hotel_StarName_1>guesthouse</BG_Hotel_StarName_1>
+  <BG_Hotel_StarName_2>inn</BG_Hotel_StarName_2>
+  <BG_Hotel_StarName_3>hotel</BG_Hotel_StarName_3>
+  <BG_Hotel_StarName_4>resort</BG_Hotel_StarName_4>
+  <BG_Hotel_StarName_5>grand hotel</BG_Hotel_StarName_5>
+  <BG_Hotel_Class_Traveller>traveler</BG_Hotel_Class_Traveller>
+  <BG_Hotel_Class_Merchant>merchant</BG_Hotel_Class_Merchant>
+  <BG_Hotel_Class_Vip>VIP</BG_Hotel_Class_Vip>
+  <BG_Hotel_Class_Noble>noble</BG_Hotel_Class_Noble>
+  <BG_Hotel_Class_HighRoller>high roller</BG_Hotel_Class_HighRoller>
+  <BG_Hotel_GuestClasses>Guest classes: {0}</BG_Hotel_GuestClasses>
+  <BG_Hotel_StarsButton>Hotel star rating</BG_Hotel_StarsButton>
+  <BG_Hotel_StarsButtonDesc>Review your hotel's current star rating, the standards needed to maintain it, and the requirements for the next star.</BG_Hotel_StarsButtonDesc>
+  <BG_Hotel_Window_Guests>Guest classes: {0}</BG_Hotel_Window_Guests>
+  <BG_Hotel_Window_Rate>Room rate multiplier: x{0}</BG_Hotel_Window_Rate>
+  <BG_Hotel_Window_Keep>Requirements to maintain {0} status:</BG_Hotel_Window_Keep>
+  <BG_Hotel_Window_Unmet>Standards unmet for {0} of {1} days. Restore them before the deadline to avoid losing a star.</BG_Hotel_Window_Unmet>
+  <BG_Hotel_Window_Next>Requirements to become a {0}:</BG_Hotel_Window_Next>
+  <BG_Hotel_Window_Max>Your establishment holds the highest star rating on the rim.</BG_Hotel_Window_Max>
+  <BG_Hotel_Status_Inspecting>A Casino Union inspector is staying at your hotel. Make their stay flawless.</BG_Hotel_Status_Inspecting>
+  <BG_Hotel_Status_NotMet>Meet all promotion requirements above to invite a Casino Union inspector.</BG_Hotel_Status_NotMet>
+  <BG_Hotel_Status_Cooldown>Requirements met. Next inspection available in {0}.</BG_Hotel_Status_Cooldown>
+  <BG_Hotel_Status_Soon>Requirements met. A Casino Union inspector will arrive shortly (requires a vacant guest bed).</BG_Hotel_Status_Soon>
+  <BG_Hotel_Req_Dining>Dining room</BG_Hotel_Req_Dining>
+  <BG_Hotel_Spec>impressiveness {0}+, wealth {1}+, space {2}+, beauty {3}+</BG_Hotel_Spec>
+  <BG_Hotel_RoomStats>impressiveness {0}, wealth {1}, space {2}, beauty {3}</BG_Hotel_RoomStats>
+  <BG_Hotel_BestRoom>best available room: {0}</BG_Hotel_BestRoom>
+  <BG_Hotel_NoRoom>no room of this type yet</BG_Hotel_NoRoom>
+  <BG_Hotel_Window_RoomNote>Rooms are judged by room role (press G): a private room with one guest bed is a guest room, becoming a VIP suite at 65+ impressiveness, noble suite at 85+, and high roller suite at 120+. The front desk's room is the lobby, and roulettes/card tables make a casino. Hotel room impressiveness excludes cleanliness.</BG_Hotel_Window_RoomNote>
+  <BG_Hotel_Req_Shelter>Guest shelter (cells in the biggest room with a shelter marker)</BG_Hotel_Req_Shelter>
+  <BG_Hotel_Evacuate>Evacuate guests</BG_Hotel_Evacuate>
+  <BG_Hotel_EvacuateDesc>Order all hotel guests into the designated guest shelter (or their own rooms if no shelter marker exists) until the all-clear is given. Guests only evacuate on your command. Remember that any guest injured on your grounds will bolt without paying, tanking both your hotel's reputation and faction goodwill.</BG_Hotel_EvacuateDesc>
+  <BG_Hotel_Sheltering>Hotel guests are taking shelter.</BG_Hotel_Sheltering>
+  <BG_Hotel_Req_RecRoom>Recreation room</BG_Hotel_Req_RecRoom>
+  <BG_Hotel_Req_MaidCafe>Maid café table</BG_Hotel_Req_MaidCafe>
+  <BG_Hotel_Req_Bar>Bunny bar</BG_Hotel_Req_Bar>
+  <BG_Hotel_Req_VipTable>VIP hostess table</BG_Hotel_Req_VipTable>
+  <BG_Hotel_Req_QueenRoulette>Queen roulette</BG_Hotel_Req_QueenRoulette>
+    <BG_Hotel_Req_StaffRoyal>Colonists in Royal-tier or better bunny outfits</BG_Hotel_Req_StaffRoyal>
+  <BG_Hotel_Req_StaffQueen>Colonists in Queen-tier or better bunny outfits</BG_Hotel_Req_StaffQueen>
+  <BG_Hotel_Req_Reputation>Reputation</BG_Hotel_Req_Reputation>
+  <BG_Hotel_InspectorArrive>Hotel inspector checking in</BG_Hotel_InspectorArrive>
+  <BG_Hotel_InspectorArriveText>{0}, an examiner from the Casino Union, has checked in to evaluate whether your establishment merits {1} status.
+
+Treat the inspector like a discerning {2} guest—provide a fitting suite, quality dining, lively entertainment, and ironclad security. Keep their satisfaction high through checkout to earn your new star.</BG_Hotel_InspectorArriveText>
+  <BG_Hotel_Promoted>Hotel gained a star!</BG_Hotel_Promoted>
+  <BG_Hotel_PromotedText>The Union inspector left thoroughly impressed—your establishment is officially a {0}!
+
+Patron classes now visiting: {1}. Room rates scale upward with every star earned, though you must maintain the tier's standards or risk demotion.</BG_Hotel_PromotedText>
+  <BG_Hotel_PromotedHonor>{2} recognizes the achievement: {0} gains {1} honor.</BG_Hotel_PromotedHonor>
+  <BG_Hotel_PromotedNoHonor>{0} has already awarded honor for this rating. No additional honor is granted.</BG_Hotel_PromotedNoHonor>
+  <BG_Hotel_InspectionFailed>Inspection failed</BG_Hotel_InspectionFailed>
+  <BG_Hotel_InspectionFailedText>The promotion audit fell short:
+{0}
+
+You may request another inspection in {1} days.</BG_Hotel_InspectionFailedText>
+  <BG_Hotel_StarWarning>Hotel rating in jeopardy</BG_Hotel_StarWarning>
+  <BG_Hotel_StarWarningText>Your establishment has fallen below the standards of a {0}. Address the deficiencies within {1} days or lose a star. Review the checklist at the front desk.</BG_Hotel_StarWarningText>
+  <BG_Hotel_Demoted>Hotel lost a star</BG_Hotel_Demoted>
+  <BG_Hotel_DemotedText>After prolonged neglect of Union standards, your hotel has been downgraded to a {0}.</BG_Hotel_DemotedText>
+  <BG_Hotel_FavourNoUnion>The Casino Union is not friendly with you.</BG_Hotel_FavourNoUnion>
+
+  <BG_Hotel_GuestInspect>Hotel guest ({0}) — checkout in {1}. Current satisfaction: {2}%. Expects room impressiveness {3}+ (assigned: {4}).</BG_Hotel_GuestInspect>
+  <BG_Hotel_GuestInspector>Casino Union inspector auditing for {0} status. Keep satisfaction at 60% or above.</BG_Hotel_GuestInspector>
+  <BG_Hotel_BedRoomNotAlone>Room status: invalid guest room (requires an enclosed room with this as its only guest bed).</BG_Hotel_BedRoomNotAlone>
+  <BG_Hotel_Stat_Impressiveness>impressiveness</BG_Hotel_Stat_Impressiveness>
+  <BG_Hotel_Stat_Wealth>wealth</BG_Hotel_Stat_Wealth>
+  <BG_Hotel_Stat_Space>space</BG_Hotel_Stat_Space>
+  <BG_Hotel_Stat_Beauty>beauty</BG_Hotel_Stat_Beauty>
+  <BG_Hotel_Window_ClassTable>Guest classes (gray: not yet available)</BG_Hotel_Window_ClassTable>
+  <BG_Hotel_Window_ClassRow>{0} ({1}+ stars) — rate x{2}, pocket money {3}–{4}, expects {6} (impressiveness {5}+)</BG_Hotel_Window_ClassRow>
+  <BG_Hotel_Window_ClassParty>, and the evening party</BG_Hotel_Window_ClassParty>
+
+  <!-- Casino Union staffing (Contracts.cs) -->
+  <BG_Contract_Button>Union staffing</BG_Contract_Button>
+  <BG_Contract_ButtonDesc>Hire bunnygirl staff through the Casino Union on a prepaid one-year contract or a permanent contract. Pay in casino chips of any color at face value. Change is returned in smaller chips.</BG_Contract_ButtonDesc>
+  <BG_Contract_Title>Casino Union staffing</BG_Contract_Title>
+  <BG_Contract_Summary>Contract staff: {0} / {1} ({2} cap) | Stored chips: {3} | Next roster refresh in {4}</BG_Contract_Summary>
+  <BG_Contract_Grade_Rookie>rookie</BG_Contract_Grade_Rookie>
+  <BG_Contract_Grade_Skilled>skilled</BG_Contract_Grade_Skilled>
+  <BG_Contract_Grade_Veteran>veteran</BG_Contract_Grade_Veteran>
+  <BG_Contract_Grade_Star>star</BG_Contract_Grade_Star>
+  <BG_Contract_Traits>Traits: {0}</BG_Contract_Traits>
+  <BG_Contract_Info>Info</BG_Contract_Info>
+  <BG_Contract_HireYear>1 year: {0}</BG_Contract_HireYear>
+  <BG_Contract_HireLife>Permanent: {0}</BG_Contract_HireLife>
+  <BG_Contract_NeedStars>Requires a {0} or higher-rated hotel.</BG_Contract_NeedStars>
+  <BG_Contract_NeedGoodwill>Requires Casino Union goodwill of {0} (currently {1}).</BG_Contract_NeedGoodwill>
+  <BG_Contract_Full>Your hotel already employs {0} contract staff, the ceiling for a {1}. Earn another star to expand your roster.</BG_Contract_Full>
+  <BG_Contract_NeedChips>Requires {0} in storage (available: {1}).</BG_Contract_NeedChips>
+  <BG_Contract_NeedDays>Requires {0} days of service ({1} completed).</BG_Contract_NeedDays>
+  <BG_Contract_NeedMood>Requires an average mood of at least {0}% during her contract (currently {1}%).</BG_Contract_NeedMood>
+  <BG_Contract_Hired>New staff</BG_Contract_Hired>
+  <BG_Contract_HiredText>{0}, a {1} from the Casino Union, has signed a one-year contract for {2} and is on her way.
+
+She works as a full colonist for the duration of the contract. Select her to renew for another year or arrange a permanent contract before her term ends. If her mood stays at rock bottom for three consecutive days, she will quit early.</BG_Contract_HiredText>
+  <BG_Contract_HiredLifeText>{0}, a {1} from the Casino Union, has signed a permanent contract for {2} and is on her way to join the colony.</BG_Contract_HiredLifeText>
+  <BG_Contract_Renew>Renew contract ({0})</BG_Contract_Renew>
+  <BG_Contract_RenewDesc>Extend her contract by one year (current term ends in {0}). Renewal costs 80% of the initial signing fee.</BG_Contract_RenewDesc>
+  <BG_Contract_Renewed>{0} renewed her contract for another year.</BG_Contract_Renewed>
+  <BG_Contract_MakeLife>Permanent contract ({0})</BG_Contract_MakeLife>
+  <BG_Contract_MakeLifeDesc>Buy out her Union contract so she joins your colony permanently. Requires at least {0} days on the job with an average mood of {1}% or higher.</BG_Contract_MakeLifeDesc>
+  <BG_Contract_Life>Permanent contract signed</BG_Contract_Life>
+  <BG_Contract_LifeText>{0}'s buyout is complete. She has traded her Union badge for a permanent home in your colony.</BG_Contract_LifeText>
+  <BG_Contract_Ending>Contract ending</BG_Contract_Ending>
+  <BG_Contract_EndingText>{0}'s Union contract ends in {1}. Select her before she leaves to renew for another year ({2}) or arrange a permanent contract ({3}).</BG_Contract_EndingText>
+  <BG_Contract_Left>Contract worker left</BG_Contract_Left>
+  <BG_Contract_EndText>{0}'s contract term has concluded. Keeping the outfit on her back, she sets down her weapon and gear and heads back to the Casino Union.</BG_Contract_EndText>
+  <BG_Contract_QuitText>Fed up with miserable working conditions, {0} has torn up her contract. She drops her weapon and gear and marches back to the Casino Union.</BG_Contract_QuitText>
+  <BG_Contract_Lost>Contract worker killed or captured</BG_Contract_Lost>
+  <BG_Contract_LostText>{0}, a contracted Casino Union worker, was killed or captured on your watch. Union management is furious, and word of the incident tarnishes your hotel's reputation.</BG_Contract_LostText>
+  <BG_Contract_Inspect>Contract worker ({0}): contract ends in {1}.</BG_Contract_Inspect>
+  <BG_ChipCount>{0} {1}</BG_ChipCount>
+  <BG_ChipValue>{0} in chips</BG_ChipValue>
+  <BG_ChipTrader_PriceInChips>Chip payment (trader accepts chips at full face value): {0}</BG_ChipTrader_PriceInChips>
+  <BG_ChipTrader_Need>Chips needed to cover the shortfall (any one option): {0}</BG_ChipTrader_Need>
+  <BG_ChipTrader_Covered>Payment covered. The trader keeps change worth {0}.</BG_ChipTrader_Covered>
+  <BG_ChipTrader_Even>Exact payment. No change left over.</BG_ChipTrader_Even>
+  <BG_Hotel_RequestInspection>Request inspection</BG_Hotel_RequestInspection>
+  <BG_Hotel_RequestInspectionDesc>Call in a Casino Union examiner to audit your hotel for {0} status over a {1}-night stay. To earn the star:
+- The inspector checks out with at least 60% satisfaction
+- At least {2} other guests check out with 60%+ satisfaction during the audit
+- Zero guests are injured, killed, or forced to flee
+- All structural and staff requirements remain fulfilled at checkout</BG_Hotel_RequestInspectionDesc>
+  <BG_Hotel_InspectionFee>Union inspection fee: {0}. Paid in casino chips of any color when the inspector is called.</BG_Hotel_InspectionFee>
+  <BG_Hotel_InspectionNeedChips>Inspection fee: {0} (stored chips available: {1}).</BG_Hotel_InspectionNeedChips>
+  <BG_Hotel_FinalAssaultWarning>Warning: earning {0} stars sets off the Splinter Bunny Gang's final assault on this hotel about two days later, roughly twice the size of a usual raid. Prepare your defenses before the inspection.</BG_Hotel_FinalAssaultWarning>
+  <BG_Hotel_FinalAssaultConfirm>Request the inspection anyway?</BG_Hotel_FinalAssaultConfirm>
+  <BG_Hotel_Status_Ready>All requirements met. Request an inspection at the front desk to begin the promotion audit.</BG_Hotel_Status_Ready>
+  <BG_Hotel_Status_Busy>A promotion audit is already in progress.</BG_Hotel_Status_Busy>
+  <BG_Hotel_Status_Mission>Promotion audit — Inspector satisfaction: {0}% (requires 60%) | Satisfied guests: {1}/{2} | Guest safety: {3}</BG_Hotel_Status_Mission>
+  <BG_Hotel_Mission_Safe>no one harmed</BG_Hotel_Mission_Safe>
+  <BG_Hotel_Mission_Harmed>FAILED — a guest was harmed</BG_Hotel_Mission_Harmed>
+  <BG_Hotel_MissionText>{0}, an examiner from the Casino Union, has checked in for {3} nights to audit your hotel for {1} promotion.
+
+Audit goals: maintain the inspector's satisfaction at 60% or higher (judged by {2} standards), have at least {4} other guests check out with 60%+ satisfaction before the audit ends, and ensure no guest comes to harm. Track your progress in the Hotel Stars window.</BG_Hotel_MissionText>
+  <BG_Hotel_Missed_Inspector>the inspector left at {0}% satisfaction (requires 60%)</BG_Hotel_Missed_Inspector>
+  <BG_Hotel_Missed_Guests>only {0} of {1} other guests checked out satisfied</BG_Hotel_Missed_Guests>
+  <BG_Hotel_Missed_Harm>a guest was injured, fled, or died on the premises</BG_Hotel_Missed_Harm>
+  <BG_Hotel_Missed_Requirements>the hotel fell below the target star's requirements before checkout</BG_Hotel_Missed_Requirements>
+  <BG_Hotel_Req_Decor>Hotel decor: {0} or finer</BG_Hotel_Req_Decor>
+  <BG_Hotel_Req_Social>Colonists' total Social skill</BG_Hotel_Req_Social>
+  <BG_Title_None>none</BG_Title_None>
+  <BG_Luxury_Note>Union luxury stock requires a titled negotiator (current: {0}) — {1} for Wa and Queen gear, {2} for the Angelic set, and {3} for Empress regalia.</BG_Luxury_Note>
+  <BG_Quest_VipNoRoom>The Union VIP could not check in—your hotel needs an open front desk and a vacant guest bed.</BG_Quest_VipNoRoom>
+  <BG_Quest_VipArrive>Union VIP arrives</BG_Quest_VipArrive>
+  <BG_Quest_VipArriveText>{0}, a {1} dispatched personally by the House Queen, is checking in for {2} nights. Roll out the red carpet—her report goes straight to the top.</BG_Quest_VipArriveText>
+  <BG_Permit_ChipTraderCalled>A chip trader is on the way.</BG_Permit_ChipTraderCalled>
+  <BG_Tribute_Request>Call a Union tribute collector (gold and chips for Union honor)</BG_Tribute_Request>
+  <BG_Tribute_Cooldown>Another can be called in {0}.</BG_Tribute_Cooldown>
+  <BG_Tribute_Requested>A Union tribute collector will arrive within the day to exchange your gold and casino chips for Union honor.</BG_Tribute_Requested>
+
+  <!-- prize counter orders (PrizeCounter.cs) -->
+  <BG_PrizeOrder_Label>exchange for {0}</BG_PrizeOrder_Label>
+  <BG_PrizeOrder_Desc>Exchange for {0}.</BG_PrizeOrder_Desc>
+  <BG_PrizeOrder_Job>Placing an order for {0}.</BG_PrizeOrder_Job>
+  <BG_PrizeOrder_Gathering>Order: {0} (waiting for the materials)</BG_PrizeOrder_Gathering>
+  <BG_PrizeOrder_Current>Order: {0}</BG_PrizeOrder_Current>
+  <BG_PrizeOrder_Ready>Your order of {0} from the {1} has arrived next to the counter.</BG_PrizeOrder_Ready>
+  <BG_Beauty_QualityPart>Quality ({0}): x{1}</BG_Beauty_QualityPart>
+  <BG_Hotel_StaffBeauty>Staff beauty: {0} (room rate {1})</BG_Hotel_StaffBeauty>
+  <BG_Hotel_Secrets>Secret mechs: {0} / {1} (room rate {2})</BG_Hotel_Secrets>
+  <BG_Hotel_Req_GuestRooms>{0} or better (private rooms with a guest bed of {1} quality or better)</BG_Hotel_Req_GuestRooms>
+  <BG_Hotel_Req_Lobby>Hotel lobby (room containing the front desk)</BG_Hotel_Req_Lobby>
+  <BG_Hotel_Req_Casino>Casino (at least {0} roulette or card tables)</BG_Hotel_Req_Casino>
+  <BG_Hotel_BedRoomType>Room: {0} — suitable for {1} guests (impressiveness {2}).</BG_Hotel_BedRoomType>
+  <BG_Hotel_BedRoomNextType>Requires impressiveness {1}+ to qualify as a {0}.</BG_Hotel_BedRoomNextType>
+
+  <BG_RoleApparel_BunnyOnly>Only bunnygirl factions' ideologies can require a bunny gala dress.</BG_RoleApparel_BunnyOnly>
+
+  <!-- bunny serum (BunnySerum.cs) -->
+  <BG_BunnySerum_NoGenes>{0} has no genetic profile to rewrite (requires Biotech).</BG_BunnySerum_NoGenes>
+  <BG_BunnySerum_NotHuman>Bunny serum only takes hold in baseline human physiology.</BG_BunnySerum_NotHuman>
+  <BG_BunnySerum_Already>{0} is a bunnygirl already.</BG_BunnySerum_Already>
+  <BG_BunnySerum_DoneLabel>{0}: bunnygirl</BG_BunnySerum_DoneLabel>
+  <BG_BunnySerum_Done>The serum has rebuilt {0} into a female bunnygirl with long ears, a soft tail, and a strong craving for carrots. {0}'s wounds and illnesses are healed, and recent emotional memories, prisoner resistance, slave will, and ideological certainty have been cleared. Any unwavering loyalty remains.\n\nHowever, {0} now carries a permanent blow carrot dependence and frequent carrot cravings—curable only with a healer mech serum or similar miracle. Going without blow carrot causes severe withdrawal.</BG_BunnySerum_Done>
+
+  <!-- bunny mech after-service at the prize counter (MechAfterService.cs) -->
+  <BG_MechAS_ReadyLabel>{0} repaired</BG_MechAS_ReadyLabel>
+  <BG_MechAS_Ready>{0} has returned from Casino Union repair service, fully overhauled and waiting by the prize counter under {1}'s command.</BG_MechAS_Ready>
+  <BG_MechAS_ReadyNoOverseer>{0} has returned from Casino Union repair service, fully overhauled and waiting by the prize counter. No local mechanitor had enough free bandwidth to link to it. Link it manually when bandwidth is available.</BG_MechAS_ReadyNoOverseer>
+
+  <!-- bunny outfit mending at the prize counter (ApparelMending.cs) -->
+  <BG_Mend_Needs>Accepts outfits under {0} durability.</BG_Mend_Needs>
+  <BG_Mend_NeedsArtisan>Accepts outfits under {0} durability, and corpse-tainted ones in any condition.</BG_Mend_NeedsArtisan>
+  <BG_Mend_OddsTitle>The result is a gamble:</BG_Mend_OddsTitle>
+  <BG_Mend_OddsLine>{0}, {1}: repairs {2} of the damage, {3}</BG_Mend_OddsLine>
+  <BG_Mend_QualityFalls>quality falls one grade</BG_Mend_QualityFalls>
+  <BG_Mend_QualityStays>quality stays the same</BG_Mend_QualityStays>
+  <BG_Mend_QualityRises>quality rises one grade, up to {0}</BG_Mend_QualityRises>
+  <BG_Mend_ResultFail>fail</BG_Mend_ResultFail>
+  <BG_Mend_ResultSuccess>success</BG_Mend_ResultSuccess>
+  <BG_Mend_ResultGreat>great success</BG_Mend_ResultGreat>
+  <BG_Mend_Chances>Chances: fail {0}, success {1}, great success {2}</BG_Mend_Chances>
+  <BG_Mend_Back>{0}: {1} is back from the Union tailors, next to the prize counter. Durability {2} -> {3}. {4}</BG_Mend_Back>
+  <BG_Mend_BackQuality>{0}: {1} is back from the Union tailors, next to the prize counter. Durability {2} -> {3}, quality {4} -> {5}. {6}</BG_Mend_BackQuality>
+  <BG_Mend_Fail1>The house wins this one.</BG_Mend_Fail1>
+  <BG_Mend_Fail2>The tailor doubled down on the wrong seam.</BG_Mend_Fail2>
+  <BG_Mend_Fail3>Snake eyes. The needle has been asked to leave the casino.</BG_Mend_Fail3>
+  <BG_Mend_Success1>Even money: the seams hold.</BG_Mend_Success1>
+  <BG_Mend_Success2>The tailor played it safe, and so did the stitches.</BG_Mend_Success2>
+  <BG_Mend_Success3>No jackpot, but nobody lost a sleeve.</BG_Mend_Success3>
+  <BG_Mend_Great1>Jackpot! The tailor is hinting at a bigger tip.</BG_Mend_Great1>
+  <BG_Mend_Great2>A natural twenty-one. Not a stitch out of place.</BG_Mend_Great2>
+  <BG_Mend_Great3>Triple sevens on the sewing machine!</BG_Mend_Great3>
+
+  <!-- hotel room blueprints (HotelBlueprint.cs) -->
+  <BG_Blueprint_Label>{0} blueprint</BG_Blueprint_Label>
+  <BG_Blueprint_Desc>Place a furnished {2} x {3} {0} blueprint in one go (target impressiveness {1} at normal quality, kept clean). The bed is set for guests. Unresearched furniture falls back to simpler pieces. Rotate with Q / E.</BG_Blueprint_Desc>
+  <BG_Blueprint_NoMaterial>No building material in stock for the room's walls.</BG_Blueprint_NoMaterial>
+  <BG_Blueprint_OutOfBounds>The room doesn't fit here.</BG_Blueprint_OutOfBounds>
+  <BG_Blueprint_Fallback>Not researched yet, a plainer piece was used instead: {0}</BG_Blueprint_Fallback>
+  <BG_Blueprint_Readout>Style and material: {0}\nTarget impressiveness: {1}</BG_Blueprint_Readout>
+  <BG_Blueprint_Style_Casino>Casino style</BG_Blueprint_Style_Casino>
+  <BG_Blueprint_Style_Wa>Wa style</BG_Blueprint_Style_Wa>
+  <BG_Blueprint_Style_Medieval>Medieval style</BG_Blueprint_Style_Medieval>
+
+  <!-- head hunting (HeadHunting.cs) -->
+  <BG_HeadHunt_Title>Head hunting</BG_HeadHunt_Title>
+  <BG_HeadHunt_Desc>Send a Casino Union head hunter after a bunnygirl made to order: name the skills, traits and age you want and pay in casino chips up front. She comes back days later with candidates who all meet the order, and one of them joins for good.</BG_HeadHunt_Desc>
+  <BG_HeadHunt_Intro>Name what you need and pay up front. The head hunter returns with {0} bunnygirls who all meet the order; one of them joins the colony permanently. The fee is not returned if you take none of them.</BG_HeadHunt_Intro>
+  <BG_HeadHunt_Skills>Skills (up to {0}). Highest level on offer: {1} ({2} hotel; more stars reach better people)</BG_HeadHunt_Skills>
+  <BG_HeadHunt_AtLeast>at least {0}</BG_HeadHunt_AtLeast>
+  <BG_HeadHunt_AddSkill>+ Add skill</BG_HeadHunt_AddSkill>
+  <BG_HeadHunt_Passion_None>any passion</BG_HeadHunt_Passion_None>
+  <BG_HeadHunt_Passion_Minor>interested or more</BG_HeadHunt_Passion_Minor>
+  <BG_HeadHunt_Passion_Major>burning passion</BG_HeadHunt_Passion_Major>
+  <BG_HeadHunt_Wanted>Traits she must have (up to {0})</BG_HeadHunt_Wanted>
+  <BG_HeadHunt_Unwanted>Traits to avoid (up to {0})</BG_HeadHunt_Unwanted>
+  <BG_HeadHunt_AddTrait>+ Add trait</BG_HeadHunt_AddTrait>
+  <BG_HeadHunt_Age>Age: {0}</BG_HeadHunt_Age>
+  <BG_HeadHunt_AnyAge>any</BG_HeadHunt_AnyAge>
+  <BG_HeadHunt_Empty>Ask for at least one skill or trait.</BG_HeadHunt_Empty>
+  <BG_HeadHunt_Clash>No one can be both {0} and what you ask in {1}.</BG_HeadHunt_Clash>
+  <BG_HeadHunt_Price>Price: {0} (returns in ~{1} days)</BG_HeadHunt_Price>
+  <BG_HeadHunt_Stored>Stored chips: {0}</BG_HeadHunt_Stored>
+  <BG_HeadHunt_Send>Send the head hunter</BG_HeadHunt_Send>
+  <BG_HeadHunt_Sent>The head hunter is on her way and should be back in {0} days.</BG_HeadHunt_Sent>
+  <BG_HeadHunt_With>with {0}</BG_HeadHunt_With>
+  <BG_HeadHunt_Without>without {0}</BG_HeadHunt_Without>
+  <BG_HeadHunt_Searching>The head hunter is out looking for:\n{0}\n\nPaid: {1}\nBack in {2}.</BG_HeadHunt_Searching>
+  <BG_HeadHunt_ReadyLabel>Head hunter's candidates</BG_HeadHunt_ReadyLabel>
+  <BG_HeadHunt_ReadyText>The head hunter is back with {0} candidates who meet your order:\n{1}\n\nThey will wait {2} days for your answer. You can also meet them at the hotel's front desk.</BG_HeadHunt_ReadyText>
+  <BG_HeadHunt_See>See the candidates</BG_HeadHunt_See>
+  <BG_HeadHunt_Choose>Your order: {0}\nPick one; the others go home. They will wait {1} more.</BG_HeadHunt_Choose>
+  <BG_HeadHunt_Hire>Hire her</BG_HeadHunt_Hire>
+  <BG_HeadHunt_Decline>Take none</BG_HeadHunt_Decline>
+  <BG_HeadHunt_DeclineConfirm>Send all the candidates home? The fee of {0} is not returned.</BG_HeadHunt_DeclineConfirm>
+  <BG_HeadHunt_Left>The head hunter's candidates have tired of waiting and gone home.</BG_HeadHunt_Left>
+  <BG_HeadHunt_HiredLabel>{0} joins</BG_HeadHunt_HiredLabel>
+  <BG_HeadHunt_HiredText>{0}, the head hunter's find, has taken the job and is walking in to join the colony for good.</BG_HeadHunt_HiredText>
+  <BG_HeadHunt_NoneLabel>Head hunt failed</BG_HeadHunt_NoneLabel>
+  <BG_HeadHunt_NoneText>The head hunter found no one who fits:\n{0}\n\nShe has returned the fee of {1}.</BG_HeadHunt_NoneText>
+
+  <!-- the Grand Gamble ritual (GrandGamble.cs) -->
+  <BG_GrandGamble_NeedChips>The grand gamble needs at least {0} in storage (available: {1}).</BG_GrandGamble_NeedChips>
+  <BG_GrandGamble_Stake>The stake is {0}, a tenth of the chips in storage. The house keeps it on a loss, returns it on even money and pays it {1} times on a jackpot. It is settled when the ritual ends.</BG_GrandGamble_Stake>
+  <BG_GrandGamble_Lost>The house kept the stake: {0}.</BG_GrandGamble_Lost>
+  <BG_GrandGamble_Returned>The stake was returned: {0}.</BG_GrandGamble_Returned>
+  <BG_GrandGamble_Won>On top of the returned stake, the house paid out {0}.</BG_GrandGamble_Won>
+  <BG_GrandGamble_Streak>Everyone who was there has a lucky streak for 3 days.</BG_GrandGamble_Streak>
+  <BG_GrandGamble_Call1>No more bets!</BG_GrandGamble_Call1>
+  <BG_GrandGamble_Call2>Round and round...</BG_GrandGamble_Call2>
+  <BG_GrandGamble_Call3>Come on, lucky seven!</BG_GrandGamble_Call3>
+  <BG_GrandGamble_Call4>Hands off the wheel!</BG_GrandGamble_Call4>
+  <BG_GrandGamble_Call5>Red! Red! Red!</BG_GrandGamble_Call5>
+  <BG_GrandGamble_Call6>It's still turning.</BG_GrandGamble_Call6>
+  <BG_GrandGamble_Call7>Nobody breathe.</BG_GrandGamble_Call7>
+  <BG_GrandGamble_Call8>I have a system!</BG_GrandGamble_Call8>
+</LanguageData>

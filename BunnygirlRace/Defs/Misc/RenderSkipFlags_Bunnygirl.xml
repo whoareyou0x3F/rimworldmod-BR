@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Set on the natural ear render node (BG_Gene_BunnyEars). Ear headbands list it in
+       renderSkipFlags, so wearing one replaces the natural ears instead of drawing two pairs. -->
+  <RenderSkipFlagDef>
+    <defName>BG_BunnyEars</defName>
+  </RenderSkipFlagDef>
+
+</Defs>

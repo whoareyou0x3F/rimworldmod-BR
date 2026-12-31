@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Research_RouletteHacking.label>룰렛 해킹</BG_Research_RouletteHacking.label>
+  <BG_Research_RouletteHacking.description>하우스의 룰렛 바퀴에 은밀히 손을 쓰는 기술을 익힙니다. 경품 교환소에서 룰렛 공 조작 키트와 노블 룰렛 조작 키트를 즉시 교환할 수 있으며, 상위 룰렛을 연구하면 로얄·퀸·양자 해킹 모듈이 추가로 열립니다. 각 모듈은 해당 등급 이하의 룰렛에서 20회전 동안 승률을 조작합니다.</BG_Research_RouletteHacking.description>
+
+</LanguageData>

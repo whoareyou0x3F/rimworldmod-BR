@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== HOSTESS SERVICE (Hostess.cs) ===== -->
+  <!-- Work: a pawn in the Hostess work type stands a 3000-tick shift behind a station whose Social minimum she meets.
+       The secret mech (BG_Race_MechSecret) works it too, at the bar and VIP hostess table, with her fixed skill as Social.
+       Recreation: other colonists visit a staffed station, pay its fee from pocket money and get recreation
+       (x station factor x (1 + 4% per quality point)) plus a mood memory graded by quality. -->
+
+  <WorkTypeDef>
+    <defName>BG_Hostess</defName>
+    <labelShort>hostess</labelShort>
+    <pawnLabel>hostess</pawnLabel>
+    <gerundLabel>hosting</gerundLabel>
+    <description>Tend the maid café counter, the bunny bar, or the VIP hostess lounge, pouring drinks and lifting the spirits of anyone who stops by for company. Higher-end venues demand stronger Social grace.</description>
+    <verb>Host</verb>
+    <naturalPriority>260</naturalPriority>
+    <relevantSkills>
+      <li>Social</li>
+    </relevantSkills>
+    <alwaysStartActive>false</alwaysStartActive>
+  </WorkTypeDef>
+
+  <WorkGiverDef>
+    <defName>BG_HostessShift</defName>
+    <label>work a hostess shift</label>
+    <giverClass>BunnygirlRace.WorkGiver_HostessShift</giverClass>
+    <workType>BG_Hostess</workType>
+    <priorityInType>50</priorityInType>
+    <verb>host at</verb>
+    <gerund>hosting at</gerund>
+    <!-- talking is checked in the work giver for humanlike hostesses only: the secret mech hosts too -->
+  </WorkGiverDef>
+
+  <JobDef>
+    <defName>BG_Job_HostessShift</defName>
+    <driverClass>BunnygirlRace.JobDriver_HostessShift</driverClass>
+    <reportString>working as a hostess.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <JoyKindDef>
+    <defName>BG_HostessService</defName>
+    <label>hostess service</label>
+  </JoyKindDef>
+
+  <JobDef>
+    <defName>BG_Job_VisitHostess</defName>
+    <driverClass>BunnygirlRace.JobDriver_VisitHostess</driverClass>
+    <reportString>enjoying a hostess's company.</reportString>
+    <joyDuration>2000</joyDuration>
+    <joyMaxParticipants>1</joyMaxParticipants>
+    <joyKind>BG_HostessService</joyKind>
+  </JobDef>
+
+  <JoyGiverDef>
+    <defName>BG_Joy_VisitHostess</defName>
+    <giverClass>BunnygirlRace.JoyGiver_VisitHostess</giverClass>
+    <baseChance>5</baseChance>
+    <jobDef>BG_Job_VisitHostess</jobDef>
+    <joyKind>BG_HostessService</joyKind>
+    <requiredCapacities>
+      <li>Talking</li>
+    </requiredCapacities>
+  </JoyGiverDef>
+
+  <ThoughtDef>
+    <defName>BG_Thought_HostessService</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>1.0</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>pleasant company</label>
+        <description>She brought tea and listened to me for a while. It was good to sit down with someone.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+      <li>
+        <label>attentive company</label>
+        <description>She remembered my drink and laughed at my jokes. I hadn't relaxed like that in a while.</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+      <li>
+        <label>unforgettable evening</label>
+        <description>Good champagne and someone who made me feel welcome. For once I could forget how much work was waiting outside.</description>
+        <baseMoodEffect>10</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

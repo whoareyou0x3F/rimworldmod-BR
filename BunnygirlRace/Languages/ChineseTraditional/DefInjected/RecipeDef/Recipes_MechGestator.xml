@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_GestateMechMaid.label>培育兔女僕機械體</BG_Recipe_GestateMechMaid.label>
+  <BG_Recipe_GestateMechMaid.description>在機械培養艙中培育兔女僕機械體。</BG_Recipe_GestateMechMaid.description>
+  <BG_Recipe_GestateMechMaid.jobString>正在培育機械族。</BG_Recipe_GestateMechMaid.jobString>
+  <BG_Recipe_GestateMechHeadMaid.label>培育兔女僕長機械體</BG_Recipe_GestateMechHeadMaid.label>
+  <BG_Recipe_GestateMechHeadMaid.description>在機械培養艙中培育兔女僕長機械體。</BG_Recipe_GestateMechHeadMaid.description>
+  <BG_Recipe_GestateMechHeadMaid.jobString>正在培育機械族。</BG_Recipe_GestateMechHeadMaid.jobString>
+  <BG_Recipe_GestateMechSecret.label>培育兔女郎秘密機械體</BG_Recipe_GestateMechSecret.label>
+  <BG_Recipe_GestateMechSecret.description>在機械培養艙中培育兔女郎秘密機械體。</BG_Recipe_GestateMechSecret.description>
+  <BG_Recipe_GestateMechSecret.jobString>正在培育機械族。</BG_Recipe_GestateMechSecret.jobString>
+  <BG_Recipe_GestateMechAce.label>培育兔女郎王牌機械體</BG_Recipe_GestateMechAce.label>
+  <BG_Recipe_GestateMechAce.description>在機械培養艙中培育兔女郎王牌機械體。</BG_Recipe_GestateMechAce.description>
+  <BG_Recipe_GestateMechAce.jobString>正在培育機械族。</BG_Recipe_GestateMechAce.jobString>
+  <BG_Recipe_GestateMechBreacher.label>培育兔女郎破門機械體</BG_Recipe_GestateMechBreacher.label>
+  <BG_Recipe_GestateMechBreacher.description>在機械培養艙中培育兔女郎破門機械體。</BG_Recipe_GestateMechBreacher.description>
+  <BG_Recipe_GestateMechBreacher.jobString>正在培育機械族。</BG_Recipe_GestateMechBreacher.jobString>
+  <BG_Recipe_GestateMechSuppressor.label>培育兔女郎壓制機械體</BG_Recipe_GestateMechSuppressor.label>
+  <BG_Recipe_GestateMechSuppressor.description>在機械培養艙中培育兔女郎壓制機械體。</BG_Recipe_GestateMechSuppressor.description>
+  <BG_Recipe_GestateMechSuppressor.jobString>正在培育機械族。</BG_Recipe_GestateMechSuppressor.jobString>
+  <BG_Recipe_GestateMechOverwatch.label>培育兔女郎哨戒機械體</BG_Recipe_GestateMechOverwatch.label>
+  <BG_Recipe_GestateMechOverwatch.description>在機械培養艙中培育兔女郎哨戒機械體。</BG_Recipe_GestateMechOverwatch.description>
+  <BG_Recipe_GestateMechOverwatch.jobString>正在培育機械族。</BG_Recipe_GestateMechOverwatch.jobString>
+  <BG_Recipe_GestateMechQueensBlade.label>培育女王之刃機械體</BG_Recipe_GestateMechQueensBlade.label>
+  <BG_Recipe_GestateMechQueensBlade.description>在機械培養艙中培育女王之刃機械體。</BG_Recipe_GestateMechQueensBlade.description>
+  <BG_Recipe_GestateMechQueensBlade.jobString>正在培育機械族。</BG_Recipe_GestateMechQueensBlade.jobString>
+  <BG_Recipe_GestateMechSecretAgent.label>培育兔女郎特工機械體</BG_Recipe_GestateMechSecretAgent.label>
+  <BG_Recipe_GestateMechSecretAgent.description>在機械培養艙中培育兔女郎特工機械體。</BG_Recipe_GestateMechSecretAgent.description>
+  <BG_Recipe_GestateMechSecretAgent.jobString>正在培育機械族。</BG_Recipe_GestateMechSecretAgent.jobString>
+
+</LanguageData>

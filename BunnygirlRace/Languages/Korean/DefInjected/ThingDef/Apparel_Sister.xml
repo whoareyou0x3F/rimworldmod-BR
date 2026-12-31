@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_SisterHabit.label>바니 시스터 수녀복</BG_Apparel_SisterHabit.label>
+  <BG_Apparel_SisterHabit.description>넓은 레이스 칼라와 검은 목 리본, 끈으로 여미는 허리, 층층이 겹친 치마가 있는 하얀 수녀복. 앞에는 작은 하트 장식을 달았다. 방호력은 거의 없지만 마음을 안정시키고 개종 설득을 돕는다. 종교 지도자의 역할 의상으로 쓰인다.</BG_Apparel_SisterHabit.description>
+  <BG_Apparel_SisterVeil.label>바니 시스터 베일</BG_Apparel_SisterVeil.label>
+  <BG_Apparel_SisterVeil.description>검은 새틴 리본과 프릴 머리띠로 장식한 어깨 길이의 흰 레이스 베일. 귀를 내놓을 구멍이 있다. 종교 지도자가 수녀복과 함께 쓴다.</BG_Apparel_SisterVeil.description>
+
+  <BG_Apparel_QueenSisterHabit.label>퀸 바니 수녀복</BG_Apparel_QueenSisterHabit.label>
+  <BG_Apparel_QueenSisterHabit.description>유니온의 예배당에서 입는 하얀 수녀복. 레이스 칼라를 크리스털 구슬로 두르고, 새틴 코르셋 허리에 묵주를 달았다. 층층이 겹친 레이스 치마가 바닥까지 내려온다. 마음을 안정시키고 개종 설득력을 높여 주며, 종교 지도자의 역할 의상으로 쓰인다.</BG_Apparel_QueenSisterHabit.description>
+  <BG_Apparel_HighQueenSisterHabit.label>엠프레스 바니 수녀복</BG_Apparel_HighQueenSisterHabit.label>
+  <BG_Apparel_HighQueenSisterHabit.description>엠프레스의 예배당을 위해 만든 수녀복. 하얀 실크와 레이스에 가는 금 테두리를 두르고, 칼라에는 작은 태양 문장을 달았다. 긴 치마가 여러 겹으로 흘러내린다. 하우스의 권위가 착용자의 설교에 힘을 실어 준다. 종교 지도자의 역할 의상으로 쓰인다.</BG_Apparel_HighQueenSisterHabit.description>
+  <BG_Apparel_QueenSisterVeil.label>퀸 바니 수녀 베일</BG_Apparel_QueenSisterVeil.label>
+  <BG_Apparel_QueenSisterVeil.description>작은 크리스털로 머리띠를 장식한 어깨 길이의 하얀 레이스 베일. 바니 귀를 내놓을 구멍이 있으며, 종교 지도자가 퀸 수녀복과 함께 쓴다.</BG_Apparel_QueenSisterVeil.description>
+  <BG_Apparel_HighQueenSisterVeil.label>엠프레스 바니 수녀 베일</BG_Apparel_HighQueenSisterVeil.label>
+  <BG_Apparel_HighQueenSisterVeil.description>가는 금 테두리를 두른 긴 흰색 실크·레이스 베일. 이마에는 작은 태양 문장을 달고 바니 귀를 내놓을 구멍을 냈다. 종교 지도자가 엠프레스 수녀복과 함께 쓴다.</BG_Apparel_HighQueenSisterVeil.description>
+</LanguageData>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Chip vault heist: a Splinter Bunny Gang outpost sitting on a pile of stolen casino chips.
+       Same flow as the vanilla item-stash opportunity; QuestNode_BG_ChipVaultSetup forces the gang and an
+       outpost guard, QuestNode_BG_FillChipVault swaps the stash for chips (Source/BunnygirlRaceMod/ChipVault.cs). -->
+  <QuestScriptDef>
+    <defName>BG_Quest_ChipVault</defName>
+    <rootSelectionWeight>0.6</rootSelectionWeight>
+    <rootMinPoints>0</rootMinPoints>
+    <autoAccept>true</autoAccept>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->The [vault] of [gang]</li>
+        <li>questName->[gang]'s [vault]</li>
+        <li>questName->Heist at the [vault]</li>
+        <li>vault->Chip Vault</li>
+        <li>vault->Chip Hoard</li>
+        <li>vault->Counting Room</li>
+        <li>vault->Back Room</li>
+        <li>gang->the Splinter Bunnies</li>
+        <li>gang->the Gang</li>
+        <li>gang->the Card Sharks</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription-&gt;We've tapped a line of gang chatter: [chipVaultFaction] is sitting on a stash of stolen casino chips worth [chipVaultValue] inside a fortified counting camp not far from [map_definite]. The manifest lists:\n\n[chipVaultContents]\n\nThe plaques are locked near the heart of the compound under the guns of armed splinter bunnies. Kick the door in, haul the chips home, and the pot is ours.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <root Class="QuestNode_Sequence">
+      <nodes>
+        <li Class="QuestNode_SubScript">
+          <def>Util_RandomizePointsChallengeRating</def>
+          <parms>
+            <pointsFactorTwoStar>1.5</pointsFactorTwoStar>
+            <pointsFactorThreeStar>2</pointsFactorThreeStar>
+          </parms>
+        </li>
+        <li Class="QuestNode_SubScript">
+          <def>Util_GetDefaultRewardValueFromPoints</def>
+        </li>
+        <li Class="QuestNode_SubScript">
+          <def>Util_AdjustPointsForDistantFight</def>
+        </li>
+
+        <li Class="QuestNode_GetMap" />
+
+        <!-- needs violent quests and a living, hostile Splinter Bunny Gang -->
+        <li Class="BunnygirlRace.QuestNode_BG_ChipVaultSetup" />
+
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>siteTile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+        </li>
+
+        <li Class="QuestNode_GetDefaultSitePartsParams">
+          <tile>$siteTile</tile>
+          <faction>$siteFaction</faction>
+          <sitePartDefs>$sitePartDefs</sitePartDefs>
+          <storeSitePartsParamsAs>sitePartsParams</storeSitePartsParamsAs>
+        </li>
+
+        <li Class="QuestNode_SubScript">
+          <def>Util_GenerateSite</def>
+        </li>
+
+        <li Class="BunnygirlRace.QuestNode_BG_FillChipVault">
+          <valueFactor>3</valueFactor>
+        </li>
+
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$site</worldObjects>
+        </li>
+
+        <li Class="QuestNode_WorldObjectTimeout">
+          <worldObject>$site</worldObject>
+          <isQuestTimeout>true</isQuestTimeout>
+          <delayTicks>$(randInt(10,20)*60000)</delayTicks>
+          <inSignalDisable>site.MapGenerated</inSignalDisable>
+          <node Class="QuestNode_Sequence">
+            <nodes>
+              <li Class="QuestNode_Letter">
+                <label TKey="LetterLabelQuestExpired">Quest expired: [resolvedQuestName]</label>
+                <text TKey="LetterTextQuestExpired">The gang packed up its counting tables and moved the chip stash to a new hideout. The quest [resolvedQuestName] has expired.</text>
+              </li>
+              <li Class="QuestNode_End">
+                <outcome>Fail</outcome>
+              </li>
+            </nodes>
+          </node>
+        </li>
+
+        <li Class="QuestNode_AddItemsReward">
+          <items>$generatedItemStashThings</items>
+          <inSignalChoiceUsed>site.MapGenerated</inSignalChoiceUsed>
+          <generateQuestParts>false</generateQuestParts>
+        </li>
+
+        <li Class="QuestNode_NoWorldObject">
+          <worldObject>$site</worldObject>
+          <node Class="QuestNode_End" />
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+</Defs>

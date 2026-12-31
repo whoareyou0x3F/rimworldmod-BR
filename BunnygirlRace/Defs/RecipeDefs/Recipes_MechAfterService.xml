@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Casino Union after-service for the bunny mechs, at the prize counter (MechAfterService.cs): a hauler
+       brings in your dead bunny mech and 2 chips of its tier, and a day later it is back by the counter,
+       repaired, under a mechanitor with bandwidth to spare. No parts to pay for: the chips are the service fee.
+       Each needs the research that unlocks gestating that mech. Like vanilla's mech resurrection, the corpse filter
+       allows friendly mech corpses and hides that switch. The corpse ingredient's own filter allows them too: it is
+       the only filter checked for a one-item ingredient, and friendly mech corpses are off in it by default. -->
+
+  <RecipeDef>
+    <defName>BG_Recipe_MechAS_MechMaid</defName>
+    <label>repair service: bunny maid mech</label>
+    <description>Ship a wrecked bunny maid mech back to the Casino Union's maintenance depot. Replacement parts are covered under the House warranty; for a handling fee of 2 green chips, the restored unit drops back near the counter after one day.</description>
+    <jobString>Sending a bunny maid mech for repairs.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Corpse_BG_Race_MechMaid</li></thingDefs>
+          <specialFiltersToAllow><li>AllowCorpsesMechFriendly</li></specialFiltersToAllow>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipGreen</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Corpse_BG_Race_MechMaid</li>
+        <li>BG_Item_ChipGreen</li>
+      </thingDefs>
+      <specialFiltersToAllow>
+        <li>AllowCorpsesMechFriendly</li>
+      </specialFiltersToAllow>
+    </fixedIngredientFilter>
+    <forceHiddenSpecialFilters>
+      <li>AllowCorpsesMechFriendly</li>
+    </forceHiddenSpecialFilters>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechMaid</researchPrerequisite>
+    <modExtensions>
+      <li Class="BunnygirlRace.MechAfterService" />
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_MechAS_MechHeadMaid</defName>
+    <label>repair service: bunny head maid mech</label>
+    <description>Ship a wrecked bunny head maid mech back to the Casino Union's maintenance depot. Replacement parts are covered under the House warranty; for a handling fee of 2 black chips, the restored unit drops back near the counter after one day.</description>
+    <jobString>Sending a bunny head maid mech for repairs.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Corpse_BG_Race_MechHeadMaid</li></thingDefs>
+          <specialFiltersToAllow><li>AllowCorpsesMechFriendly</li></specialFiltersToAllow>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipBlack</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Corpse_BG_Race_MechHeadMaid</li>
+        <li>BG_Item_ChipBlack</li>
+      </thingDefs>
+      <specialFiltersToAllow>
+        <li>AllowCorpsesMechFriendly</li>
+      </specialFiltersToAllow>
+    </fixedIngredientFilter>
+    <forceHiddenSpecialFilters>
+      <li>AllowCorpsesMechFriendly</li>
+    </forceHiddenSpecialFilters>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechHeadMaid</researchPrerequisite>
+    <modExtensions>
+      <li Class="BunnygirlRace.MechAfterService" />
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_MechAS_MechSecret</defName>
+    <label>repair service: bunny secret mech</label>
+    <description>Ship a wrecked bunny secret mech back to the Casino Union's maintenance depot. Replacement parts are covered under the House warranty; for a handling fee of 2 black chips, the restored unit drops back near the counter after one day.</description>
+    <jobString>Sending a bunny secret mech for repairs.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Corpse_BG_Race_MechSecret</li></thingDefs>
+          <specialFiltersToAllow><li>AllowCorpsesMechFriendly</li></specialFiltersToAllow>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipBlack</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Corpse_BG_Race_MechSecret</li>
+        <li>BG_Item_ChipBlack</li>
+      </thingDefs>
+      <specialFiltersToAllow>
+        <li>AllowCorpsesMechFriendly</li>
+      </specialFiltersToAllow>
+    </fixedIngredientFilter>
+    <forceHiddenSpecialFilters>
+      <li>AllowCorpsesMechFriendly</li>
+    </forceHiddenSpecialFilters>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechSecret</researchPrerequisite>
+    <modExtensions>
+      <li Class="BunnygirlRace.MechAfterService" />
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_MechAS_MechAce</defName>
+    <label>repair service: bunny ace mech</label>
+    <description>Ship a wrecked bunny ace mech back to the Casino Union's maintenance depot. Replacement parts are covered under the House warranty; for a handling fee of 2 green chips, the restored unit drops back near the counter after one day.</description>
+    <jobString>Sending a bunny ace mech for repairs.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Corpse_BG_Race_MechAce</li></thingDefs>
+          <specialFiltersToAllow><li>AllowCorpsesMechFriendly</li></specialFiltersToAllow>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipGreen</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Corpse_BG_Race_MechAce</li>
+        <li>BG_Item_ChipGreen</li>
+      </thingDefs>
+      <specialFiltersToAllow>
+        <li>AllowCorpsesMechFriendly</li>
+      </specialFiltersToAllow>
+    </fixedIngredientFilter>
+    <forceHiddenSpecialFilters>
+      <li>AllowCorpsesMechFriendly</li>
+    </forceHiddenSpecialFilters>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechGuard</researchPrerequisite>
+    <modExtensions>
+      <li Class="BunnygirlRace.MechAfterService" />
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_MechAS_MechBreacher</defName>
+    <label>repair service: bunny breacher mech</label>
+    <description>Ship a wrecked bunny breacher mech back to the Casino Union's maintenance depot. Replacement parts are covered under the House warranty; for a handling fee of 2 green chips, the restored unit drops back near the counter after one day.</description>
+    <jobString>Sending a bunny breacher mech for repairs.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Corpse_BG_Race_MechBreacher</li></thingDefs>
+          <specialFiltersToAllow><li>AllowCorpsesMechFriendly</li></specialFiltersToAllow>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipGreen</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Corpse_BG_Race_MechBreacher</li>
+        <li>BG_Item_ChipGreen</li>
+      </thingDefs>
+      <specialFiltersToAllow>
+        <li>AllowCorpsesMechFriendly</li>
+      </specialFiltersToAllow>
+    </fixedIngredientFilter>
+    <forceHiddenSpecialFilters>
+      <li>AllowCorpsesMechFriendly</li>
+    </forceHiddenSpecialFilters>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechGuard</researchPrerequisite>
+    <modExtensions>
+      <li Class="BunnygirlRace.MechAfterService" />
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_MechAS_MechSuppressor</defName>
+    <label>repair service: bunny suppressor mech</label>
+    <description>Ship a wrecked bunny suppressor mech back to the Casino Union's maintenance depot. Replacement parts are covered under the House warranty; for a handling fee of 2 black chips, the restored unit drops back near the counter after one day.</description>
+    <jobString>Sending a bunny suppressor mech for repairs.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Corpse_BG_Race_MechSuppressor</li></thingDefs>
+          <specialFiltersToAllow><li>AllowCorpsesMechFriendly</li></specialFiltersToAllow>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipBlack</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Corpse_BG_Race_MechSuppressor</li>
+        <li>BG_Item_ChipBlack</li>
+      </thingDefs>
+      <specialFiltersToAllow>
+        <li>AllowCorpsesMechFriendly</li>
+      </specialFiltersToAllow>
+    </fixedIngredientFilter>
+    <forceHiddenSpecialFilters>
+      <li>AllowCorpsesMechFriendly</li>
+    </forceHiddenSpecialFilters>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechHeavySecurity</researchPrerequisite>
+    <modExtensions>
+      <li Class="BunnygirlRace.MechAfterService" />
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_MechAS_MechOverwatch</defName>
+    <label>repair service: bunny overwatch mech</label>
+    <description>Ship a wrecked bunny overwatch mech back to the Casino Union's maintenance depot. Replacement parts are covered under the House warranty; for a handling fee of 2 black chips, the restored unit drops back near the counter after one day.</description>
+    <jobString>Sending a bunny overwatch mech for repairs.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Corpse_BG_Race_MechOverwatch</li></thingDefs>
+          <specialFiltersToAllow><li>AllowCorpsesMechFriendly</li></specialFiltersToAllow>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipBlack</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Corpse_BG_Race_MechOverwatch</li>
+        <li>BG_Item_ChipBlack</li>
+      </thingDefs>
+      <specialFiltersToAllow>
+        <li>AllowCorpsesMechFriendly</li>
+      </specialFiltersToAllow>
+    </fixedIngredientFilter>
+    <forceHiddenSpecialFilters>
+      <li>AllowCorpsesMechFriendly</li>
+    </forceHiddenSpecialFilters>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechHeavySecurity</researchPrerequisite>
+    <modExtensions>
+      <li Class="BunnygirlRace.MechAfterService" />
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_MechAS_MechQueensBlade</defName>
+    <label>repair service: queen's blade mech</label>
+    <description>Ship a wrecked queen's blade mech back to the Casino Union's maintenance depot. Replacement parts are covered under the House warranty; for a handling fee of 2 gold chips, the restored unit drops back near the counter after one day.</description>
+    <jobString>Sending a queen's blade mech for repairs.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Corpse_BG_Race_MechQueensBlade</li></thingDefs>
+          <specialFiltersToAllow><li>AllowCorpsesMechFriendly</li></specialFiltersToAllow>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipGold</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Corpse_BG_Race_MechQueensBlade</li>
+        <li>BG_Item_ChipGold</li>
+      </thingDefs>
+      <specialFiltersToAllow>
+        <li>AllowCorpsesMechFriendly</li>
+      </specialFiltersToAllow>
+    </fixedIngredientFilter>
+    <forceHiddenSpecialFilters>
+      <li>AllowCorpsesMechFriendly</li>
+    </forceHiddenSpecialFilters>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechQueensBlade</researchPrerequisite>
+    <modExtensions>
+      <li Class="BunnygirlRace.MechAfterService" />
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_MechAS_MechSecretAgent</defName>
+    <label>repair service: bunny secret agent mech</label>
+    <description>Ship a wrecked bunny secret agent mech back to the Casino Union's maintenance depot. Replacement parts are covered under the House warranty; for a handling fee of 2 black chips, the restored unit drops back near the counter after one day.</description>
+    <jobString>Sending a bunny secret agent mech for repairs.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Corpse_BG_Race_MechSecretAgent</li></thingDefs>
+          <specialFiltersToAllow><li>AllowCorpsesMechFriendly</li></specialFiltersToAllow>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipBlack</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Corpse_BG_Race_MechSecretAgent</li>
+        <li>BG_Item_ChipBlack</li>
+      </thingDefs>
+      <specialFiltersToAllow>
+        <li>AllowCorpsesMechFriendly</li>
+      </specialFiltersToAllow>
+    </fixedIngredientFilter>
+    <forceHiddenSpecialFilters>
+      <li>AllowCorpsesMechFriendly</li>
+    </forceHiddenSpecialFilters>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechSecretAgent</researchPrerequisite>
+    <modExtensions>
+      <li Class="BunnygirlRace.MechAfterService" />
+    </modExtensions>
+  </RecipeDef>
+
+</Defs>

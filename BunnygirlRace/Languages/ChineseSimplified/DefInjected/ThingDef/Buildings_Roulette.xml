@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_Roulette.label>轮盘</BG_Building_Roulette.label>
+  <BG_Building_Roulette.description>使用白筹码的木制轮盘。中奖返还赌注的2倍、3倍或7倍，多数时候没有返还。赌客技能不会影响结果。</BG_Building_Roulette.description>
+  <BG_Building_NobleRoulette.label>贵族级轮盘</BG_Building_NobleRoulette.label>
+  <BG_Building_NobleRoulette.description>使用红筹码的镀金轮盘。中奖返还赌注的2倍、3倍或8倍，其余归庄家。</BG_Building_NobleRoulette.description>
+  <BG_Building_RoyalRoulette.label>皇家级轮盘</BG_Building_RoyalRoulette.label>
+  <BG_Building_RoyalRoulette.description>为绿筹码赌局精密校准的电动轮盘。庄家优势更大，获胜比老式赌桌更少见，但球若落入正确格位，回报也更高。需要电力。</BG_Building_RoyalRoulette.description>
+  <BG_Building_QueenRoulette.label>女王级轮盘</BG_Building_QueenRoulette.label>
+  <BG_Building_QueenRoulette.description>使用黑筹码的电动全息轮盘，研究后也接受金筹码。中奖并不常见，但金筹码的最高返还可达赌注的10倍。</BG_Building_QueenRoulette.description>
+
+</LanguageData>

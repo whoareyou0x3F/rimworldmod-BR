@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Casino Union mending at the prize counter (ApparelMending.cs): a hauler brings in a worn bunny outfit (tainted ones: artisan mending
+       only) and one chip of its tier, and a day later it comes back next to the counter. The tailors fail, succeed or do great, which decides
+       how much of the damage is repaired and whether the quality changes. The odds are in the code (MendingOdds) and are added to the end of
+       these descriptions at startup. One recipe per chip tier: the outfits each one takes are filled in at startup from the chip of the recipe
+       or full set that makes the outfit (no chips: white; nothing makes it, the jirai-kei pieces: gold). Only outfits that need it are taken
+       (under 80% durability; tainted ones by artisan mending alone). -->
+
+  <RecipeDef>
+    <defName>BG_Recipe_Mend_White</defName>
+    <label>mend bunny outfit (white chip tier)</label>
+    <description>Send a worn bunny outfit of the white-chip tier to the Union tailors for 1 white chip. It returns next to the prize counter after one day. How much of the damage is repaired, and what happens to the quality, depends on how the repair turns out. Corpse-tainted outfits require artisan mending.</description>
+    <jobString>Sending a bunny outfit for mending.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter />
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipWhite</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_ChipWhite</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <modExtensions>
+      <li Class="BunnygirlRace.ApparelMending">
+        <chip>BG_Item_ChipWhite</chip>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_Mend_Red</defName>
+    <label>mend bunny outfit (red chip tier)</label>
+    <description>Send a worn bunny outfit of the red-chip tier to the Union tailors for 1 red chip. It returns next to the prize counter after one day. How much of the damage is repaired, and what happens to the quality, depends on how the repair turns out. Corpse-tainted outfits require artisan mending.</description>
+    <jobString>Sending a bunny outfit for mending.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter />
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipRed</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_ChipRed</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <modExtensions>
+      <li Class="BunnygirlRace.ApparelMending">
+        <chip>BG_Item_ChipRed</chip>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_Mend_Green</defName>
+    <label>mend bunny outfit (green chip tier)</label>
+    <description>Send a worn bunny outfit of the green-chip tier to the Union tailors for 1 green chip. It returns next to the prize counter after one day. How much of the damage is repaired, and what happens to the quality, depends on how the repair turns out. Corpse-tainted outfits require artisan mending.</description>
+    <jobString>Sending a bunny outfit for mending.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter />
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipGreen</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_ChipGreen</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <modExtensions>
+      <li Class="BunnygirlRace.ApparelMending">
+        <chip>BG_Item_ChipGreen</chip>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_Mend_Black</defName>
+    <label>mend bunny outfit (black chip tier)</label>
+    <description>Send a worn bunny outfit of the black-chip tier to the Union tailors for 1 black chip. It returns next to the prize counter after one day. How much of the damage is repaired, and what happens to the quality, depends on how the repair turns out. Corpse-tainted outfits require artisan mending.</description>
+    <jobString>Sending a bunny outfit for mending.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter />
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipBlack</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_ChipBlack</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <modExtensions>
+      <li Class="BunnygirlRace.ApparelMending">
+        <chip>BG_Item_ChipBlack</chip>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_Mend_Gold</defName>
+    <label>mend bunny outfit (gold chip tier)</label>
+    <description>Send a worn bunny outfit of the gold-chip tier to the Union tailors for 1 gold chip. It returns next to the prize counter after one day. How much of the damage is repaired, and what happens to the quality, depends on how the repair turns out. Corpse-tainted outfits require artisan mending.</description>
+    <jobString>Sending a bunny outfit for mending.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter />
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipGold</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_ChipGold</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <modExtensions>
+      <li Class="BunnygirlRace.ApparelMending">
+        <chip>BG_Item_ChipGold</chip>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+
+  <!-- Artisan mending: 2 chips of the tier; better odds, never loses quality, always takes the taint off -->
+
+  <RecipeDef>
+    <defName>BG_Recipe_ArtisanMend_White</defName>
+    <label>artisan-mend bunny outfit (white chip tier)</label>
+    <description>Send a worn or corpse-tainted bunny outfit of the white-chip tier to the Union's artisan tailors for 2 white chips. It returns next to the prize counter after one day, always free of taint. Artisans have better odds than the regular tailors, and their failures never cost quality.</description>
+    <jobString>Sending a bunny outfit for artisan mending.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter />
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipWhite</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_ChipWhite</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <modExtensions>
+      <li Class="BunnygirlRace.ApparelMending">
+        <chip>BG_Item_ChipWhite</chip>
+        <artisan>true</artisan>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_ArtisanMend_Red</defName>
+    <label>artisan-mend bunny outfit (red chip tier)</label>
+    <description>Send a worn or corpse-tainted bunny outfit of the red-chip tier to the Union's artisan tailors for 2 red chips. It returns next to the prize counter after one day, always free of taint. Artisans have better odds than the regular tailors, and their failures never cost quality.</description>
+    <jobString>Sending a bunny outfit for artisan mending.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter />
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipRed</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_ChipRed</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <modExtensions>
+      <li Class="BunnygirlRace.ApparelMending">
+        <chip>BG_Item_ChipRed</chip>
+        <artisan>true</artisan>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_ArtisanMend_Green</defName>
+    <label>artisan-mend bunny outfit (green chip tier)</label>
+    <description>Send a worn or corpse-tainted bunny outfit of the green-chip tier to the Union's artisan tailors for 2 green chips. It returns next to the prize counter after one day, always free of taint. Artisans have better odds than the regular tailors, and their failures never cost quality.</description>
+    <jobString>Sending a bunny outfit for artisan mending.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter />
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipGreen</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_ChipGreen</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <modExtensions>
+      <li Class="BunnygirlRace.ApparelMending">
+        <chip>BG_Item_ChipGreen</chip>
+        <artisan>true</artisan>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_ArtisanMend_Black</defName>
+    <label>artisan-mend bunny outfit (black chip tier)</label>
+    <description>Send a worn or corpse-tainted bunny outfit of the black-chip tier to the Union's artisan tailors for 2 black chips. It returns next to the prize counter after one day, always free of taint. Artisans have better odds than the regular tailors, and their failures never cost quality.</description>
+    <jobString>Sending a bunny outfit for artisan mending.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter />
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipBlack</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_ChipBlack</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <modExtensions>
+      <li Class="BunnygirlRace.ApparelMending">
+        <chip>BG_Item_ChipBlack</chip>
+        <artisan>true</artisan>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_ArtisanMend_Gold</defName>
+    <label>artisan-mend bunny outfit (gold chip tier)</label>
+    <description>Send a worn or corpse-tainted bunny outfit of the gold-chip tier to the Union's artisan tailors for 2 gold chips. It returns next to the prize counter after one day, always free of taint. Artisans have better odds than the regular tailors, and their failures never cost quality.</description>
+    <jobString>Sending a bunny outfit for artisan mending.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter />
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipGold</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_ChipGold</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <recipeUsers>
+      <li>BG_Building_PrizeCounter</li>
+    </recipeUsers>
+    <modExtensions>
+      <li Class="BunnygirlRace.ApparelMending">
+        <chip>BG_Item_ChipGold</chip>
+        <artisan>true</artisan>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+
+</Defs>

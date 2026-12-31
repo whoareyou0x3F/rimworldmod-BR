@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== CASINO SECURITY MECHS =====
+       Five android bunnygirls on Lancer-type bodies, one per security role (see PLANNING.md -> Mechs).
+       Their weapons are mech-only (destroyed if dropped) and stay stowed on the sprite: the game draws the gun
+       in her hands only while drafted or fighting. Textures: tools/mech_gen.py. -->
+
+  <ThingDef Name="BG_BaseSecurityMech" ParentName="LancerMechanoidWalker" Abstract="True">
+    <!-- the figure fills 71% of the 512 texture (feet on the ground line): scale the UI icon up to fill it -->
+    <uiIconScale>1.25</uiIconScale>
+    <race>
+      <mechEnabledWorkTypes Inherit="False" />
+    </race>
+    <modExtensions>
+      <!-- the sprite shows the weapon stowed: the real one is drawn only while she aims or strikes (StowedWeapon.cs) -->
+      <li Class="BunnygirlRace.StowedWeapon" />
+    </modExtensions>
+  </ThingDef>
+
+  <PawnKindDef Name="BG_BaseSecurityMechKind" ParentName="BaseMechanoidKind" Abstract="True">
+    <defaultFactionDef>BG_Faction_CasinoUnion</defaultFactionDef>
+    <allowInMechClusters>false</allowInMechClusters>
+    <controlGroupPortraitZoom>1.8</controlGroupPortraitZoom>  <!-- same as the maid mechs (same sprite size) -->
+    <weaponMoney>9999~9999</weaponMoney>
+    <techHediffsChance>1</techHediffsChance>
+    <techHediffsMoney>9999~9999</techHediffsMoney>
+  </PawnKindDef>
+
+  <!-- bunny ace mech: light, bandwidth 1 -->
+  <ThingDef ParentName="BG_BaseSecurityMech">
+    <defName>BG_Race_MechAce</defName>
+    <label>bunny ace mech</label>
+    <description>A light security android with long golden twintails and a black-and-gold leotard. Its two-shot pistol is suited to routine patrols and unruly guests. Cheap to gestate and maintain, but too lightly built for sustained gunfire.</description>
+    <statBases>
+      <MoveSpeed>4.2</MoveSpeed>
+      <ArmorRating_Blunt>0.12</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+      <BandwidthCost>1</BandwidthCost>
+      <MarketValue>900</MarketValue>
+    </statBases>
+    <race>
+      <baseBodySize>0.9</baseBodySize>
+      <baseHealthScale>0.6</baseHealthScale>
+      <mechWeightClass>Light</mechWeightClass>
+    </race>
+    <butcherProducts>
+      <Steel>20</Steel>
+    </butcherProducts>
+  </ThingDef>
+
+  <PawnKindDef ParentName="BG_BaseSecurityMechKind">
+    <defName>BG_Mech_Ace</defName>
+    <label>bunny ace mech</label>
+    <race>BG_Race_MechAce</race>
+    <combatPower>60</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/BG_MechAce/BG_MechAce</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/BG_MechAce/BG_MechAce</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>BG_MechGun_Ace</li>
+    </weaponTags>
+  </PawnKindDef>
+
+  <!-- bunny breacher mech: medium, bandwidth 2 -->
+  <ThingDef ParentName="BG_BaseSecurityMech">
+    <defName>BG_Race_MechBreacher</defName>
+    <label>bunny breacher mech</label>
+    <description>A close-quarters security android with a silver ponytail, crimson leotard and cropped tactical vest. Its heavy pump shotgun is effective in doorways and tight rooms, but performs poorly at long range.</description>
+    <statBases>
+      <MoveSpeed>4.3</MoveSpeed>
+      <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.50</ArmorRating_Sharp>
+      <BandwidthCost>2</BandwidthCost>
+      <MarketValue>1500</MarketValue>
+    </statBases>
+    <race>
+      <baseBodySize>1.0</baseBodySize>
+      <baseHealthScale>0.95</baseHealthScale>
+      <mechWeightClass>Medium</mechWeightClass>
+    </race>
+    <butcherProducts>
+      <Steel>40</Steel>
+    </butcherProducts>
+  </ThingDef>
+
+  <PawnKindDef ParentName="BG_BaseSecurityMechKind">
+    <defName>BG_Mech_Breacher</defName>
+    <label>bunny breacher mech</label>
+    <race>BG_Race_MechBreacher</race>
+    <combatPower>140</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/BG_MechBreacher/BG_MechBreacher</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/BG_MechBreacher/BG_MechBreacher</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>BG_MechGun_Breacher</li>
+    </weaponTags>
+  </PawnKindDef>
+
+  <!-- bunny suppressor mech: medium, bandwidth 3 -->
+  <ThingDef ParentName="BG_BaseSecurityMech">
+    <defName>BG_Race_MechSuppressor</defName>
+    <label>bunny suppressor mech</label>
+    <description>A heavy security android with violet hair, plated armor and a belt-fed machine gun supplied from a back-mounted ammunition pack. Slow to move and react, it provides sustained fire while other units advance.</description>
+    <statBases>
+      <MoveSpeed>3.4</MoveSpeed>
+      <ArmorRating_Blunt>0.28</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.58</ArmorRating_Sharp>
+      <BandwidthCost>3</BandwidthCost>
+      <MarketValue>2200</MarketValue>
+    </statBases>
+    <race>
+      <baseBodySize>1.1</baseBodySize>
+      <baseHealthScale>1.15</baseHealthScale>
+      <mechWeightClass>Medium</mechWeightClass>
+    </race>
+    <butcherProducts>
+      <Steel>40</Steel>
+    </butcherProducts>
+  </ThingDef>
+
+  <PawnKindDef ParentName="BG_BaseSecurityMechKind">
+    <defName>BG_Mech_Suppressor</defName>
+    <label>bunny suppressor mech</label>
+    <race>BG_Race_MechSuppressor</race>
+    <combatPower>200</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/BG_MechSuppressor/BG_MechSuppressor</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/BG_MechSuppressor/BG_MechSuppressor</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>BG_MechGun_Suppressor</li>
+    </weaponTags>
+  </PawnKindDef>
+
+  <!-- bunny overwatch mech: medium, bandwidth 2 -->
+  <ThingDef ParentName="BG_BaseSecurityMech">
+    <defName>BG_Race_MechOverwatch</defName>
+    <label>bunny overwatch mech</label>
+    <description>A marksman android with straight silver hair and a blue targeting lens. It watches casino approaches with a long-barreled rifle. Effective at range, but slow to reposition and vulnerable when cornered.</description>
+    <statBases>
+      <MoveSpeed>3.0</MoveSpeed>
+      <ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+      <BandwidthCost>2</BandwidthCost>
+      <MarketValue>1600</MarketValue>
+    </statBases>
+    <race>
+      <baseBodySize>0.9</baseBodySize>
+      <baseHealthScale>0.75</baseHealthScale>
+      <mechWeightClass>Medium</mechWeightClass>
+    </race>
+    <butcherProducts>
+      <Steel>40</Steel>
+    </butcherProducts>
+  </ThingDef>
+
+  <PawnKindDef ParentName="BG_BaseSecurityMechKind">
+    <defName>BG_Mech_Overwatch</defName>
+    <label>bunny overwatch mech</label>
+    <race>BG_Race_MechOverwatch</race>
+    <combatPower>140</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/BG_MechOverwatch/BG_MechOverwatch</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/BG_MechOverwatch/BG_MechOverwatch</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>BG_MechGun_Overwatch</li>
+    </weaponTags>
+  </PawnKindDef>
+
+  <!-- queen's blade mech: medium, bandwidth 3; the elite melee mech (2026-10-19): armor 0.40 / 0.75, double health, the fastest -->
+  <ThingDef ParentName="BG_BaseSecurityMech">
+    <defName>BG_Race_MechQueensBlade</defName>
+    <label>queen's blade mech</label>
+    <description>A masked combat android with black hair and a crimson monosword. It closes quickly and cuts through heavy armor. A reinforced chassis allows it to survive hits that would disable lighter security units.</description>
+    <statBases>
+      <MoveSpeed>5.0</MoveSpeed>
+      <ArmorRating_Blunt>0.40</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+      <BandwidthCost>3</BandwidthCost>
+      <MarketValue>4200</MarketValue>
+    </statBases>
+    <race>
+      <baseBodySize>1.0</baseBodySize>
+      <baseHealthScale>2.0</baseHealthScale>
+      <mechWeightClass>Medium</mechWeightClass>
+    </race>
+    <butcherProducts>
+      <Steel>40</Steel>
+    </butcherProducts>
+  </ThingDef>
+
+  <PawnKindDef ParentName="BG_BaseSecurityMechKind">
+    <defName>BG_Mech_QueensBlade</defName>
+    <label>queen's blade mech</label>
+    <race>BG_Race_MechQueensBlade</race>
+    <combatPower>330</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/BG_MechQueensBlade/BG_MechQueensBlade</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/BG_MechQueensBlade/BG_MechQueensBlade</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>BG_MechBlade_QueensBlade</li>
+    </weaponTags>
+  </PawnKindDef>
+
+  <!-- secret agent: medium, bandwidth 2 (the elite pistol: looks like the secret hostess mech, with a gun) -->
+  <ThingDef ParentName="BG_BaseSecurityMech">
+    <defName>BG_Race_MechSecretAgent</defName>
+    <label>bunny secret agent mech</label>
+    <description>A combat version of the secret hostess mech, retaining its wine-red hair, black lace and sheer evening wrap. An earpiece and thigh holster replace the service accessories. Its suppressed pistol fires rapid armor-piercing pairs, allowing brief attacks followed by quick withdrawal.</description>
+    <statBases>
+      <MoveSpeed>4.5</MoveSpeed>
+      <ArmorRating_Blunt>0.22</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.45</ArmorRating_Sharp>
+      <BandwidthCost>2</BandwidthCost>
+      <MarketValue>2400</MarketValue>
+    </statBases>
+    <race>
+      <baseBodySize>0.9</baseBodySize>
+      <baseHealthScale>0.9</baseHealthScale>
+      <mechWeightClass>Medium</mechWeightClass>
+    </race>
+    <butcherProducts>
+      <Steel>30</Steel>
+      <Plasteel>15</Plasteel>
+    </butcherProducts>
+  </ThingDef>
+
+  <PawnKindDef ParentName="BG_BaseSecurityMechKind">
+    <defName>BG_Mech_SecretAgent</defName>
+    <label>bunny secret agent mech</label>
+    <race>BG_Race_MechSecretAgent</race>
+    <combatPower>170</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/BG_MechSecretAgent/BG_MechSecretAgent</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/BG_MechSecretAgent/BG_MechSecretAgent</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>BG_MechGun_SecretAgent</li>
+    </weaponTags>
+  </PawnKindDef>
+
+</Defs>

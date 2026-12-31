@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Drug lab: 1 blow carrot -> 4 blow powder -> (4 powder) 1 yayo -->
+  <RecipeDef>
+    <defName>BG_Recipe_GrindBlowCarrot</defName>
+    <label>grind blow carrot</label>
+    <description>Pulverize a dried blow carrot into four doses of fine blue blow powder.</description>
+    <jobString>Grinding blow carrot.</jobString>
+    <workAmount>300</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <workSkill>Intellectual</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Drug</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_BlowCarrot</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>BG_Item_BlowCarrot</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_BlowPowder>4</BG_Item_BlowPowder>
+    </products>
+    <recipeUsers>
+      <li>DrugLab</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BlowCarrot</researchPrerequisite>
+  </RecipeDef>
+
+  <!-- x4 batch: 4 blow carrots -> 16 blow powder for 3x the work -->
+  <RecipeDef>
+    <defName>BG_Recipe_GrindBlowCarrotBulk</defName>
+    <label>grind blow carrot x4</label>
+    <description>Pulverize four dried blow carrots at once into sixteen doses of fine blue blow powder.</description>
+    <jobString>Grinding blow carrots.</jobString>
+    <workAmount>900</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <workSkill>Intellectual</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Drug</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_BlowCarrot</li></thingDefs></filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>BG_Item_BlowCarrot</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_BlowPowder>16</BG_Item_BlowPowder>
+    </products>
+    <recipeUsers>
+      <li>DrugLab</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BlowCarrot</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_BlowPowderYayo</defName>
+    <label>make yayo from blow powder</label>
+    <description>Wash and crystallize four doses of blow powder into a single dose of pure yayo.</description>
+    <jobString>Refining blow powder into yayo.</jobString>
+    <workAmount>350</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <workSkill>Intellectual</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Drug</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_BlowPowder</li></thingDefs></filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>BG_Item_BlowPowder</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <Yayo>1</Yayo>
+    </products>
+    <recipeUsers>
+      <li>DrugLab</li>
+    </recipeUsers>
+    <researchPrerequisites>
+      <li>BG_Research_BlowCarrot</li>
+      <li>PsychiteRefining</li>
+    </researchPrerequisites>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+
+  <!-- Stoves: the safe everyday dish, then party food -->
+  <RecipeDef>
+    <defName>BG_Recipe_GlazedBlowCarrot</defName>
+    <label>make glazed blow carrot</label>
+    <description>Braise a blow carrot alongside sweet orange roots in a thick sugar reduction. Heat breaks down the alkaloids, rendering the dish non-addictive.</description>
+    <jobString>Glazing blow carrot.</jobString>
+    <workAmount>600</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_BlowCarrot</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>6</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_BlowCarrot</li>
+        <li>BG_Item_Carrot</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_GlazedBlowCarrot>1</BG_Item_GlazedBlowCarrot>
+    </products>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BlowCarrot</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>5</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+
+  <RecipeDef>
+    <defName>BG_Recipe_BlowCarrotCanape</defName>
+    <label>make blow carrot canapés</label>
+    <description>Arrange a silver tray of bite-sized canapés crowned with ribbons of glazed blow carrot.</description>
+    <jobString>Making blow carrot canapés.</jobString>
+    <workAmount>1000</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_BlowCarrot</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>6</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_BlowCarrot</li>
+        <li>BG_Item_Carrot</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_BlowCarrotCanape>1</BG_Item_BlowCarrotCanape>
+    </products>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BlowCarrot</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>10</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_BlowCarrotPlatter</defName>
+    <label>make high-roller party platter</label>
+    <description>Assemble the house's showpiece tier of blow carrot tartlets, candied roots, and petit fours.</description>
+    <jobString>Making a high-roller party platter.</jobString>
+    <workAmount>1500</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_BlowCarrot</li></thingDefs></filter>
+        <count>3</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>8</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_BlowCarrot</li>
+        <li>BG_Item_Carrot</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_BlowCarrotPlatter>1</BG_Item_BlowCarrotPlatter>
+    </products>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BlowCarrot</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>12</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+</Defs>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Meme_House.label>하우스</BG_Meme_House.label>
+  <BG_Meme_House.description>행운은 살아 있는 존재이며, 카지노는 그녀의 신전이다. 레이디 럭은 판에 뛰어드는 자에게 미소 짓고, 하우스는 언제나 이긴다. 도박은 기도이며, 하이 딜러가 테이블에서 그녀의 뜻을 읽는다.</BG_Meme_House.description>
+  <BG_Meme_House.worshipRoomLabel>카지노 홀</BG_Meme_House.worshipRoomLabel>
+  <BG_Meme_House.fixedDeityNameTypes.0.name>레이디 럭</BG_Meme_House.fixedDeityNameTypes.0.name>
+  <BG_Meme_House.fixedDeityNameTypes.0.type>행운의 여신</BG_Meme_House.fixedDeityNameTypes.0.type>
+  <BG_Meme_House.fixedDeityNameTypes.1.name>포르투나</BG_Meme_House.fixedDeityNameTypes.1.name>
+  <BG_Meme_House.fixedDeityNameTypes.1.type>우연의 여신</BG_Meme_House.fixedDeityNameTypes.1.type>
+  <BG_Meme_House.fixedDeityNameTypes.2.name>황금 토끼</BG_Meme_House.fixedDeityNameTypes.2.name>
+  <BG_Meme_House.fixedDeityNameTypes.2.type>연승의 정령</BG_Meme_House.fixedDeityNameTypes.2.type>
+  <BG_Meme_House.fixedDeityNameTypes.3.name>마담 찬스</BG_Meme_House.fixedDeityNameTypes.3.name>
+  <BG_Meme_House.fixedDeityNameTypes.3.type>룰렛의 여주인</BG_Meme_House.fixedDeityNameTypes.3.type>
+  <BG_Meme_House.fixedDeityNameTypes.4.name>럭키 세븐</BG_Meme_House.fixedDeityNameTypes.4.name>
+  <BG_Meme_House.fixedDeityNameTypes.4.type>잭팟의 수호자</BG_Meme_House.fixedDeityNameTypes.4.type>
+  <BG_Meme_House.fixedDeityNameTypes.5.name>은빛 달토끼</BG_Meme_House.fixedDeityNameTypes.5.name>
+  <BG_Meme_House.fixedDeityNameTypes.5.type>밤 테이블의 수호자</BG_Meme_House.fixedDeityNameTypes.5.type>
+  <BG_Meme_House.fixedDeityNameTypes.6.name>하트 퀸</BG_Meme_House.fixedDeityNameTypes.6.name>
+  <BG_Meme_House.fixedDeityNameTypes.6.type>매력의 여신</BG_Meme_House.fixedDeityNameTypes.6.type>
+  <BG_Meme_House.fixedDeityNameTypes.7.name>영원한 딜러</BG_Meme_House.fixedDeityNameTypes.7.name>
+  <BG_Meme_House.fixedDeityNameTypes.7.type>하우스의 수호자</BG_Meme_House.fixedDeityNameTypes.7.type>
+  <BG_Meme_House.symbolPacks.0.ideoName>하우스의 신앙</BG_Meme_House.symbolPacks.0.ideoName>
+  <BG_Meme_House.symbolPacks.0.theme>행운</BG_Meme_House.symbolPacks.0.theme>
+  <BG_Meme_House.symbolPacks.0.adjective>행운의</BG_Meme_House.symbolPacks.0.adjective>
+  <BG_Meme_House.symbolPacks.0.member>플레이어</BG_Meme_House.symbolPacks.0.member>
+  <BG_Meme_House.symbolPacks.1.ideoName>레이디 럭 교회</BG_Meme_House.symbolPacks.1.ideoName>
+  <BG_Meme_House.symbolPacks.1.theme>운</BG_Meme_House.symbolPacks.1.theme>
+  <BG_Meme_House.symbolPacks.1.adjective>운 좋은</BG_Meme_House.symbolPacks.1.adjective>
+  <BG_Meme_House.symbolPacks.1.member>갬블러</BG_Meme_House.symbolPacks.1.member>
+  <BG_Meme_House.generalRules.rulesStrings>
+    <li>memeHyphenPrefix-&gt;행운</li>
+    <li>memeHyphenPrefix-&gt;포춘</li>
+    <li>memeCreed-&gt;하우스</li>
+    <li>memeAdjective-&gt;행운의</li>
+    <li>memeAdjective-&gt;황금빛</li>
+    <li>memeConcept-&gt;행운</li>
+    <li>memeConcept-&gt;하우스</li>
+    <li>memeConcept-&gt;룰렛</li>
+    <li>memeLeaderNoun(p=4)-&gt;딜러</li>
+    <li>memeLeaderNoun-&gt;크루피에</li>
+    <li>memeLeaderAdjective(p=4)-&gt;하이</li>
+    <li>memeLeaderAdjective-&gt;황금의</li>
+    <li>memeMoralist(p=4)-&gt;시스터</li>
+    <li>memeMoralist-&gt;고해 신부</li>
+  </BG_Meme_House.generalRules.rulesStrings>
+  <BG_Meme_Club.label>클럽</BG_Meme_Club.label>
+  <BG_Meme_Club.description>남을 잘 대접하는 것이 곧 신앙이다. 호스티스의 매력은 행운의 선물이며, 웃으며 떠나는 손님은 모두 세상에 행운을 나른다. 클럽은 문을 닫지 않으며, 손님은 결코 해를 입지 않는다.</BG_Meme_Club.description>
+  <BG_Meme_Club.generalRules.rulesStrings>
+    <li>memeCreed-&gt;클럽</li>
+    <li>memeAdjective-&gt;매혹적인</li>
+    <li>memeAdjective-&gt;우아한</li>
+    <li>memeConcept-&gt;환대</li>
+    <li>memeConcept-&gt;클럽</li>
+    <li>memeConcept-&gt;샴페인</li>
+    <li>memeHyphenPrefix-&gt;클럽</li>
+    <li>memeLeaderNoun-&gt;호스트</li>
+    <li>memeMoralist-&gt;시스터</li>
+  </BG_Meme_Club.generalRules.rulesStrings>
+
+</LanguageData>

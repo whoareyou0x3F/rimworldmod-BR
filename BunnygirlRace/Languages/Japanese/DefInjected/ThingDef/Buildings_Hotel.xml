@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_HotelDesk.label>ホテルのフロントデスク</BG_Building_HotelDesk.label>
+  <BG_Building_HotelDesk.description>宿泊台帳、鍵掛け、真鍮のベルを備えた受付。営業を開いておくと、友好派閥の旅行者が空いた客用ベッドに宿泊しに訪れる。\n\n客は労働せず、備蓄の食料で食事をとり、カジノや接客施設を楽しんだあと、チェックアウト時に料金を最寄りの金庫へ支払う。上質な個室ほど富裕な客を引き寄せ、満足した客はホテルの評判と派閥の友好度を高めてくれる。開業と休業は受付のコマンドで切り替える。</BG_Building_HotelDesk.description>
+  <BG_Building_GuestBed.label>客用ベッド</BG_Building_GuestBed.label>
+  <BG_Building_GuestBed.description>宿泊料を払うホテル客専用のベッド。1台につき1人多く泊められ、入植者は使わない。立派な個室に置けば料金が上がり、裕福な客を呼べる。VIPは空いている中で最上の部屋を使う。</BG_Building_GuestBed.description>
+  <BG_Building_GuestShelter.label>客の避難所マーカー</BG_Building_GuestShelter.label>
+  <BG_Building_GuestShelter.description>部屋をホテルの避難所に指定する発光標識。受付から避難を命じると客が集まり、解除されるまで待機する。戦場から離れた堅牢な室内に置くとよい。避難所がなければ各自の寝室へ逃げる。</BG_Building_GuestShelter.description>
+
+</LanguageData>

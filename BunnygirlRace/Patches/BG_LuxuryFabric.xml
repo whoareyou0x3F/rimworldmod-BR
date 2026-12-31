@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- the luxury fabrics wa and angelic bunny apparel are made of -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Synthread" or defName="DevilstrandCloth" or defName="Hyperweave"]/stuffProps/categories</xpath>
+    <value>
+      <li>BG_LuxuryFabric</li>
+    </value>
+  </Operation>
+
+</Patch>

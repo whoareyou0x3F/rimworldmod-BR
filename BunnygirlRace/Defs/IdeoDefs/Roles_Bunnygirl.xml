@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Club Madam: the Club meme's specialist role - she runs the club. Hostess fees across the colony are 25% higher
+       while one is in the colony (Hostess.cs, IdeoFaith.ClubMadamFeeFactor). -->
+
+  <RulePackDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_NamerRoleClubMadam</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_roleName->club madam</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <PreceptDef ParentName="PreceptRoleMultiBase" MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_IdeoRole_ClubMadam</defName>
+    <label>club madam</label>
+    <description>The lady who runs the club. She keeps the hostesses at their best, and the colony's hostess fees are 25% higher while she is here. She is charming in every conversation, but leaves rough work to others.</description>
+    <iconPath>UI/Icons/Genes/BG_Gene_CharmingPresence</iconPath>
+    <nameMaker>BG_NamerRoleClubMadam</nameMaker>
+    <roleRequirements>
+      <li Class="RoleRequirement_MinSkillAny">
+        <skills>
+          <Social>6</Social>
+        </skills>
+      </li>
+    </roleRequirements>
+    <roleRequiredWorkTags>
+      <li>Social</li>
+    </roleRequiredWorkTags>
+    <roleTags><li>BG_ClubMadam</li></roleTags>
+    <requiredMemes>
+      <li>BG_Meme_Club</li>
+    </requiredMemes>
+    <roleEffects>
+      <li Class="RoleEffect_PawnStatOffset">
+        <statDef>SocialImpact</statDef>
+        <modifier>0.3</modifier>
+      </li>
+      <li Class="RoleEffect_PawnStatOffset">
+        <statDef>NegotiationAbility</statDef>
+        <modifier>0.2</modifier>
+      </li>
+      <li Class="RoleEffect_PawnStatOffset">
+        <statDef>PawnBeauty</statDef>
+        <modifier>0.5</modifier>
+      </li>
+    </roleEffects>
+    <roleApparelRequirements Inherit="False">
+      <li>
+        <requirement>
+          <bodyPartGroupsMatchAny>
+            <li>Torso</li>
+          </bodyPartGroupsMatchAny>
+          <requiredTags>
+            <li>BG_LeaderDress</li>
+          </requiredTags>
+          <groupLabel>bunny gala dress</groupLabel>
+        </requirement>
+      </li>
+    </roleApparelRequirements>
+    <displayOrderInImpact>2</displayOrderInImpact>
+    <roleDisabledWorkTags>
+      <li>Mining</li>
+      <li>Hauling</li>
+      <li>Cleaning</li>
+    </roleDisabledWorkTags>
+  </PreceptDef>
+
+</Defs>

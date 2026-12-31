@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Secret agent psycasts (Royalty): stealth for the Secret line ===== -->
+  <!-- XML only, from vanilla effects: give hediff (self-only casts use targetRequired False), smokepop, teleport, and
+       vanilla's psychic invisibility. Priced against vanilla: smaller or shorter than the vanilla psycast they echo at a
+       lower level (smokepop, skip, invisibility), more heat for the strong ones (tranquilizer, ghost protocol). The
+       icons are vanilla placeholders. -->
+
+  <!-- L1: poker face - self, for talks and trade -->
+  <AbilityDef ParentName="PsycastBase">
+    <defName>BG_Psycast_PokerFace</defName>
+    <label>poker face</label>
+    <description>Suppress the caster's outward emotions and sharpen their perception of others. For half a day, conversations and trades become easier, and pressure has less effect.\n\nThe first lesson of the corporation's covert staff, who sat at the high-roller tables posing as guests. A bunny who cannot hold her face cannot hold a secret.</description>
+    <level>1</level>
+    <iconPath>UI/Abilities/EntropyDump</iconPath>
+    <hostile>false</hostile>
+    <targetRequired>False</targetRequired>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <displayGizmoWhileUndrafted>True</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
+    <statBases>
+      <Ability_EntropyGain>6</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.03</Ability_PsyfocusCost>
+      <Ability_Duration>500</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <!-- self-only, written like vanilla's self-only abilities (ghoul frenzy): not targetable, the caster its own
+           target. A range of -1 left the caster out of her own range, and the cast was cancelled. -->
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>0.25</warmupTime>
+      <drawAimPie>false</drawAimPie>
+      <requireLineOfSight>false</requireLineOfSight>
+      <targetable>false</targetable>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <hediffDef>BG_Psy_PokerFace</hediffDef>
+        <onlyApplyToSelf>True</onlyApplyToSelf>
+        <replaceExisting>True</replaceExisting>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <!-- L2: mark - one enemy takes more damage from everyone -->
+  <AbilityDef ParentName="PsycastBase">
+    <defName>BG_Psycast_Mark</defName>
+    <label>mark</label>
+    <description>Mark a target's vulnerable points with a psychic signal. For a short time, all damage received by the target is increased.\n\nCovert staff tagged card cheats for the floor guards with a silent psychic signal. On the night of the collapse, the same tags guided the bunnies' guns against the creditors' mercenaries.</description>
+    <level>2</level>
+    <iconPath>UI/Abilities/Stun</iconPath>
+    <writeCombatLog>True</writeCombatLog>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>10</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.01</Ability_PsyfocusCost>
+      <Ability_Duration>20</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.25</warmupTime>
+      <range>24.9</range>
+      <targetParams>
+        <canTargetSelf>False</canTargetSelf>
+        <canTargetAnimals>True</canTargetAnimals>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <hediffDef>BG_Psy_Marked</hediffDef>
+        <durationMultiplier>PsychicSensitivity</durationMultiplier>
+        <psychic>True</psychic>
+        <replaceExisting>True</replaceExisting>
+        <goodwillImpact>-15</goodwillImpact>
+        <applyGoodwillImpactToLodgers>False</applyGoodwillImpactToLodgers>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <!-- L3: smoke and mirrors - a small smokepop (vanilla's is level 4, radius 3.5, heat 30) -->
+  <AbilityDef ParentName="PsycastBaseSkip">
+    <defName>BG_Psycast_SmokeAndMirrors</defName>
+    <label>smoke and mirrors</label>
+    <description>Skip dust into a dense cloud at the target location. It disrupts aim through the cloud and prevents turrets from maintaining a target lock.\n\nNamed after the casino's oldest joke about the house edge. Agents used it to cover the escape of VIP guests, and later of the vault staff who became the Splinter Bunny Gang.</description>
+    <level>3</level>
+    <iconPath>UI/Abilities/Smokepop</iconPath>
+    <writeCombatLog>True</writeCombatLog>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>22</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.02</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.5</warmupTime>
+      <range>24.9</range>
+      <targetParams>
+        <canTargetPawns>False</canTargetPawns>
+        <canTargetLocations>True</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilitySmokepop">
+        <smokeRadius>2.5</smokeRadius>
+        <clamorType>Ability</clamorType>
+        <clamorRadius>10</clamorRadius>
+      </li>
+      <li Class="CompProperties_AbilityEffecterOnTarget">
+        <effecterDef>Skip_Exit</effecterDef>
+        <maintainForTicks>60</maintainForTicks>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDefs>
+          <li>PsycastSkipInnerExit</li>
+          <li>PsycastSkipOuterRingExit</li>
+        </fleckDefs>
+        <sound>Psycast_Skip_Exit</sound>
+        <preCastTicks>5</preCastTicks>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <!-- L3: shadow step - a short skip for the caster or an ally (vanilla's skip is level 4, range 27.9, heat 25) -->
+  <AbilityDef ParentName="PsycastBaseSkip">
+    <defName>BG_Psycast_ShadowStep</defName>
+    <label>shadow step</label>
+    <description>Move the caster or an ally through a brief spatial fold to a nearby visible location. Useful for reaching cover or crossing an enemy's line of fire.\n\nAgents crossed the casino floors through service corridors no guest ever saw. The psychic version needs no corridor at all.</description>
+    <level>3</level>
+    <iconPath>UI/Abilities/SkipChaos</iconPath>
+    <writeCombatLog>True</writeCombatLog>
+    <showPsycastEffects>False</showPsycastEffects>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>14</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.02</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.25</warmupTime>
+      <range>12.9</range>
+      <targetParams>
+        <canTargetSelf>True</canTargetSelf>
+        <canTargetAnimals>False</canTargetAnimals>
+        <canTargetItems>False</canTargetItems>
+        <neverTargetHostileFaction>True</neverTargetHostileFaction>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityTeleport">
+        <compClass>CompAbilityEffect_Teleport</compClass>
+        <destination>Selected</destination>
+        <requiresLineOfSight>True</requiresLineOfSight>
+        <range>12.9</range>
+        <clamorType>Ability</clamorType>
+        <clamorRadius>6</clamorRadius>
+        <destClamorType>Ability</destClamorType>
+        <destClamorRadius>6</destClamorRadius>
+        <stunTicks>18~60</stunTicks>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <!-- L4: agent cloak - self invisibility, short (vanilla's invisibility is level 5, any target, 15 s, heat 45) -->
+  <AbilityDef ParentName="PsycastBase">
+    <defName>BG_Psycast_AgentCloak</defName>
+    <label>agent cloak</label>
+    <description>Bend the visual cortex of everyone nearby around the caster, rendering her completely imperceptible for a few critical seconds.\n\nStandard issue for the agents who watched the high-roller rooms. The Union still keeps a cloaked bunny near every big table; nobody has ever seen one.</description>
+    <level>4</level>
+    <iconPath>UI/Abilities/Invisibility</iconPath>
+    <writeCombatLog>True</writeCombatLog>
+    <hostile>false</hostile>
+    <targetRequired>False</targetRequired>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>36</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.03</Ability_PsyfocusCost>
+      <Ability_Duration>8</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <!-- self-only (see poker face) -->
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>0.5</warmupTime>
+      <onlyManualCast>True</onlyManualCast>
+      <drawAimPie>false</drawAimPie>
+      <requireLineOfSight>false</requireLineOfSight>
+      <targetable>false</targetable>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <hediffDef>PsychicInvisibility</hediffDef>
+        <onlyApplyToSelf>True</onlyApplyToSelf>
+        <psychic>True</psychic>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <!-- L5: tranquilizer - knocks one living target out for about an hour and a half (longer on the psychically
+       sensitive; the psychically deaf are immune). For takedowns and captures; vanilla has no knockout psycast, so
+       it reaches only 4.9 cells: sneak up first (agent cloak). -->
+  <AbilityDef ParentName="PsycastBase">
+    <defName>BG_Psycast_Tranquilizer</defName>
+    <label>tranquilizer</label>
+    <description>Disrupt a nearby target's nervous system, inducing a deep coma for one or two hours. Requires point-blank range. Ineffective against mechanoids and psychically deaf targets.\n\nHow agents removed troublesome guests without a scene: a touch at the neck, a quiet collapse, and a "tipsy" guest helped back to their room. It only works up close, so agents learned to cloak first.</description>
+    <level>5</level>
+    <iconPath>UI/Abilities/NauseaPulse</iconPath>
+    <writeCombatLog>True</writeCombatLog>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>50</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.04</Ability_PsyfocusCost>
+      <Ability_Duration>60</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1.5</warmupTime>
+      <range>4.9</range>
+      <targetParams>
+        <canTargetSelf>False</canTargetSelf>
+        <canTargetAnimals>True</canTargetAnimals>
+        <canTargetMechs>False</canTargetMechs>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <hediffDef>BG_Psy_Tranquilized</hediffDef>
+        <onlyBrain>True</onlyBrain>
+        <durationMultiplier>PsychicSensitivity</durationMultiplier>
+        <psychic>True</psychic>
+        <applicableToMechs>False</applicableToMechs>
+        <replaceExisting>True</replaceExisting>
+        <goodwillImpact>-15</goodwillImpact>
+        <applyGoodwillImpactToLodgers>False</applyGoodwillImpactToLodgers>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <!-- L6: ghost protocol - every friendly around goes invisible (vanilla's invisibility for a group) -->
+  <AbilityDef ParentName="PsycastBase">
+    <defName>BG_Psycast_GhostProtocol</defName>
+    <label>ghost protocol</label>
+    <description>Conceal allies in the target area from enemy perception for a few seconds. They can use the brief interval to withdraw or prepare an ambush.\n\nThe emergency order given on the night of the collapse: vanish, regroup, get out. Every bunny who escaped through the service tunnels remembers it. The Union teaches it only to its most trusted.</description>
+    <level>6</level>
+    <iconPath>UI/Abilities/SkipChaosMass</iconPath>
+    <writeCombatLog>True</writeCombatLog>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>85</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.12</Ability_PsyfocusCost>
+      <Ability_Duration>10</Ability_Duration>
+      <Ability_EffectRadius>4.9</Ability_EffectRadius>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1</warmupTime>
+      <range>19.9</range>
+      <onlyManualCast>True</onlyManualCast>
+      <targetParams>
+        <canTargetSelf>True</canTargetSelf>
+        <canTargetAnimals>True</canTargetAnimals>
+        <canTargetLocations>True</canTargetLocations>
+        <neverTargetHostileFaction>True</neverTargetHostileFaction>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <hediffDef>PsychicInvisibility</hediffDef>
+        <psychic>True</psychic>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <!-- ===== the buffs ===== -->
+  <HediffDef ParentName="PsycastHediffBase">
+    <defName>BG_Psy_PokerFace</defName>
+    <label>poker face</label>
+    <description>Psychic control keeps expressions still and makes other people's nervous habits easier to read.</description>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <statOffsets>
+          <NegotiationAbility>0.15</NegotiationAbility>
+          <SocialImpact>0.10</SocialImpact>
+          <MentalBreakThreshold>-0.08</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PsycastHediffBase">
+    <defName>BG_Psy_Marked</defName>
+    <label>marked</label>
+    <description>Lit up by a psychic target lock: every seam in the armor flares wide open, guiding blades and bullets straight into the vitals.</description>
+    <isBad>true</isBad>
+    <stages>
+      <li>
+        <statFactors>
+          <IncomingDamageFactor>1.3</IncomingDamageFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PsycastHediffBase">
+    <defName>BG_Psy_Tranquilized</defName>
+    <label>psychic tranquilizer</label>
+    <description>Dropped cold by a psychic tranquilizer pulse, senses folded neatly into dreamless sleep.</description>
+    <isBad>true</isBad>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.1</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== JIRAI-KEI: half a tier above Empress. Suit, dress and maid dress only. Not craftable and no research:
+       quest rewards (RewardStandardLowFreq), the Casino Union's luxury trade (house matriarch title) and,
+       with Ideology, ancient compounds' hermetic crates (the relic hunt's acquisition subquests; Patches/BG_JiraiAcquisition.xml). Fixed stats
+       = the Empress piece in hyperweave, its best material. Painted black and pink (not dyeable). Mood while worn:
+       BG_Thought_JiraiKei (JiraiKei.cs). ===== -->
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_JiraiSuit</defName>
+    <label>jirai-kei bunny suit</label>
+    <description>A two-piece jirai-kei bunny outfit with a pink frilled bustier, lace choker and black high-waisted bottoms. Its hyperweave-grade lining protects as well as an Empress combat leotard. It comforts emotionally vulnerable wearers, but is available only as a special reward or through private Union deals.</description>
+    <techLevel>Ultra</techLevel>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/JiraiSuit/JiraiSuit</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2.5</Beauty>
+      <MaxHitPoints>720</MaxHitPoints>
+      <MarketValue>3600</MarketValue>
+      <Mass>0.6</Mass>
+      <ArmorRating_Sharp>1.05</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.48</ArmorRating_Blunt>
+      <ArmorRating_Heat>1.13</ArmorRating_Heat>
+      <Insulation_Cold>13</Insulation_Cold>
+      <Insulation_Heat>13</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1.25</PawnBeauty>
+    </equippedStatOffsets>
+    <thingSetMakerTags>
+      <li>RewardStandardLowFreq</li>
+    </thingSetMakerTags>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/JiraiSuit/JiraiSuit</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BG_JiraiKei</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_JiraiDress</defName>
+    <label>jirai-kei bunny dress</label>
+    <description>A pink off-shoulder blouse and high-waisted black skirt, decorated with ribbons and heart charms. Hyperweave-grade protection and a strong social presence put it on par with an Empress dress. It improves the wearer's mood and is especially comforting to a menhera. Available only through rare rewards and private Union trade.</description>
+    <techLevel>Ultra</techLevel>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/JiraiDress/JiraiDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2.5</Beauty>
+      <MaxHitPoints>612</MaxHitPoints>
+      <MarketValue>3300</MarketValue>
+      <Mass>0.6</Mass>
+      <ArmorRating_Sharp>0.98</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.43</ArmorRating_Blunt>
+      <ArmorRating_Heat>1.09</ArmorRating_Heat>
+      <Insulation_Cold>16</Insulation_Cold>
+      <Insulation_Heat>16</Insulation_Heat>
+      <PsychicSensitivity>0.30</PsychicSensitivity>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1.25</PawnBeauty>
+      <SocialImpact>0.16</SocialImpact>
+      <NegotiationAbility>0.10</NegotiationAbility>
+    </equippedStatOffsets>
+    <thingSetMakerTags>
+      <li>RewardStandardLowFreq</li>
+    </thingSetMakerTags>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/JiraiDress/JiraiDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BG_JiraiKei</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_JiraiMaidDress</defName>
+    <label>jirai-kei bunny maid dress</label>
+    <description>A pink frilled top, lace apron with heart pockets and plain black skirt. Its protection and domestic work performance match a hyperweave Empress maid dress. It lifts the wearer's mood and reassures a menhera. Available only as a rare reward or through private Union trade.</description>
+    <techLevel>Ultra</techLevel>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/JiraiMaidDress/JiraiMaidDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2.5</Beauty>
+      <MaxHitPoints>516</MaxHitPoints>
+      <MarketValue>3000</MarketValue>
+      <Mass>0.6</Mass>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.39</ArmorRating_Blunt>
+      <ArmorRating_Heat>1.05</ArmorRating_Heat>
+      <Insulation_Cold>16</Insulation_Cold>
+      <Insulation_Heat>15</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1.25</PawnBeauty>
+      <CleaningSpeed>0.30</CleaningSpeed>
+      <CookSpeed>0.15</CookSpeed>
+      <PlantWorkSpeed>0.30</PlantWorkSpeed>
+      <PlantHarvestYield>0.15</PlantHarvestYield>
+      <CarryingCapacity>30</CarryingCapacity>
+    </equippedStatOffsets>
+    <thingSetMakerTags>
+      <li>RewardStandardLowFreq</li>
+    </thingSetMakerTags>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/JiraiMaidDress/JiraiMaidDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BG_JiraiKei</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+</Defs>

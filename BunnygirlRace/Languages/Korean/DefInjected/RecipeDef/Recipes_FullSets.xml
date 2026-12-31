@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_FullSetNeo.label>바니 풀세트</BG_Recipe_FullSetNeo.label>
+  <BG_Recipe_FullSetNeo.description>바니 의상을 한 벌 주문합니다. 주문이 완료될 때 부위마다 한 점씩 무작위로 고르며, 모두 보내 준 직물로 만듭니다. 비용은 흰 칩 5개입니다.\n\n- 머리: 바니 귀 머리띠\n- 다리: 바니 천 스타킹 또는 바니 시스루 팬티스타킹\n- 속옷: 바니 속옷 또는 바니 비키니\n- 의상: 바니 가죽 수트 또는 바니 가죽 드레스 또는 바니 갈라 드레스\n- 외투: 바니 시스루 카디건</BG_Recipe_FullSetNeo.description>
+  <BG_Recipe_FullSetNeo.jobString>바니 풀세트 주문 중.</BG_Recipe_FullSetNeo.jobString>
+  <BG_Recipe_FullSetNoble.label>노블 바니 풀세트</BG_Recipe_FullSetNoble.label>
+  <BG_Recipe_FullSetNoble.description>바니 의상을 한 벌 주문합니다. 주문이 완료될 때 부위마다 한 점씩 무작위로 고르며, 모두 보내 준 직물로 만듭니다. 비용은 빨간 칩 5개입니다.\n\n- 머리: 노블 바니 귀 또는 노블 바니 장식 모자\n- 다리: 노블 바니 실크 스타킹 또는 노블 바니 심라인 팬티스타킹\n- 속옷: 바니 속옷 또는 바니 비키니\n- 의상: 노블 바니 코르셋 수트 또는 노블 바니 메이드 드레스\n- 외투: 노블 레이스 오버코트</BG_Recipe_FullSetNoble.description>
+  <BG_Recipe_FullSetNoble.jobString>노블 바니 풀세트 주문 중.</BG_Recipe_FullSetNoble.jobString>
+  <BG_Recipe_FullSetNobleEltex.label>노블 바니 엘텍스 풀세트</BG_Recipe_FullSetNobleEltex.label>
+  <BG_Recipe_FullSetNobleEltex.description>바니 의상을 한 벌 주문합니다. 주문이 완료될 때 부위마다 한 점씩 무작위로 고르며, 모두 보내 준 직물로 만듭니다. 비용은 빨간 칩 5개입니다.\n\n- 머리: 노블 바니 귀 또는 노블 바니 장식 모자\n- 다리: 노블 바니 실크 스타킹 또는 노블 바니 심라인 팬티스타킹\n- 속옷: 바니 속옷 또는 바니 비키니\n- 의상: 노블 바니 드레스 또는 노블 바니 갈라 드레스\n- 외투: 노블 레이스 오버코트</BG_Recipe_FullSetNobleEltex.description>
+  <BG_Recipe_FullSetNobleEltex.jobString>노블 바니 엘텍스 풀세트 주문 중.</BG_Recipe_FullSetNobleEltex.jobString>
+  <BG_Recipe_FullSetRoyal.label>로얄 바니 풀세트</BG_Recipe_FullSetRoyal.label>
+  <BG_Recipe_FullSetRoyal.description>바니 의상을 한 벌 주문합니다. 주문이 완료될 때 부위마다 한 점씩 무작위로 고르며, 모두 보내 준 직물로 만듭니다. 비용은 초록 칩 5개입니다.\n\n- 머리: 로얄 바니 귀 또는 로얄 바니 경호 모자\n- 다리: 로얄 바니 스타킹 또는 로얄 바니 팬티스타킹\n- 속옷: 바니 속옷 또는 바니 비키니 또는 바니 바디스타킹 또는 바니 가터벨트\n- 의상: 로얄 바니 수트 또는 로얄 바니 메이드 드레스 또는 로얄 바니 방탄 바디수트\n- 외투: 로얄 시스루 볼레로</BG_Recipe_FullSetRoyal.description>
+  <BG_Recipe_FullSetRoyal.jobString>로얄 바니 풀세트 주문 중.</BG_Recipe_FullSetRoyal.jobString>
+  <BG_Recipe_FullSetRoyalEltex.label>로얄 바니 엘텍스 풀세트</BG_Recipe_FullSetRoyalEltex.label>
+  <BG_Recipe_FullSetRoyalEltex.description>바니 의상을 한 벌 주문합니다. 주문이 완료될 때 부위마다 한 점씩 무작위로 고르며, 모두 보내 준 직물로 만듭니다. 비용은 초록 칩 5개입니다.\n\n- 머리: 로얄 바니 귀 또는 로얄 바니 경호 모자\n- 다리: 로얄 바니 스타킹 또는 로얄 바니 팬티스타킹\n- 속옷: 바니 속옷 또는 바니 비키니 또는 바니 바디스타킹 또는 바니 가터벨트\n- 의상: 로얄 바니 드레스 또는 로얄 바니 갈라 드레스\n- 외투: 로얄 시스루 볼레로</BG_Recipe_FullSetRoyalEltex.description>
+  <BG_Recipe_FullSetRoyalEltex.jobString>로얄 바니 엘텍스 풀세트 주문 중.</BG_Recipe_FullSetRoyalEltex.jobString>
+  <BG_Recipe_FullSetWa.label>와풍 바니 풀세트</BG_Recipe_FullSetWa.label>
+  <BG_Recipe_FullSetWa.description>바니 의상을 한 벌 주문합니다. 주문이 완료될 때 부위마다 한 점씩 무작위로 고르며, 모두 보내 준 직물로 만듭니다. 비용은 초록 칩 5개입니다.\n\n- 머리: 칸자시\n- 다리: 타비 스타킹 또는 타비 팬티스타킹\n- 속옷: 바니 속옷 또는 바니 비키니\n- 의상: 와풍 바니 기모노 레오타드 또는 후리소데 바니 드레스 또는 와풍 바니 갈라 드레스\n- 외투: 와풍 시스루 하오리</BG_Recipe_FullSetWa.description>
+  <BG_Recipe_FullSetWa.jobString>와풍 바니 풀세트 주문 중.</BG_Recipe_FullSetWa.jobString>
+  <BG_Recipe_FullSetQueen.label>퀸 바니 풀세트</BG_Recipe_FullSetQueen.label>
+  <BG_Recipe_FullSetQueen.description>바니 의상을 한 벌 주문합니다. 주문이 완료될 때 부위마다 한 점씩 무작위로 고르며, 모두 보내 준 직물로 만듭니다. 비용은 검은 칩 5개입니다.\n\n- 머리: 퀸 바니 귀\n- 다리: 퀸 바니 스타킹 또는 퀸 바니 팬티스타킹\n- 속옷: 퀸 실크 이너웨어 또는 퀸 리조트 수영복\n- 의상: 퀸 바니 수트 또는 퀸 바니 메이드 드레스 또는 퀸 바니 바디수트\n- 외투: 퀸 시스루 더스터</BG_Recipe_FullSetQueen.description>
+  <BG_Recipe_FullSetQueen.jobString>퀸 바니 풀세트 주문 중.</BG_Recipe_FullSetQueen.jobString>
+  <BG_Recipe_FullSetQueenEltex.label>퀸 바니 엘텍스 풀세트</BG_Recipe_FullSetQueenEltex.label>
+  <BG_Recipe_FullSetQueenEltex.description>바니 의상을 한 벌 주문합니다. 주문이 완료될 때 부위마다 한 점씩 무작위로 고르며, 모두 보내 준 직물로 만듭니다. 비용은 검은 칩 5개입니다.\n\n- 머리: 퀸 바니 티아라\n- 다리: 퀸 바니 스타킹 또는 퀸 바니 팬티스타킹\n- 속옷: 퀸 실크 이너웨어 또는 퀸 리조트 수영복\n- 의상: 퀸 바니 호스트 드레스 또는 퀸 바니 갈라 드레스\n- 외투: 퀸 시스루 더스터</BG_Recipe_FullSetQueenEltex.description>
+  <BG_Recipe_FullSetQueenEltex.jobString>퀸 바니 엘텍스 풀세트 주문 중.</BG_Recipe_FullSetQueenEltex.jobString>
+  <BG_Recipe_FullSetAngelic.label>엔젤릭 바니 풀세트</BG_Recipe_FullSetAngelic.label>
+  <BG_Recipe_FullSetAngelic.description>바니 의상을 한 벌 주문합니다. 주문이 완료될 때 부위마다 한 점씩 무작위로 고르며, 모두 보내 준 직물로 만듭니다. 비용은 검은 칩 5개입니다.\n\n- 머리: 엔젤릭 바니 귀\n- 다리: 엔젤릭 바니 스타킹 또는 엔젤릭 바니 팬티스타킹\n- 속옷: 퀸 실크 이너웨어 또는 퀸 리조트 수영복\n- 의상: 엔젤릭 바니 수트 또는 엔젤릭 바니 메이드 드레스\n- 외투: 엔젤릭 시스루 케이프</BG_Recipe_FullSetAngelic.description>
+  <BG_Recipe_FullSetAngelic.jobString>엔젤릭 바니 풀세트 주문 중.</BG_Recipe_FullSetAngelic.jobString>
+  <BG_Recipe_FullSetAngelicEltex.label>엔젤릭 바니 엘텍스 풀세트</BG_Recipe_FullSetAngelicEltex.label>
+  <BG_Recipe_FullSetAngelicEltex.description>바니 의상을 한 벌 주문합니다. 주문이 완료될 때 부위마다 한 점씩 무작위로 고르며, 모두 보내 준 직물로 만듭니다. 비용은 검은 칩 5개입니다.\n\n- 머리: 엔젤릭 바니 헤일로\n- 다리: 엔젤릭 바니 스타킹 또는 엔젤릭 바니 팬티스타킹\n- 속옷: 퀸 실크 이너웨어 또는 퀸 리조트 수영복\n- 의상: 엔젤릭 바니 드레스 또는 엔젤릭 바니 갈라 드레스\n- 외투: 엔젤릭 시스루 케이프</BG_Recipe_FullSetAngelicEltex.description>
+  <BG_Recipe_FullSetAngelicEltex.jobString>엔젤릭 바니 엘텍스 풀세트 주문 중.</BG_Recipe_FullSetAngelicEltex.jobString>
+  <BG_Recipe_FullSetHighQueen.label>엠프레스 바니 풀세트</BG_Recipe_FullSetHighQueen.label>
+  <BG_Recipe_FullSetHighQueen.description>바니 의상을 한 벌 주문합니다. 주문이 완료될 때 부위마다 한 점씩 무작위로 고르며, 모두 보내 준 직물로 만듭니다. 비용은 황금 칩 5개입니다.\n\n- 머리: 엠프레스 바니 귀\n- 다리: 엠프레스 바니 위상 스타킹 또는 엠프레스 바니 위상 팬티스타킹\n- 속옷: 퀸 실크 이너웨어 또는 퀸 리조트 수영복\n- 의상: 엠프레스 바니 레오타드 또는 엠프레스 바니 메이드 드레스 또는 엠프레스 바니 위상 수트 또는 엠프레스 바니 특이점 흉갑\n- 외투: 엠프레스 레이스 망토</BG_Recipe_FullSetHighQueen.description>
+  <BG_Recipe_FullSetHighQueen.jobString>엠프레스 바니 풀세트 주문 중.</BG_Recipe_FullSetHighQueen.jobString>
+  <BG_Recipe_FullSetHighQueenEltex.label>엠프레스 바니 엘텍스 풀세트</BG_Recipe_FullSetHighQueenEltex.label>
+  <BG_Recipe_FullSetHighQueenEltex.description>바니 의상을 한 벌 주문합니다. 주문이 완료될 때 부위마다 한 점씩 무작위로 고르며, 모두 보내 준 직물로 만듭니다. 비용은 황금 칩 5개입니다.\n\n- 머리: 엠프레스 바니 크라운 또는 엠프레스 바니 귀\n- 다리: 엠프레스 바니 위상 스타킹 또는 엠프레스 바니 위상 팬티스타킹\n- 속옷: 퀸 실크 이너웨어 또는 퀸 리조트 수영복\n- 의상: 엠프레스 바니 지휘 드레스 또는 엠프레스 바니 드레스 또는 엠프레스 바니 갈라 드레스\n- 외투: 엠프레스 레이스 망토</BG_Recipe_FullSetHighQueenEltex.description>
+  <BG_Recipe_FullSetHighQueenEltex.jobString>엠프레스 바니 엘텍스 풀세트 주문 중.</BG_Recipe_FullSetHighQueenEltex.jobString>
+
+  <BG_Recipe_FullSetSanta.label>산타걸 풀세트</BG_Recipe_FullSetSanta.label>
+  <BG_Recipe_FullSetSanta.description>산타걸 의상을 한 벌 주문합니다. 주문이 완료될 때 부위마다 한 점씩 무작위로 고르며, 모두 보내 준 직물로 만듭니다. 비용은 초록 칩 5개입니다.\n\n- 머리: 산타 모자\n- 다리: 산타걸 스타킹\n- 속옷: 바니 속옷 또는 바니 비키니\n- 의상: 산타걸 드레스 또는 산타걸 투피스\n- 외투: 산타걸 케이프</BG_Recipe_FullSetSanta.description>
+  <BG_Recipe_FullSetSanta.jobString>산타걸 풀세트 주문 중.</BG_Recipe_FullSetSanta.jobString>
+</LanguageData>

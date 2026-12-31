@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_DoBillsGamble.label>カジノのテーブルでギャンブルする</BG_DoBillsGamble.label>
+  <BG_DoBillsGamble.verb>ギャンブルする</BG_DoBillsGamble.verb>
+  <BG_DoBillsGamble.gerund>ギャンブル中</BG_DoBillsGamble.gerund>
+  <BG_DoBillsChipExchange.label>カジノチップを両替する</BG_DoBillsChipExchange.label>
+  <BG_DoBillsChipExchange.verb>チップを両替する</BG_DoBillsChipExchange.verb>
+  <BG_DoBillsChipExchange.gerund>チップを両替中</BG_DoBillsChipExchange.gerund>
+  <BG_DoBillsChipMint.label>カジノチップを鋳造する</BG_DoBillsChipMint.label>
+  <BG_DoBillsChipMint.verb>チップを鋳造する</BG_DoBillsChipMint.verb>
+  <BG_DoBillsChipMint.gerund>チップを鋳造中</BG_DoBillsChipMint.gerund>
+  <BG_DoBillsPrizeCounter.label>景品交換所で注文する</BG_DoBillsPrizeCounter.label>
+  <BG_DoBillsPrizeCounter.verb>注文する</BG_DoBillsPrizeCounter.verb>
+  <BG_DoBillsPrizeCounter.gerund>注文中</BG_DoBillsPrizeCounter.gerund>
+
+</LanguageData>

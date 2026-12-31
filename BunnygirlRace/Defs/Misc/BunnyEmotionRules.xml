@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What makes a bunnygirl's face change (BunnyEmotions.cs, "Face emotions" in PLANNING.md).
+
+     Most of it needs no line here: every memory a pawn gains (a chat, a meal, a wedding, a death, also from other mods and
+     DLCs) shows by its own numbers: good mood or a better opinion of someone is Happy, bad mood is Sad (from -14 on Crying), a
+     worse opinion of someone is Angry. The lists below are for what the numbers get wrong, and for moments that leave no memory.
+
+     show / then   Happy, Sad, Angry, Surprised, Shy (18 and older only), Crying, Sleepy or Unwell; "then" follows when "show" is
+                   over. None = nothing.
+     other         tales and chats: the face of the second one (show is the first: who did it, who started talking)
+     rank          Small (a chat), Event, Big (a wedding, a death), Shock (a fright). A higher rank takes the place of a lower one;
+                   Big and Shock also show in a fight. Jobs of rank Shock show over everything but those. From Event on the
+                   emotion's mark (below) comes up beside her head for two seconds.
+     adults        only when she (and who it is about) is 18 or older
+     Names of DLCs and mods that aren't there are left out quietly. -->
+<Defs>
+  <BunnygirlRace.BunnyEmotionRulesDef>
+    <defName>BG_EmotionRules</defName>
+
+    <!-- the small symbols beside her head: all the game's own (Core and Biotech), switched off in the mod settings -->
+    <marks>
+      <li><emotion>Happy</emotion><texture>Things/Mote/MusicNote</texture></li>
+      <li><emotion>Sad</emotion><texture>Things/Mote/Childcare/BabyCrying/BabyCryingB</texture><size>0.85</size></li>
+      <li><emotion>Angry</emotion><texture>Things/Mote/Childcare/GivingBirth/GivingBirthB</texture></li>
+      <li><emotion>Surprised</emotion><texture>Things/Mote/RitualEffects/SpeechLines</texture></li>
+      <li><emotion>Shy</emotion><texture>Things/Mote/Heart</texture></li>
+      <li><emotion>Crying</emotion><texture>Things/Mote/Childcare/BabyCrying/BabyCryingC</texture><size>0.95</size></li>
+      <li><emotion>Sleepy</emotion><texture>Things/Mote/SleepZ</texture></li>
+      <li><emotion>Unwell</emotion><texture>Things/Mote/Disoriented</texture></li>
+    </marks>
+
+    <thoughts>
+      <!-- grief: the deaths and losses of relatives are found by the game's own list of relations -->
+      <li>
+        <names><li>PawnWithGoodOpinionDied</li><li>PawnWithGoodOpinionLost</li><li>BondedAnimalDied</li><li>BondedAnimalLost</li><li>SoldMyBondedAnimalMood</li>
+          <li>Stillbirth</li><li>Miscarried</li><li>PartnerMiscarried</li><li>FailedToRescueRelative</li><li>PsychicBondTorn</li></names>
+        <show>Crying</show>
+        <rank>Big</rank>
+      </li>
+      <li>
+        <names><li>WitnessedDeathAlly</li><li>KnowColonistDied</li></names>
+        <show>Surprised</show>
+        <then>Sad</then>
+        <rank>Big</rank>
+      </li>
+      <li>
+        <names><li>WitnessedDeathFamily</li></names>
+        <show>Surprised</show>
+        <then>Crying</then>
+        <rank>Big</rank>
+      </li>
+      <li>
+        <names><li>ObservedLayingCorpse</li><li>ObservedLayingRottingCorpse</li><li>WitnessedDeathNonAlly</li><li>Chimera</li><li>AnimaScream</li><li>NeuroquakeEcho</li></names>
+        <show>Surprised</show>
+      </li>
+      <!-- love, and its end -->
+      <li>
+        <names><li>GotMarried</li><li>BabyBorn</li></names>
+        <show>Happy</show>
+        <rank>Big</rank>
+      </li>
+      <li>
+        <names><li>GotSomeLovin</li></names>
+        <show>Shy</show>
+        <adults>true</adults>
+      </li>
+      <li>
+        <names><li>BrokeUpWithMe</li><li>BrokeUpWithMeMood</li><li>DivorcedMe</li><li>DivorcedMeMood</li><li>RejectedMyProposal</li><li>RejectedMyProposalMood</li></names>
+        <show>Crying</show>
+        <rank>Big</rank>
+        <adults>true</adults>
+      </li>
+      <li>
+        <names><li>CheatedOnMe</li><li>CheatedOnMeMood</li></names>
+        <show>Angry</show>
+        <then>Crying</then>
+        <rank>Big</rank>
+        <adults>true</adults>
+      </li>
+      <li>
+        <names><li>RebuffedMyRomanceAttempt</li><li>RebuffedMyRomanceAttemptMood</li></names>
+        <show>Sad</show>
+        <adults>true</adults>
+      </li>
+      <li>
+        <names><li>FailedRomanceAttemptOnMe</li><li>FailedRomanceAttemptOnMeLowOpinionMood</li></names>
+        <show>Angry</show>
+        <adults>true</adults>
+      </li>
+      <li>
+        <names><li>IRejectedTheirProposal</li></names>
+        <show>None</show>
+      </li>
+      <!-- an insult gives two memories at once, a grudge and a bad mood: one face for both -->
+      <li>
+        <names><li>Insulted</li></names>
+        <show>Angry</show>
+        <then>Sad</then>
+      </li>
+      <li>
+        <names><li>InsultedMood</li></names>
+        <show>None</show>
+      </li>
+      <!-- small miseries of the rim -->
+      <li>
+        <names><li>AteWithoutTable</li><li>SleepDisturbed</li><li>SoakingWet</li></names>
+        <show>Angry</show>
+      </li>
+      <li>
+        <names><li>Rescued</li><li>RescuedRelative</li><li>FreedFromSlavery</li></names>
+        <show>Surprised</show>
+        <then>Happy</then>
+        <rank>Big</rank>
+      </li>
+      <li>
+        <names><li>BG_Thought_SawQueen</li></names>
+        <show>Surprised</show>
+        <then>Happy</then>
+      </li>
+      <!-- these come with a bet, which shows its own face -->
+      <li>
+        <names><li>BG_Thought_GambleWin</li><li>BG_Thought_GambleJackpot</li><li>BG_Thought_GambleLoss</li><li>DebugBad</li><li>DebugGood</li></names>
+        <show>None</show>
+      </li>
+    </thoughts>
+
+    <!-- what the game writes down as a story worth telling: the first is who did it, "other" the second -->
+    <tales>
+      <li>
+        <names><li>Recruited</li><li>TamedAnimal</li><li>TrainedAnimal</li><li>FinishedResearchProject</li><li>CompletedLongConstructionProject</li>
+          <li>CompletedLongCraftingProject</li><li>MinedValuable</li><li>StruckMineable</li><li>CraftedArt</li><li>BuiltSnowman</li><li>Drunk</li><li>Aurora</li></names>
+        <show>Happy</show>
+      </li>
+      <li>
+        <names><li>BondedWithAnimal</li><li>KilledMajorThreat</li><li>GainedMasterSkillWithPassion</li><li>GainedMasterSkillWithoutPassion</li><li>LaunchedShip</li></names>
+        <show>Surprised</show>
+        <then>Happy</then>
+        <rank>Big</rank>
+      </li>
+      <li>
+        <names><li>Marriage</li><li>BecameLover</li></names>
+        <show>Happy</show>
+        <other>Happy</other>
+        <rank>Big</rank>
+        <adults>true</adults>
+      </li>
+      <li>
+        <names><li>Breakup</li></names>
+        <show>Sad</show>
+        <adults>true</adults>
+      </li>
+      <li>
+        <names><li>GaveBirth</li></names>
+        <show>Happy</show>
+        <rank>Big</rank>
+      </li>
+      <li>
+        <names><li>CollapseDodged</li><li>WasOnFire</li><li>LandedInPod</li></names>
+        <show>Surprised</show>
+        <rank>Shock</rank>
+      </li>
+    </tales>
+
+    <!-- chats: who starts it and who hears it. What the chat leaves behind (kind words, an insult) shows through its memory;
+         flirting, proposals and any friendly chat between lovers are in the code (Shy) -->
+    <interactions>
+      <li>
+        <names><li>Insult</li></names>
+        <show>Angry</show>
+      </li>
+      <li>
+        <names><li>Slight</li></names>
+        <show>Angry</show>
+        <rank>Small</rank>
+      </li>
+      <li>
+        <names><li>KindWords</li><li>BabyPlay</li><li>AnimalChat</li></names>
+        <show>Happy</show>
+        <rank>Small</rank>
+      </li>
+      <li>
+        <names><li>CreepyWords</li><li>InhumanRambling</li><li>DisturbingChat</li></names>
+        <other>Surprised</other>
+      </li>
+    </interactions>
+
+    <!-- as long as she is doing it -->
+    <jobs>
+      <li>
+        <names><li>BG_Job_HostessShift</li><li>Lovin</li></names>
+        <show>Shy</show>
+        <adults>true</adults>
+      </li>
+      <li>
+        <names><li>Flee</li><li>FleeAndCower</li><li>FleeAndCowerShort</li><li>ExtinguishSelf</li></names>
+        <show>Surprised</show>
+        <rank>Shock</rank>
+      </li>
+      <li>
+        <names><li>VisitGrave</li></names>
+        <show>Sad</show>
+      </li>
+      <li>
+        <names><li>Vomit</li></names>
+        <show>Unwell</show>
+      </li>
+      <li>
+        <names><li>PlayStatic</li><li>PlayWalking</li><li>PlayToys</li><li>BabyPlay</li><li>BuildSnowman</li><li>Dance</li></names>
+        <show>Happy</show>
+      </li>
+    </jobs>
+    <duties>
+      <li>
+        <names><li>Party</li><li>PartyDance</li></names>
+        <show>Happy</show>
+      </li>
+      <li>
+        <names><li>MarryPawn</li></names>
+        <show>Shy</show>
+        <adults>true</adults>
+      </li>
+    </duties>
+    <!-- mental breaks that aren't a rage (those are Angry); any other is Sad -->
+    <breaks>
+      <li>
+        <names><li>Wander_Sad</li><li>Wander_OwnRoom</li></names>
+        <show>Crying</show>
+      </li>
+      <li>
+        <names><li>WanderConfused</li></names>
+        <show>Unwell</show>
+      </li>
+    </breaks>
+  </BunnygirlRace.BunnyEmotionRulesDef>
+</Defs>

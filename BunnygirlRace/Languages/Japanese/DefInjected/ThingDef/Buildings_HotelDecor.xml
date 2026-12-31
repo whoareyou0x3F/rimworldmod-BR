@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_BunnyLantern.label>バニーランタン</BG_Building_BunnyLantern.label>
+  <BG_Building_BunnyLantern.description>笠の上にウサ耳のシルエットをあしらった真鍮製のスタンドランタン。ホテルの廊下を温かな光で包み込み、2つ星以上の宿を名乗るなら備えておきたい基本の調度品。</BG_Building_BunnyLantern.description>
+  <BG_Building_CasinoFlowerStand.label>カジノのフラワースタンド</BG_Building_CasinoFlowerStand.label>
+  <BG_Building_CasinoFlowerStand.description>カジノの象徴色に合わせた生花を華やかに活けた背の高いフラワースタンド。3つ星以上のホテルを目指すならロビーに据えておきたい装飾品。</BG_Building_CasinoFlowerStand.description>
+  <BG_Building_ChampagneTower.label>シャンパンタワー</BG_Building_ChampagneTower.label>
+  <BG_Building_ChampagneTower.description>冷えたシャンパンが絶えず注ぎ込まれるクリスタルグラスのきらめくピラミッド。4つ星以上のカジノリゾートに欠かせない、華やかなパーティーの主役。</BG_Building_ChampagneTower.description>
+  <BG_Building_GoldenBunnyStatue.label>黄金のバニー像</BG_Building_GoldenBunnyStatue.label>
+  <BG_Building_GoldenBunnyStatue.description>王冠を戴くバニーガールを等身大で鋳造した眩い黄金の彫像。富と格式の究極の象徴であり、5つ星のグランドホテルを名乗るハウスには必ず据えられている。</BG_Building_GoldenBunnyStatue.description>
+  <BG_Building_GloryOfTheGrandCasino.label>グランドカジノの栄光</BG_Building_GloryOfTheGrandCasino.label>
+  <BG_Building_GloryOfTheGrandCasino.description>かつてグランドカジノのドームに据えられていた巨大な黄金像。冠をかぶったバニーガールが、流れ落ちる金チップの上で両腕を掲げている。宮殿を取り戻したハウスにユニオンから贈られるもので、入植者全員の誇りとなる。</BG_Building_GloryOfTheGrandCasino.description>
+
+</LanguageData>

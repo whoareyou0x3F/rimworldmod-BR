@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Blow carrot: eating it (raw or in party food) gives a short "blue glow" that lifts the mood, and a small
+       chance of a mild dependence. Set up like vanilla smokeleaf, but gentler and without tolerance. -->
+
+  <HediffDef>
+    <defName>BG_BlowCarrotGlow</defName>
+    <label>blue glow</label>
+    <labelNoun>a blue glow</labelNoun>
+    <description>The fizzy, starlit euphoria of fresh blow carrot—a warm buzz behind the eyes that makes the whole room feel brighter.</description>
+    <hediffClass>Hediff_High</hediffClass>
+    <defaultLabelColor>(0.45,0.7,1)</defaultLabelColor>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.5</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <painOffset>-0.05</painOffset>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <ThoughtDef>
+    <defName>BG_BlowCarrotGlow</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>BG_BlowCarrotGlow</hediff>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <label>blue glow</label>
+        <description>Sweet, fizzy blue frost right up the nose! Every light in the room has a glittering halo and my veins are humming like neon.</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ChemicalDef>
+    <defName>BG_BlowCarrot</defName>
+    <label>blow carrot</label>
+    <addictionHediff>BG_BlowCarrotAddiction</addictionHediff>
+  </ChemicalDef>
+
+  <NeedDef ParentName="DrugAddictionNeedBase">
+    <defName>BG_Chemical_BlowCarrot</defName>
+    <needClass>Need_Chemical</needClass>
+    <label>blow carrot</label>
+    <description>Accustomed to the sweet blue buzz, this person needs a serving of blow carrot every so often to keep cravings at bay.</description>
+    <listPriority>25</listPriority>
+  </NeedDef>
+
+  <HediffDef ParentName="AddictionBase">
+    <defName>BG_BlowCarrotAddiction</defName>
+    <label>blow carrot dependence</label>
+    <description>An acquired craving for blow carrot. Abstinence causes restlessness, but this ordinary addiction fades after a few days without it.</description>
+    <hediffClass>Hediff_Addiction</hediffClass>
+    <chemicalNeed>BG_Chemical_BlowCarrot</chemicalNeed>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.1</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+    </comps>
+    <stages>
+      <li>
+      </li>
+      <li>
+        <label>craving</label>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.05</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <ThoughtDef>
+    <defName>BG_BlowCarrotWithdrawal</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>BG_BlowCarrotAddiction</hediff>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <visible>false</visible>
+      </li>
+      <li>
+        <label>blow carrot craving</label>
+        <description>The world looks flat, gray, and unbearably slow. My throat is dry for that sweet blue sparkle—just one more pinch of blow carrot...</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== 경품 교환소 (Prize Counter) — where every bunny weapon and outfit is ordered, neolithic to ultra ===== -->
+  <!-- Not a crafting bench: a hauler brings the materials and places the order, and a day later the item is put out
+       next to the counter (PrizeCounter.cs; like a mech gestator with one cycle). Quality is the counter's own roll, not a crafter's. -->
+  <!-- Requires: BG_Research_PrizeCounter (neolithic, no prerequisites). Unpowered so the neolithic tier can use it. -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_PrizeCounter</defName>
+    <label>prize counter</label>
+    <description>The Casino Union's ordering desk for bunny weapons, full outfit sets, mech overhauls, and apparel mending. Bring the materials and place an order; finished goods arrive beside the counter after 24 hours. Union artisans craft everything off-world, so the orderer's Crafting skill does not affect quality.\n\nA full outfit costs 5 chips, a mech overhaul 2, mending 1, and artisan mending 2. The color of the chips depends on the item. Only one order is processed at a time.\n\nCorpse-tainted outfits are accepted only for artisan mending, while basic bunny pieces can also be sewn individually at a tailoring bench.</description>
+    <thingClass>BunnygirlRace.Building_PrizeCounter</thingClass>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/Production/PrizeCounter</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3.53,2.61)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <blockWind>true</blockWind>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsProduction</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>280</MaxHitPoints>
+      <WorkToBuild>10000</WorkToBuild>
+      <Mass>70</Mass>
+      <Flammability>0.4</Flammability>
+      <Beauty>15</Beauty>
+    </statBases>
+    <size>(3,2)</size>
+    <costList>
+      <WoodLog>120</WoodLog>
+      <Silver>400</Silver>
+    </costList>
+    <building>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <heatPerTickWhileWorking>0.03</heatPerTickWhileWorking>
+    </building>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <hasInteractionCell>true</hasInteractionCell>
+    <researchPrerequisites>
+      <li>BG_Research_PrizeCounter</li>
+    </researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+    <modExtensions>
+      <li Class="BunnygirlRace.PrizeOrderSettings">
+        <orderTicks>60000</orderTicks>   <!-- one day per order, whatever the piece -->
+        <orderWork>300</orderWork>       <!-- placing the order -->
+        <qualityLevel>10</qualityLevel>  <!-- quality rolls as if made at skill 10 -->
+      </li>
+    </modExtensions>
+    <uiOrder>2111</uiOrder>
+  </ThingDef>
+
+
+</Defs>

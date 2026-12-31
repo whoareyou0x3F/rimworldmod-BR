@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <BG_Adulthood_Bio_Roxy.title>룰렛 크루피에</BG_Adulthood_Bio_Roxy.title>
+  <BG_Adulthood_Bio_Roxy.titleShort>크루피에</BG_Adulthood_Bio_Roxy.titleShort>
+  <BG_Adulthood_Bio_Roxy.description>[PAWN_nameDef](은)는 여러 해 동안 룰렛 테이블을 맡았다. 단골들은 공이 원하는 곳에 떨어지는 게 분명하다고 믿었고, 굳이 그 생각을 고쳐 주지는 않았다.</BG_Adulthood_Bio_Roxy.description>
+
+  <BG_Adulthood_Bio_Ace.title>수석 딜러</BG_Adulthood_Bio_Ace.title>
+  <BG_Adulthood_Bio_Ace.titleShort>딜러</BG_Adulthood_Bio_Ace.titleShort>
+  <BG_Adulthood_Bio_Ace.description>[PAWN_nameDef](은)는 유니온 카지노 고액 카드룸의 수석 딜러였다. 후배들은 손동작 하나까지 따라 배웠지만, 카드를 잘못 다루거나 패가 읽히는 모습은 한 번도 보지 못했다.</BG_Adulthood_Bio_Ace.description>
+
+  <BG_Adulthood_Bio_Jackie.title>하이롤러</BG_Adulthood_Bio_Jackie.title>
+  <BG_Adulthood_Bio_Jackie.titleShort>하이롤러</BG_Adulthood_Bio_Jackie.titleShort>
+  <BG_Adulthood_Bio_Jackie.description>[PAWN_nameDef](은)는 유니온의 VIP 카드룸에서 도박하며 대개 가져온 것보다 많은 칩을 들고 나왔다. 다른 사람들이 잊은 카드를 조용히 세고 있었다.</BG_Adulthood_Bio_Jackie.description>
+
+  <BG_Adulthood_Bio_Velvet.title>말솜씨 좋은 도박꾼</BG_Adulthood_Bio_Velvet.title>
+  <BG_Adulthood_Bio_Velvet.titleShort>도박꾼</BG_Adulthood_Bio_Velvet.titleShort>
+  <BG_Adulthood_Bio_Velvet.description>[PAWN_nameDef](은)는 주머니에 뼈 주사위를 넣고 카지노를 옮겨 다녔다. 도박 수익보다 부드러운 목소리와 능숙한 처세로 스위트룸을 공짜로 쓰는 날이 많았다.</BG_Adulthood_Bio_Velvet.description>
+
+  <BG_Adulthood_Bio_Clover.title>행운의 부적</BG_Adulthood_Bio_Clover.title>
+  <BG_Adulthood_Bio_Clover.titleShort>부적</BG_Adulthood_Bio_Clover.titleShort>
+  <BG_Adulthood_Bio_Clover.description>미신을 믿는 도박사들은 [PAWN_nameDef]에게 황금 칩을 주며 등 뒤에 서 있어 달라고 했다. 비번에는 볕이 드는 창턱마다 네잎클로버 화분을 늘어놓는다.</BG_Adulthood_Bio_Clover.description>
+
+  <BG_Adulthood_Bio_Bella.title>올인 도박꾼</BG_Adulthood_Bio_Bella.title>
+  <BG_Adulthood_Bio_Bella.titleShort>도박꾼</BG_Adulthood_Bio_Bella.titleShort>
+  <BG_Adulthood_Bio_Bella.description>[PAWN_nameDef](은)는 좀처럼 패를 접지 않았다. 유니온이 무너지자 리볼버를 집어 들었고, 카드 테이블에서 하던 위험한 승부를 그대로 이어 갔다.</BG_Adulthood_Bio_Bella.description>
+
+  <BG_Adulthood_Bio_Chloe.title>칩 출납원</BG_Adulthood_Bio_Chloe.title>
+  <BG_Adulthood_Bio_Chloe.titleShort>출납원</BG_Adulthood_Bio_Chloe.titleShort>
+  <BG_Adulthood_Bio_Chloe.description>[PAWN_nameDef](은)는 유니온 카지노 환전 창구를 맡아 매일 밤 칩을 세고 장부를 맞췄다. 지금도 손에 올린 무게만으로 손댄 칩을 가려낸다.</BG_Adulthood_Bio_Chloe.description>
+
+  <BG_Adulthood_Bio_Scarlet.title>포커 챔피언</BG_Adulthood_Bio_Scarlet.title>
+  <BG_Adulthood_Bio_Scarlet.titleShort>챔피언</BG_Adulthood_Bio_Scarlet.titleShort>
+  <BG_Adulthood_Bio_Scarlet.description>[PAWN_nameDef](은)는 유니온 초청 포커 대회에서 3년 연속 우승했다. 다른 선수들은 어떤 패로 졌는지보다 테이블 맞은편의 흔들림 없는 눈빛을 더 선명히 기억한다.</BG_Adulthood_Bio_Scarlet.description>
+
+  <BG_Adulthood_Bio_Belle.title>벨홉</BG_Adulthood_Bio_Belle.title>
+  <BG_Adulthood_Bio_Belle.titleShort>벨홉</BG_Adulthood_Bio_Belle.titleShort>
+  <BG_Adulthood_Bio_Belle.description>[PAWN_nameDef](은)는 유니온 대형 호텔에서 손님의 여행 가방을 날랐다. 직원용 승강기가 고장 난 날에도 웃는 얼굴로 로비와 10층 스위트룸 사이를 오르내렸다.</BG_Adulthood_Bio_Belle.description>
+
+  <BG_Adulthood_Bio_Lola.title>프런트 매니저</BG_Adulthood_Bio_Lola.title>
+  <BG_Adulthood_Bio_Lola.titleShort>매니저</BG_Adulthood_Bio_Lola.titleShort>
+  <BG_Adulthood_Bio_Lola.description>[PAWN_nameDef](은)는 유니온 본점 호텔의 프런트를 책임졌다. 손님의 가명, 선호 객실, 아직 해결하지 못한 불평까지 머릿속에 정리해 두어 장부를 펼칠 일이 드물었다.</BG_Adulthood_Bio_Lola.description>
+
+  <BG_Adulthood_Bio_Penny.title>펜트하우스 상속녀</BG_Adulthood_Bio_Penny.title>
+  <BG_Adulthood_Bio_Penny.titleShort>상속녀</BG_Adulthood_Bio_Penny.titleShort>
+  <BG_Adulthood_Bio_Penny.description>[PAWN_nameDef](은)는 유니온 호텔의 최상층 스위트룸에서 자랐다. 변방에 와서도 깨끗한 침구와 룸서비스를 당연하게 여기는 버릇은 남아 있다.</BG_Adulthood_Bio_Penny.description>
+
+  <BG_Adulthood_Bio_Mimi.title>룸서비스 셰프</BG_Adulthood_Bio_Mimi.title>
+  <BG_Adulthood_Bio_Mimi.titleShort>셰프</BG_Adulthood_Bio_Mimi.titleShort>
+  <BG_Adulthood_Bio_Mimi.description>[PAWN_nameDef](은)는 유니온 호텔 주방에서 야간 근무를 했다. 늦은 손님에게 스테이크와 당근 케이크를 내며 수년을 보내, 손이 많이 가는 접시 장식도 익숙한 일이 되었다.</BG_Adulthood_Bio_Mimi.description>
+
+  <BG_Adulthood_Bio_Coco.title>호텔 경비 주임</BG_Adulthood_Bio_Coco.title>
+  <BG_Adulthood_Bio_Coco.titleShort>경비 주임</BG_Adulthood_Bio_Coco.titleShort>
+  <BG_Adulthood_Bio_Coco.description>[PAWN_nameDef](은)는 유니온 호텔 고급 스위트룸의 만능 열쇠와 지하 구금실의 열쇠를 함께 맡았다. 소란을 피우던 손님들도 금세 말을 듣게 되었다.</BG_Adulthood_Bio_Coco.description>
+
+  <BG_Adulthood_Bio_Ivy.title>호텔 컨시어지</BG_Adulthood_Bio_Ivy.title>
+  <BG_Adulthood_Bio_Ivy.titleShort>컨시어지</BG_Adulthood_Bio_Ivy.titleShort>
+  <BG_Adulthood_Bio_Ivy.description>수석 컨시어지였던 [PAWN_nameDef](은)는 VIP의 부탁이라면 오페라 특석부터 은밀한 왕복선 출발편, 장부에 없는 블로우 당근 상자까지 구해 왔다. 가격도 손님이 예상한 것보다 저렴한 경우가 많았다.</BG_Adulthood_Bio_Ivy.description>
+
+  <BG_Adulthood_Bio_Stella.title>수석 하우스키퍼</BG_Adulthood_Bio_Stella.title>
+  <BG_Adulthood_Bio_Stella.titleShort>하우스키퍼</BG_Adulthood_Bio_Stella.titleShort>
+  <BG_Adulthood_Bio_Stella.description>[PAWN_nameDef](은)는 유니온 호텔 객실을 점검하며 침구를 살피고 베개를 토끼 귀 모양으로 접었다. 지금도 문을 열고 들어서면 방의 수준이 한눈에 보인다.</BG_Adulthood_Bio_Stella.description>
+
+  <BG_Adulthood_Bio_Mochi.title>카지노 마스코트</BG_Adulthood_Bio_Mochi.title>
+  <BG_Adulthood_Bio_Mochi.titleShort>마스코트</BG_Adulthood_Bio_Mochi.titleShort>
+  <BG_Adulthood_Bio_Mochi.description>[PAWN_nameDef](은)는 유니온 카지노의 달 축제에서 등불 행렬을 이끌었다. 지금도 사람들이 모여 있으면 손부터 흔들고 나서야 공연할 때가 아니라는 걸 떠올린다.</BG_Adulthood_Bio_Mochi.description>
+
+  <BG_Adulthood_Bio_Kurumi.title>라이벌 아이돌</BG_Adulthood_Bio_Kurumi.title>
+  <BG_Adulthood_Bio_Kurumi.titleShort>아이돌</BG_Adulthood_Bio_Kurumi.titleShort>
+  <BG_Adulthood_Bio_Kurumi.description>[PAWN_nameDef](은)는 세 시즌 내내 간판스타보다 작은 글씨로 포스터에 이름을 올렸다. 솔로 무대 따위 신경 쓰지 않는다고 말하지만, 누구에게 박수가 더 쏟아졌는지는 아직 기억한다.</BG_Adulthood_Bio_Kurumi.description>
+
+  <BG_Adulthood_Bio_Hana.title>특급 배달꾼</BG_Adulthood_Bio_Hana.title>
+  <BG_Adulthood_Bio_Hana.titleShort>배달꾼</BG_Adulthood_Bio_Hana.titleShort>
+  <BG_Adulthood_Bio_Hana.description>[PAWN_nameDef](은)는 지붕과 공중 다리를 건너 유니온의 봉인된 문서를 배달했다. 지금도 공간만 나면 몇 번 뛰어서 복도를 지나간다.</BG_Adulthood_Bio_Hana.description>
+
+  <BG_Adulthood_Bio_Rin.title>옥상 저격수</BG_Adulthood_Bio_Rin.title>
+  <BG_Adulthood_Bio_Rin.titleShort>저격수</BG_Adulthood_Bio_Rin.titleShort>
+  <BG_Adulthood_Bio_Rin.description>[PAWN_nameDef](은)는 유니온 카지노 네온사인 위에서 무릎에 소총을 얹고 망을 봤다. 표적을 보고할 때 말고는 거의 입을 열지 않았다.</BG_Adulthood_Bio_Rin.description>
+
+  <BG_Adulthood_Bio_Yuki.title>얼음 공주</BG_Adulthood_Bio_Yuki.title>
+  <BG_Adulthood_Bio_Yuki.titleShort>공주</BG_Adulthood_Bio_Yuki.titleShort>
+  <BG_Adulthood_Bio_Yuki.description>유니온 산악 리조트의 손님들은 [PAWN_nameDef](을)를 얼음 공주라고 불렀다. 상대가 다급하게 허세를 부려도 같은 표정으로 카드를 나누었다.</BG_Adulthood_Bio_Yuki.description>
+
+  <BG_Adulthood_Bio_Tomi.title>당근밭 농부</BG_Adulthood_Bio_Tomi.title>
+  <BG_Adulthood_Bio_Tomi.titleShort>농부</BG_Adulthood_Bio_Tomi.titleShort>
+  <BG_Adulthood_Bio_Tomi.description>농업 거주지에서 자란 [PAWN_nameDef](은)는 어른들에게 '토끼'라고 불렸다. 유니온 리조트 한 곳을 먹여 살릴 만큼 넓은 당근 수경재배 구역을 돌봤다.</BG_Adulthood_Bio_Tomi.description>
+
+  <BG_Adulthood_Bio_Dahye.title>겁 많은 야전 의무병</BG_Adulthood_Bio_Dahye.title>
+  <BG_Adulthood_Bio_Dahye.titleShort>의무병</BG_Adulthood_Bio_Dahye.titleShort>
+  <BG_Adulthood_Bio_Dahye.description>[PAWN_nameDef](은)는 도탄 소리에 움찔하면서도 다친 경비병을 뒤집힌 룰렛 테이블 뒤로 끌어냈다. 문 닫는 소리에도 몸을 떨지만, 찢어진 동맥을 꿰매는 손은 흔들리지 않는다.</BG_Adulthood_Bio_Dahye.description>
+
+  <BG_Adulthood_Bio_Sora.title>블로우 당근 재배가</BG_Adulthood_Bio_Sora.title>
+  <BG_Adulthood_Bio_Sora.titleShort>재배가</BG_Adulthood_Bio_Sora.titleShort>
+  <BG_Adulthood_Bio_Sora.description>[PAWN_nameDef](은)는 유니온의 잠긴 지하 재배실에서 블로우 당근을 길렀다. 고기는 먹지 않으며, 지금도 씨앗 주머니를 단단히 잠가 둔다.</BG_Adulthood_Bio_Sora.description>
+
+  <BG_Adulthood_Bio_Glitter.title>번화계 엔터테이너</BG_Adulthood_Bio_Glitter.title>
+  <BG_Adulthood_Bio_Glitter.titleShort>엔터테이너</BG_Adulthood_Bio_Glitter.titleShort>
+  <BG_Adulthood_Bio_Glitter.description>[PAWN_nameDef](은)는 번화계 궤도 유람선의 라운지에서 공연하다 유니온과 계약했다. 미용 시술로 넣은 생물 발광 물질이 피부에 남아 있어, 어두워지면 희미한 빛이 난다.</BG_Adulthood_Bio_Glitter.description>
+
+  <BG_Adulthood_Bio_Lucy.title>행운 중독자</BG_Adulthood_Bio_Lucy.title>
+  <BG_Adulthood_Bio_Lucy.titleShort>중독자</BG_Adulthood_Bio_Lucy.titleShort>
+  <BG_Adulthood_Bio_Lucy.description>[PAWN_nameDef](은)는 도박판을 좀처럼 떠나지 못한다. 룰렛이 돌거나 마지막 카드가 나올 때마다, 돈을 다 잃고서도 또 한 번의 뜻밖의 승리를 기대한다.</BG_Adulthood_Bio_Lucy.description>
+
+  <BG_Adulthood_Bio_Hopper.title>폭파 전문 바니</BG_Adulthood_Bio_Hopper.title>
+  <BG_Adulthood_Bio_Hopper.titleShort>폭파 전문</BG_Adulthood_Bio_Hopper.titleShort>
+  <BG_Adulthood_Bio_Hopper.description>[PAWN_nameDef](은)는 유니온의 지하 금고를 만들려고 암반을 폭파했다. 누군가 기폭 장치를 함부로 만지면 불같이 화를 냈고, 동료들도 그것만은 조심했다.</BG_Adulthood_Bio_Hopper.description>
+
+</LanguageData>

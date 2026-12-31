@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_MintWhite.label>压制5枚白筹码</BG_Recipe_MintWhite.label>
+  <BG_Recipe_MintWhite.description>用钢坯压制5枚白赌场筹码。</BG_Recipe_MintWhite.description>
+  <BG_Recipe_MintWhite.jobString>压制白筹码。</BG_Recipe_MintWhite.jobString>
+  <BG_Recipe_MintRed.label>压制5枚红筹码</BG_Recipe_MintRed.label>
+  <BG_Recipe_MintRed.description>用嵌有精密零部件的钢坯压制5枚红赌场筹码。</BG_Recipe_MintRed.description>
+  <BG_Recipe_MintRed.jobString>压制红筹码。</BG_Recipe_MintRed.jobString>
+  <BG_Recipe_MintGreen.label>压制5枚绿筹码</BG_Recipe_MintGreen.label>
+  <BG_Recipe_MintGreen.description>用嵌有安全认证零部件的玻璃钢坯压制5枚绿赌场筹码。</BG_Recipe_MintGreen.description>
+  <BG_Recipe_MintGreen.jobString>压制绿筹码。</BG_Recipe_MintGreen.jobString>
+  <BG_Recipe_MintWhiteSingle.label>压制1枚白筹码</BG_Recipe_MintWhiteSingle.label>
+  <BG_Recipe_MintWhiteSingle.description>用钢坯压制1枚白赌场筹码。</BG_Recipe_MintWhiteSingle.description>
+  <BG_Recipe_MintWhiteSingle.jobString>压制白筹码。</BG_Recipe_MintWhiteSingle.jobString>
+  <BG_Recipe_MintRedSingle.label>压制1枚红筹码</BG_Recipe_MintRedSingle.label>
+  <BG_Recipe_MintRedSingle.description>用嵌有精密零部件的钢坯压制1枚红赌场筹码。</BG_Recipe_MintRedSingle.description>
+  <BG_Recipe_MintRedSingle.jobString>压制红筹码。</BG_Recipe_MintRedSingle.jobString>
+  <BG_Recipe_MintGreenSingle.label>压制1枚绿筹码</BG_Recipe_MintGreenSingle.label>
+  <BG_Recipe_MintGreenSingle.description>用嵌有安全认证零部件的玻璃钢坯压制1枚绿赌场筹码。</BG_Recipe_MintGreenSingle.description>
+  <BG_Recipe_MintGreenSingle.jobString>压制绿筹码。</BG_Recipe_MintGreenSingle.jobString>
+
+</LanguageData>

@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== CASINO UNION — civil trader faction ===== -->
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>BG_Faction_CasinoUnion</defName>
+    <!-- the plain member quests ask for (lodgers, refugees, askers...); without it they fall back to vanilla's human villager -->
+    <basicMemberKind>BG_Pawn_Dealer_Medieval</basicMemberKind>
+    <label>Bunnygirl Casino Union</label>
+    <description>A network of bunnygirl-run casinos, rebuilt from the remains of an ultratech gaming company. The Union trades in luxury goods, tailored clothing, weapons and fresh carrots, and operates the turf club races. Its hospitality is generous, but unpaid debts are enforced by well-armed staff.</description>
+    <leaderTitle>house queen</leaderTitle>
+    <!-- Royalty titles (Defs/RoyalTitleDefs/RoyalTitles_CasinoUnion.xml); honor is the Union's royal favor -->
+    <royalFavorLabel>Union honor</royalFavorLabel>
+    <royalFavorIconPath>Things/Item/Chip/ChipGold</royalFavorIconPath>
+    <royalTitleTags>
+      <li>BG_UnionTitle</li>
+    </royalTitleTags>
+    <!-- Royalty assigns an heir for every title holder, so a title faction needs an inheritance worker -->
+    <royalTitleInheritanceWorkerClass>RoyalTitleInheritanceWorker</royalTitleInheritanceWorkerClass>
+    <royalTitleInheritanceRelations>
+      <li>Child</li>
+      <li>Grandchild</li>
+      <li>Spouse</li>
+      <li>Sibling</li>
+      <li>HalfSibling</li>
+      <li>Parent</li>
+    </royalTitleInheritanceRelations>
+    <factionIconPath>World/FactionIcons/BG_CasinoUnion</factionIconPath>
+    <fixedLeaderKinds>
+      <li>BG_Pawn_Queen_Ultra</li>
+    </fixedLeaderKinds>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <BG_Xenotype_Bunnygirl>1.0</BG_Xenotype_Bunnygirl>
+      </xenotypeChances>
+    </xenotypeSet>
+    <backstoryFilters Inherit="False">
+      <li>
+        <categories>
+          <li>BG_BunnygirlStart</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <pawnSingular>casino operative</pawnSingular>
+    <pawnsPlural>casino operatives</pawnsPlural>
+    <categoryTag>Outlander</categoryTag>
+    <techLevel>Industrial</techLevel>
+    <!-- vanilla: -40 to 45. Bunnygirls are climate-sensitive and their outfits are thin: below -20 C too many would freeze on the way in -->
+    <allowedArrivalTemperatureRange>-20~45</allowedArrivalTemperatureRange>
+    <!-- the Faith of the House (Defs/IdeoDefs): these factions always follow it, and its memes are theirs alone -->
+    <requiredMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">BG_Meme_House</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">BG_Meme_Club</li>
+    </requiredMemes>
+    <structureMemeWeights Inherit="False">
+      <BG_Meme_House MayRequire="Ludeon.RimWorld.Ideology">1</BG_Meme_House>
+    </structureMemeWeights>
+    <humanlikeFaction>true</humanlikeFaction>
+    <autoFlee>false</autoFlee>
+    <canSiege>false</canSiege>
+    <canStageAttacks>false</canStageAttacks>
+    <settlementGenerationWeight>1.0</settlementGenerationWeight>
+    <raidsForbidden>true</raidsForbidden>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxCountAtGameStart>3</maxCountAtGameStart>
+    <!-- listed (and generated) on the world creation page, like the vanilla outlanders -->
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>15</configurationListOrderPriority>
+    <caravanTraderKinds>
+      <li>BG_Trader_CasinoCaravan</li>
+      <li>BG_Trader_ChipTrader</li>
+      <li>BG_Trader_UnionTributeCollector</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds>
+      <li>BG_Trader_CasinoCaravan</li>
+    </visitorTraderKinds>
+    <baseTraderKinds>
+      <li>BG_Trader_UnionSettlement</li>
+    </baseTraderKinds>
+    <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+    <!-- white: the faction icons are full-colour portraits, drawn untinted -->
+    <colorSpectrum>
+      <li>(1, 1, 1)</li>
+    </colorSpectrum>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>100</commonality>
+        <options>
+          <BG_Pawn_Guard_Industrial>3</BG_Pawn_Guard_Industrial>
+          <BG_Pawn_Dealer_Medieval>1</BG_Pawn_Dealer_Medieval>
+          <BG_Pawn_PitBoss_Spacer>0.3</BG_Pawn_PitBoss_Spacer>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <commonality>100</commonality>
+        <options>
+          <BG_Pawn_Maid_Medieval>2</BG_Pawn_Maid_Medieval>
+          <BG_Pawn_Dealer_Medieval>2</BG_Pawn_Dealer_Medieval>
+          <BG_Pawn_Porter_Industrial>1</BG_Pawn_Porter_Industrial>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <BG_Pawn_Guard_Industrial>3</BG_Pawn_Guard_Industrial>
+          <BG_Mech_Ace>1</BG_Mech_Ace>
+          <BG_Mech_Breacher>0.6</BG_Mech_Breacher>
+          <BG_Mech_Overwatch>0.4</BG_Mech_Overwatch>
+          <BG_Mech_Suppressor>0.3</BG_Mech_Suppressor>
+          <BG_Mech_QueensBlade>0.1</BG_Mech_QueensBlade>
+          <BG_Mech_SecretAgent>0.15</BG_Mech_SecretAgent>
+          <BG_Pawn_Maid_Medieval>2</BG_Pawn_Maid_Medieval>
+          <BG_Pawn_Dealer_Medieval>2</BG_Pawn_Dealer_Medieval>
+          <BG_Pawn_Porter_Industrial>1</BG_Pawn_Porter_Industrial>
+          <BG_Pawn_PitBoss_Spacer>0.5</BG_Pawn_PitBoss_Spacer>
+        </options>
+      </li>
+      <li>
+        <!-- caravan groups need traders / carriers / guards lists, not options -->
+        <kindDef>Trader</kindDef>
+        <commonality>100</commonality>
+        <traders>
+          <BG_Pawn_Broker>1</BG_Pawn_Broker>
+        </traders>
+        <carriers>
+          <Muffalo>6</Muffalo>
+          <Dromedary>5</Dromedary>
+          <Alpaca>2</Alpaca>
+        </carriers>
+        <guards>
+          <BG_Pawn_Guard_Industrial>3</BG_Pawn_Guard_Industrial>
+          <BG_Pawn_Dealer_Medieval>1</BG_Pawn_Dealer_Medieval>
+          <BG_Pawn_Porter_Industrial>1</BG_Pawn_Porter_Industrial>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+  </FactionDef>
+
+  <!-- ===== SPLINTER BUNNY GANG — hostile raider faction ===== -->
+  <FactionDef ParentName="PirateBandBase">
+    <defName>BG_Faction_SplinterGang</defName>
+    <!-- the plain member quests ask for (lodgers, refugees, askers...); without it they fall back to vanilla's human villager -->
+    <basicMemberKind>BG_Pawn_RogueDealer</basicMemberKind>
+    <label>Splinter Bunny Gang</label>
+    <description>Former dealers, enforcers and other staff who looted the old company's vaults when it collapsed. They now raid Union caravans and extort frontier settlements. Some had been stealing from the tables for years; others turned to robbery when the wages stopped.</description>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <BG_Xenotype_Bunnygirl>1.0</BG_Xenotype_Bunnygirl>
+      </xenotypeChances>
+    </xenotypeSet>
+    <backstoryFilters Inherit="False">
+      <li>
+        <categories>
+          <li>BG_BunnygirlStart</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <factionIconPath>World/FactionIcons/BG_SplinterGang</factionIconPath>
+    <leaderTitle>gang boss</leaderTitle>
+    <!-- Royalty titles (Defs/RoyalTitleDefs/RoyalTitles_SplinterGang.xml); honor is the gang's royal favor -->
+    <royalFavorLabel>Splinter rep</royalFavorLabel>
+    <royalFavorIconPath>Things/Item/Chip/ChipRed</royalFavorIconPath>
+    <royalTitleTags>
+      <li>BG_SplinterTitle</li>
+    </royalTitleTags>
+    <royalTitleInheritanceWorkerClass>RoyalTitleInheritanceWorker</royalTitleInheritanceWorkerClass>
+    <royalTitleInheritanceRelations>
+      <li>Child</li>
+      <li>Grandchild</li>
+      <li>Spouse</li>
+      <li>Sibling</li>
+      <li>HalfSibling</li>
+      <li>Parent</li>
+    </royalTitleInheritanceRelations>
+    <pawnSingular>splinter bunny</pawnSingular>
+    <pawnsPlural>splinter bunnies</pawnsPlural>
+    <categoryTag>Raider</categoryTag>
+    <techLevel>Industrial</techLevel>
+    <!-- vanilla: -40 to 45. Bunnygirls are climate-sensitive and their outfits are thin: below -20 C too many would freeze on the way in -->
+    <allowedArrivalTemperatureRange>-20~45</allowedArrivalTemperatureRange>
+    <!-- the Faith of the House (Defs/IdeoDefs): these factions always follow it, and its memes are theirs alone -->
+    <requiredMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">BG_Meme_House</li>
+    </requiredMemes>
+    <structureMemeWeights Inherit="False">
+      <BG_Meme_House MayRequire="Ludeon.RimWorld.Ideology">1</BG_Meme_House>
+    </structureMemeWeights>
+    <humanlikeFaction>true</humanlikeFaction>
+    <autoFlee>true</autoFlee>
+    <canSiege>true</canSiege>
+    <canStageAttacks>true</canStageAttacks>
+    <settlementGenerationWeight>0.5</settlementGenerationWeight>
+    <raidCommonalityFromPointsCurve>
+      <points>
+        <li>(0, 1)</li>
+      </points>
+    </raidCommonalityFromPointsCurve>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxCountAtGameStart>2</maxCountAtGameStart>
+    <!-- listed (and generated) on the world creation page, like the vanilla pirates -->
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>55</configurationListOrderPriority>
+    <!-- hostile from the start, but no longer for ever: gifts, quests and the Grand Casino ending can make peace,
+         and then its black-market chip caravans come to trade -->
+    <naturalEnemy>true</naturalEnemy>
+    <permanentEnemy>false</permanentEnemy>
+    <caravanTraderKinds>
+      <li>BG_Trader_SplinterChipTrader</li>
+    </caravanTraderKinds>
+    <baseTraderKinds>
+      <li>BG_Trader_SplinterChipTrader</li>
+    </baseTraderKinds>
+    <!-- white: the faction icons are full-colour portraits, drawn untinted -->
+    <colorSpectrum>
+      <li>(1, 1, 1)</li>
+    </colorSpectrum>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>100</commonality>
+        <options>
+          <BG_Pawn_GangGuard>3</BG_Pawn_GangGuard>
+          <BG_Pawn_LoanEnforcer>2</BG_Pawn_LoanEnforcer>
+          <BG_Pawn_RogueDealer>1</BG_Pawn_RogueDealer>
+          <BG_Pawn_Moonshiner>2</BG_Pawn_Moonshiner>
+          <BG_Pawn_SplinterBoss>0.3</BG_Pawn_SplinterBoss>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <BG_Pawn_GangGuard>3</BG_Pawn_GangGuard>
+          <BG_Pawn_LoanEnforcer>2</BG_Pawn_LoanEnforcer>
+          <BG_Pawn_RogueDealer>1</BG_Pawn_RogueDealer>
+          <BG_Pawn_Moonshiner>2</BG_Pawn_Moonshiner>
+          <BG_Pawn_SplinterBoss>0.5</BG_Pawn_SplinterBoss>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <commonality>100</commonality>
+        <traders>
+          <BG_Pawn_SplinterFence>1</BG_Pawn_SplinterFence>
+        </traders>
+        <carriers>
+          <Muffalo>6</Muffalo>
+          <Dromedary>5</Dromedary>
+        </carriers>
+        <guards>
+          <BG_Pawn_GangGuard>3</BG_Pawn_GangGuard>
+          <BG_Pawn_LoanEnforcer>2</BG_Pawn_LoanEnforcer>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+  </FactionDef>
+
+</Defs>

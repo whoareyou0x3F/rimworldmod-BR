@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_RoyalMechEarset.label>ロイヤルメカリンク・バニーイヤーセット</BG_Apparel_RoyalMechEarset.label>
+  <BG_Apparel_RoyalMechEarset.description>片側に薄型のメカ通信受信機を備えた、光沢のあるバニー耳カチューシャ。耳を覆わずにメカ帯域幅を3増やす。</BG_Apparel_RoyalMechEarset.description>
+  <BG_Apparel_QueenMechEarset.label>クイーンメカリンク・バニーイヤーセット</BG_Apparel_QueenMechEarset.label>
+  <BG_Apparel_QueenMechEarset.description>クリスタルをあしらったクイーンバニー耳。メカ通信受信機とブームマイクを内蔵し、耳を覆わずにメカ帯域幅を6増やす。</BG_Apparel_QueenMechEarset.description>
+  <BG_Apparel_HighQueenMechScouter.label>エンプレスメカリンク・スカウターイヤー</BG_Apparel_HighQueenMechScouter.label>
+  <BG_Apparel_HighQueenMechScouter.description>発光回路が走るつや消し金属のエンプレスバニー耳。片側のスカウターが指揮下メカの状況を目の前の半透明画面に映し出し、メカ帯域幅を9増やす。</BG_Apparel_HighQueenMechScouter.description>
+  <BG_Apparel_HighQueenMechlordLeotard.label>エンプレスメックロードレオタード</BG_Apparel_HighQueenMechlordLeotard.label>
+  <BG_Apparel_HighQueenMechlordLeotard.description>メカ指揮向けに改修されたエンプレスレオタード。位相繊維の裏地に分節装甲を重ね、胸部のコア放射器へ発光回路を繋いでいる。メカ帯域幅を12増やし、バニー上着の下に着込める。</BG_Apparel_HighQueenMechlordLeotard.description>
+
+</LanguageData>

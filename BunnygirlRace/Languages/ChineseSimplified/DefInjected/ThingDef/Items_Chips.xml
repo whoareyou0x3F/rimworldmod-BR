@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Item_ChipWhite.label>白筹码</BG_Item_ChipWhite.label>
+  <BG_Item_ChipWhite.description>在兑换处用白银买入的低面额白色赌场筹码。可用于基础轮盘、牌桌的休闲赌局，也能重新兑成白银。</BG_Item_ChipWhite.description>
+  <BG_Item_ChipRed.label>红筹码</BG_Item_ChipRed.label>
+  <BG_Item_ChipRed.description>从兑换处买入、适用于中等赌注的红色筹码。贵族级轮盘与牌桌下注，以及在奖品柜台订购贵族级兔女郎装备时都需要它。</BG_Item_ChipRed.description>
+  <BG_Item_ChipGreen.label>绿筹码</BG_Item_ChipGreen.label>
+  <BG_Item_ChipGreen.description>赌场兑换处发行的高面额绿色筹码。用于皇家级轮盘与牌桌下注，也用于在奖品柜台订购皇家级兔女郎装备。</BG_Item_ChipGreen.description>
+  <BG_Item_ChipBlack.label>黑筹码</BG_Item_ChipBlack.label>
+  <BG_Item_ChipBlack.description>嵌有联盟防伪标记的厚重黑色VIP筹码，不能用白银购买。可从上流住客、联盟任务或金库拨款中获得，也能凭许可证由绿筹码兑换。用于女王级轮盘下注、牌局和女王级装备订单。</BG_Item_ChipBlack.description>
+  <BG_Item_ChipGold.label>金筹码</BG_Item_ChipGold.label>
+  <BG_Item_ChipGold.description>联盟面值最高的赌场筹码，不能用白银购买。可从最富有的酒店客人手中获得，或在研究金筹码后，凭许可证用黑筹码兑换。用于轮盘与牌桌的最高额赌局，以及女皇级装备订单。</BG_Item_ChipGold.description>
+  <BG_Item_ExchangePermit.label>联盟兑换许可证</BG_Item_ExchangePermit.label>
+  <BG_Item_ExchangePermit.description>盖有赌场联盟印章、以红蜡封缄的许可证。在兑换窗口换取较大面额的筹码时消耗。可通过联盟商人、任务和金库拨款获得。</BG_Item_ExchangePermit.description>
+
+</LanguageData>

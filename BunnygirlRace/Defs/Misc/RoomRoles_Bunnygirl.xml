@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Casino hotel room roles (Source/BunnygirlRaceMod/Rooms.cs). A room whose only bed is a guest bed is named by the
+       guest class its impressiveness fits: guest room (under 65), VIP suite (65+), noble suite (85+), high roller suite
+       (120+). Casino tables and hostess stations make a casino; the front desk's room is the hotel lobby. -->
+
+  <RoomRoleDef>
+    <defName>BG_Role_GuestRoom</defName>
+    <label>guest room</label>
+    <workerClass>BunnygirlRace.RoomRoleWorker_BG_GuestRoom</workerClass>
+    <avoidViewingArtIfUnowned>true</avoidViewingArtIfUnowned>
+    <relatedStats>
+      <li>Beauty</li>
+      <li>Cleanliness</li>
+      <li>Wealth</li>
+      <li>Space</li>
+      <li>Impressiveness</li>
+    </relatedStats>
+  </RoomRoleDef>
+
+  <RoomRoleDef>
+    <defName>BG_Role_VipSuite</defName>
+    <label>VIP suite</label>
+    <workerClass>BunnygirlRace.RoomRoleWorker_BG_VipSuite</workerClass>
+    <avoidViewingArtIfUnowned>true</avoidViewingArtIfUnowned>
+    <relatedStats>
+      <li>Beauty</li>
+      <li>Cleanliness</li>
+      <li>Wealth</li>
+      <li>Space</li>
+      <li>Impressiveness</li>
+    </relatedStats>
+  </RoomRoleDef>
+
+  <RoomRoleDef>
+    <defName>BG_Role_NobleSuite</defName>
+    <label>noble suite</label>
+    <workerClass>BunnygirlRace.RoomRoleWorker_BG_NobleSuite</workerClass>
+    <avoidViewingArtIfUnowned>true</avoidViewingArtIfUnowned>
+    <relatedStats>
+      <li>Beauty</li>
+      <li>Cleanliness</li>
+      <li>Wealth</li>
+      <li>Space</li>
+      <li>Impressiveness</li>
+    </relatedStats>
+  </RoomRoleDef>
+
+  <RoomRoleDef>
+    <defName>BG_Role_HighRollerSuite</defName>
+    <label>high roller suite</label>
+    <workerClass>BunnygirlRace.RoomRoleWorker_BG_HighRollerSuite</workerClass>
+    <avoidViewingArtIfUnowned>true</avoidViewingArtIfUnowned>
+    <relatedStats>
+      <li>Beauty</li>
+      <li>Cleanliness</li>
+      <li>Wealth</li>
+      <li>Space</li>
+      <li>Impressiveness</li>
+    </relatedStats>
+  </RoomRoleDef>
+
+  <RoomRoleDef>
+    <defName>BG_Role_Casino</defName>
+    <label>casino</label>
+    <workerClass>BunnygirlRace.RoomRoleWorker_BG_Casino</workerClass>
+    <relatedStats>
+      <li>Beauty</li>
+      <li>Cleanliness</li>
+      <li>Wealth</li>
+      <li>Space</li>
+      <li>Impressiveness</li>
+    </relatedStats>
+  </RoomRoleDef>
+
+  <RoomRoleDef>
+    <defName>BG_Role_HotelLobby</defName>
+    <label>hotel lobby</label>
+    <workerClass>BunnygirlRace.RoomRoleWorker_BG_HotelLobby</workerClass>
+    <relatedStats>
+      <li>Beauty</li>
+      <li>Cleanliness</li>
+      <li>Wealth</li>
+      <li>Space</li>
+      <li>Impressiveness</li>
+    </relatedStats>
+  </RoomRoleDef>
+
+</Defs>

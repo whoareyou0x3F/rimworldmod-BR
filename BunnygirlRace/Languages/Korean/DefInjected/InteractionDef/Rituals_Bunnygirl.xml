@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Speech_GrandGamble.label>개회 연설</BG_Speech_GrandGamble.label>
+  <BG_Speech_GrandGamble.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef](이)가 [praisetopic][praised].</li>
+    <li>praisetopic-&gt;정착지를 고르는 레이디 럭의 탁월한 안목</li>
+    <li>praisetopic-&gt;하우스의 신성한 우위</li>
+    <li>praisetopic-&gt;예전에 거의 통할 뻔했던 필승법</li>
+    <li>praisetopic-&gt;[INITIATOR_pronoun]가 꿈에서 본 숫자</li>
+    <li>praisetopic-&gt;언제나 다음 판이 진짜인 이유</li>
+    <li>praisetopic-&gt;돌아오지 못한 용감한 칩들</li>
+    <li>praisetopic-&gt;식비가 아니라 가슴으로 거는 배짱</li>
+  </BG_Speech_GrandGamble.logRulesInitiator.rulesStrings>
+
+</LanguageData>

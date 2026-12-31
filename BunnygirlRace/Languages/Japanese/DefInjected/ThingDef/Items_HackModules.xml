@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Item_HackModuleNeo.label>イカサマボールキット</BG_Item_HackModuleNeo.label>
+  <BG_Item_HackModuleNeo.description>鉛で重心を偏らせた象牙の球と、ホイールの仕切りに挟み込む薄い真鍮のくさびをまとめたイカサマキット。基本のルーレットに仕込めば次の20回転をギャンブラーに有利な出目へと誘導できるが、ノーブル等級以上の精巧な台には通用しない。</BG_Item_HackModuleNeo.description>
+  <BG_Item_HackModuleNoble.label>ノーブル仕込みホイールキット</BG_Item_HackModuleNoble.label>
+  <BG_Item_HackModuleNoble.description>金めっきのノーブルホイールに合わせて作られた隠し磁石とバランスウェイトのセット。ノーブルまたは基本のルーレットに仕込むことで、次の20回転を密かに操作する。</BG_Item_HackModuleNoble.description>
+  <BG_Item_HackModuleRoyal.label>ロイヤルハッキングモジュール</BG_Item_HackModuleRoyal.label>
+  <BG_Item_HackModuleRoyal.description>ロイヤルルーレットのモーター制御回路に直接割り込ませるバイパス基板。ホイールの回転数を微調整して球を高配当のポケットへ誘導し、ロイヤル等級以下のルーレットで20回転分の出目を操作する。</BG_Item_HackModuleRoyal.description>
+  <BG_Item_HackModuleQueen.label>クイーンハッキングモジュール</BG_Item_HackModuleQueen.label>
+  <BG_Item_HackModuleQueen.description>クイーンルーレットの不正検知センサーを無効化し、球の軌道をリアルタイムで計算するプラスチール製のハッキングモジュール。クイーン以下のルーレットで黒チップの賭けを20回操作できる。金チップの賭けは量子暗号化されており、エンプレスモジュールが必要。</BG_Item_HackModuleQueen.description>
+  <BG_Item_HackModuleHighQueen.label>エンプレス量子ハッキングモジュール</BG_Item_HackModuleHighQueen.label>
+  <BG_Item_HackModuleHighQueen.description>球が軌道を離れる前にルーレットの挙動を変える、量子もつれ確率制御器。金チップの賭けを含め、あらゆるルーレットの20回転を有利に操作できる。</BG_Item_HackModuleHighQueen.description>
+
+</LanguageData>

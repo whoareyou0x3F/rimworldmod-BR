@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Gambling_Abhorrent.label>厭惡</BG_Gambling_Abhorrent.label>
+  <BG_Gambling_Abhorrent.description>賭博是一種病。把辛苦所得押在運氣上，是對誠實勞動的背叛。</BG_Gambling_Abhorrent.description>
+  <BG_Gambling_Disapproved.label>不贊成</BG_Gambling_Disapproved.label>
+  <BG_Gambling_Disapproved.description>賭博是惡習。偶爾消遣尚可原諒，成癮絕不可取。</BG_Gambling_Disapproved.description>
+  <BG_Gambling_Respected.label>推崇</BG_Gambling_Respected.label>
+  <BG_Gambling_Respected.description>牌桌小賭一局是件美事。幸運女神正注視著入局的人。</BG_Gambling_Respected.description>
+  <BG_Gambling_Sacred.label>神聖</BG_Gambling_Sacred.label>
+  <BG_Gambling_Sacred.description>賭博即是祈禱。輪盤每次轉動都是與幸運女神的對話，無人下注的賭場便是在她面前陷入了沉寂。</BG_Gambling_Sacred.description>
+  <BG_HostessWork_Disrespected.label>輕視</BG_HostessWork_Disrespected.label>
+  <BG_HostessWork_Disrespected.description>販賣笑容有失體面。陪侍不過是討好陌生人的僕役。</BG_HostessWork_Disrespected.description>
+  <BG_HostessWork_Honorable.label>崇高</BG_HostessWork_Honorable.label>
+  <BG_HostessWork_Honorable.description>陪侍的魅力是一種天賦。妥善款待客人是正大光明、受人尊敬的工作。</BG_HostessWork_Honorable.description>
+  <BG_HostessWork_Sacred.label>神聖</BG_HostessWork_Sacred.label>
+  <BG_HostessWork_Sacred.description>侍奉他人便是虔誠。每位帶著微笑走出俱樂部的客人，都會把一絲好運帶回世間——而沒有陪侍值守的俱樂部則是一種罪過。</BG_HostessWork_Sacred.description>
+  <BG_Guests_Respected.label>推崇</BG_Guests_Respected.label>
+  <BG_Guests_Respected.description>既入吾門，便受吾護。賓客歡喜是福兆，賓客殞命是恥辱。</BG_Guests_Respected.description>
+  <BG_Guests_Sacred.label>神聖</BG_Guests_Sacred.label>
+  <BG_Guests_Sacred.description>客人神聖不可侵犯。他們的喜悅是我們的祝福，讓他們死在我們屋簷下，是一家賭場能犯下的最慘重失職。</BG_Guests_Sacred.description>
+  <BG_Carrots_Preferred.label>偏愛</BG_Carrots_Preferred.label>
+  <BG_Carrots_Preferred.description>胡蘿蔔是恩賜。加了胡蘿蔔的飯菜才更美味。</BG_Carrots_Preferred.description>
+  <BG_Carrots_Required.label>必須</BG_Carrots_Required.label>
+  <BG_Carrots_Required.description>胡蘿蔔是聖食。沒有胡蘿蔔的一餐便是不潔的。</BG_Carrots_Required.description>
+  <BG_BunnyAttire_Desired.label>嚮往</BG_BunnyAttire_Desired.label>
+  <BG_BunnyAttire_Desired.description>兔女郎裝是信仰的法衣。穿在身上格外合心。</BG_BunnyAttire_Desired.description>
+  <BG_BunnyAttire_Required.label>必須</BG_BunnyAttire_Required.label>
+  <BG_BunnyAttire_Required.description>信徒時刻都應身著兔女郎裝。脫下它，便等於忘卻了自我。</BG_BunnyAttire_Required.description>
+  <BG_Bunnification_Abhorrent.label>厭惡</BG_Bunnification_Abhorrent.label>
+  <BG_Bunnification_Abhorrent.description>用兔女郎血清改寫一個人的軀體、記憶與意志，是令人髮指的褻瀆。</BG_Bunnification_Abhorrent.description>
+  <BG_Bunnification_Honorable.label>崇高</BG_Bunnification_Honorable.label>
+  <BG_Bunnification_Honorable.description>每個人都配得上成為兔女郎。經由血清誕生的每一位新姐妹，都是獻給世界的禮物。</BG_Bunnification_Honorable.description>
+  <BG_Gambling_Sacred.comps.2.description>連續5天無殖民者參與賭博</BG_Gambling_Sacred.comps.2.description>
+  <BG_HostessWork_Sacred.comps.1.description>連續4天無陪侍接待客人（殖民地建有陪侍設施時）</BG_HostessWork_Sacred.comps.1.description>
+  <BG_BunnyAttire_Desired.comps.0.description>穿著兔女郎服裝</BG_BunnyAttire_Desired.comps.0.description>
+  <BG_BunnyAttire_Required.comps.0.description>是否穿著兔女郎服裝</BG_BunnyAttire_Required.comps.0.description>
+  <BG_IdeoRole_ClubMadam.label>俱樂部媽媽桑</BG_IdeoRole_ClubMadam.label>
+  <BG_IdeoRole_ClubMadam.description>掌管俱樂部的女主人。她能讓陪侍們始終保持最佳狀態，她在場時殖民地的陪侍收費提高25%。她在交談中魅力四射，卻把粗活留給別人。</BG_IdeoRole_ClubMadam.description>
+  <BG_IdeoRole_ClubMadam.roleApparelRequirements.0.requirement.groupLabel>兔女郎晚禮服</BG_IdeoRole_ClubMadam.roleApparelRequirements.0.requirement.groupLabel>
+
+</LanguageData>

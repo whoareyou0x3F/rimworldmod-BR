@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_GestateMechMaid.label>バニーメイドメカを培養</BG_Recipe_GestateMechMaid.label>
+  <BG_Recipe_GestateMechMaid.description>メカ培養槽でバニーメイドメカを培養します。</BG_Recipe_GestateMechMaid.description>
+  <BG_Recipe_GestateMechMaid.jobString>メカを培養している。</BG_Recipe_GestateMechMaid.jobString>
+  <BG_Recipe_GestateMechHeadMaid.label>バニーヘッドメイドメカを培養</BG_Recipe_GestateMechHeadMaid.label>
+  <BG_Recipe_GestateMechHeadMaid.description>メカ培養槽でバニーヘッドメイドメカを培養します。</BG_Recipe_GestateMechHeadMaid.description>
+  <BG_Recipe_GestateMechHeadMaid.jobString>メカを培養している。</BG_Recipe_GestateMechHeadMaid.jobString>
+  <BG_Recipe_GestateMechSecret.label>バニーシークレットメカを培養</BG_Recipe_GestateMechSecret.label>
+  <BG_Recipe_GestateMechSecret.description>メカ培養槽でバニーシークレットメカを培養します。</BG_Recipe_GestateMechSecret.description>
+  <BG_Recipe_GestateMechSecret.jobString>メカを培養している。</BG_Recipe_GestateMechSecret.jobString>
+  <BG_Recipe_GestateMechAce.label>バニーエースメカを培養</BG_Recipe_GestateMechAce.label>
+  <BG_Recipe_GestateMechAce.description>メカ培養槽でバニーエースメカを培養します。</BG_Recipe_GestateMechAce.description>
+  <BG_Recipe_GestateMechAce.jobString>メカを培養している。</BG_Recipe_GestateMechAce.jobString>
+  <BG_Recipe_GestateMechBreacher.label>バニーブリーチャーメカを培養</BG_Recipe_GestateMechBreacher.label>
+  <BG_Recipe_GestateMechBreacher.description>メカ培養槽でバニーブリーチャーメカを培養します。</BG_Recipe_GestateMechBreacher.description>
+  <BG_Recipe_GestateMechBreacher.jobString>メカを培養している。</BG_Recipe_GestateMechBreacher.jobString>
+  <BG_Recipe_GestateMechSuppressor.label>バニーサプレッサーメカを培養</BG_Recipe_GestateMechSuppressor.label>
+  <BG_Recipe_GestateMechSuppressor.description>メカ培養槽でバニーサプレッサーメカを培養します。</BG_Recipe_GestateMechSuppressor.description>
+  <BG_Recipe_GestateMechSuppressor.jobString>メカを培養している。</BG_Recipe_GestateMechSuppressor.jobString>
+  <BG_Recipe_GestateMechOverwatch.label>バニーオーバーウォッチメカを培養</BG_Recipe_GestateMechOverwatch.label>
+  <BG_Recipe_GestateMechOverwatch.description>メカ培養槽でバニーオーバーウォッチメカを培養します。</BG_Recipe_GestateMechOverwatch.description>
+  <BG_Recipe_GestateMechOverwatch.jobString>メカを培養している。</BG_Recipe_GestateMechOverwatch.jobString>
+  <BG_Recipe_GestateMechQueensBlade.label>クイーンズブレードメカを培養</BG_Recipe_GestateMechQueensBlade.label>
+  <BG_Recipe_GestateMechQueensBlade.description>メカ培養槽でクイーンズブレードメカを培養します。</BG_Recipe_GestateMechQueensBlade.description>
+  <BG_Recipe_GestateMechQueensBlade.jobString>メカを培養している。</BG_Recipe_GestateMechQueensBlade.jobString>
+  <BG_Recipe_GestateMechSecretAgent.label>バニーシークレットエージェントメカを培養</BG_Recipe_GestateMechSecretAgent.label>
+  <BG_Recipe_GestateMechSecretAgent.description>メカ培養槽でバニーシークレットエージェントメカを培養します。</BG_Recipe_GestateMechSecretAgent.description>
+  <BG_Recipe_GestateMechSecretAgent.jobString>メカを培養している。</BG_Recipe_GestateMechSecretAgent.jobString>
+
+</LanguageData>

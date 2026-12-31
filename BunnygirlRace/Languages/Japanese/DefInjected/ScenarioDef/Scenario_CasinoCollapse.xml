@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Scenario_CasinoCollapse.label>ハウスルール</BG_Scenario_CasinoCollapse.label>
+  <BG_Scenario_CasinoCollapse.description>幾十年もの間、辺境で最もまばゆいネオンを輝かせていたバニーガール・カジノ・ユニオンは、金庫が空になった夜、一挙に瓦解しました。3人のバニーガールの生き残りは従業員通路から辛うじて命だけを拾い、脱出しました。\n\n今、彼女たちは持ち出した銀の袋と残骸から引き揚げたルーレット1台、そしてただひとつの鉄則を胸に、未知のリムワールドへと降り立ちます――「ハウスは必ず勝つ」。\n\n灰の中から、新たなカジノ帝国を築き上げましょう。</BG_Scenario_CasinoCollapse.description>
+  <BG_Scenario_CasinoCollapse.scenario.name>ハウスルール</BG_Scenario_CasinoCollapse.scenario.name>
+  <BG_Scenario_CasinoCollapse.scenario.summary>3人のバニーガールの生き残りが、崩壊したカジノ帝国を一から再建します。工業時代のスタート。</BG_Scenario_CasinoCollapse.scenario.summary>
+  <BG_Scenario_CasinoCollapse.scenario.description>幾十年もの間、辺境で最もまばゆいネオンを輝かせていたバニーガール・カジノ・ユニオンは、金庫が空になった夜、一挙に瓦解しました。3人のバニーガールの生き残りは従業員通路から辛うじて命だけを拾い、脱出しました。\n\n今、彼女たちは持ち出した銀の袋と残骸から引き揚げたルーレット1台、そしてただひとつの鉄則を胸に、未知のリムワールドへと降り立ちます――「ハウスは必ず勝つ」。\n\n灰の中から、新たなカジノ帝国を築き上げましょう。</BG_Scenario_CasinoCollapse.scenario.description>
+  <BG_Scenario_CasinoCollapse.scenario.parts.GameStartDialog.text>その通告は、ルーレットが回りきる前に届きました。\n\n何の前触れもなく、辺境で最も煌びやかな娯楽シンジケートだったバニーガール・カジノ・コーポレーションが全面破産を宣言したのです。セキュリティ権限は抹消され、勝負の最中だった口座は凍結され、すべてのグランドカジノのシャンデリアが一斉に消えました。\n\n債権者の傭兵部隊がロビーに雪崩れ込む前に脱出ポッドへ飛び込めたのは、あなたたち3人だけです。ここでは昔の肩書きなど何の役にも立ちません。頼れるのは度胸と運、そして身にまとったバニー服だけ。\n\nあなたたちはルーレット1台とずっしり重い銀の袋、そして晴らすべき恨みを抱えて大地に降り立ちました。\n\nハウスは必ず勝つ。さあ、新しいハウスを開場する時間です。</BG_Scenario_CasinoCollapse.scenario.parts.GameStartDialog.text>
+
+</LanguageData>

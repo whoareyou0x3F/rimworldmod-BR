@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_GamblingHabit.label>도박 습관</BG_GamblingHabit.label>
+  <BG_GamblingHabit.description>도박을 반복하며 쌓인 습관. 깊어질수록 운 좋은 밤을 계기로 중독에 빠질 가능성도 커진다. 도박판을 멀리하면 서서히 사라진다.</BG_GamblingHabit.description>
+  <BG_GamblingHabit.stages.0.label>가끔</BG_GamblingHabit.stages.0.label>
+  <BG_GamblingHabit.stages.1.label>자주</BG_GamblingHabit.stages.1.label>
+  <BG_GamblingHabit.stages.2.label>심함</BG_GamblingHabit.stages.2.label>
+
+  <BG_GamblingAddiction.label>도박 중독</BG_GamblingAddiction.label>
+  <BG_GamblingAddiction.description>도박을 하지 않고는 견디기 힘든 상태. 도박판을 떠나면 짜증이 늘고 집중력이 떨어지며 싸움을 일으키기도 한다. 회복하려면 오랫동안 도박을 끊어야 한다.</BG_GamblingAddiction.description>
+  <BG_GamblingAddiction.stages.1.label>금단</BG_GamblingAddiction.stages.1.label>
+
+</LanguageData>

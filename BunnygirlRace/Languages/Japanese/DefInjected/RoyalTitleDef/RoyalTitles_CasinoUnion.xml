@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Title_CocktailGirl.label>カクテルガール</BG_Title_CocktailGirl.label>
+  <BG_Title_CocktailGirl.description>バニーガール・カジノ・ユニオンの最初の爵位。カクテルガールは銀のトレイを手にカジノフロアを行き交い、客のグラスを満たして笑顔を絶やさない役目を任されます。</BG_Title_CocktailGirl.description>
+  <BG_Title_FloorBunny.label>フロアバニー</BG_Title_FloorBunny.label>
+  <BG_Title_FloorBunny.description>テーブルと客の間を鮮やかに立ち回り、フロアの熱気を盛り上げる一人前のバニーです。フロアバニーはユニオンの倉庫からパーティー用品を取り寄せることができます。</BG_Title_FloorBunny.description>
+  <BG_Title_CardDealer.label>カードディーラー</BG_Title_CardDealer.label>
+  <BG_Title_CardDealer.description>揺るぎない手さばきとポーカーフェイスでハウスのテーブルを仕切るプロのディーラーです。カードディーラーの呼び出しには、ユニオン専属のチップ商人が応じます。</BG_Title_CardDealer.description>
+  <BG_Title_Ace.label>ロードエース</BG_Title_Ace.label>
+  <BG_Title_Ace.labelFemale>レディエース</BG_Title_Ace.labelFemale>
+  <BG_Title_Ace.description>常連客がその名を目当てにテーブルへ集まる、ユニオン随一の花形です。エースは格式にふさわしい個室を求め、和風およびクイーンの装備を取引できるほか、ユニオンのメイドを借り受けられます。</BG_Title_Ace.description>
+  <BG_Title_FloorManager.label>フロアマネージャー</BG_Title_FloorManager.label>
+  <BG_Title_FloorManager.description>ディーラー、バニー、警備員を含め、カジノフロア全体の運営に目を光らせる責任者です。フロアマネージャーの一声で、ユニオンは武装した警備員を派遣します。</BG_Title_FloorManager.description>
+  <BG_Title_HighRollerHostess.label>ハイローラーホスト</BG_Title_HighRollerHostess.label>
+  <BG_Title_HighRollerHostess.labelFemale>ハイローラーホステス</BG_Title_HighRollerHostess.labelFemale>
+  <BG_Title_HighRollerHostess.description>カード1枚に大金を賭ける大口客の接待を一任された花形ホステスです。エンジェリックコレクションの取引権限を持ち、ユニオンの金庫から直接チップを引き出せます。</BG_Title_HighRollerHostess.description>
+  <BG_Title_ConciergeRoyale.label>コンシェルジュ・ロワイヤル</BG_Title_ConciergeRoyale.label>
+  <BG_Title_ConciergeRoyale.description>ユニオンのハウスのおもてなしを統括し、玉座から賓客を迎える最高位のコンシェルジュです。ユニオン最高峰の美酒とラグジュアリーサービスを自在に手配できます。</BG_Title_ConciergeRoyale.description>
+  <BG_Title_QueenOfSpades.label>スペードのキング</BG_Title_QueenOfSpades.label>
+  <BG_Title_QueenOfSpades.labelFemale>スペードのクイーン</BG_Title_QueenOfSpades.labelFemale>
+  <BG_Title_QueenOfSpades.description>ハウスにのみ従う、ユニオンの4人のカードクイーンのひとり。スペードのクイーンはエンプレス装備の取引権を持ち、百戦錬磨のピットボス分隊を指揮します。</BG_Title_QueenOfSpades.description>
+  <BG_Title_HouseMatriarch.label>ハウスの主</BG_Title_HouseMatriarch.label>
+  <BG_Title_HouseMatriarch.labelFemale>ハウスの女主人</BG_Title_HouseMatriarch.labelFemale>
+  <BG_Title_HouseMatriarch.description>カジノホール、グランドホテル、そして全スタッフを擁するユニオンのハウスひとつを丸ごと束ねる主です。ユニオンのポーター隊を呼び寄せ、領地の労働に当たらせることができます。</BG_Title_HouseMatriarch.description>
+  <BG_Title_HeadBunny.label>ヘッドバニー</BG_Title_HeadBunny.label>
+  <BG_Title_HeadBunny.description>ユニオンが授ける最高位の爵位にして、ハウスクイーン本人に次ぐ権威を持ちます。ヘッドバニーはハウスの上座で饗宴に列し、ハウスクイーン直属の親衛隊に護衛されます。</BG_Title_HeadBunny.description>
+
+</LanguageData>

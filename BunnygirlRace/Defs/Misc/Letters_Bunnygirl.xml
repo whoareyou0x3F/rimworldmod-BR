@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- The head hunter is back with candidates (HeadHunting.cs): the letter opens their window. -->
+  <LetterDef>
+    <defName>BG_Letter_HeadHunt</defName>
+    <letterClass>BunnygirlRace.ChoiceLetter_HeadHunt</letterClass>
+    <color>(120, 176, 216)</color>
+    <flashInterval>-1</flashInterval>
+    <arriveSound>LetterArrive_Good</arriveSound>
+  </LetterDef>
+
+</Defs>

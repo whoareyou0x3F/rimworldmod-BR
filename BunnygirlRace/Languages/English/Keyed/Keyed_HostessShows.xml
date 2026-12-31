@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Settings_Shows>Hostess shows</BG_Settings_Shows>
+  <BG_Settings_ShowsTip>Hostesses and their guests act out what they do together: sliding drinks, toasts, card tricks, champagne towers. Turn this off for plain visits.</BG_Settings_ShowsTip>
+  <BG_Show_TipText>+{0} silver tip</BG_Show_TipText>
+  <BG_Show_DrinkSlide_Hostess>sliding a drink down the bar to {0}.</BG_Show_DrinkSlide_Hostess>
+  <BG_Show_DrinkSlide_Guest>waiting for a drink {0} is sliding over.</BG_Show_DrinkSlide_Guest>
+  <BG_Show_Toast_Hostess>raising a glass with {0}.</BG_Show_Toast_Hostess>
+  <BG_Show_Toast_Guest>raising a glass with {0}.</BG_Show_Toast_Guest>
+  <BG_Show_SayAah_Hostess>feeding {0} a bite of carrot cake.</BG_Show_SayAah_Hostess>
+  <BG_Show_SayAah_Guest>being fed carrot cake by {0}.</BG_Show_SayAah_Guest>
+  <BG_Show_MoeSpell_Hostess>casting a tastiness spell on {0}'s drink.</BG_Show_MoeSpell_Hostess>
+  <BG_Show_MoeSpell_Guest>watching {0} cast a spell on a drink.</BG_Show_MoeSpell_Guest>
+  <BG_Show_CardTrick_Hostess>showing {0} a card trick.</BG_Show_CardTrick_Hostess>
+  <BG_Show_CardTrick_Guest>watching {0}'s card trick closely.</BG_Show_CardTrick_Guest>
+  <BG_Show_LuckyChip_Hostess>doing the lucky chip trick for {0}.</BG_Show_LuckyChip_Hostess>
+  <BG_Show_LuckyChip_Guest>trying to follow the chip in {0}'s hand.</BG_Show_LuckyChip_Guest>
+  <BG_Show_ChampagneTower_Hostess>building a champagne tower for {0}.</BG_Show_ChampagneTower_Hostess>
+  <BG_Show_ChampagneTower_Guest>watching {0} build a champagne tower.</BG_Show_ChampagneTower_Guest>
+  <BG_Show_BunnyDance_Hostess>dancing for {0}.</BG_Show_BunnyDance_Hostess>
+  <BG_Show_BunnyDance_Guest>watching {0} dance.</BG_Show_BunnyDance_Guest>
+  <BG_Show_Tip_Hostess>taking a tip from {0}.</BG_Show_Tip_Hostess>
+  <BG_Show_Tip_Guest>tipping {0}.</BG_Show_Tip_Guest>
+  <BG_Show_Proposal_Hostess>turning down a proposal from {0}, kindly.</BG_Show_Proposal_Hostess>
+  <BG_Show_Proposal_Guest>proposing to {0} with a bouquet of carrots.</BG_Show_Proposal_Guest>
+
+</LanguageData>

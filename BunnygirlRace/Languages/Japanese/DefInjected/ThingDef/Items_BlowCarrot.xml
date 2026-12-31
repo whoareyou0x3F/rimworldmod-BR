@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Plant_BlowCarrot.label>ブローキャロット</BG_Plant_BlowCarrot.label>
+  <BG_Plant_BlowCarrot.description>ユニオンの植物学者が秘密裏に開発した青いニンジン。肥沃な土が必要で、育つまで長くかかる。甘い根は高価な菓子に使われるほか、乾燥させて粉にし、イェイョの原料にもなる。</BG_Plant_BlowCarrot.description>
+  <BG_Item_BlowCarrot.label>ブローキャロット</BG_Item_BlowCarrot.label>
+  <BG_Item_BlowCarrot.description>結晶のような青い光沢を持つ、収穫したてのニンジン。生では甘く穏やかな依存性がある。ハイローラーの宴席に使うほか、ドラッグラボで1本をブローパウダー4個分に挽ける。</BG_Item_BlowCarrot.description>
+  <BG_Item_BlowPowder.label>ブローパウダー</BG_Item_BlowPowder.label>
+  <BG_Item_BlowPowder.description>乾燥したブローキャロットを細かく挽いた青い粉。暗い場所ではかすかに光る。そのままでは使えず、ドラッグラボで4個分を精製してイェイョ1回分にできる。</BG_Item_BlowPowder.description>
+  <BG_Item_BlowCarrotCanape.label>ブローキャロットのカナッペ</BG_Item_BlowCarrotCanape.label>
+  <BG_Item_BlowCarrotCanape.description>糖衣をまとった青いニンジンを小さな丸いパイに載せ、銀の盆に並べたもの。夜のサービスで宿泊客が注文し、かなりの上乗せ価格が付く。</BG_Item_BlowCarrotCanape.description>
+  <BG_Item_BlowCarrotPlatter.label>ハイローラーのパーティープレート</BG_Item_BlowCarrotPlatter.label>
+  <BG_Item_BlowCarrotPlatter.description>ブローキャロットのタルト、砂糖漬けの根、青い菓子を盛った宴会用の大皿。作るには熟練の料理人が必要。裕福な宿泊客は夜のパーティーに出してもらうため、かなりの額を払う。</BG_Item_BlowCarrotPlatter.description>
+  <BG_Item_GlazedBlowCarrot.label>ブローキャロットのグラッセ</BG_Item_GlazedBlowCarrot.label>
+  <BG_Item_GlazedBlowCarrot.description>ブローキャロットと普通のニンジンをカラメルの糖衣でじっくり加熱したもの。熱で依存性のアルカロイドは分解されるが、青いニンジン特有の心地よさは残る。</BG_Item_GlazedBlowCarrot.description>
+  <BG_Item_BlueCigarette.label>青いタバコ</BG_Item_BlueCigarette.label>
+  <BG_Item_BlueCigarette.description>ブローパウダーをまぶして手で巻いたスモークリーフ。青い煙を出し、スモークリーフの鎮静とブローキャロットの多幸感を併せ持つ。依存性が高く、スモークリーフ耐性もすぐに付く。</BG_Item_BlueCigarette.description>
+  <BG_Item_BlueCigarette.ingestible.ingestCommandString>{0}を吸う</BG_Item_BlueCigarette.ingestible.ingestCommandString>
+  <BG_Item_BlueCigarette.ingestible.ingestReportString>{0}を吸っている。</BG_Item_BlueCigarette.ingestible.ingestReportString>
+  <BG_Item_BlueCigarette.ingestible.ingestReportStringEat>{0}を摂取している。</BG_Item_BlueCigarette.ingestible.ingestReportStringEat>
+
+</LanguageData>

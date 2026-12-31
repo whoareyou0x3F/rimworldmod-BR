@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_RoyalMechEarset.label>皇家级机控兔耳耳机</BG_Apparel_RoyalMechEarset.label>
+  <BG_Apparel_RoyalMechEarset.description>亮面兔耳发箍，一侧装有纤薄的机械通信接收器。无需遮住双耳即可增加3点机械带宽。</BG_Apparel_RoyalMechEarset.description>
+  <BG_Apparel_QueenMechEarset.label>女王级机控兔耳耳机</BG_Apparel_QueenMechEarset.label>
+  <BG_Apparel_QueenMechEarset.description>镶嵌水晶的女王级兔耳，发箍内置机械通信接收器与悬臂麦克风。无需遮住双耳即可增加6点机械带宽。</BG_Apparel_QueenMechEarset.description>
+  <BG_Apparel_HighQueenMechScouter.label>女皇级机控侦测兔耳</BG_Apparel_HighQueenMechScouter.label>
+  <BG_Apparel_HighQueenMechScouter.description>拉丝金属制成的女皇级兔耳，表面布有发光电路。单侧侦测器将所指挥机械族的状态投映在眼前的半透明屏幕上，并增加9点机械带宽。</BG_Apparel_HighQueenMechScouter.description>
+  <BG_Apparel_HighQueenMechlordLeotard.label>女皇级机械领主连体衣</BG_Apparel_HighQueenMechlordLeotard.label>
+  <BG_Apparel_HighQueenMechlordLeotard.description>为指挥机械族改制的女皇级连体衣，分段装甲下衬有相位纤维，发光电路沿上身接入胸前核心发射器。增加12点机械带宽，也可穿在兔女郎外套之内。</BG_Apparel_HighQueenMechlordLeotard.description>
+
+</LanguageData>

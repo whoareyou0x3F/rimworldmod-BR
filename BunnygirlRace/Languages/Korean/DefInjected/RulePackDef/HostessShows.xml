@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_ShowSentence_DrinkSlide_Flop.rulePack.rulesStrings>
+    <li>sent-&gt;잔은 [RECIPIENT_nameDef](을)를 지나쳐 바 끝에서 바닥으로 떨어짐.</li>
+    <li>sent-&gt;대부분은 바닥이 마심.</li>
+  </BG_ShowSentence_DrinkSlide_Flop.rulePack.rulesStrings>
+  <BG_ShowSentence_DrinkSlide_Good.rulePack.rulesStrings>
+    <li>sent-&gt;잔은 [RECIPIENT_nameDef]의 손앞에 딱 멈춤.</li>
+    <li>sent-&gt;한 방울도 흘리지 않음.</li>
+  </BG_ShowSentence_DrinkSlide_Good.rulePack.rulesStrings>
+  <BG_ShowSentence_DrinkSlide_Great.rulePack.rulesStrings>
+    <li>sent-&gt;잔은 [RECIPIENT_nameDef]의 손에서 손가락 한 마디 앞에 멈췄고, 바에 있던 모두가 박수를 침.</li>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 잔이 멈추기 전에 인사를 했다고 우김.</li>
+  </BG_ShowSentence_DrinkSlide_Great.rulePack.rulesStrings>
+  <BG_ShowSentence_Toast_Flop.rulePack.rulesStrings>
+    <li>sent-&gt;너무 세게 부딪쳐서 [RECIPIENT_nameDef](은)는 샴페인을 뒤집어씀.</li>
+    <li>sent-&gt;절반은 [RECIPIENT_nameDef]의 무릎에 쏟아짐.</li>
+  </BG_ShowSentence_Toast_Flop.rulePack.rulesStrings>
+  <BG_ShowSentence_Toast_Good.rulePack.rulesStrings>
+    <li>sent-&gt;좋은 패와 더 좋은 사람을 위하여.</li>
+    <li>sent-&gt;누구의 것이 되든 다음 대박을 위해 마심.</li>
+  </BG_ShowSentence_Toast_Good.rulePack.rulesStrings>
+  <BG_ShowSentence_Toast_Great.rulePack.rulesStrings>
+    <li>sent-&gt;[INITIATOR_nameDef](은)는 [RECIPIENT_nameDef](이)가 무엇을 축하하러 왔는지 기억하고 있었고, [RECIPIENT_nameDef](은)는 감동함.</li>
+    <li>sent-&gt;잠시나마 [RECIPIENT_nameDef](은)는 이 집에서 가장 부유한 손님이 된 기분이었음.</li>
+  </BG_ShowSentence_Toast_Great.rulePack.rulesStrings>
+  <BG_ShowSentence_SayAah_Flop.rulePack.rulesStrings>
+    <li>sent-&gt;그러고는 [INITIATOR_nameDef](이)가 직접 먹어 버림. 아주 맛있는 케이크였음.</li>
+    <li>sent-&gt;마지막 순간 케이크가 방향을 틀었고, [INITIATOR_nameDef](은)는 무척 만족스러워 보였음.</li>
+  </BG_ShowSentence_SayAah_Flop.rulePack.rulesStrings>
+  <BG_ShowSentence_SayAah_Good.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 보는 사람이 없는지 둘러본 뒤 받아먹음.</li>
+    <li>sent-&gt;접시에서 먹는 것보다 맛있었음.</li>
+  </BG_ShowSentence_SayAah_Good.rulePack.rulesStrings>
+  <BG_ShowSentence_SayAah_Great.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 씹는 것도 잊음.</li>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 나머지 케이크도 이렇게 나오는지 물어봄.</li>
+  </BG_ShowSentence_SayAah_Great.rulePack.rulesStrings>
+  <BG_ShowSentence_MoeSpell_Flop.rulePack.rulesStrings>
+    <li>sent-&gt;돌다가 잔을 침. 주문은 식탁보에 걸림.</li>
+    <li>sent-&gt;이제 식탁이 아주 맛있음.</li>
+  </BG_ShowSentence_MoeSpell_Flop.rulePack.rulesStrings>
+  <BG_ShowSentence_MoeSpell_Good.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 확실히 조금 더 맛있다고 인정함.</li>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 즐겁지 않은 척했지만 실패함.</li>
+  </BG_ShowSentence_MoeSpell_Good.rulePack.rulesStrings>
+  <BG_ShowSentence_MoeSpell_Great.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 손동작까지 따라 했고, 끝까지 부인할 생각임.</li>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 이제 마법을 믿음.</li>
+  </BG_ShowSentence_MoeSpell_Great.rulePack.rulesStrings>
+  <BG_ShowSentence_CardTrick_Flop.rulePack.rulesStrings>
+    <li>sent-&gt;카드 한 벌이 통째로 공중에 날아감. 그중 한 장은 맞는 카드였음.</li>
+    <li>sent-&gt;[INITIATOR_nameDef](은)는 소매 속 한 장만 빼고 모든 카드를 떨어뜨림.</li>
+  </BG_ShowSentence_CardTrick_Flop.rulePack.rulesStrings>
+  <BG_ShowSentence_CardTrick_Good.rulePack.rulesStrings>
+    <li>sent-&gt;맞는 카드였음.</li>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 양쪽 소매를 다 살펴봤지만 아무것도 찾지 못함.</li>
+  </BG_ShowSentence_CardTrick_Good.rulePack.rulesStrings>
+  <BG_ShowSentence_CardTrick_Great.rulePack.rulesStrings>
+    <li>sent-&gt;카드는 서명까지 된 채 [RECIPIENT_nameDef]의 주머니에서 나옴.</li>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 [INITIATOR_nameDef](와)과는 절대 카드를 치지 않기로 결심함.</li>
+  </BG_ShowSentence_CardTrick_Great.rulePack.rulesStrings>
+  <BG_ShowSentence_LuckyChip_Flop.rulePack.rulesStrings>
+    <li>sent-&gt;칩은 [RECIPIENT_nameDef]의 머리에 떨어짐.</li>
+    <li>sent-&gt;칩은 [RECIPIENT_nameDef]의 이마에 맞고 굴러가 버림.</li>
+  </BG_ShowSentence_LuckyChip_Flop.rulePack.rulesStrings>
+  <BG_ShowSentence_LuckyChip_Good.rulePack.rulesStrings>
+    <li>sent-&gt;칩은 사라졌다가 [RECIPIENT_nameDef]의 귀 뒤에서 나타남.</li>
+  </BG_ShowSentence_LuckyChip_Good.rulePack.rulesStrings>
+  <BG_ShowSentence_LuckyChip_Great.rulePack.rulesStrings>
+    <li>sent-&gt;사라진 칩이 [RECIPIENT_nameDef]의 귀 뒤에서 나타났고, [RECIPIENT_nameDef](은)는 몇 주 만에 운이 좋다고 느낌.</li>
+    <li>sent-&gt;사라진 칩이 [RECIPIENT_nameDef]의 귀 뒤에서 나타남. [RECIPIENT_nameDef](은)는 칩에 입을 맞춰 달라고 했고, 소원을 이룸.</li>
+  </BG_ShowSentence_LuckyChip_Great.rulePack.rulesStrings>
+  <BG_ShowSentence_ChampagneTower_Flop.rulePack.rulesStrings>
+    <li>sent-&gt;타워는 4초 버팀.</li>
+    <li>sent-&gt;중력이 이겼고, 하우스는 빚을 반드시 갚음.</li>
+  </BG_ShowSentence_ChampagneTower_Flop.rulePack.rulesStrings>
+  <BG_ShowSentence_ChampagneTower_Good.rulePack.rulesStrings>
+    <li>sent-&gt;한 잔씩 차례로 채워졌고 아무것도 쓰러지지 않음.</li>
+    <li>sent-&gt;여섯 잔 모두 버텨 냄.</li>
+  </BG_ShowSentence_ChampagneTower_Good.rulePack.rulesStrings>
+  <BG_ShowSentence_ChampagneTower_Great.rulePack.rulesStrings>
+    <li>sent-&gt;타워는 잭팟처럼 반짝였고, [RECIPIENT_nameDef](은)는 자신이 잭팟이 된 기분이었음.</li>
+    <li>sent-&gt;다른 자리 손님들까지 일어나 구경했고, [RECIPIENT_nameDef](은)는 어깨가 조금 올라감.</li>
+  </BG_ShowSentence_ChampagneTower_Great.rulePack.rulesStrings>
+  <BG_ShowSentence_BunnyDance_Flop.rulePack.rulesStrings>
+    <li>sent-&gt;한 바퀴를 너무 많이 돌아서 [INITIATOR_nameDef](은)는 가구를 붙잡아야 했음.</li>
+    <li>sent-&gt;[INITIATOR_nameDef](은)는 제 구두에 걸려 넘어질 뻔하고는 그게 피날레라고 함.</li>
+  </BG_ShowSentence_BunnyDance_Flop.rulePack.rulesStrings>
+  <BG_ShowSentence_BunnyDance_Good.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 발끝으로 박자를 맞춤.</li>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 거의 맞는 박자로 손뼉을 침.</li>
+  </BG_ShowSentence_BunnyDance_Good.rulePack.rulesStrings>
+  <BG_ShowSentence_BunnyDance_Great.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 그 뒤로 계속 그 노래를 흥얼거림.</li>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 앙코르를 두 번이나 외침.</li>
+  </BG_ShowSentence_BunnyDance_Great.rulePack.rulesStrings>
+  <BG_ShowSentence_Proposal.rulePack.rulesStrings>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 고개 숙여 거절하고 단골 카드를 건네줌. 도장 열 개면 음료 한 잔 무료.</li>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 아주 상냥하게 거절함. 이번 분기에만 세 번째 청혼이었음.</li>
+  </BG_ShowSentence_Proposal.rulePack.rulesStrings>
+  <BG_ShowSentence_Forgiven.rulePack.rulesStrings>
+    <li>sent-&gt;[INITIATOR_nameDef](이)가 너무 미안해해서 [RECIPIENT_nameDef](은)는 바로 용서함.</li>
+    <li>sent-&gt;[RECIPIENT_nameDef](은)는 그래도 사랑스럽다고 생각함.</li>
+  </BG_ShowSentence_Forgiven.rulePack.rulesStrings>
+
+</LanguageData>

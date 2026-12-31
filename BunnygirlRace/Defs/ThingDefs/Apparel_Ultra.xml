@@ -1,0 +1,582 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== ULTRA: Empress BUNNY APPAREL ===== -->
+  <!-- Crafted at the prize counter with gold chips (BG_Research_HighQueenApparel / HighQueenEltex). -->
+  <!-- Eltex dress crafted at prize counter (BG_Research_HighQueenEltex). -->
+  <!-- Every suit, dress, bodysuit and leotard is in the main outfit slot (Middle): one at a time. Stockings are OnSkin (legs), ears, hairbands and hats Overhead. -->
+
+  <!-- Phase suit: main outfit slot (Middle) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_HighQueenPhaseSuit</defName>
+    <label>empress bunny phase suit</label>
+    <description>An armored empress leotard with engraved plates and a faceted chest gem. Its phase-woven lining diverts kinetic force into a small dimensional fold. Favored by the Empress's inner guard.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/HighQueenPhaseSuit/HighQueenPhaseSuit</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>75000</WorkToMake>
+      <MaxHitPoints>350</MaxHitPoints>
+      <MarketValue>2950</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>3.0</Mass>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Sharp>1.00</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.50</ArmorRating_Heat>
+      <Insulation_Cold>10</Insulation_Cold>
+      <Insulation_Heat>10</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <ComponentSpacer>4</ComponentSpacer>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/HighQueenPhaseSuit/HighQueenPhaseSuit</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>HighQueenApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <!-- Command dress: main outfit slot (Middle) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_HighQueenCommandDress</defName>
+    <label>empress bunny command dress</label>
+    <description>An Empress's ceremonial war dress, with a filigreed corset, jeweled house emblem and tiered lace skirt. It is the Union master weavers' finest eltex work, concentrating the wearer's psychic presence across the battlefield.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/HighQueenCommandDress/HighQueenCommandDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>100000</WorkToMake>
+      <MaxHitPoints>255</MaxHitPoints>
+      <MarketValue>2150</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>2.5</Mass>
+      <ArmorRating_Blunt>0.33</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.55</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.23</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold>
+      <Insulation_Heat>8</Insulation_Heat>
+      <PsychicSensitivity>0.30</PsychicSensitivity>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1</PawnBeauty>
+      <SocialImpact>0.16</SocialImpact>
+      <NegotiationAbility>0.10</NegotiationAbility>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/HighQueenCommandDress/HighQueenCommandDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>HighQueenApparel</li>
+        <li>EltexApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <!-- Phase stockings: Inner, Legs -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_HighQueenPhaseStockings</defName>
+    <label>empress bunny phase stockings</label>
+    <description>Over-the-knee stockings crowned with metal-filigree bands. Woven with phase-shifted threads, they disperse the force of incoming strikes into harmless dimensional static.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/HighQueenPhaseStockings/HighQueenPhaseStockings</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>30000</WorkToMake>
+      <MaxHitPoints>180</MaxHitPoints>
+      <MarketValue>2150</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.8</Mass>
+      <ArmorRating_Blunt>0.24</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.51</ArmorRating_Sharp>
+      <Insulation_Cold>8</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.30</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/HighQueenPhaseStockings/HighQueenPhaseStockings</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>HighQueenApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <!-- Singularity breastplate: main outfit slot (Middle) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_HighQueenSingularityBreastplate</defName>
+    <label>empress bunny singularity breastplate</label>
+    <description>An ornate breastplate built around a large faceted gem. The stone contains a confined micro-singularity, whose gravitational field deflects incoming projectiles.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/HighQueenSingularityBreastplate/HighQueenSingularityBreastplate</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>90000</WorkToMake>
+      <MaxHitPoints>400</MaxHitPoints>
+      <MarketValue>3150</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>6.0</Mass>
+      <ArmorRating_Blunt>0.65</ArmorRating_Blunt>
+      <ArmorRating_Sharp>1.15</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.60</ArmorRating_Heat>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>-0.10</MoveSpeed>
+      <PawnBeauty>1</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <ComponentSpacer>5</ComponentSpacer>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/HighQueenSingularityBreastplate/HighQueenSingularityBreastplate</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>HighQueenApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <!-- Empress Dress: main outfit slot (Middle) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_HighQueenDress</defName>
+    <label>empress bunny dress</label>
+    <description>A tailored court dress featuring baroque filigree scrollwork across the bodice, delicate lace along the neckline and hem, and a prominent chest gem. Worn by the Empress's ceremonial retinue and off-duty royal guards.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/HighQueenDress/HighQueenDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>80000</WorkToMake>
+      <MaxHitPoints>255</MaxHitPoints>
+      <MarketValue>2150</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>2.2</Mass>
+      <ArmorRating_Blunt>0.33</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.55</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.23</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold>
+      <Insulation_Heat>7</Insulation_Heat>
+      <PsychicSensitivity>0.20</PsychicSensitivity>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1</PawnBeauty>
+      <SocialImpact>0.16</SocialImpact>
+      <NegotiationAbility>0.10</NegotiationAbility>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/HighQueenDress/HighQueenDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>HighQueenApparel</li>
+        <li>EltexApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <!-- Empress Leotard: main outfit slot (Middle) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_HighQueenLeotard</defName>
+    <label>empress bunny leotard</label>
+    <description>An empress leotard with baroque metalwork, lace edging and a crown emblem. The phase-threaded lining makes it comfortable despite its ornamentation and gives it substantial protection.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/HighQueenLeotard/HighQueenLeotard</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>40000</WorkToMake>
+      <MaxHitPoints>300</MaxHitPoints>
+      <MarketValue>2150</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.6</Mass>
+      <ArmorRating_Blunt>0.39</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.27</ArmorRating_Heat>
+      <Insulation_Cold>3</Insulation_Cold>
+      <Insulation_Heat>5</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/HighQueenLeotard/HighQueenLeotard</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>HighQueenApparel</li>
+      </tags>
+    </apparel>
+    <!-- has see-through parts (lace, mesh, sheer panels): worn, it is drawn blended, dyed, with the trim in its own colours
+         (TranslucentApparel.cs; the worn masks are written for that shader by tools/sprite_forge/dye_masks.py, SEE_THROUGH) -->
+    <modExtensions>
+      <li Class="BunnygirlRace.TranslucentApparel">
+        <tinted>true</tinted>
+        <trims>true</trims>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- Crown: Overhead -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_HighQueenCrown</defName>
+    <label>empress bunny crown</label>
+    <description>A compact crown of filigreed metal and faceted gems, balanced to sit between bunny ears. A sign of the House's highest authority.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/HighQueenCrown/HighQueenCrown</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>50000</WorkToMake>
+      <MaxHitPoints>120</MaxHitPoints>
+      <MarketValue>2150</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.5</Mass>
+      <ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+      <PsychicSensitivity>0.20</PsychicSensitivity>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/HighQueenCrown/HighQueenCrown</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <!-- small headwear: keep hair and bunny ears visible underneath -->
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>HighQueenApparel</li>
+        <li>EltexApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <!-- Maid dress: main outfit slot (Middle) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_HighQueenMaidDress</defName>
+    <label>empress bunny maid dress</label>
+    <description>A palatial maid uniform combining a gem-set filigree bodice with a layered lace skirt, puffed sleeves, and a fine lace apron. Reserved for the personal chambermaids who attend the Empress herself.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/HighQueenMaidDress/HighQueenMaidDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>70000</WorkToMake>
+      <MaxHitPoints>215</MaxHitPoints>
+      <MarketValue>2150</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>2.0</Mass>
+      <ArmorRating_Blunt>0.28</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.46</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.19</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold>
+      <Insulation_Heat>7</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1</PawnBeauty>
+      <CleaningSpeed>0.30</CleaningSpeed>
+      <CookSpeed>0.15</CookSpeed>
+      <PlantWorkSpeed>0.30</PlantWorkSpeed>
+      <PlantHarvestYield>0.15</PlantHarvestYield>
+      <CarryingCapacity>30</CarryingCapacity>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/HighQueenMaidDress/HighQueenMaidDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>HighQueenApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <!-- empress bunny gala dress: role apparel for Ideology leaders (tag BG_LeaderDress, Patches/BG_RoleApparel.xml) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_HighQueenGalaDress</defName>
+    <label>empress bunny gala dress</label>
+    <description>The pinnacle of Casino Union haute couture: an asymmetric gown of baroque filigree, fine lace, and faceted gems whose skirt falls to the ankle on one side and parts high up the thigh on the other. Unsuited for combat, it radiates sovereign authority in any negotiation and serves as supreme ceremonial attire for an ideoligion's leader.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/HighQueenGalaDress/HighQueenGalaDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2.5</Beauty>
+      <WorkToMake>100000</WorkToMake>
+      <MaxHitPoints>255</MaxHitPoints>
+      <MarketValue>3220</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>2.2</Mass>
+      <ArmorRating_Blunt>0.23</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.39</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.16</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold>
+      <Insulation_Heat>7</Insulation_Heat>
+      <PsychicSensitivity>0.20</PsychicSensitivity>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1.25</PawnBeauty>
+      <SocialImpact>0.24</SocialImpact>
+      <NegotiationAbility>0.24</NegotiationAbility>
+      <TradePriceImprovement>0.12</TradePriceImprovement>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGold>4</BG_Item_ChipGold>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/HighQueenGalaDress/HighQueenGalaDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>HighQueenApparel</li>
+        <li>EltexApparel</li>
+        <li>BG_LeaderDress</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <!-- empress lace mantle: a sheer outer layer (Shell) - warmth both ways, beauty, a little armor and casino-hostess trade
+       bonuses; drawn see-through (TranslucentApparel, tinted by dye or material) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_HighQueenLaceMantle</defName>
+    <label>empress lace mantle</label>
+    <description>A floor-length sheer lace mantle edged in metal filigree and clasped at the throat with a faceted gem. It leaves the court dress beneath on display while protecting its wearer from extreme temperatures.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/HighQueenLaceMantle/HighQueenLaceMantle</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2.5</Beauty>
+      <WorkToMake>80000</WorkToMake>
+      <MaxHitPoints>178</MaxHitPoints>
+      <MarketValue>2576</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.0</Mass>
+      <ArmorRating_Blunt>0.10</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.16</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.07</ArmorRating_Heat>
+      <Insulation_Cold>14</Insulation_Cold>
+      <Insulation_Heat>7</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.20</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.20</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.20</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.75</PawnBeauty>
+      <SocialImpact>0.12</SocialImpact>
+      <NegotiationAbility>0.12</NegotiationAbility>
+      <TradePriceImprovement>0.06</TradePriceImprovement>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <costStuffCount>40</costStuffCount>
+    <costList>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/HighQueenLaceMantle/HighQueenLaceMantle</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <shellRenderedBehindHead>true</shellRenderedBehindHead>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>HighQueenApparel</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.TranslucentApparel">
+        <tinted>true</tinted>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_GamblingHabit.label>ギャンブル習慣</BG_GamblingHabit.label>
+  <BG_GamblingHabit.description>賭け事を重ねてついた習慣。深まるほど、運のいい一晩をきっかけに依存へ進みやすくなる。卓から離れて過ごせば薄れていく。</BG_GamblingHabit.description>
+  <BG_GamblingHabit.stages.0.label>たまに</BG_GamblingHabit.stages.0.label>
+  <BG_GamblingHabit.stages.1.label>よく</BG_GamblingHabit.stages.1.label>
+  <BG_GamblingHabit.stages.2.label>のめり込み</BG_GamblingHabit.stages.2.label>
+  <BG_GamblingAddiction.label>ギャンブル依存症</BG_GamblingAddiction.label>
+  <BG_GamblingAddiction.description>賭け事をせずにはいられない状態。しないでいると苛立ち、集中力が落ち、喧嘩を起こすこともある。回復には長い間卓から離れる必要がある。</BG_GamblingAddiction.description>
+  <BG_GamblingAddiction.stages.1.label>離脱症状</BG_GamblingAddiction.stages.1.label>
+
+</LanguageData>

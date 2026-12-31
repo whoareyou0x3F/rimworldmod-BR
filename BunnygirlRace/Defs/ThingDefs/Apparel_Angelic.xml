@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== ANGELIC BUNNY APPAREL: between Queen (spacer) and Empress (ultra) ===== -->
+  <!-- Crafted at the prize counter with black chips (BG_Research_AngelicApparel). Painted in white, black and pink
+       only: not dyeable - their masks are blank (tools/sprite_forge/dye_masks.py) and they have no random colour, so
+       the colours stay as painted. Not made from a material: fixed stats, equal to the matching Empress
+       item made of steel. -->
+  <!-- Every suit, dress, bodysuit and leotard is in the main outfit slot (Middle): one at a time. Stockings are OnSkin (legs), ears, hairbands and hats Overhead. -->
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_AngelicSuit</defName>
+    <label>angelic bunny suit</label>
+    <description>A white satin bunny leotard edged in black, with a pale pink sash and small feathered wings at the shoulder blades. Worn by the Casino Union's "angels"—the handpicked attendants who watch over the house's most valued guests.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/AngelicSuit/AngelicSuit</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>48000</WorkToMake>
+      <MaxHitPoints>300</MaxHitPoints>
+      <MarketValue>1700</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>3.2</Mass>
+      <ArmorRating_Sharp>1.10</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.55</ArmorRating_Heat>
+      <Insulation_Cold>4</Insulation_Cold>
+      <Insulation_Heat>5</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>BG_LuxuryFabric</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <ComponentSpacer>3</ComponentSpacer>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/AngelicSuit/AngelicSuit</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>AngelicApparel</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel" />   <!-- always drawn white: the fabric sets nothing but its hit points and beauty -->
+      <li Class="BunnygirlRace.TranslucentApparel" />   <!-- the sheer panel and sash ends: worn, it is drawn blended, as painted (TranslucentApparel.cs) -->
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_AngelicDress</defName>
+    <label>angelic bunny dress</label>
+    <description>A flowing dress of white chiffon whose skirt falls in light, overlapping tiers like folded wings, accented with pink ribbons and a pair of small feathered wings at the back. Airy, graceful, and unmistakable on the upper floors.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/AngelicDress/AngelicDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>58000</WorkToMake>
+      <MaxHitPoints>255</MaxHitPoints>
+      <MarketValue>1100</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>2.2</Mass>
+      <ArmorRating_Sharp>0.93</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.39</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.46</ArmorRating_Heat>
+      <Insulation_Cold>7</Insulation_Cold>
+      <Insulation_Heat>7</Insulation_Heat>
+      <PsychicSensitivity>0.20</PsychicSensitivity>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1</PawnBeauty>
+      <SocialImpact>0.14</SocialImpact>
+      <NegotiationAbility>0.08</NegotiationAbility>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>BG_LuxuryFabric</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/AngelicDress/AngelicDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>AngelicApparel</li>
+        <li>EltexApparel</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel" />   <!-- always drawn white: the fabric sets nothing but its hit points and beauty -->
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_AngelicMaidDress</defName>
+    <label>angelic bunny maid dress</label>
+    <description>A crisp black-and-white maid uniform softened by puffed sleeves, a frilled pink apron, and a feather pin at the collar. Standard attire for the attendants who keep the high-roller suites immaculate.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/AngelicMaidDress/AngelicMaidDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>46000</WorkToMake>
+      <MaxHitPoints>215</MaxHitPoints>
+      <MarketValue>1100</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>2.0</Mass>
+      <ArmorRating_Sharp>0.79</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.33</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.39</ArmorRating_Heat>
+      <Insulation_Cold>7</Insulation_Cold>
+      <Insulation_Heat>7</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1</PawnBeauty>
+      <CleaningSpeed>0.25</CleaningSpeed>
+      <CookSpeed>0.12</CookSpeed>
+      <PlantWorkSpeed>0.25</PlantWorkSpeed>
+      <PlantHarvestYield>0.12</PlantHarvestYield>
+      <CarryingCapacity>25</CarryingCapacity>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>BG_LuxuryFabric</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/AngelicMaidDress/AngelicMaidDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>AngelicApparel</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel" />   <!-- always drawn white: the fabric sets nothing but its hit points and beauty -->
+      <li Class="BunnygirlRace.TranslucentApparel" />   <!-- the sheer skirt: worn, it is drawn blended, as painted (TranslucentApparel.cs) -->
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_AngelicStockings</defName>
+    <label>angelic bunny stockings</label>
+    <description>White over-the-knee stockings topped with a contrasting black band and a delicate pink feather charm.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/AngelicStockings/AngelicStockings</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>20000</WorkToMake>
+      <MaxHitPoints>180</MaxHitPoints>
+      <MarketValue>1100</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.6</Mass>
+      <ArmorRating_Sharp>0.73</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.28</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.11</ArmorRating_Heat>
+      <Insulation_Cold>9</Insulation_Cold>
+    </statBases>
+    <stuffCategories>
+      <li>BG_LuxuryFabric</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/AngelicStockings/AngelicStockings</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>AngelicApparel</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel" />   <!-- always drawn white: the fabric sets nothing but its hit points and beauty -->
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_AngelicHalo</defName>
+    <label>angelic bunny halo</label>
+    <description>A ring of softly glowing white light that floats above the head, between the ears. Eltex filaments spun into the ring sustain the luminescence and heighten the wearer's psychic sensitivity.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/AngelicHalo/AngelicHalo</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>26000</WorkToMake>
+      <MaxHitPoints>120</MaxHitPoints>
+      <MarketValue>1000</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.2</Mass>
+      <ArmorRating_Sharp>0.21</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.19</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.11</ArmorRating_Heat>
+      <PsychicSensitivity>0.12</PsychicSensitivity>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>BG_LuxuryFabric</li>
+    </stuffCategories>
+    <costStuffCount>15</costStuffCount>
+    <costList>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/AngelicHalo/AngelicHalo</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <!-- small headwear: hair and bunny ears stay visible -->
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>AngelicApparel</li>
+        <li>EltexApparel</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel" />   <!-- always drawn white: the fabric sets nothing but its hit points and beauty -->
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_AngelicBunnyEars</defName>
+    <label>angelic bunny ears</label>
+    <description>A feather-trimmed headband topped with white bunny ears, tipped in black and lined with soft pink.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/AngelicBunnyEars/AngelicBunnyEars</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>16000</WorkToMake>
+      <MaxHitPoints>140</MaxHitPoints>
+      <MarketValue>1100</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.3</Mass>
+      <ArmorRating_Sharp>0.53</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.21</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.11</ArmorRating_Heat>
+      <Insulation_Cold>3</Insulation_Cold>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>BG_LuxuryFabric</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/AngelicBunnyEars/AngelicBunnyEars</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>BG_BunnyEars</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>AngelicApparel</li>
+        <li>BunnyEars</li>
+      </tags>
+      <drawData>
+        <defaultData>
+          <layer>95</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>55</layer>
+        </dataNorth>
+      </drawData>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel" />   <!-- always drawn white: the fabric sets nothing but its hit points and beauty -->
+    </modExtensions>
+  </ThingDef>
+
+  <!-- angelic bunny gala dress: role apparel for Ideology leaders (tag BG_LeaderDress, Patches/BG_RoleApparel.xml) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_AngelicGalaDress</defName>
+    <label>angelic bunny gala dress</label>
+    <description>An asymmetric gala gown of feathered white chiffon and pale pink ribbon, draping to the ankle on one side and slit high on the other, with small wings poised at the back. It offers scant protection in a fight, but commands effortless grace at the negotiating table and serves as ceremonial attire for an ideoligion's leader.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/AngelicGalaDress/AngelicGalaDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2.5</Beauty>
+      <WorkToMake>72500</WorkToMake>
+      <MaxHitPoints>255</MaxHitPoints>
+      <MarketValue>1650</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>2.2</Mass>
+      <ArmorRating_Sharp>0.66</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.28</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.33</ArmorRating_Heat>
+      <Insulation_Cold>7</Insulation_Cold>
+      <Insulation_Heat>7</Insulation_Heat>
+      <PsychicSensitivity>0.20</PsychicSensitivity>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1.25</PawnBeauty>
+      <SocialImpact>0.21</SocialImpact>
+      <NegotiationAbility>0.20</NegotiationAbility>
+      <TradePriceImprovement>0.10</TradePriceImprovement>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>BG_LuxuryFabric</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipBlack>4</BG_Item_ChipBlack>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/AngelicGalaDress/AngelicGalaDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>AngelicApparel</li>
+        <li>EltexApparel</li>
+        <li>BG_LeaderDress</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel" />   <!-- always drawn white: the fabric sets nothing but its hit points and beauty -->
+    </modExtensions>
+  </ThingDef>
+
+  <!-- angelic sheer cape: a sheer outer layer (Shell) - warmth both ways, beauty, a little armor and casino-hostess trade
+       bonuses; drawn see-through (TranslucentApparel, tinted by dye or material) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_AngelicSheerCape</defName>
+    <label>angelic sheer cape</label>
+    <description>A gossamer white capelet edged with pink ribbons and a fringe of tiny feathers, worn open over the shoulders. Though sheer enough to leave the outfit beneath in full view, its treated weave tempers both desert sun and evening chill while lending the poised aura of an elite hostess.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/AngelicSheerCape/AngelicSheerCape</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2.5</Beauty>
+      <WorkToMake>58000</WorkToMake>
+      <MaxHitPoints>178</MaxHitPoints>
+      <MarketValue>1320</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.0</Mass>
+      <ArmorRating_Sharp>0.28</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.11</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.13</ArmorRating_Heat>
+      <Insulation_Cold>12</Insulation_Cold>
+      <Insulation_Heat>6</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.75</PawnBeauty>
+      <SocialImpact>0.10</SocialImpact>
+      <NegotiationAbility>0.10</NegotiationAbility>
+      <TradePriceImprovement>0.05</TradePriceImprovement>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>BG_LuxuryFabric</li>
+    </stuffCategories>
+    <costStuffCount>25</costStuffCount>
+    <costList>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/AngelicSheerCape/AngelicSheerCape</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <shellRenderedBehindHead>true</shellRenderedBehindHead>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>AngelicApparel</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel" />   <!-- always drawn white: the fabric sets nothing but its hit points and beauty -->
+      <li Class="BunnygirlRace.TranslucentApparel">
+        <tinted>true</tinted>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

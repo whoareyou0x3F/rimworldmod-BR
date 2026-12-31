@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Item_ChipWhite.label>白チップ</BG_Item_ChipWhite.label>
+  <BG_Item_ChipWhite.description>両替窓口でシルバーと引き換えに手に入る少額の白チップ。基本のルーレットやカードテーブルで賭けられるほか、再びシルバーへ換金することもできる。</BG_Item_ChipWhite.description>
+  <BG_Item_ChipRed.label>赤チップ</BG_Item_ChipRed.label>
+  <BG_Item_ChipRed.description>両替窓口でシルバーと交換できる赤のカジノチップ。ノーブルルーレットやカードテーブルでの勝負に使われるほか、景品交換所でノーブルバニー装備を取り寄せる際にも必要となる。</BG_Item_ChipRed.description>
+  <BG_Item_ChipGreen.label>緑チップ</BG_Item_ChipGreen.label>
+  <BG_Item_ChipGreen.description>両替窓口で手に入る高額の緑チップ。ロイヤルルーレットやカードテーブルでの賭けに使われ、景品交換所でロイヤルバニー装備を注文する際にも必要になる。</BG_Item_ChipGreen.description>
+  <BG_Item_ChipBlack.label>黒チップ</BG_Item_ChipBlack.label>
+  <BG_Item_ChipBlack.description>ユニオンの保安刻印が埋め込まれた重い黒のVIPチップ。シルバーでは買えず、上流の宿泊客、ユニオンのクエストや金庫からの支給で入手するか、許可証を使って緑チップから両替する。クイーンルーレット、カード、クイーン装備の注文に使う。</BG_Item_ChipBlack.description>
+  <BG_Item_ChipGold.label>金チップ</BG_Item_ChipGold.label>
+  <BG_Item_ChipGold.description>ユニオンで最も額面の高いカジノチップ。シルバーでは買えず、最上流の宿泊客から受け取るか、金チップの研究後に許可証を使って黒チップから両替する。最高額のルーレットやカードの賭け、エンプレス装備の注文に使う。</BG_Item_ChipGold.description>
+  <BG_Item_ExchangePermit.label>ユニオン両替許可証</BG_Item_ExchangePermit.label>
+  <BG_Item_ExchangePermit.description>カジノ・ユニオンの印章と赤い封蝋がある許可証。両替窓口で高額のチップに換える際に消費される。ユニオンの商人、クエスト、金庫からの支給で入手できる。</BG_Item_ExchangePermit.description>
+
+</LanguageData>

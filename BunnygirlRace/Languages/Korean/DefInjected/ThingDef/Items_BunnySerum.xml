@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Item_BunnySerum.label>바니 혈청</BG_Item_BunnySerum.label>
+  <BG_Item_BunnySerum.description>옛 카지노 기업의 유전공학자들이 블로우 당근을 바탕으로 개발한 유전자 재구축 주사기. 아직 바니걸이 아닌 인간에게 투여하면 여성 바니걸로 변이시키며, 상처와 흉터·질병·잃은 부위를 치유하고 최근 감정 기억과 포로 저항심, 노예 의지, 사상 믿음을 지운다. 혼수상태는 일으키지 않으며, 확고한 충성심은 없애지 못한다.\n\n시술 후에는 영구적인 블로우 당근 의존증과 잦은 당근 갈망이 남으며, 회복 혈청 같은 특수 치료로만 없앨 수 있다.</BG_Item_BunnySerum.description>
+  <BG_Item_BunnySerum.comps.CompUsable.useLabel>{0_label} 주사하기</BG_Item_BunnySerum.comps.CompUsable.useLabel>
+</LanguageData>

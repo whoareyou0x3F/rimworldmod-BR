@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Bunny apparel's worn beauty grows with its quality (StatPart_BG_ApparelQuality, Source/BunnygirlRaceMod/Beauty.cs). -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/StatDef[defName="PawnBeauty"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="PawnBeauty"]/parts</xpath>
+      <value>
+        <li Class="BunnygirlRace.StatPart_BG_ApparelQuality" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="PawnBeauty"]</xpath>
+      <value>
+        <parts>
+          <li Class="BunnygirlRace.StatPart_BG_ApparelQuality" />
+        </parts>
+      </value>
+    </nomatch>
+  </Operation>
+
+</Patch>

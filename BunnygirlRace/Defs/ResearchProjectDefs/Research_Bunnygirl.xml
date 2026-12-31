@@ -1,0 +1,773 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== BUNNYGIRL RESEARCH TREE — 30 nodes ===== -->
+  <!-- Tab: BunnygirlCasino (defined below) -->
+
+  <ResearchTabDef>
+    <defName>BG_ResearchTab_Casino</defName>
+    <label>Casino Union</label>
+  </ResearchTabDef>
+
+  <!-- ──────────────────────────────────────────────────── -->
+  <!-- NEOLITHIC TIER                                       -->
+  <!-- ──────────────────────────────────────────────────── -->
+
+  <ResearchProjectDef>
+    <defName>BG_Research_Roulette</defName>
+    <label>casino chips</label>
+    <description>Establish the foundation of a casino floor: the chip exchanger, where patrons buy in with silver and cash out their winnings, and the basic roulette table for white-chip wagers.</description>
+    <baseCost>400</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_PrizeCounter</defName>
+    <label>prize counter</label>
+    <description>Build a Union prize counter to order bunny weapons and complete outfits. Primitive carrot weapons require only materials. Every outfit set costs five chips; basic bunny clothing can also be sewn individually at a tailoring bench.</description>
+    <baseCost>400</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>2.40</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_CarrotCrop</defName>
+    <label>carrot cultivation</label>
+    <description>Cultivate the sweet, hardy orange carrot prized across bunnygirl houses. Harvested roots serve as kitchen staples, distillery mash, and dense stock for carved carrot weaponry.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>4.20</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- ──────────────────────────────────────────────────── -->
+  <!-- MEDIEVAL TIER                                        -->
+  <!-- ──────────────────────────────────────────────────── -->
+
+  <ResearchProjectDef>
+    <defName>BG_Research_NobleRoulette</defName>
+    <label>noble roulette</label>
+    <description>Construct the gilded noble roulette for red-chip stakes and authorize red-chip exchange at the cage.</description>
+    <baseCost>700</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_Roulette</li>
+    </prerequisites>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_CardTable</defName>
+    <label>card table</label>
+    <description>Build the baize-topped card table, where gamblers play heads-up against the house with any unlocked chip. Unlike the roulette wheel, a sharp player's Social skill tilts the odds.</description>
+    <baseCost>800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_NobleRoulette</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>0.60</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_NobleGear</defName>
+    <label>noble bunny gear</label>
+    <description>Unlock noble bunny attire and arms at the prize counter—corset suit, noble dress, maid dress, silk stockings, ornamental hat, ear headband, ceremonial rapier, card launcher, and eltex playing card—in exchange for red chips.</description>
+    <baseCost>800</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_NobleRoulette</li>
+      <li>BG_Research_PrizeCounter</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>2.40</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_CarrotWeapons</defName>
+    <label>carrot weapons</label>
+    <description>Unlock carrot weaponry at the prize counter—the carrot pike, carrot greatsword, and carrot whip—in exchange for carrots and red chips.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_NobleRoulette</li>
+      <li>BG_Research_CarrotCrop</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>1.20</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_BunnyAlcohol</defName>
+    <label>bunny cocktails</label>
+    <description>Master the art of fermenting and distilling carrot-based spirits behind the bar. Unlocks recipes for carrot liquor, bunny punch, carrot cocktail, and the dealer's special.</description>
+    <baseCost>600</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_CarrotCrop</li>
+    </prerequisites>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>4.20</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- ──────────────────────────────────────────────────── -->
+  <!-- INDUSTRIAL TIER                                      -->
+  <!-- ──────────────────────────────────────────────────── -->
+
+  <ResearchProjectDef>
+    <defName>BG_Research_RoyalRoulette</defName>
+    <label>royal roulette</label>
+    <description>Install the electrified royal roulette for green-chip action and authorize green-chip exchange at the cage.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_NobleRoulette</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_RoyalApparel</defName>
+    <label>royal bunny apparel</label>
+    <description>Unlock royal bunny attire at the prize counter—royal bunny suits, maid dresses, stockings, bulletproof bodysuits, security caps, and ear headbands—in exchange for green chips.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_RoyalRoulette</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>2.40</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_RoyalMelee</defName>
+    <label>royal melee weapons</label>
+    <description>Authorize royal bunny close-combat weaponry at the prize counter, including the standard-issue suppression baton carried by Casino Union floor security.</description>
+    <baseCost>800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_RoyalRoulette</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>1.20</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_BunnyFirearms</defName>
+    <label>bunny firearms</label>
+    <description>Unlock royal bunny firearms at the prize counter—pistol, SMG, assault rifle, sniper rifle, and minigun—built to house specifications, in exchange for green chips.</description>
+    <baseCost>1400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_RoyalRoulette</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>1.80</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_RoyalEltex</defName>
+    <label>royal eltex items</label>
+    <description>Weave psychic-focusing eltex threads into royal casino attire and weaponry at the prize counter, unlocking the royal eltex dress and royal playing card weapon.</description>
+    <baseCost>1100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_PrizeCounter</li>
+      <li>BG_Research_RoyalRoulette</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>3.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Research_MechMaid</defName>
+    <label>bunny maid mechs</label>
+    <description>Assemble the bunny maid mech, the tireless domestic android that keeps Casino Union halls swept and storerooms stocked.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_PrizeCounter</li>
+      <li>BasicMechtech</li>
+    </prerequisites>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>3.60</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Research_MechGuard</defName>
+    <label>casino security mechs</label>
+    <description>Field the first line of automated casino security: the light bunny ace mech armed with a twin-shot pistol for floor patrols, and the heavy-shotgun bunny breacher mech for close-quarters trouble.</description>
+    <baseCost>1800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_MechMaid</li>
+      <li>StandardMechtech</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>3.60</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- ──────────────────────────────────────────────────── -->
+  <!-- SPACER TIER                                          -->
+  <!-- ──────────────────────────────────────────────────── -->
+
+  <ResearchProjectDef>
+    <defName>BG_Research_QueenRoulette</defName>
+    <label>queen roulette</label>
+    <description>Build the queen roulette for black-chip wagers. Also allows green chips to be exchanged for black chips at the cage using a Union exchange permit. Gold-chip wagers become available after gold chips are researched.</description>
+    <baseCost>3000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_RoyalRoulette</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_QueenFirearms</defName>
+    <label>queen energy weapons</label>
+    <description>Unlock queen bunny energy weapons at the prize counter—laser pistol, charge SMG, charge rifle, and rail sniper—in exchange for black chips.</description>
+    <baseCost>3500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_BunnyFirearms</li>
+      <li>BG_Research_QueenRoulette</li>
+    </prerequisites>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>1.80</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_QueenMelee</defName>
+    <label>queen melee weapons</label>
+    <description>Unlock queen bunny melee weapons at the prize counter, including the high-voltage energy baton carried by VIP floor enforcers.</description>
+    <baseCost>2500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_RoyalMelee</li>
+      <li>BG_Research_QueenRoulette</li>
+    </prerequisites>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>1.20</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_QueenApparel</defName>
+    <label>queen bunny apparel</label>
+    <description>Unlock queen bunny outfits at the prize counter—queen bunny suits, maid dresses, stockings, bodysuits, and ear headbands—in exchange for black chips.</description>
+    <baseCost>3000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_QueenRoulette</li>
+    </prerequisites>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>2.40</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_QueenEltex</defName>
+    <label>queen eltex items</label>
+    <description>Unlock queen bunny eltex gear at the prize counter, including the psychically resonant host dress and the queen playing card weapon.</description>
+    <baseCost>3000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_QueenRoulette</li>
+      <li>BG_Research_PrizeCounter</li>
+    </prerequisites>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>3.00</researchViewY>
+  </ResearchProjectDef>
+
+
+  <!-- ──────────────────────────────────────────────────── -->
+  <!-- ULTRA TIER                                           -->
+  <!-- ──────────────────────────────────────────────────── -->
+
+  <ResearchProjectDef>
+    <defName>BG_Research_UltraChip</defName>
+    <label>gold chips</label>
+    <description>Unlock gold casino chips, the Union's highest denomination. Exchange black chips for gold with a Union exchange permit, wager them at the queen roulette or card table, and use them to order Empress equipment.</description>
+    <baseCost>5000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <techprintCount>1</techprintCount>
+    <techprintCommonality>1.5</techprintCommonality>
+    <heldByFactionCategoryTags>
+      <li>Outlander</li>
+    </heldByFactionCategoryTags>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_QueenRoulette</li>
+    </prerequisites>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_HighQueenFirearms</defName>
+    <label>empress firearms</label>
+    <description>Unlock empress ranged weaponry at the prize counter—plasma pistol, pulse carbine, disintegrator rifle, and heavy particle lance—in exchange for gold chips.</description>
+    <baseCost>6000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <techprintCount>2</techprintCount>
+    <techprintCommonality>1.5</techprintCommonality>
+    <heldByFactionCategoryTags>
+      <li>Outlander</li>
+    </heldByFactionCategoryTags>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_QueenFirearms</li>
+      <li>BG_Research_UltraChip</li>
+    </prerequisites>
+    <researchViewX>5.00</researchViewX>
+    <researchViewY>1.80</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_HighQueenMelee</defName>
+    <label>empress melee weapons</label>
+    <description>Unseal the phase whip, the signature weapon of the Empress's personal executioners, whose phase-shifting lash slips past conventional armor plating.</description>
+    <baseCost>5000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <techprintCount>1</techprintCount>
+    <techprintCommonality>1.5</techprintCommonality>
+    <heldByFactionCategoryTags>
+      <li>Outlander</li>
+    </heldByFactionCategoryTags>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_QueenMelee</li>
+      <li>BG_Research_UltraChip</li>
+    </prerequisites>
+    <researchViewX>5.00</researchViewX>
+    <researchViewY>1.20</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_HighQueenApparel</defName>
+    <label>empress apparel</label>
+    <description>Unlock empress regalia at the prize counter—phase suit, phase stockings, leotard, maid dress, and singularity breastplate—in exchange for gold chips.</description>
+    <baseCost>6000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <techprintCount>2</techprintCount>
+    <techprintCommonality>1.5</techprintCommonality>
+    <heldByFactionCategoryTags>
+      <li>Outlander</li>
+    </heldByFactionCategoryTags>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_UltraChip</li>
+    </prerequisites>
+    <researchViewX>5.00</researchViewX>
+    <researchViewY>2.40</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_HighQueenEltex</defName>
+    <label>empress eltex items</label>
+    <description>Attain the zenith of Casino Union couture at the prize counter: the Empress command dress and ultimate playing card weapon, spun from eltex and exchanged for gold chips.</description>
+    <baseCost>6000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <techprintCount>1</techprintCount>
+    <techprintCommonality>1.5</techprintCommonality>
+    <heldByFactionCategoryTags>
+      <li>Outlander</li>
+    </heldByFactionCategoryTags>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_UltraChip</li>
+      <li>BG_Research_HighQueenApparel</li>
+    </prerequisites>
+    <researchViewX>6.00</researchViewX>
+    <researchViewY>2.40</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- bunny serum (Items_BunnySerum.xml): the top of the casino's gene-craft. Union techprints only (UnionTechprints.cs) -->
+  <ResearchProjectDef>
+    <defName>BG_Research_BunnySerum</defName>
+    <label>bunny serum</label>
+    <description>Uncover the old Union's most closely guarded formula: a blow-carrot gene serum that permanently rewrites a human's xenotype into a bunnygirl. Synthesized at the drug lab, the transformation leaves the subject bound to a lifelong blow-carrot dependency and an unshakeable craving for carrots.</description>
+    <baseCost>9000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <techprintCount>2</techprintCount>
+    <techprintCommonality>1</techprintCommonality>
+    <heldByFactionCategoryTags>
+      <li>Outlander</li>
+    </heldByFactionCategoryTags>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_HighQueenEltex</li>
+      <li>BG_Research_BlowCarrot</li>
+      <li>Xenogermination</li>
+    </prerequisites>
+    <researchViewX>7.00</researchViewX>
+    <researchViewY>2.40</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- ──────────────────────────────────────────────────── -->
+  <!-- HOSPITALITY (hostess work)                           -->
+  <!-- ──────────────────────────────────────────────────── -->
+
+  <ResearchProjectDef>
+    <defName>BG_Research_Hospitality</defName>
+    <label>bunny hospitality</label>
+    <description>Train floor hostesses and open the maid café table, where a hostess pours tea, serves cake, and offers warm conversation to colonists on break. Also unlocks the bunny bar once bunny cocktails are researched.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_CarrotCrop</li>
+    </prerequisites>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>4.80</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_BlowCarrot</defName>
+    <label>blow carrot cultivation</label>
+    <description>Cultivate the elusive blue blow carrot, a psychite-laced delicacy requiring an expert hand (Plants 10) to sow. Unlocks decadent party dishes craved by hotel guests each evening, as well as drug-lab processing into blow powder and refined yayo (with psychite refining).</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_Hospitality</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>5.40</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_VIPLounge</defName>
+    <label>VIP lounge</label>
+    <description>Build the VIP hostess table, a plush velvet booth where your most captivating hostess lavishes undivided attention on a single patron—the pinnacle of casino hospitality.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_Hospitality</li>
+      <li>BG_Research_RoyalRoulette</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>4.80</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_RouletteHacking</defName>
+    <label>roulette hacking</label>
+    <description>Master the art of rigging the house's own wheels. Unlocks covert tampering kits at the prize counter: rigged ball kits and noble loaded-wheel kits immediately, plus royal, queen, and quantum hacking modules as higher-tier wheels are researched. Each module weights 20 spins on a roulette of its tier or lower.</description>
+    <baseCost>700</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_NobleRoulette</li>
+      <li>BG_Research_PrizeCounter</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>0.60</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_WaFashion</defName>
+    <label>wa bunny fashion</label>
+    <description>Unlock the eastern-inspired Wa bunny line at the prize counter—a kimono-cut leotard, short furisode dress, tabi stockings, and kanzashi hairpin—in exchange for green chips.</description>
+    <baseCost>1400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <techprintCount>1</techprintCount>
+    <techprintCommonality>1.5</techprintCommonality>
+    <heldByFactionCategoryTags>
+      <li>Outlander</li>
+    </heldByFactionCategoryTags>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_RoyalApparel</li>
+    </prerequisites>
+    <researchViewX>3.50</researchViewX>
+    <researchViewY>3.60</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_AngelicApparel</defName>
+    <label>angelic bunny apparel</label>
+    <description>Unlock the coveted angelic bunny collection at the prize counter—suit, dress, maid dress, stockings, halo, and ear headband in white, black and pink—in exchange for black chips.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <techprintCount>2</techprintCount>
+    <techprintCommonality>1.5</techprintCommonality>
+    <heldByFactionCategoryTags>
+      <li>Outlander</li>
+    </heldByFactionCategoryTags>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_QueenApparel</li>
+    </prerequisites>
+    <researchViewX>4.50</researchViewX>
+    <researchViewY>3.60</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_ChipMint</defName>
+    <label>chip minting</label>
+    <description>Build a powered mint for white, red and green casino chips. It uses steel, plasteel and components, offering colonies with little silver another source of chips. The security systems in black and gold chips cannot be reproduced locally.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <techprintCount>1</techprintCount>
+    <techprintCommonality>1.5</techprintCommonality>
+    <heldByFactionCategoryTags>
+      <li>Outlander</li>
+    </heldByFactionCategoryTags>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_RoyalRoulette</li>
+      <li>BG_Research_RouletteHacking</li>
+    </prerequisites>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>0.60</researchViewY>
+  </ResearchProjectDef>
+
+
+  <!-- ===== HOTEL INTERIORS: one project per hotel decor tier (lantern 2 stars ... golden statue 5 stars) ===== -->
+
+  <ResearchProjectDef>
+    <defName>BG_Research_HotelInteriors</defName>
+    <label>hotel interiors</label>
+    <description>Appoint your halls in signature Union style with warm brass bunny lanterns and mirror-polished casino silver flooring—essential fixtures for any two-star establishment.</description>
+    <baseCost>600</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_Hospitality</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>5.40</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_CasinoFlorals</defName>
+    <label>casino florals</label>
+    <description>Arrange tall pedestals of fresh blossoms in signature house colors to grace the hotel lobby—a hallmark of three-star establishments and above.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_HotelInteriors</li>
+      <li>BG_Research_RoyalRoulette</li>
+    </prerequisites>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>5.40</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_ChampagneService</defName>
+    <label>champagne service</label>
+    <description>Erect a glittering champagne tower—a tiered pyramid of crystal coupes kept brimming through the night, and the centerpiece of any four-star resort.</description>
+    <baseCost>2500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_CasinoFlorals</li>
+      <li>BG_Research_VIPLounge</li>
+      <li>BG_Research_QueenRoulette</li>
+    </prerequisites>
+    <researchViewX>5.00</researchViewX>
+    <researchViewY>5.40</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_GoldenStatuary</defName>
+    <label>golden statuary</label>
+    <description>Cast the life-size golden statue of a crowned bunnygirl that graces the lobby of every five-star Union grand hotel. The master molds are a closely guarded Union secret and require a techprint.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Ultra</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <techprintCount>1</techprintCount>
+    <techprintCommonality>1.5</techprintCommonality>
+    <heldByFactionCategoryTags>
+      <li>Outlander</li>
+    </heldByFactionCategoryTags>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_ChampagneService</li>
+      <li>BG_Research_UltraChip</li>
+    </prerequisites>
+    <researchViewX>6.00</researchViewX>
+    <researchViewY>5.40</researchViewY>
+  </ResearchProjectDef>
+
+
+
+  <!-- ===== MAID MECHS (after bunny maid mechs = BG_Research_MechMaid) ===== -->
+
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Research_MechHeadMaid</defName>
+    <label>head maid mech</label>
+    <description>Construct the bunny head maid mech, an upgraded senior domestic unit programmed for fine culinary work alongside routine cleaning and hauling.</description>
+    <baseCost>2000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_MechMaid</li>
+      <li>StandardMechtech</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>4.20</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Research_MechSecret</defName>
+    <label>secret mech</label>
+    <description>Construct the bunny secret mech, a poised android hostess designed to tend the bunny bar and VIP booths. Each active unit on the map boosts hotel room rates by 10%, stacking up to three times.</description>
+    <baseCost>2500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_MechHeadMaid</li>
+      <li>BG_Research_VIPLounge</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>4.80</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- ===== SECURITY MECHS (after casino security mechs = BG_Research_MechGuard) ===== -->
+
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Research_MechHeavySecurity</defName>
+    <label>heavy security mechs</label>
+    <description>Deploy heavy automated enforcers: the bunny suppressor mech, built around a belt-fed machine gun, and the bunny overwatch mech, carrying a long-range scoped rifle.</description>
+    <baseCost>3000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_MechGuard</li>
+      <li>BG_Research_BunnyFirearms</li>
+      <li>HighMechtech</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>4.20</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Research_MechQueensBlade</defName>
+    <label>queen's blade mech</label>
+    <description>Build the queen's blade mech, the apex of Union floor security: a heavily armored, masked android assassin wielding a monosword.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_MechHeavySecurity</li>
+      <li>BG_Research_QueenMelee</li>
+    </prerequisites>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>4.20</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Research_MechSecretAgent</defName>
+    <label>secret agent mech</label>
+    <description>Construct the bunny secret agent mech, the covert combat twin of the secret hostess—an agile gunslinger armed with a suppressed pistol.</description>
+    <baseCost>3500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_MechHeavySecurity</li>
+      <li>BG_Research_MechSecret</li>
+      <li>BG_Research_QueenFirearms</li>
+    </prerequisites>
+    <researchViewX>5.00</researchViewX>
+    <researchViewY>4.20</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_WaInterior</defName>
+    <label>Wa interiors</label>
+    <description>Furnish rooms in the Wa style: tatami, paper lanterns, bonsai and gold-leaf folding screens. Adds the Wa style to the hotel room blueprints.</description>
+    <baseCost>900</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_HotelInteriors</li>
+    </prerequisites>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>6.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>BG_Research_MedInterior</defName>
+    <label>medieval interiors</label>
+    <description>Furnish rooms like an old keep: four-poster beds, tapestries, banners and a knight with ears. Adds the medieval style to the hotel room blueprints.</description>
+    <baseCost>900</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>BG_ResearchTab_Casino</tab>
+    <prerequisites>
+      <li>BG_Research_HotelInteriors</li>
+    </prerequisites>
+    <researchViewX>5.00</researchViewX>
+    <researchViewY>6.00</researchViewY>
+  </ResearchProjectDef>
+
+</Defs>

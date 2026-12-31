@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_MaidCafeTable.label>메이드 카페 테이블</BG_Building_MaidCafeTable.label>
+  <BG_Building_MaidCafeTable.description>레이스와 차, 당근 케이크로 차린 2인용 테이블. 접객원이 손님에게 차와 후식을 내며 말동무가 되어 준다. 최소 사교 기술 조건은 없다.</BG_Building_MaidCafeTable.description>
+
+  <BG_Building_Bar.label>바니 바</BG_Building_Bar.label>
+  <BG_Building_Bar.description>당근 증류주와 칵테일 셰이커를 갖춘 바. 사교 6 이상의 접객원이 술을 만들고 밤 동안 손님을 상대한다.</BG_Building_Bar.description>
+
+  <BG_Building_HostessTable.label>VIP 호스티스 테이블</BG_Building_HostessTable.label>
+  <BG_Building_HostessTable.description>얼음통의 샴페인과 벨벳 좌석을 갖춘 전용 부스. 사교 10 이상의 접객원이 손님 한 사람에게 집중한다. 다른 접객 시설보다 요금이 높고 손님에게 남는 인상도 깊다.</BG_Building_HostessTable.description>
+
+</LanguageData>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_QueenBunnySuit.label>퀸 바니 수트</BG_Apparel_QueenBunnySuit.label>
+  <BG_Apparel_QueenBunnySuit.description>오프숄더 시폰 프릴과 컷 크리스털 목걸이를 맞춘 스팽글 새틴 바니 수트. 유니온의 퀸들이 거액이 오가는 VIP 구역을 맡을 때 입는다.</BG_Apparel_QueenBunnySuit.description>
+
+  <BG_Apparel_QueenHostDress.label>퀸 바니 호스트 드레스</BG_Apparel_QueenHostDress.label>
+  <BG_Apparel_QueenHostDress.description>스팽글 새틴 보디스와 플레어 시폰 치마에 엘텍스 크리스털 목걸이를 더한 칵테일 드레스. 정신 감응 직물이 대화와 전투 감각을 돕는다. 유니온의 비공개 갈라를 맡는 접객원용이다.</BG_Apparel_QueenHostDress.description>
+
+  <BG_Apparel_QueenStockings.label>퀸 바니 스타킹</BG_Apparel_QueenStockings.label>
+  <BG_Apparel_QueenStockings.description>새틴 밴드와 크리스털 참으로 장식한 오버니 스타킹. 광택을 잃지 않으면서도 칼날을 튕겨낼 만큼 질긴 고강도 섬유로 직조되었다.</BG_Apparel_QueenStockings.description>
+
+  <BG_Apparel_QueenBodysuit.label>퀸 바니 바디수트</BG_Apparel_QueenBodysuit.label>
+  <BG_Apparel_QueenBodysuit.description>플라스틸 망사에 거울처럼 닦은 흉판과 크리스털 테두리를 얹은 경호용 바디수트. 예복에 어울리는 마감 덕분에 VIP 경호원이 공식 행사에서도 무장을 유지할 수 있다.</BG_Apparel_QueenBodysuit.description>
+
+  <BG_Apparel_QueenTiara.label>퀸 바니 티아라</BG_Apparel_QueenTiara.label>
+  <BG_Apparel_QueenTiara.description>바니 귀 사이에 맞도록 만든 광택 금속·컷 크리스털 티아라. 연결 마디마다 엘텍스를 엮었다. 유니온 갈라를 주관하는 퀸이 쓴다.</BG_Apparel_QueenTiara.description>
+
+  <BG_Apparel_QueenMaidDress.label>퀸 바니 메이드 드레스</BG_Apparel_QueenMaidDress.label>
+  <BG_Apparel_QueenMaidDress.description>크리스털 단추가 박힌 새틴 보디스와 짧은 플레어 스커트, 반짝이는 리본이 달린 짧은 앞치마로 구성된 모던 VIP 라운지 서버 드레스. 하이롤러 전용 프라이빗 부스를 전담하는 최상급 직원들이 착용한다.</BG_Apparel_QueenMaidDress.description>
+
+  <BG_Apparel_QueenGalaDress.label>퀸 바니 갈라 드레스</BG_Apparel_QueenGalaDress.label>
+  <BG_Apparel_QueenGalaDress.description>광택 새틴 위에 스팽글과 크리스털 라인스톤을 아낌없이 수놓은 비대칭 갈라 드레스. 한쪽은 바닥을 쓸고 반대쪽은 허벅지 높이까지 깊게 트여 있다. 전장이 아닌 하이롤러 갈라의 레드카펫을 위해 지어진 옷으로, 협상과 거래에서 시선을 사로잡으며 사상 지도자의 역할 의상으로도 손색이 없다.</BG_Apparel_QueenGalaDress.description>
+
+  <BG_Apparel_QueenSheerDuster.label>퀸 시스루 더스터</BG_Apparel_QueenSheerDuster.label>
+  <BG_Apparel_QueenSheerDuster.description>스팽글 테두리를 두른 바닥 길이의 시스루 더스터 코트. 카지노 플로어를 걸을 때마다 등 뒤로 우아하게 흩날리며, 안쪽 의상을 가리지 않으면서도 외부의 더위와 추위를 막아 주고 VIP 호스티스다운 세련된 권위를 더해 준다.</BG_Apparel_QueenSheerDuster.description>
+
+</LanguageData>

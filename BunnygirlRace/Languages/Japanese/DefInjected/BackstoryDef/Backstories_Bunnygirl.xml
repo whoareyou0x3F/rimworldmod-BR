@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Childhood_CasinoHeir.title>カジノの跡取り娘</BG_Childhood_CasinoHeir.title>
+  <BG_Childhood_CasinoHeir.titleShort>跡取り娘</BG_Childhood_CasinoHeir.titleShort>
+  <BG_Childhood_CasinoHeir.description>[PAWN_nameDef]はカジノ・ユニオンの内側で育った。礼儀と交渉を学び、困ったときにも愛想を崩さない習慣を身につけた。</BG_Childhood_CasinoHeir.description>
+  <BG_Childhood_WarrenChild.title>巣穴の子</BG_Childhood_WarrenChild.title>
+  <BG_Childhood_WarrenChild.titleShort>巣穴の子</BG_Childhood_WarrenChild.titleShort>
+  <BG_Childhood_WarrenChild.description>[PAWN_nameDef]はカジノの地下にある狭い従業員通路で育った。通風管で遊び、頭上を警備兵が通ると息を潜めて待った。</BG_Childhood_WarrenChild.description>
+  <BG_Childhood_DealerApprentice.title>見習いディーラー</BG_Childhood_DealerApprentice.title>
+  <BG_Childhood_DealerApprentice.titleShort>見習い</BG_Childhood_DealerApprentice.titleShort>
+  <BG_Childhood_DealerApprentice.description>[PAWN_nameDef]はカードを持てる年になると、年老いたイカサマ師に弟子入りした。偽のシャッフル、確率の計算、表情の読み方を繰り返し練習した。その頃の教えは今も役立っている。</BG_Childhood_DealerApprentice.description>
+  <BG_Childhood_StrayBunny.title>はぐれバニー</BG_Childhood_StrayBunny.title>
+  <BG_Childhood_StrayBunny.titleShort>はぐれ者</BG_Childhood_StrayBunny.titleShort>
+  <BG_Childhood_StrayBunny.description>ギャングの襲撃で親を失った[PAWN_nameDef]は、ユニオンから遠く離れた辺境の開拓者に引き取られた。食事を奪い合い、持ち物は自分で運べるだけにして育った。</BG_Childhood_StrayBunny.description>
+  <BG_Childhood_PerformerProdigy.title>天才パフォーマー</BG_Childhood_PerformerProdigy.title>
+  <BG_Childhood_PerformerProdigy.titleShort>神童</BG_Childhood_PerformerProdigy.titleShort>
+  <BG_Childhood_PerformerProdigy.description>[PAWN_nameDef]は拍子も取れない頃からユニオンの興行部門の舞台に立っていた。拍手に慣れ、どんな客も楽しませる術を覚えた。今も終演後の空っぽの劇場にいるのはつらい。</BG_Childhood_PerformerProdigy.description>
+  <BG_Childhood_SecurityBrat.title>警備隊の子</BG_Childhood_SecurityBrat.title>
+  <BG_Childhood_SecurityBrat.titleShort>警備隊の子</BG_Childhood_SecurityBrat.titleShort>
+  <BG_Childhood_SecurityBrat.description>[PAWN_nameDef]はカジノ警備隊の兵舎で育った。母は古参の警備隊長で、しつけに厳しかった。文字を読むより先に、拳銃の分解と外周の巡回を覚えた。</BG_Childhood_SecurityBrat.description>
+  <BG_Adulthood_CasinoSurvivor.title>カジノの生き残り</BG_Adulthood_CasinoSurvivor.title>
+  <BG_Adulthood_CasinoSurvivor.titleShort>生き残り</BG_Adulthood_CasinoSurvivor.titleShort>
+  <BG_Adulthood_CasinoSurvivor.description>[PAWN_nameDef]は長年のフロア経験以外、ほとんど何も持たずにユニオンの崩壊から逃れた。高額の賭場で客をあしらい、帳簿を合わせ、騒ぎの中でも落ち着いて働く術を身につけていた。</BG_Adulthood_CasinoSurvivor.description>
+  <BG_Adulthood_FloorDealer.title>フロアディーラー</BG_Adulthood_FloorDealer.title>
+  <BG_Adulthood_FloorDealer.titleShort>ディーラー</BG_Adulthood_FloorDealer.titleShort>
+  <BG_Adulthood_FloorDealer.description>[PAWN_nameDef]は長年カードを配り、客の緊張した仕草を見てきた。初対面でも懐具合を推し量れるようになったが、自分の考えは慣れた微笑みの裏に隠していた。</BG_Adulthood_FloorDealer.description>
+  <BG_Adulthood_SecurityVeteran.title>ベテランカジノ警備員</BG_Adulthood_SecurityVeteran.title>
+  <BG_Adulthood_SecurityVeteran.titleShort>ベテラン警備員</BG_Adulthood_SecurityVeteran.titleShort>
+  <BG_Adulthood_SecurityVeteran.description>[PAWN_nameDef]は十年以上、酔客を追い出し、カジノの金庫を守ってきた。追い詰められた賭博師が何をするかはよく知っている。制服の下には当時の傷跡が残る。</BG_Adulthood_SecurityVeteran.description>
+  <BG_Adulthood_ShowgirlStar.title>スターのショーガール</BG_Adulthood_ShowgirlStar.title>
+  <BG_Adulthood_ShowgirlStar.titleShort>ショーガール</BG_Adulthood_ShowgirlStar.titleShort>
+  <BG_Adulthood_ShowgirlStar.description>[PAWN_nameDef]はかつてカジノのレビューの看板役者だった。その名だけで宙域の富豪を呼べたが、契約に縛られ自由は少なかった。ユニオンの崩壊後は、報酬の出る辺境の舞台を渡り歩いて歌った。</BG_Adulthood_ShowgirlStar.description>
+  <BG_Adulthood_BackAlleyRunner.title>裏通りの運び屋</BG_Adulthood_BackAlleyRunner.title>
+  <BG_Adulthood_BackAlleyRunner.titleShort>運び屋</BG_Adulthood_BackAlleyRunner.titleShort>
+  <BG_Adulthood_BackAlleyRunner.description>[PAWN_nameDef]はカジノと辺境の裏社会を行き来し、封をした鞄、帳簿にないチップ、密輸品を運んだ。配達がこじれたときは、足の速さと口のうまさに救われた。</BG_Adulthood_BackAlleyRunner.description>
+  <BG_Adulthood_PitBossVeteran.title>ベテランピットボス</BG_Adulthood_PitBossVeteran.title>
+  <BG_Adulthood_PitBossVeteran.titleShort>ピットボス</BG_Adulthood_PitBossVeteran.titleShort>
+  <BG_Adulthood_PitBossVeteran.description>[PAWN_nameDef]はカジノの一区画を取り仕切り、ディーラーを指導し、カードカウンターを見つけ出していた。警備員が来る前に大半の揉め事を収め、声を荒らげることもほとんどなかった。</BG_Adulthood_PitBossVeteran.description>
+  <BG_Adulthood_ExiledEnforcer.title>追放された取り立て屋</BG_Adulthood_ExiledEnforcer.title>
+  <BG_Adulthood_ExiledEnforcer.titleShort>取り立て屋</BG_Adulthood_ExiledEnforcer.titleShort>
+  <BG_Adulthood_ExiledEnforcer.description>[PAWN_nameDef]はスプリンター・バニー・ギャングで借金を取り立てていたが、ある仕事を境に組織を離れた。焼印は焼き潰したものの、接近戦の習慣までは消せなかった。</BG_Adulthood_ExiledEnforcer.description>
+  <BG_Adulthood_CarrotFarmer.title>ニンジン農家</BG_Adulthood_CarrotFarmer.title>
+  <BG_Adulthood_CarrotFarmer.titleShort>農家</BG_Adulthood_CarrotFarmer.titleShort>
+  <BG_Adulthood_CarrotFarmer.description>[PAWN_nameDef]はカジノを辞め、辺境の農園で静かにニンジンを育てていた。スプリンターの略奪者に小屋を焼かれ、再び旅に出ることになった。</BG_Adulthood_CarrotFarmer.description>
+  <BG_Adulthood_CasinoMedic.title>カジノの医務官</BG_Adulthood_CasinoMedic.title>
+  <BG_Adulthood_CasinoMedic.titleShort>医務官</BG_Adulthood_CasinoMedic.titleShort>
+  <BG_Adulthood_CasinoMedic.description>[PAWN_nameDef]はユニオンのカジノの医務室で、飲み過ぎたVIPや負傷した警備員を診ていた。次の勤務までに処置を終え、患者の事情は口外しないようになった。</BG_Adulthood_CasinoMedic.description>
+  <BG_Adulthood_ChipArtisan.title>チップ職人</BG_Adulthood_ChipArtisan.title>
+  <BG_Adulthood_ChipArtisan.titleShort>職人</BG_Adulthood_ChipArtisan.titleShort>
+  <BG_Adulthood_ChipArtisan.description>[PAWN_nameDef]はユニオンの保安工房でチップを彫り、エルテックス糸入りの礼装を作っていた。わずかな誤差も許されない仕事だった。今も宝飾用の道具をベルベットに包んで持ち歩く。</BG_Adulthood_ChipArtisan.description>
+
+</LanguageData>

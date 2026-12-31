@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Plant_Carrot.label>胡蘿蔔</BG_Plant_Carrot.label>
+  <BG_Plant_Carrot.description>頑強且生長迅速的根莖作物，橙色根肉鮮亮爽脆。在溫帶土壤中長勢旺盛，無論湯鍋、調酒器，還是武器匠的固化槽，都能為兔女郎聚落派上用場。</BG_Plant_Carrot.description>
+  <BG_Item_Carrot.label>胡蘿蔔</BG_Item_Carrot.label>
+  <BG_Item_Carrot.description>剛從地裡拔出的胡蘿蔔，甘甜爽脆，可以直接拿著吃。除了烹飪，兔女郎工匠還會將根莖固化結晶，製成出乎意料的致命武器，或蒸餾成賭場雞尾酒。</BG_Item_Carrot.description>
+
+</LanguageData>

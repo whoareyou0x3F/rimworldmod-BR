@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_Mend_White.label>修补兔女郎服装（白筹码等级）</BG_Recipe_Mend_White.label>
+  <BG_Recipe_Mend_White.description>支付1枚白筹码，将白筹码等级的破旧兔女郎服装送交联盟裁缝。一天后送回奖品柜台旁。耐久恢复多少、品质如何变化，取决于修补结果。死者衣物只能交给匠师修补。</BG_Recipe_Mend_White.description>
+  <BG_Recipe_Mend_White.jobString>将兔女郎服装送去修补。</BG_Recipe_Mend_White.jobString>
+  <BG_Recipe_Mend_Red.label>修补兔女郎服装（红筹码等级）</BG_Recipe_Mend_Red.label>
+  <BG_Recipe_Mend_Red.description>支付1枚红筹码，将红筹码等级的破旧兔女郎服装送交联盟裁缝。一天后送回奖品柜台旁。耐久恢复多少、品质如何变化，取决于修补结果。死者衣物只能交给匠师修补。</BG_Recipe_Mend_Red.description>
+  <BG_Recipe_Mend_Red.jobString>将兔女郎服装送去修补。</BG_Recipe_Mend_Red.jobString>
+  <BG_Recipe_Mend_Green.label>修补兔女郎服装（绿筹码等级）</BG_Recipe_Mend_Green.label>
+  <BG_Recipe_Mend_Green.description>支付1枚绿筹码，将绿筹码等级的破旧兔女郎服装送交联盟裁缝。一天后送回奖品柜台旁。耐久恢复多少、品质如何变化，取决于修补结果。死者衣物只能交给匠师修补。</BG_Recipe_Mend_Green.description>
+  <BG_Recipe_Mend_Green.jobString>将兔女郎服装送去修补。</BG_Recipe_Mend_Green.jobString>
+  <BG_Recipe_Mend_Black.label>修补兔女郎服装（黑筹码等级）</BG_Recipe_Mend_Black.label>
+  <BG_Recipe_Mend_Black.description>支付1枚黑筹码，将黑筹码等级的破旧兔女郎服装送交联盟裁缝。一天后送回奖品柜台旁。耐久恢复多少、品质如何变化，取决于修补结果。死者衣物只能交给匠师修补。</BG_Recipe_Mend_Black.description>
+  <BG_Recipe_Mend_Black.jobString>将兔女郎服装送去修补。</BG_Recipe_Mend_Black.jobString>
+  <BG_Recipe_Mend_Gold.label>修补兔女郎服装（金筹码等级）</BG_Recipe_Mend_Gold.label>
+  <BG_Recipe_Mend_Gold.description>支付1枚金筹码，将金筹码等级的破旧兔女郎服装送交联盟裁缝。一天后送回奖品柜台旁。耐久恢复多少、品质如何变化，取决于修补结果。死者衣物只能交给匠师修补。</BG_Recipe_Mend_Gold.description>
+  <BG_Recipe_Mend_Gold.jobString>将兔女郎服装送去修补。</BG_Recipe_Mend_Gold.jobString>
+  <BG_Recipe_ArtisanMend_White.label>匠师修补兔女郎服装（白筹码等级）</BG_Recipe_ArtisanMend_White.label>
+  <BG_Recipe_ArtisanMend_White.description>支付2枚白筹码，将白筹码等级的破旧或死者穿过的兔女郎服装送交联盟匠师。一天后送回奖品柜台旁，并去除“死者衣物”状态。匠师比普通裁缝失败更少、大成功更多，即使失败也不会降低品质。</BG_Recipe_ArtisanMend_White.description>
+  <BG_Recipe_ArtisanMend_White.jobString>将兔女郎服装送交匠师修补。</BG_Recipe_ArtisanMend_White.jobString>
+  <BG_Recipe_ArtisanMend_Red.label>匠师修补兔女郎服装（红筹码等级）</BG_Recipe_ArtisanMend_Red.label>
+  <BG_Recipe_ArtisanMend_Red.description>支付2枚红筹码，将红筹码等级的破旧或死者穿过的兔女郎服装送交联盟匠师。一天后送回奖品柜台旁，并去除“死者衣物”状态。匠师比普通裁缝失败更少、大成功更多，即使失败也不会降低品质。</BG_Recipe_ArtisanMend_Red.description>
+  <BG_Recipe_ArtisanMend_Red.jobString>将兔女郎服装送交匠师修补。</BG_Recipe_ArtisanMend_Red.jobString>
+  <BG_Recipe_ArtisanMend_Green.label>匠师修补兔女郎服装（绿筹码等级）</BG_Recipe_ArtisanMend_Green.label>
+  <BG_Recipe_ArtisanMend_Green.description>支付2枚绿筹码，将绿筹码等级的破旧或死者穿过的兔女郎服装送交联盟匠师。一天后送回奖品柜台旁，并去除“死者衣物”状态。匠师比普通裁缝失败更少、大成功更多，即使失败也不会降低品质。</BG_Recipe_ArtisanMend_Green.description>
+  <BG_Recipe_ArtisanMend_Green.jobString>将兔女郎服装送交匠师修补。</BG_Recipe_ArtisanMend_Green.jobString>
+  <BG_Recipe_ArtisanMend_Black.label>匠师修补兔女郎服装（黑筹码等级）</BG_Recipe_ArtisanMend_Black.label>
+  <BG_Recipe_ArtisanMend_Black.description>支付2枚黑筹码，将黑筹码等级的破旧或死者穿过的兔女郎服装送交联盟匠师。一天后送回奖品柜台旁，并去除“死者衣物”状态。匠师比普通裁缝失败更少、大成功更多，即使失败也不会降低品质。</BG_Recipe_ArtisanMend_Black.description>
+  <BG_Recipe_ArtisanMend_Black.jobString>将兔女郎服装送交匠师修补。</BG_Recipe_ArtisanMend_Black.jobString>
+  <BG_Recipe_ArtisanMend_Gold.label>匠师修补兔女郎服装（金筹码等级）</BG_Recipe_ArtisanMend_Gold.label>
+  <BG_Recipe_ArtisanMend_Gold.description>支付2枚金筹码，将金筹码等级的破旧或死者穿过的兔女郎服装送交联盟匠师。一天后送回奖品柜台旁，并去除“死者衣物”状态。匠师比普通裁缝失败更少、大成功更多，即使失败也不会降低品质。</BG_Recipe_ArtisanMend_Gold.description>
+  <BG_Recipe_ArtisanMend_Gold.jobString>将兔女郎服装送交匠师修补。</BG_Recipe_ArtisanMend_Gold.jobString>
+
+</LanguageData>

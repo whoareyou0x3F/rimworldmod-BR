@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== INTERIOR SETS: Wa (Japanese) and medieval furniture beside the casino decor (Buildings_HotelDecor.xml). Art:
+       tools/furniture_gen.py, tools/tatami_floor.py. The room blueprints offer both as styles (HotelBlueprint.cs). For the
+       hotel's stars the small pieces count as a bunny lantern, the grand ones as a casino flower stand
+       (HotelStars.SetDecor). Tall pieces are drawn larger than their tile and raised, so they stand on it. ===== -->
+
+  <!-- ==================================================================== Wa -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_WaAndonLamp</defName>
+    <label>andon lamp</label>
+    <description>A lattice lantern papered in washi, with a small rabbit crest where the light shines through. Its glow is soft enough to sleep by.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Wa/WaAndonLamp</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.06,1.6)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.3</fillPercent>
+    <rotatable>false</rotatable>
+    <designationCategory>Joy</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsArt</li>
+    </thingCategories>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>2500</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.5</Flammability>
+      <Beauty>8</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>20</WoodLog>
+      <Cloth>5</Cloth>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_WaInterior</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(255,214,160,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_WaBonsaiStand</defName>
+    <label>bonsai stand</label>
+    <description>An old pine, kept small for longer than anyone here has been alive, on a dark lacquered stand. Guests lower their voices beside it.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Wa/WaBonsaiStand</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.06,1.53)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.3</fillPercent>
+    <rotatable>false</rotatable>
+    <designationCategory>Joy</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsArt</li>
+    </thingCategories>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>2500</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.5</Flammability>
+      <Beauty>16</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>30</WoodLog>
+      <BG_Item_ChipGreen>1</BG_Item_ChipGreen>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_WaInterior</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_WaShojiScreen</defName>
+    <label>shoji screen</label>
+    <description>A freestanding partition of light wood and washi paper. It divides a room without closing it, and turns whoever is behind it into a silhouette.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Wa/WaShojiScreen</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.06,1.47)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.3</fillPercent>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <designationCategory>Joy</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsArt</li>
+    </thingCategories>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>2500</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>14</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>40</WoodLog>
+      <Cloth>10</Cloth>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_WaInterior</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_WaByobuScreen</defName>
+    <label>byobu folding screen</label>
+    <description>Four panels of gold leaf painted with a full moon, pampas grass and two rabbits in mid-leap. The finest room in a Wa hotel is the one that has it.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Wa/WaByobuScreen</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.06,1.26)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.3</fillPercent>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <designationCategory>Joy</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsArt</li>
+    </thingCategories>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>6000</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.8</Flammability>
+      <Beauty>60</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>40</WoodLog>
+      <Gold>20</Gold>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_WaInterior</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="TableGatherSpotBase">
+    <defName>BG_Building_WaLowTable</defName>
+    <label>chabudai low table</label>
+    <description>A low table of pale, close-grained wood, made for tea, cards, and late suppers. People eat here when chairs face it.</description>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Wa/WaLowTable</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.3,1.28)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <staticSunShadowHeight>0</staticSunShadowHeight>      <!-- its shadow showed as a dark rim round the picture -->
+    <stuffCategories Inherit="False" />
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <designationCategory>Joy</designationCategory>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>1500</WorkToBuild>
+      <Mass>8</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>6</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>45</WoodLog>
+      <BG_Item_ChipRed>1</BG_Item_ChipRed>
+    </costList>
+    <building>
+      <paintable>false</paintable>
+    </building>
+    <researchPrerequisites>
+      <li>BG_Research_WaInterior</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BasicBedBase">
+    <defName>BG_Building_WaFutonBed</defName>
+    <label>double futon</label>
+    <description>A thick double futon on a low vermilion platform, under an indigo quilt of white cranes and one rabbit in a crest. The cranes stand for a long life. The rabbit stands for the odds. Sleeps two.</description>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Wa/WaFutonBed</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <!-- black masks (..._southm), as on the four-poster bed: the game's bedding tint stays off our quilt -->
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2.06,2.06)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <stuffCategories Inherit="False" />
+    <designationCategory>Joy</designationCategory>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>160</MaxHitPoints>
+      <WorkToBuild>6000</WorkToBuild>
+      <Mass>35</Mass>
+      <Beauty>36</Beauty>
+      <Comfort>0.84</Comfort>
+      <BedRestEffectiveness>1.05</BedRestEffectiveness>
+    </statBases>
+    <costList>
+      <WoodLog>70</WoodLog>
+      <Cloth>120</Cloth>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
+    <building>
+      <paintable>false</paintable>
+    </building>
+    <researchPrerequisites Inherit="False">
+      <li>BG_Research_WaInterior</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- A dresser for beds (Patches/BG_InteriorSets.xml adds it to their links); a bed takes this or a dresser, not both
+       (InteriorSets.cs). -->
+  <ThingDef ParentName="FurnitureWithQualityBase">
+    <defName>BG_Building_WaTansu</defName>
+    <label>tansu chest</label>
+    <description>A low chest of drawers in warm zelkova wood with black iron fittings and a rabbit on every lock. One drawer is always stuck, and it is always the one with the chips in it. Increases the comfort of nearby beds. Doesn't stack with a dresser.</description>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Wa/WaTansu</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.06,1.06)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>42</pathCost>
+    <castEdgeShadows>true</castEdgeShadows>
+    <surfaceType>Item</surfaceType>
+    <canOverlapZones>false</canOverlapZones>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <designationCategory>Joy</designationCategory>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>130</MaxHitPoints>
+      <WorkToBuild>3000</WorkToBuild>
+      <Mass>15</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>12</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>60</WoodLog>
+      <Steel>10</Steel>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <placeWorkers>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+    </placeWorkers>
+    <building>
+      <paintable>false</paintable>
+    </building>
+    <researchPrerequisites>
+      <li>BG_Research_WaInterior</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Facility">
+        <statOffsets>
+          <Comfort>0.05</Comfort>
+        </statOffsets>
+        <maxSimultaneous>1</maxSimultaneous>
+        <maxDistance>6</maxDistance>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- ==================================================================== medieval -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_MedCandelabra</defName>
+    <label>iron candelabra</label>
+    <description>A wrought-iron candelabra with five beeswax candles and a rabbit's head worked into the stem. The candles are replaced each morning; nobody admits to doing it.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Medieval/MedCandelabra</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.06,1.7)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.3</fillPercent>
+    <rotatable>false</rotatable>
+    <designationCategory>Joy</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsArt</li>
+    </thingCategories>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>2500</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.2</Flammability>
+      <Beauty>8</Beauty>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_MedInterior</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(255,200,130,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_MedBanner</defName>
+    <label>heraldic banner</label>
+    <description>A swallow-tailed banner in green and cream, a golden rabbit rearing across it. Every hotel has a history. This one has it embroidered.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Medieval/MedBanner</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.06,1.83)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.3</fillPercent>
+    <rotatable>false</rotatable>
+    <designationCategory>Joy</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsArt</li>
+    </thingCategories>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>2500</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>16</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>15</WoodLog>
+      <Cloth>30</Cloth>
+      <BG_Item_ChipGreen>1</BG_Item_ChipGreen>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_MedInterior</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_MedArmorStatue</defName>
+    <label>rabbit knight armor</label>
+    <description>A polished suit of plate standing guard on an oak plinth, its helmet forged with a pair of tall steel ears. It has never moved, whatever the night porter says.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Medieval/MedArmorStatue</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.06,2.06)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.3</fillPercent>
+    <rotatable>false</rotatable>
+    <designationCategory>Joy</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsArt</li>
+    </thingCategories>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>6000</WorkToBuild>
+      <Mass>40</Mass>
+      <Flammability>0.1</Flammability>
+      <Beauty>50</Beauty>
+    </statBases>
+    <costList>
+      <Steel>80</Steel>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_MedInterior</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_MedTapestry</defName>
+    <label>rabbit tapestry</label>
+    <description>A woven tapestry on a turned oak frame: a white rabbit among gold flowers on a deep red field. It took one weaver most of a winter.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Medieval/MedTapestry</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.06,1.76)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.3</fillPercent>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <designationCategory>Joy</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsArt</li>
+    </thingCategories>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>6000</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>32</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>30</WoodLog>
+      <Cloth>60</Cloth>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_MedInterior</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BasicBedBase">
+    <defName>BG_Building_MedCanopyBed</defName>
+    <label>four-poster bed</label>
+    <description>A grand carved oak bed with red velvet drawn back at its posts, a gold-edged quilt and a rabbit on every bedpost. Sleeps two, and flatters both.</description>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Medieval/MedCanopyBed</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <!-- the game tints every bed without a material in its bedding colour; the black masks (..._southm) keep ours as painted -->
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2.06,2.06)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <staticSunShadowHeight>0</staticSunShadowHeight>
+    <stuffCategories Inherit="False" />
+    <designationCategory>Joy</designationCategory>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>8000</WorkToBuild>
+      <Mass>60</Mass>
+      <Beauty>40</Beauty>
+      <Comfort>0.85</Comfort>
+      <BedRestEffectiveness>1.05</BedRestEffectiveness>
+    </statBases>
+    <costList>
+      <WoodLog>120</WoodLog>
+      <Cloth>80</Cloth>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
+    <building>
+      <paintable>false</paintable>
+    </building>
+    <researchPrerequisites Inherit="False">
+      <li>BG_Research_MedInterior</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- An end table for beds, as the tansu is a dresser. -->
+  <ThingDef ParentName="FurnitureWithQualityBase">
+    <defName>BG_Building_MedChest</defName>
+    <label>oak chest</label>
+    <description>An iron-bound oak chest with paw prints carved around a very large lock. Nobody has the key, and everybody has a theory. Increases the comfort of a bed beside its head. Doesn't stack with an end table.</description>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Medieval/MedChest</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.06,1.06)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>30</pathCost>
+    <surfaceType>Item</surfaceType>
+    <canOverlapZones>false</canOverlapZones>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <designationCategory>Joy</designationCategory>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>140</MaxHitPoints>
+      <WorkToBuild>1800</WorkToBuild>
+      <Mass>12</Mass>
+      <Flammability>0.8</Flammability>
+      <Beauty>7</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>30</WoodLog>
+      <Steel>15</Steel>
+      <BG_Item_ChipRed>1</BG_Item_ChipRed>
+    </costList>
+    <placeWorkers>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+    </placeWorkers>
+    <building>
+      <paintable>false</paintable>
+    </building>
+    <researchPrerequisites>
+      <li>BG_Research_MedInterior</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Facility">
+        <statOffsets>
+          <Comfort>0.05</Comfort>
+        </statOffsets>
+        <maxSimultaneous>1</maxSimultaneous>
+        <mustBePlacedAdjacentCardinalToBedHead>true</mustBePlacedAdjacentCardinalToBedHead>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="TableGatherSpotBase">
+    <defName>BG_Building_MedBanquetTable</defName>
+    <label>banquet table</label>
+    <description>A long trestle table of dark oak with a rabbit carved at each end—one for the head of the house, and one for whoever is paying. People eat here when chairs face it.</description>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Medieval/MedBanquetTable</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3.46,1.62)</drawSize>      <!-- the tabletop covers the tiles, the feet stand out below -->
+    </graphicData>
+    <size>(3,1)</size>
+    <staticSunShadowHeight>0</staticSunShadowHeight>
+    <stuffCategories Inherit="False" />
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <designationCategory>Joy</designationCategory>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>180</MaxHitPoints>
+      <WorkToBuild>2500</WorkToBuild>
+      <Mass>20</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>9</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>75</WoodLog>
+      <Steel>10</Steel>
+      <BG_Item_ChipRed>1</BG_Item_ChipRed>
+    </costList>
+    <building>
+      <paintable>false</paintable>
+    </building>
+    <researchPrerequisites>
+      <li>BG_Research_MedInterior</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Psy_PokerFace.label>포커페이스</BG_Psy_PokerFace.label>
+  <BG_Psy_PokerFace.description>정신 감응으로 표정이 흐트러지지 않고, 상대가 긴장할 때 보이는 버릇이 잘 읽힌다.</BG_Psy_PokerFace.description>
+  <BG_Psy_Marked.label>표적 지정됨</BG_Psy_Marked.label>
+  <BG_Psy_Marked.description>초능력 표적이 낙인찍힌 상태. 방어구의 빈틈이 훤히 드러나 모든 칼날과 총탄이 급소를 향해 빨려 들어간다.</BG_Psy_Marked.description>
+  <BG_Psy_Tranquilized.label>초능력 마취</BG_Psy_Tranquilized.label>
+  <BG_Psy_Tranquilized.description>초능력 마취 충격에 신경이 단숨에 차단되어 꿈조차 없는 깊은 잠에 빠져 있다.</BG_Psy_Tranquilized.description>
+</LanguageData>

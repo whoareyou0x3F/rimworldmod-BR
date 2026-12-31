@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BG_Job_HotelSleep.reportString>객실에서 자는 중.</BG_Job_HotelSleep.reportString>
+  <BG_Job_HotelDine.reportString>식당에서 식사하는 중.</BG_Job_HotelDine.reportString>
+  <BG_Job_HotelBar.reportString>바에서 한잔하는 중.</BG_Job_HotelBar.reportString>
+  <BG_Job_HotelLounge.reportString>휴게실에서 쉬는 중.</BG_Job_HotelLounge.reportString>
+  <BG_Job_HotelLobby.reportString>로비에서 쉬는 중.</BG_Job_HotelLobby.reportString>
+  <BG_Job_HotelRoom.reportString>객실에서 쉬는 중.</BG_Job_HotelRoom.reportString>
+  <BG_Job_HotelStroll.reportString>산책하는 중.</BG_Job_HotelStroll.reportString>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Role_GuestRoom.label>客房</BG_Role_GuestRoom.label>
+  <BG_Role_VipSuite.label>VIP套房</BG_Role_VipSuite.label>
+  <BG_Role_NobleSuite.label>貴族套房</BG_Role_NobleSuite.label>
+  <BG_Role_HighRollerSuite.label>豪客套房</BG_Role_HighRollerSuite.label>
+  <BG_Role_Casino.label>賭場</BG_Role_Casino.label>
+  <BG_Role_HotelLobby.label>飯店大堂</BG_Role_HotelLobby.label>
+
+</LanguageData>

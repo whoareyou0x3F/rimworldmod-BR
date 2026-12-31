@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_HighQueenPlasmaPistol.label>女皇级兔女郎等离子手枪</BG_Weapon_HighQueenPlasmaPistol.label>
+  <BG_Weapon_HighQueenPlasmaPistol.description>带金花丝和深红聚焦镜片的小型等离子手枪，由女皇执行官携带，可发射熔化轻甲的高温弹团。</BG_Weapon_HighQueenPlasmaPistol.description>
+  <BG_Weapon_HighQueenPulseCarbine.label>女皇级兔女郎脉冲卡宾枪</BG_Weapon_HighQueenPulseCarbine.label>
+  <BG_Weapon_HighQueenPulseCarbine.description>女皇突击队使用的金饰脉冲卡宾枪。机构低声鸣响，将相位能量以紧密短点射发出，对动力装甲也有杀伤力。</BG_Weapon_HighQueenPulseCarbine.description>
+  <BG_Weapon_HighQueenDisintegratorRifle.label>女皇级兔女郎解离步枪</BG_Weapon_HighQueenDisintegratorRifle.label>
+  <BG_Weapon_HighQueenDisintegratorRifle.description>华丽的长步枪，金筹码共振线圈沿细窄光束破坏原子键。正面命中后，几乎不会留下可辨认的组织，只有尚温的细灰。</BG_Weapon_HighQueenDisintegratorRifle.description>
+  <BG_Weapon_HighQueenHeavyLance.label>女皇级兔女郎重型粒子长枪</BG_Weapon_HighQueenHeavyLance.label>
+  <BG_Weapon_HighQueenHeavyLance.description>发给女皇宫廷近卫的金饰肩射粒子炮。充能电容经狭窄发射器放电，形成用于攻破金库防御和重型机械护盾的光束。</BG_Weapon_HighQueenHeavyLance.description>
+  <BG_Weapon_HighQueenPhaseWhip.label>女皇级兔女郎相位鞭</BG_Weapon_HighQueenPhaseWhip.label>
+  <BG_Weapon_HighQueenPhaseWhip.description>镶宝石的金柄投出柔韧的相位光丝。女皇宫廷的处刑人用它穿过坚硬装甲，再于装甲内部恢复实体接触。</BG_Weapon_HighQueenPhaseWhip.description>
+  <BG_Weapon_HighQueenPlayingCard.label>女皇级兔女郎扑克牌</BG_Weapon_HighQueenPlayingCard.label>
+  <BG_Weapon_HighQueenPlayingCard.description>晶体灵质切成的牌，表面覆有超导金。离开牌堆时发出轻微共鸣。心灵敏锐的投掷者能引导它绕过掩体、飞向目标。</BG_Weapon_HighQueenPlayingCard.description>
+  <BG_Bullet_HighQueenPlasma.label>等离子弹</BG_Bullet_HighQueenPlasma.label>
+  <BG_Bullet_HighQueenPulse.label>脉冲弹</BG_Bullet_HighQueenPulse.label>
+  <BG_Bullet_HighQueenDisintegrator.label>解离光束</BG_Bullet_HighQueenDisintegrator.label>
+  <BG_Bullet_HighQueenLance.label>粒子长枪光束</BG_Bullet_HighQueenLance.label>
+  <BG_Weapon_HighQueenPlasmaPistol.tools.grip.label>握把</BG_Weapon_HighQueenPlasmaPistol.tools.grip.label>
+  <BG_Weapon_HighQueenPulseCarbine.tools.stock.label>枪托</BG_Weapon_HighQueenPulseCarbine.tools.stock.label>
+  <BG_Weapon_HighQueenDisintegratorRifle.tools.stock.label>枪托</BG_Weapon_HighQueenDisintegratorRifle.tools.stock.label>
+  <BG_Weapon_HighQueenHeavyLance.tools.frame.label>框架</BG_Weapon_HighQueenHeavyLance.tools.frame.label>
+  <BG_Weapon_HighQueenPhaseWhip.tools.lash.label>鞭身</BG_Weapon_HighQueenPhaseWhip.tools.lash.label>
+  <BG_Weapon_HighQueenPhaseWhip.tools.handle.label>握柄</BG_Weapon_HighQueenPhaseWhip.tools.handle.label>
+  <BG_Weapon_HighQueenPlayingCard.tools.edge.label>刃缘</BG_Weapon_HighQueenPlayingCard.tools.edge.label>
+  <BG_Weapon_HighQueenPlasmaPistol.verbs.Verb_Shoot.label>女皇级兔女郎等离子手枪</BG_Weapon_HighQueenPlasmaPistol.verbs.Verb_Shoot.label>
+  <BG_Weapon_HighQueenPulseCarbine.verbs.Verb_Shoot.label>女皇级兔女郎脉冲卡宾枪</BG_Weapon_HighQueenPulseCarbine.verbs.Verb_Shoot.label>
+  <BG_Weapon_HighQueenDisintegratorRifle.verbs.Verb_Shoot.label>女皇级兔女郎解离步枪</BG_Weapon_HighQueenDisintegratorRifle.verbs.Verb_Shoot.label>
+  <BG_Weapon_HighQueenHeavyLance.verbs.Verb_Shoot.label>女皇级兔女郎重型粒子长枪</BG_Weapon_HighQueenHeavyLance.verbs.Verb_Shoot.label>
+  <BG_Weapon_HighQueenPlayingCard.verbs.Verb_Shoot.label>女皇级兔女郎扑克牌</BG_Weapon_HighQueenPlayingCard.verbs.Verb_Shoot.label>
+
+</LanguageData>

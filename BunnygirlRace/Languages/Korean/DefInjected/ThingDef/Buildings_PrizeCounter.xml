@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_PrizeCounter.label>경품 교환소</BG_Building_PrizeCounter.label>
+  <BG_Building_PrizeCounter.description>바니 무기와 의상 풀세트 주문, 메카노이드 정비, 의상 수선을 접수하는 카지노 유니온 창구. 재료를 넣어 주문하면 24시간 뒤 교환소 옆으로 완성품이 도착한다. 행성 밖 유니온 장인들이 제작하므로 주문자의 제작 기술은 품질에 영향을 주지 않는다.\n\n비용은 의상 풀세트 칩 5개, 메카노이드 정비 2개, 수선 1개, 장인 수선 2개이며, 칩 색은 품목에 따라 다르다. 주문은 한 번에 하나씩만 처리한다.\n\n유품 의상은 장인 수선으로만 맡길 수 있으며, 기본 바니 의상은 일반 재봉 작업대에서도 한 점씩 만들 수 있다.</BG_Building_PrizeCounter.description>
+
+</LanguageData>

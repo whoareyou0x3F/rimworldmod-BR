@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_QueenLaserPistol.label>女王级兔女郎激光手枪</BG_Weapon_QueenLaserPistol.label>
+  <BG_Weapon_QueenLaserPistol.description>珍珠色外壳的激光手枪，曲线适合藏进晚宴手包或大腿袜带。深受VIP区干员喜爱，发出的无声细光束会在目标倒上地毯前就把伤口烧封。</BG_Weapon_QueenLaserPistol.description>
+  <BG_Weapon_QueenChargeSMG.label>女王级兔女郎电荷冲锋枪</BG_Weapon_QueenChargeSMG.label>
+  <BG_Weapon_QueenChargeSMG.description>赌场女王贴身护卫携带的紧凑脉冲电荷冲锋枪，短得能在豪华轿车与私人电梯内转向。快速迸发的高能电荷弹能撕开个人护盾与防弹甲板。</BG_Weapon_QueenChargeSMG.description>
+  <BG_Weapon_QueenChargeRifle.label>女王级兔女郎电荷步枪</BG_Weapon_QueenChargeRifle.label>
+  <BG_Weapon_QueenChargeRifle.description>白色聚合物外壳、金色饰边的电荷步枪，是联盟精英金库卫兵的制式武器。平衡出色，适合持续交火，在各种交战距离都威力十足。</BG_Weapon_QueenChargeRifle.description>
+  <BG_Weapon_QueenRailSniper.label>女王级兔女郎磁轨狙击枪</BG_Weapon_QueenRailSniper.label>
+  <BG_Weapon_QueenRailSniper.description>专为联盟屋顶哨戒打造的磁加速狙击步枪。电容低鸣刚刚响起，超高速弹丸就已穿透路障与装甲，在一瞬间结束对峙。</BG_Weapon_QueenRailSniper.description>
+  <BG_Weapon_QueenEnergyBaton.label>女王级兔女郎能量警棍</BG_Weapon_QueenEnergyBaton.label>
+  <BG_Weapon_QueenEnergyBaton.description>金箍电击警棍，电容棍头闪烁蓝白电弧。顶层套房保安轻轻一点，就能让闹事VIP倒上软毯，基本完好无损——前提是心脏扛得住电压。</BG_Weapon_QueenEnergyBaton.description>
+  <BG_Weapon_QueenPlayingCard.label>女王级兔女郎扑克牌</BG_Weapon_QueenPlayingCard.label>
+  <BG_Weapon_QueenPlayingCard.description>以灵质晶体为芯的单分子聚合物扑克牌，在荷官指间泛着淡紫灵光，呼啸破空时能在轻甲上切出整齐窄缝。庄家总是赢家。</BG_Weapon_QueenPlayingCard.description>
+  <BG_Weapon_QueenLaserPistol.tools.grip.label>握把</BG_Weapon_QueenLaserPistol.tools.grip.label>
+  <BG_Weapon_QueenChargeSMG.tools.stock.label>枪托</BG_Weapon_QueenChargeSMG.tools.stock.label>
+  <BG_Weapon_QueenChargeRifle.tools.stock.label>枪托</BG_Weapon_QueenChargeRifle.tools.stock.label>
+  <BG_Weapon_QueenRailSniper.tools.stock.label>枪托</BG_Weapon_QueenRailSniper.tools.stock.label>
+  <BG_Weapon_QueenEnergyBaton.tools.handle.label>握柄</BG_Weapon_QueenEnergyBaton.tools.handle.label>
+  <BG_Weapon_QueenEnergyBaton.tools.tip.label>尖端</BG_Weapon_QueenEnergyBaton.tools.tip.label>
+  <BG_Weapon_QueenPlayingCard.tools.edge.label>刃缘</BG_Weapon_QueenPlayingCard.tools.edge.label>
+  <BG_Weapon_QueenLaserPistol.verbs.Verb_Shoot.label>女王级兔女郎激光手枪</BG_Weapon_QueenLaserPistol.verbs.Verb_Shoot.label>
+  <BG_Weapon_QueenChargeSMG.verbs.Verb_Shoot.label>女王级兔女郎电荷冲锋枪</BG_Weapon_QueenChargeSMG.verbs.Verb_Shoot.label>
+  <BG_Weapon_QueenChargeRifle.verbs.Verb_Shoot.label>女王级兔女郎电荷步枪</BG_Weapon_QueenChargeRifle.verbs.Verb_Shoot.label>
+  <BG_Weapon_QueenRailSniper.verbs.Verb_Shoot.label>女王级兔女郎磁轨狙击枪</BG_Weapon_QueenRailSniper.verbs.Verb_Shoot.label>
+  <BG_Weapon_QueenPlayingCard.verbs.Verb_Shoot.label>女王级兔女郎扑克牌</BG_Weapon_QueenPlayingCard.verbs.Verb_Shoot.label>
+  <BG_Bullet_QueenChargeSMG.label>电荷弹</BG_Bullet_QueenChargeSMG.label>
+  <BG_Bullet_QueenRail.label>磁轨弹丸</BG_Bullet_QueenRail.label>
+
+</LanguageData>

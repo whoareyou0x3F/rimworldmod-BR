@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Gambled.label>도박함</BG_Gambled.label>
+  <BG_WonBet.label>내기에서 이김</BG_WonBet.label>
+  <BG_HostessServed.label>호스티스로 접대함</BG_HostessServed.label>
+  <BG_GuestLeftHappy.label>호텔 손님이 만족하고 떠남</BG_GuestLeftHappy.label>
+  <BG_GuestDied.label>호텔 손님 사망</BG_GuestDied.label>
+  <BG_AteCarrotFood.label>당근 음식을 먹음</BG_AteCarrotFood.label>
+  <BG_AteNonCarrotMeal.label>당근 없는 식사를 함</BG_AteNonCarrotMeal.label>
+  <BG_Bunnified.label>누군가를 바니걸로 만듦</BG_Bunnified.label>
+
+</LanguageData>

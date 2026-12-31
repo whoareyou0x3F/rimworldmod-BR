@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Plant_Carrot.label>ニンジン</BG_Plant_Carrot.label>
+  <BG_Plant_Carrot.description>シャキッとした鮮やかなオレンジ色の果肉を持つ、丈夫で成長の早い根菜。温暖な土壌でよく育ち、バニーガールの居留地ではスープ鍋やカクテルシェイカーから、武器職人の硬化槽に至るまで幅広く重宝されている。</BG_Plant_Carrot.description>
+  <BG_Item_Carrot.label>ニンジン</BG_Item_Carrot.label>
+  <BG_Item_Carrot.description>抜きたての新鮮なニンジンで、そのままかじっても甘くて歯ごたえがある。料理に使われるだけでなく、バニーガールの職人たちはこの緻密な根を硬化・結晶化させて驚くほど殺傷力のある武器に加工したり、ハウスカクテルの材料にしたりする。</BG_Item_Carrot.description>
+
+</LanguageData>

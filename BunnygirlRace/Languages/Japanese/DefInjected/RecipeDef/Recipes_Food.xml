@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_CarrotStew.label>ニンジンシチューを作る</BG_Recipe_CarrotStew.label>
+  <BG_Recipe_CarrotStew.description>ぶつ切りにしたニンジンをコクのあるスープで柔らかく煮込み、体を温めるニンジンシチューを作ります。</BG_Recipe_CarrotStew.description>
+  <BG_Recipe_CarrotStew.jobString>ニンジンシチューを作っている。</BG_Recipe_CarrotStew.jobString>
+  <BG_Recipe_CarrotCake.label>キャロットケーキを作る</BG_Recipe_CarrotCake.label>
+  <BG_Recipe_CarrotCake.description>すりおろしたニンジンでしっとりとしたスポンジを焼き上げ、艶やかなシュガーグレーズで仕上げます。</BG_Recipe_CarrotCake.description>
+  <BG_Recipe_CarrotCake.jobString>キャロットケーキを焼いている。</BG_Recipe_CarrotCake.jobString>
+  <BG_Recipe_CasinoSnack.label>カジノのスナック盛り合わせを作る</BG_Recipe_CasinoSnack.label>
+  <BG_Recipe_CasinoSnack.description>ニンジン3本をパリッとしたスティックや一口サイズのおつまみに仕立てます。食事ではなく、勝負の合間に摘まむ娯楽用の軽食です。</BG_Recipe_CasinoSnack.description>
+  <BG_Recipe_CasinoSnack.jobString>カジノのスナックを用意している。</BG_Recipe_CasinoSnack.jobString>
+  <BG_Recipe_CarrotLiquor.label>ニンジン酒を醸造</BG_Recipe_CarrotLiquor.label>
+  <BG_Recipe_CarrotLiquor.description>発酵させたニンジンのもろみを蒸留し、ほのかな甘みが残る澄んだまろやかな蒸留酒を作ります。</BG_Recipe_CarrotLiquor.description>
+  <BG_Recipe_CarrotLiquor.jobString>ニンジン酒を醸造している。</BG_Recipe_CarrotLiquor.jobString>
+  <BG_Recipe_BunnyPunch.label>バニーパンチを作る</BG_Recipe_BunnyPunch.label>
+  <BG_Recipe_BunnyPunch.description>ニンジンの蒸留酒に鮮やかな果実エキスを合わせ、華やかなパーティーパンチに仕立てます。</BG_Recipe_BunnyPunch.description>
+  <BG_Recipe_BunnyPunch.jobString>バニーパンチを作っている。</BG_Recipe_BunnyPunch.jobString>
+  <BG_Recipe_CarrotCocktail.label>キャロットカクテルを作る</BG_Recipe_CarrotCocktail.label>
+  <BG_Recipe_CarrotCocktail.description>ニンジン酒にビターズと柑橘のピールを添えて氷とシェイクし、カジノフロア名物のハウスカクテルを作ります。</BG_Recipe_CarrotCocktail.description>
+  <BG_Recipe_CarrotCocktail.jobString>キャロットカクテルを作っている。</BG_Recipe_CarrotCocktail.jobString>
+  <BG_Recipe_DealerSpecial.label>ディーラーズスペシャルを作る</BG_Recipe_DealerSpecial.label>
+  <BG_Recipe_DealerSpecial.description>最後のテーブルが閉まった後、仕事明けのディーラーに振る舞われる伝統の強い一杯をステアします。</BG_Recipe_DealerSpecial.description>
+  <BG_Recipe_DealerSpecial.jobString>ディーラーズスペシャルを作っている。</BG_Recipe_DealerSpecial.jobString>
+  <BG_Recipe_LuxuryCarrotCocktail.label>高級キャロットカクテルを作る</BG_Recipe_LuxuryCarrotCocktail.label>
+  <BG_Recipe_LuxuryCarrotCocktail.description>熟成したニンジンの蒸留酒に希少なボタニカルエッセンスと金箔を浮かべ、VIPラウンジにふさわしい極上の一杯を作ります。</BG_Recipe_LuxuryCarrotCocktail.description>
+  <BG_Recipe_LuxuryCarrotCocktail.jobString>高級カクテルを作っている。</BG_Recipe_LuxuryCarrotCocktail.jobString>
+  <BG_Recipe_HighRollerReserve.label>ハイローラーリザーブを蒸留</BG_Recipe_HighRollerReserve.label>
+  <BG_Recipe_HighRollerReserve.description>ハウスのハイローラーのためだけに鍵付きで保管される、ベルベットのように滑らかで強烈な二回蒸留のリザーブ酒を仕上げます。</BG_Recipe_HighRollerReserve.description>
+  <BG_Recipe_HighRollerReserve.jobString>ハイローラーリザーブを蒸留している。</BG_Recipe_HighRollerReserve.jobString>
+  <BG_Recipe_HouseMoonshine.label>ハウスの密造酒を醸造</BG_Recipe_HouseMoonshine.label>
+  <BG_Recipe_HouseMoonshine.description>傷物のニンジンくずと砂糖を裏部屋の洗っていない蒸留器にかけ、荒っぽい密造酒を醸します。他に何が入ったかは聞かない方が身のためです。</BG_Recipe_HouseMoonshine.description>
+  <BG_Recipe_HouseMoonshine.jobString>密造酒を醸造している。</BG_Recipe_HouseMoonshine.jobString>
+  <BG_Recipe_RoastedCarrots.label>ローストキャロットを作る</BG_Recipe_RoastedCarrots.label>
+  <BG_Recipe_RoastedCarrots.description>丸ごとのニンジン5本を強火で焼き、自然な甘みを香ばしく引き出した手軽な一皿を作ります。</BG_Recipe_RoastedCarrots.description>
+  <BG_Recipe_RoastedCarrots.jobString>ニンジンを焼いている。</BG_Recipe_RoastedCarrots.jobString>
+
+</LanguageData>

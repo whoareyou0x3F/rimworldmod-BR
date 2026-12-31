@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Wa and angelic bunny apparel: made only of synthread, devilstrand or hyperweave (Patches/BG_LuxuryFabric.xml) -->
+  <StuffCategoryDef>
+    <defName>BG_LuxuryFabric</defName>
+    <label>luxury fabric</label>
+  </StuffCategoryDef>
+
+</Defs>

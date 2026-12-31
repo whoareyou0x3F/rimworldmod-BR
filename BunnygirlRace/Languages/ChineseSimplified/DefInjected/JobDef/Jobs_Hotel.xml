@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Job_HotelSleep.reportString>正在客房中睡觉。</BG_Job_HotelSleep.reportString>
+  <BG_Job_HotelDine.reportString>在餐厅用餐。</BG_Job_HotelDine.reportString>
+  <BG_Job_HotelBar.reportString>在酒吧喝酒。</BG_Job_HotelBar.reportString>
+  <BG_Job_HotelLounge.reportString>在娱乐室休息。</BG_Job_HotelLounge.reportString>
+  <BG_Job_HotelLobby.reportString>在大堂休息。</BG_Job_HotelLobby.reportString>
+  <BG_Job_HotelRoom.reportString>在客房休息。</BG_Job_HotelRoom.reportString>
+  <BG_Job_HotelStroll.reportString>散步。</BG_Job_HotelStroll.reportString>
+
+</LanguageData>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Bunny serum (BunnySerum.cs): turns a human into a bunnygirl by genes ===== -->
+  <!-- The bunnygirl xenotype's genes replace the pawn's xenotype (bunny ears, fluffy tail, carrot lover...), the body is
+       fully healed (every condition a healer mech serum fixes; bunnygirls can't use it), and it
+       leaves a chronic "bunny serum aftermath": a blow carrot dependence that never fades and fierce carrot cravings.
+       Very rare: no trader or reward carries it; it is made at the drug lab after top-tier research. -->
+  <ThingDef ParentName="MechSerumBase">
+    <defName>BG_Item_BunnySerum</defName>
+    <label>bunny serum</label>
+    <description>A single-use gene-altering injector developed from blow carrot by the old casino company's geneticists. Administered to a non-bunnygirl human, it rebuilds them into a female bunnygirl—restoring lost limbs, healing wounds, scars, and illnesses, and wiping recent emotional memories, prisoner resistance, slave will, and ideological certainty. It causes no coma, and unwavering loyalty remains.\n\nIt leaves a permanent blow carrot dependence and frequent carrot cravings that only a healer mech serum or similar miracle can cure.</description>
+    <graphicData>
+      <texPath>Things/Item/Special/MechSerumHealer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(255,150,210)</color>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+      <MarketValue>3000</MarketValue>
+    </statBases>
+    <thingCategories>
+      <li>Drugs</li>
+    </thingCategories>
+    <tradeability>Sellable</tradeability>
+    <!-- not in exotic traders' stock: the casino keeps it to itself -->
+    <tradeTags Inherit="False" />
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Inject {0_label}</useLabel>
+        <useDuration>600</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="CompProperties_UseEffect">
+        <compClass>BunnygirlRace.CompUseEffect_BunnySerum</compClass>
+      </li>
+      <li Class="CompProperties_UseEffectPlaySound">
+        <soundOnUsed>MechSerumUsed</soundOnUsed>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <!-- made at the drug lab: ten blow carrots, neutroamine and gold chips -->
+  <RecipeDef>
+    <defName>BG_Recipe_BunnySerum</defName>
+    <label>make bunny serum</label>
+    <description>Synthesize a dose of bunny serum by suspending blow carrot alkaloids and gold-chip eltex threads in neutroamine.</description>
+    <jobString>Making bunny serum.</jobString>
+    <workAmount>12000</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <workSkill>Intellectual</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Drug</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_BlowCarrot</li></thingDefs></filter>
+        <count>10</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Neutroamine</li></thingDefs></filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipGold</li></thingDefs></filter>
+        <count>6</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_BlowCarrot</li>
+        <li>Neutroamine</li>
+        <li>BG_Item_ChipGold</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_BunnySerum>1</BG_Item_BunnySerum>
+    </products>
+    <skillRequirements>
+      <Intellectual>12</Intellectual>
+    </skillRequirements>
+    <recipeUsers>
+      <li>DrugLab</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BunnySerum</researchPrerequisite>
+  </RecipeDef>
+
+  <!-- a doctor can inject it, like a mech serum (prisoners too) -->
+  <RecipeDef>
+    <defName>BG_Recipe_AdministerBunnySerum</defName>
+    <label>administer bunny serum</label>
+    <description>Administer a dose of bunny serum, permanently rewriting the patient's xenotype into a bunnygirl.</description>
+    <workerClass>Recipe_AdministerUsableItem</workerClass>
+    <jobString>Administering bunny serum.</jobString>
+    <targetsBodyPart>false</targetsBodyPart>
+    <anesthetize>false</anesthetize>
+    <workAmount>600</workAmount>
+    <dontShowIfAnyIngredientMissing>true</dontShowIfAnyIngredientMissing>
+    <surgeryOutcomeEffect IsNull="True" />
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_BunnySerum</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>BG_Item_BunnySerum</li></thingDefs>
+    </fixedIngredientFilter>
+    <recipeUsers>
+      <li>Human</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <!-- the price: hooked on blow carrot for good (the dependence is held at full), and fierce carrot cravings -->
+  <HediffDef>
+    <defName>BG_BunnySerumAftermath</defName>
+    <label>bunny serum aftermath</label>
+    <description>Permanent metabolic changes left by the bunny serum. Blow carrot dependence no longer fades and causes severe withdrawal when unsatisfied. Ordinary carrot cravings also develop sooner and are more intense.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(1,0.55,0.8)</defaultLabelColor>
+    <isBad>true</isBad>
+    <chronic>true</chronic>
+    <everCurableByItem>true</everCurableByItem>
+    <makesSickThought>false</makesSickThought>
+    <comps>
+      <li Class="BunnygirlRace.HediffCompProperties_BunnySerumAftermath" />
+    </comps>
+    <stages>
+      <li />
+    </stages>
+  </HediffDef>
+
+  <ThoughtDef>
+    <defName>BG_Thought_SerumBlowCarrotWithdrawal</defName>
+    <workerClass>BunnygirlRace.ThoughtWorker_SerumBlowCarrotWithdrawal</workerClass>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <label>bunny serum withdrawal</label>
+        <description>Everything hurts. My body needs blow carrot, and I can't think about anything else.</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

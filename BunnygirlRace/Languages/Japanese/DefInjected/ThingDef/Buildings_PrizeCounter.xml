@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_PrizeCounter.label>景品交換所</BG_Building_PrizeCounter.label>
+  <BG_Building_PrizeCounter.description>バニー武器や衣装フルセットの注文、メカ整備、衣装修繕を受け付けるカジノ・ユニオンの窓口。材料を揃えて注文すると24時間後に完成品がカウンターの横へ届く。星外のユニオン職人が制作するため、注文者の工芸スキルは品質に影響しない。\n\n料金は衣装フルセットがチップ5枚、メカ整備が2枚、修繕が1枚、職人修繕が2枚で、チップの色は品によって異なる。注文は一度に1件ずつ処理される。\n\n穢れた衣装は職人修繕でのみ受け付けており、基本のバニー衣装は通常のミシン台でも1点ずつ作れる。</BG_Building_PrizeCounter.description>
+
+</LanguageData>

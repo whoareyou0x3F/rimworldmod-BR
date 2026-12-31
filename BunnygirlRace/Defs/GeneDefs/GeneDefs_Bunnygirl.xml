@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===================================================
+       BUNNYGIRL GENE DEFS — MayRequire="Ludeon.RimWorld.Biotech"
+       Core package: ears + tail + speed + social + climate weakness
+       Optional casino package: lucky hand + showgirl focus + eltex affinity
+       =================================================== -->
+
+  <!-- ── CATEGORY ─────────────────────────────────────── -->
+
+  <GeneCategoryDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_GeneCategory_Bunnygirl</defName>
+    <label>bunnygirl</label>
+    <displayPriorityInXenotype>80</displayPriorityInXenotype>
+  </GeneCategoryDef>
+
+  <!-- ── COSMETIC: RABBIT EARS ─────────────────────────── -->
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech" ParentName="GeneEarsBase">
+    <defName>BG_Gene_BunnyEars</defName>
+    <label>rabbit ears</label>
+    <labelShortAdj>rabbit-eared</labelShortAdj>
+    <description>Long, mobile rabbit ears turn toward faint sounds and give their bearer acute hearing. Most conventional helmets fit poorly over them.</description>
+    <iconPath>UI/Icons/Genes/BG_Gene_BunnyEars</iconPath>
+    <iconColor>(0.85, 0.75, 0.85)</iconColor>
+    <displayCategory>BG_GeneCategory_Bunnygirl</displayCategory>
+    <displayOrderInCategory>10</displayOrderInCategory>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <renderNodeProperties>
+      <li>
+        <nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+        <workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+        <texPath>Things/Humanlike/Bunnygirl/Heads/Ears</texPath>
+        <colorType>Hair</colorType>
+        <parentTagDef>Head</parentTagDef>
+        <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        <!-- Textures are positioned on the head mesh like headgear (built in tools/sprite_studio,
+             project sprite_projects/sprite_fitting.json), so no extra offset. Facing south/east/west the
+             ears draw over the hair (62) but under head apparel (70); facing north they go behind it. -->
+        <skipFlag>BG_BunnyEars</skipFlag>
+        <drawData>
+          <scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+          <defaultData>
+            <layer>66</layer>
+          </defaultData>
+          <dataNorth>
+            <layer>-1</layer>
+          </dataNorth>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>bunny</symbol></li>
+        <li><symbol>rabbit</symbol></li>
+        <li><symbol>lop</symbol></li>
+        <li><symbol>ear</symbol></li>
+      </prefixSymbols>
+      <suffixSymbols>
+        <li><symbol>ears</symbol></li>
+        <li><symbol>bunny</symbol></li>
+      </suffixSymbols>
+    </symbolPack>
+  </GeneDef>
+
+  <!-- ── COSMETIC: FLUFFY TAIL ─────────────────────────── -->
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech" ParentName="GeneTailBase">
+    <defName>BG_Gene_FluffyTail</defName>
+    <label>fluffy bunny tail</label>
+    <labelShortAdj>fluffy-tailed</labelShortAdj>
+    <description>A round, soft tail grows at the base of the spine. It provides a little warmth and makes the bunnygirl silhouette easy to recognize.</description>
+    <iconPath>UI/Icons/Genes/BG_Gene_FluffyTail</iconPath>
+    <iconColor>(0.85, 0.75, 0.85)</iconColor>
+    <displayCategory>BG_GeneCategory_Bunnygirl</displayCategory>
+    <displayOrderInCategory>20</displayOrderInCategory>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <renderNodeProperties>
+      <li>
+        <workerClass>PawnRenderNodeWorker_AttachmentBody</workerClass>
+        <texPath>Things/Humanlike/Bunnygirl/Bodies/Tail</texPath>
+        <!-- Fur colour matches the ears. 128px texture on a 0.375-cell mesh keeps the body's
+             pixel density (512px / 1.5 cells); offsets match the leotard tail puff. -->
+        <colorType>Hair</colorType>
+        <overrideMeshSize>(0.375, 0.375)</overrideMeshSize>
+        <parentTagDef>Body</parentTagDef>
+        <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        <drawData>
+          <scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+          <defaultData>
+            <layer>-2</layer>
+          </defaultData>
+          <dataNorth>
+            <offset>(0, 0, -0.185)</offset>
+            <layer>90</layer>
+          </dataNorth>
+          <dataSouth>
+            <offset>(0, 0, -0.185)</offset>
+          </dataSouth>
+          <dataEast>
+            <offset>(-0.22, 0, -0.138)</offset>
+          </dataEast>
+          <dataWest>
+            <offset>(0.22, 0, -0.138)</offset>
+          </dataWest>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>fluff</symbol></li>
+        <li><symbol>puff</symbol></li>
+        <li><symbol>bob</symbol></li>
+      </prefixSymbols>
+      <suffixSymbols>
+        <li><symbol>tail</symbol></li>
+        <li><symbol>fluff</symbol></li>
+      </suffixSymbols>
+    </symbolPack>
+  </GeneDef>
+
+  <!-- ── FUNCTIONAL: FLEET-FOOTED ──────────────────────── -->
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech" ParentName="GeneMoveSpeedBase">
+    <defName>BG_Gene_FleetFooted</defName>
+    <label>fleet-footed</label>
+    <labelShortAdj>swift</labelShortAdj>
+    <description>Light bones and elastic leg tendons allow the bearer to cover ground much faster than an unmodified human.</description>
+    <iconPath>UI/Icons/Genes/Gene_QuickMovespeed</iconPath>
+    <iconColor>(0.6, 0.9, 0.7)</iconColor>
+    <displayCategory>BG_GeneCategory_Bunnygirl</displayCategory>
+    <displayOrderInCategory>30</displayOrderInCategory>
+    <statOffsets>
+      <MoveSpeed>0.4</MoveSpeed>
+    </statOffsets>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-4</biostatMet>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>speed</symbol></li>
+        <li><symbol>swift</symbol></li>
+        <li><symbol>flash</symbol></li>
+        <li><symbol>dash</symbol></li>
+        <li><symbol>quick</symbol></li>
+      </prefixSymbols>
+      <suffixSymbols>
+        <li><symbol>dash</symbol></li>
+        <li><symbol>runner</symbol></li>
+        <li><symbol>flash</symbol></li>
+      </suffixSymbols>
+    </symbolPack>
+  </GeneDef>
+
+  <!-- ── FUNCTIONAL: CHARMING PRESENCE ─────────────────── -->
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Gene_CharmingPresence</defName>
+    <label>charming presence</label>
+    <labelShortAdj>charming</labelShortAdj>
+    <description>The bearer's expressions and manner put other people at ease. Conversation comes naturally, and negotiations often begin on favorable terms.</description>
+    <iconPath>UI/Icons/Genes/BG_Gene_CharmingPresence</iconPath>
+    <iconColor>(0.9, 0.7, 0.9)</iconColor>
+    <displayCategory>BG_GeneCategory_Bunnygirl</displayCategory>
+    <displayOrderInCategory>40</displayOrderInCategory>
+    <statFactors>
+      <NegotiationAbility>1.25</NegotiationAbility>
+      <TradePriceImprovement>1.20</TradePriceImprovement>
+    </statFactors>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-3</biostatMet>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>charm</symbol></li>
+        <li><symbol>grace</symbol></li>
+        <li><symbol>glam</symbol></li>
+        <li><symbol>silver</symbol></li>
+      </prefixSymbols>
+      <suffixSymbols>
+        <li><symbol>charm</symbol></li>
+        <li><symbol>grace</symbol></li>
+      </suffixSymbols>
+    </symbolPack>
+  </GeneDef>
+
+  <!-- ── FUNCTIONAL: LIGHT FRAME ────────────────────────── -->
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Gene_LightFrame</defName>
+    <label>light frame</label>
+    <labelShortAdj>light-framed</labelShortAdj>
+    <description>A slight build favors quick footwork over strength. The bearer has difficulty delivering heavy blows, but is hard to catch in a fight.</description>
+    <iconPath>UI/Icons/Genes/BG_Gene_LightFrame</iconPath>
+    <iconColor>(0.7, 0.85, 0.9)</iconColor>
+    <displayCategory>BG_GeneCategory_Bunnygirl</displayCategory>
+    <displayOrderInCategory>50</displayOrderInCategory>
+    <statFactors>
+      <MeleeDodgeChance>1.30</MeleeDodgeChance>
+      <!-- not MeleeDPS: the game only shows that stat, it never lowers a blow -->
+      <MeleeDamageFactor>0.90</MeleeDamageFactor>
+    </statFactors>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>light</symbol></li>
+        <li><symbol>lithe</symbol></li>
+        <li><symbol>lean</symbol></li>
+        <li><symbol>agile</symbol></li>
+      </prefixSymbols>
+    </symbolPack>
+  </GeneDef>
+
+  <!-- ── NEGATIVE: HARSH CLIMATE WEAKNESS ──────────────── -->
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Gene_HarshClimateWeakness</defName>
+    <label>climate sensitivity</label>
+    <labelShortAdj>climate-sensitive</labelShortAdj>
+    <description>Bred for climate-controlled casino interiors, the bearer is poorly adapted to extreme heat or cold.</description>
+    <iconPath>UI/Icons/Genes/Gene_MinTemperatureLargeIncrease</iconPath>
+    <iconColor>(0.9, 0.5, 0.4)</iconColor>
+    <displayCategory>BG_GeneCategory_Bunnygirl</displayCategory>
+    <displayOrderInCategory>60</displayOrderInCategory>
+    <statOffsets>
+      <ComfyTemperatureMin>5</ComfyTemperatureMin>
+      <ComfyTemperatureMax>-4</ComfyTemperatureMax>
+    </statOffsets>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>3</biostatMet>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>delicate</symbol></li>
+        <li><symbol>tender</symbol></li>
+        <li><symbol>warm</symbol></li>
+      </prefixSymbols>
+      <suffixSymbols>
+        <li><symbol>tender</symbol></li>
+      </suffixSymbols>
+    </symbolPack>
+  </GeneDef>
+
+  <!-- ── OPTIONAL: LUCKY HAND ──────────────────────────── -->
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Gene_LuckyHand</defName>
+    <label>lucky hand</label>
+    <labelShortAdj>lucky</labelShortAdj>
+    <description>Unusually fine nerves in the wrists and fingers permit precise hand movements. The same control helps with cards, firearms and delicate medical work.</description>
+    <iconPath>UI/Icons/Genes/BG_Gene_LuckyHand</iconPath>
+    <iconColor>(0.95, 0.85, 0.3)</iconColor>
+    <displayCategory>BG_GeneCategory_Bunnygirl</displayCategory>
+    <displayOrderInCategory>70</displayOrderInCategory>
+    <statFactors>
+      <ShootingAccuracyPawn>1.08</ShootingAccuracyPawn>
+      <WorkSpeedGlobal>1.10</WorkSpeedGlobal>
+    </statFactors>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-3</biostatMet>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>luck</symbol></li>
+        <li><symbol>fortune</symbol></li>
+        <li><symbol>ace</symbol></li>
+        <li><symbol>jackpot</symbol></li>
+      </prefixSymbols>
+      <suffixSymbols>
+        <li><symbol>luck</symbol></li>
+        <li><symbol>fortune</symbol></li>
+        <li><symbol>ace</symbol></li>
+      </suffixSymbols>
+    </symbolPack>
+  </GeneDef>
+
+  <!-- ── OPTIONAL: SHOWGIRL FOCUS ──────────────────────── -->
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Gene_ShowgirlFocus</defName>
+    <label>showgirl focus</label>
+    <labelShortAdj>focused</labelShortAdj>
+    <description>The bearer feels at home among attractive surroundings and good company. Fine rooms and conversation are especially satisfying; drab, empty spaces are difficult to tolerate.</description>
+    <iconPath>UI/Icons/Genes/BG_Gene_ShowgirlFocus</iconPath>
+    <iconColor>(0.9, 0.6, 0.8)</iconColor>
+    <displayCategory>BG_GeneCategory_Bunnygirl</displayCategory>
+    <displayOrderInCategory>80</displayOrderInCategory>
+    <aptitudes>
+      <Social>4</Social>
+      <Artistic>4</Artistic>
+    </aptitudes>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-2</biostatMet>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>stage</symbol></li>
+        <li><symbol>show</symbol></li>
+        <li><symbol>glam</symbol></li>
+        <li><symbol>star</symbol></li>
+        <li><symbol>dazzle</symbol></li>
+      </prefixSymbols>
+      <suffixSymbols>
+        <li><symbol>star</symbol></li>
+        <li><symbol>dazzle</symbol></li>
+      </suffixSymbols>
+    </symbolPack>
+  </GeneDef>
+
+  <!-- ── OPTIONAL: ELTEX AFFINITY ──────────────────────── -->
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Gene_EltexAffinity</defName>
+    <label>eltex affinity</label>
+    <labelShortAdj>psionically attuned</labelShortAdj>
+    <description>The bearer resonates readily with psychic fabrics. Eltex clothing and weapons produce a stronger field when worn or held against the body.</description>
+    <iconPath>UI/Icons/Genes/BG_Gene_EltexAffinity</iconPath>
+    <iconColor>(0.5, 0.7, 1.0)</iconColor>
+    <displayCategory>BG_GeneCategory_Bunnygirl</displayCategory>
+    <displayOrderInCategory>90</displayOrderInCategory>
+    <statOffsets>
+      <PsychicSensitivity>0.30</PsychicSensitivity>
+    </statOffsets>
+    <biostatCpx>3</biostatCpx>
+    <biostatMet>-4</biostatMet>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>psych</symbol></li>
+        <li><symbol>eltex</symbol></li>
+        <li><symbol>resonance</symbol></li>
+        <li><symbol>psyche</symbol></li>
+      </prefixSymbols>
+      <suffixSymbols>
+        <li><symbol>sense</symbol></li>
+        <li><symbol>mind</symbol></li>
+      </suffixSymbols>
+    </symbolPack>
+  </GeneDef>
+
+  <!-- ── OPTIONAL: MENHERA (멘헤라) ────────────────────── -->
+  <!-- Emotionally fragile and clingy. Mood from being near someone they love (lover, spouse, fiancé or opinion 40+),
+       loneliness without one (BunnygirlRace.ThoughtWorker_Menhera), extra mood when a hostess listens to them,
+       more mental breaks, but a strong pull on other people. -->
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Gene_Menhera</defName>
+    <label>menhera</label>
+    <labelShortAdj>clingy</labelShortAdj>
+    <description>The bearer is emotionally vulnerable and needs frequent reassurance. Affection is deeply comforting, but solitude and stress can quickly overwhelm them. Time with an attentive hostess is particularly helpful.</description>
+    <iconPath>UI/Icons/Genes/BG_Gene_Menhera</iconPath>
+    <iconColor>(1.0, 0.55, 0.75)</iconColor>
+    <displayCategory>BG_GeneCategory_Bunnygirl</displayCategory>
+    <displayOrderInCategory>100</displayOrderInCategory>
+    <statOffsets>
+      <MentalBreakThreshold>0.06</MentalBreakThreshold>
+      <SocialImpact>0.20</SocialImpact>
+    </statOffsets>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>2</biostatMet>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>sweet</symbol></li>
+        <li><symbol>tear</symbol></li>
+        <li><symbol>cling</symbol></li>
+        <li><symbol>heart</symbol></li>
+      </prefixSymbols>
+      <suffixSymbols>
+        <li><symbol>heart</symbol></li>
+        <li><symbol>tear</symbol></li>
+      </suffixSymbols>
+    </symbolPack>
+  </GeneDef>
+
+  <!-- ── OPTIONAL: CARROT LOVER ─────────────────────────── -->
+  <!-- Prefers carrot food (+180 food score: even raw carrots beat simple meals, lavish meals still win), +6 mood from any carrot dish or drink (raw carrots without the raw-food
+       complaint), -5 craving after two days without carrots (CarrotLover.cs). -->
+
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Gene_CarrotLover</defName>
+    <label>carrot lover</label>
+    <labelShortAdj>carrot-loving</labelShortAdj>
+    <description>A strong preference for carrots, whether raw or cooked. Meals containing them improve the bearer's mood, while going without them leads to persistent cravings.</description>
+    <iconPath>UI/Icons/Genes/BG_Gene_CarrotLover</iconPath>
+    <iconColor>(1.0, 0.6, 0.25)</iconColor>
+    <displayCategory>BG_GeneCategory_Bunnygirl</displayCategory>
+    <displayOrderInCategory>110</displayOrderInCategory>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>1</biostatMet>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>carrot</symbol></li>
+        <li><symbol>crunch</symbol></li>
+        <li><symbol>root</symbol></li>
+      </prefixSymbols>
+      <suffixSymbols>
+        <li><symbol>carrot</symbol></li>
+        <li><symbol>nibble</symbol></li>
+      </suffixSymbols>
+    </symbolPack>
+  </GeneDef>
+</Defs>

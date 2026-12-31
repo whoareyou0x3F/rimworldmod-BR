@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Chip mint: about 1.5x the chips' value in materials (white 40, red 80, green 240 each, 2026-10-19) plus long
+       work, so dearer than buying them with silver at the exchanger (1.0x) and never a profit at a chip trader (1.0x):
+       a way to turn spare steel and plasteel into chips, not a money press. White, red and green only; green chips
+       are struck from plasteel. 5 white: 160 steel; 5 red: 120 steel + 12 components; 5 green: 125 plasteel + 20
+       components. -->
+  <RecipeDef Name="BG_ChipMintBase" Abstract="True">
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <recipeUsers>
+      <li>BG_Building_ChipMint</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_ChipMint</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BG_ChipMintBase">
+    <defName>BG_Recipe_MintWhite</defName>
+    <label>mint 5 white chips</label>
+    <description>Stamp 5 white casino chips from steel blanks.</description>
+    <jobString>Minting white chips.</jobString>
+    <workAmount>3000</workAmount>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>160</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Steel</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_ChipWhite>5</BG_Item_ChipWhite>
+    </products>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BG_ChipMintBase">
+    <defName>BG_Recipe_MintRed</defName>
+    <label>mint 5 red chips</label>
+    <description>Stamp 5 red casino chips from steel blanks inlaid with precision components.</description>
+    <jobString>Minting red chips.</jobString>
+    <workAmount>5000</workAmount>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>120</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+        <count>12</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_ChipRed>5</BG_Item_ChipRed>
+    </products>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BG_ChipMintBase">
+    <defName>BG_Recipe_MintGreen</defName>
+    <label>mint 5 green chips</label>
+    <description>Stamp 5 green casino chips from plasteel blanks inlaid with security-grade components.</description>
+    <jobString>Minting green chips.</jobString>
+    <workAmount>8000</workAmount>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>125</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+        <count>20</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Plasteel</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_ChipGreen>5</BG_Item_ChipGreen>
+    </products>
+    <skillRequirements>
+      <Crafting>8</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+
+  <!-- One chip at a time: each 5-chip order's materials per chip (rounded up) and a fifth of its work -->
+  <RecipeDef ParentName="BG_ChipMintBase">
+    <defName>BG_Recipe_MintWhiteSingle</defName>
+    <label>mint 1 white chip</label>
+    <description>Stamp 1 white casino chip from steel blanks.</description>
+    <jobString>Minting white chips.</jobString>
+    <workAmount>600</workAmount>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>32</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_ChipWhite>1</BG_Item_ChipWhite>
+    </products>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BG_ChipMintBase">
+    <defName>BG_Recipe_MintRedSingle</defName>
+    <label>mint 1 red chip</label>
+    <description>Stamp 1 red casino chip from steel blanks inlaid with precision components.</description>
+    <jobString>Minting red chips.</jobString>
+    <workAmount>1000</workAmount>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>24</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_ChipRed>1</BG_Item_ChipRed>
+    </products>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BG_ChipMintBase">
+    <defName>BG_Recipe_MintGreenSingle</defName>
+    <label>mint 1 green chip</label>
+    <description>Stamp 1 green casino chip from plasteel blanks inlaid with security-grade components.</description>
+    <jobString>Minting green chips.</jobString>
+    <workAmount>1600</workAmount>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>25</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Plasteel</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_ChipGreen>1</BG_Item_ChipGreen>
+    </products>
+    <skillRequirements>
+      <Crafting>8</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+
+</Defs>

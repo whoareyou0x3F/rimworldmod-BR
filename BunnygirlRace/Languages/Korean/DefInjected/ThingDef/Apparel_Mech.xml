@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_RoyalMechEarset.label>로얄 메크링크 바니 이어셋</BG_Apparel_RoyalMechEarset.label>
+  <BG_Apparel_RoyalMechEarset.description>한쪽에 얇은 메크 통신 수신기를 단 윤기 나는 바니 귀 머리띠. 귀를 가리지 않으면서 메카노이드 대역폭을 3 늘려 준다.</BG_Apparel_RoyalMechEarset.description>
+  <BG_Apparel_QueenMechEarset.label>퀸 메크링크 바니 이어셋</BG_Apparel_QueenMechEarset.label>
+  <BG_Apparel_QueenMechEarset.description>메크 통신 수신기와 붐 마이크를 머리띠에 내장한 크리스털 장식 퀸 바니 귀. 귀를 가리지 않으면서 메카노이드 대역폭을 6 늘려 준다.</BG_Apparel_QueenMechEarset.description>
+  <BG_Apparel_HighQueenMechScouter.label>엠프레스 메크링크 스카우터 귀</BG_Apparel_HighQueenMechScouter.label>
+  <BG_Apparel_HighQueenMechScouter.description>빛나는 회로선이 새겨진 엠프레스 바니 귀. 무광 금속판 한쪽에 스카우터를 달아 눈앞의 반투명 화면에 지휘 중인 메카노이드 상태를 표시하며, 메카노이드 대역폭을 9 늘려 준다.</BG_Apparel_HighQueenMechScouter.description>
+  <BG_Apparel_HighQueenMechlordLeotard.label>엠프레스 기계군주 레오타드</BG_Apparel_HighQueenMechlordLeotard.label>
+  <BG_Apparel_HighQueenMechlordLeotard.description>메카노이드 지휘용으로 개조한 엠프레스 레오타드. 위상 섬유 안감 위에 분절 장갑판을 덧대고, 가슴의 코어 방출기까지 발광 회로를 연결했다. 메카노이드 대역폭을 12 늘려 주며 바니 외투 안에 받쳐 입을 수 있다.</BG_Apparel_HighQueenMechlordLeotard.description>
+
+</LanguageData>

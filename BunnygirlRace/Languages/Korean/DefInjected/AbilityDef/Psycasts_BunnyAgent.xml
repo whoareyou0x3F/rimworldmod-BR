@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Psycast_PokerFace.label>포커페이스</BG_Psycast_PokerFace.label>
+  <BG_Psycast_PokerFace.description>시전자의 감정 표현을 가라앉히고 다른 사람을 읽는 감각을 높인다. 반나절 동안 대화와 거래에 능숙해지고 압박에도 잘 흔들리지 않는다.\n\n손님으로 위장해 하이롤러 테이블에 앉던 기업 비밀 요원들의 첫 번째 수업이다. 표정을 지키지 못하는 바니는 비밀도 지키지 못한다.</BG_Psycast_PokerFace.description>
+  <BG_Psycast_Mark.label>표적 지정</BG_Psycast_Mark.label>
+  <BG_Psycast_Mark.description>대상의 약점을 정신 감응 신호로 표시한다. 잠시 동안 대상이 받는 모든 피해가 증가한다.\n\n비밀 요원들은 소리 없는 초능력 신호로 카드 사기꾼을 표시해 플로어 경비에게 알렸다. 붕괴의 밤, 같은 표식은 채권자들의 용병을 향한 바니들의 총구를 이끌었다.</BG_Psycast_Mark.description>
+  <BG_Psycast_SmokeAndMirrors.label>연막과 거울</BG_Psycast_SmokeAndMirrors.label>
+  <BG_Psycast_SmokeAndMirrors.description>목표 지점에 먼지를 도약시켜 짙은 구름을 만든다. 구름 너머로 사격하기 어려워지고 포탑은 표적 조준을 유지하지 못한다.\n\n하우스 엣지를 비꼬던 카지노의 오래된 농담에서 이름을 땄다. 요원들은 이것으로 VIP 손님의 탈출을 엄호했고, 훗날에는 스플린터 바니 갱단이 된 금고 직원들의 도주를 가렸다.</BG_Psycast_SmokeAndMirrors.description>
+  <BG_Psycast_ShadowStep.label>그림자 걸음</BG_Psycast_ShadowStep.label>
+  <BG_Psycast_ShadowStep.description>시전자나 아군을 짧은 공간의 틈으로 옮겨, 가까운 시야 내 지점에 나타나게 한다. 엄폐물로 이동하거나 적의 사선을 벗어날 때 유용하다.\n\n요원들은 손님이 한 번도 본 적 없는 서비스 통로로 카지노의 층을 오갔다. 초능력 그림자 걸음에는 통로조차 필요 없다.</BG_Psycast_ShadowStep.description>
+  <BG_Psycast_AgentCloak.label>요원 은신</BG_Psycast_AgentCloak.label>
+  <BG_Psycast_AgentCloak.description>주변 인물들의 시각 인식을 굴절시켜, 결정적인 몇 초 동안 시전자의 존재를 아무도 알아채지 못하게 감춘다.\n\n하이롤러 룸을 감시하던 요원들의 표준 장비였다. 유니온은 지금도 큰 테이블마다 은신한 바니를 하나씩 둔다. 물론 그 모습을 본 사람은 없다.</BG_Psycast_AgentCloak.description>
+  <BG_Psycast_Tranquilizer.label>마취 사격</BG_Psycast_Tranquilizer.label>
+  <BG_Psycast_Tranquilizer.description>바로 앞 대상의 신경계를 교란해 한두 시간 동안 깊은 혼수상태에 빠뜨린다. 메카노이드와 정신적 무감각 대상에게는 통하지 않는다.\n\n요원들이 소란 없이 말썽꾼 손님을 치우던 방법이다. 목덜미에 손이 닿으면 조용히 쓰러지고, '취한' 손님은 부축을 받아 방으로 돌아간다. 가까이서만 통하기에 요원들은 먼저 은신하는 법부터 배웠다.</BG_Psycast_Tranquilizer.description>
+  <BG_Psycast_GhostProtocol.label>고스트 프로토콜</BG_Psycast_GhostProtocol.label>
+  <BG_Psycast_GhostProtocol.description>목표 범위의 아군이 몇 초 동안 적의 인식에서 벗어난다. 짧은 틈을 이용해 철수하거나 기습을 준비할 수 있다.\n\n붕괴의 밤에 내려진 비상 명령이다. 사라져라, 집결하라, 탈출하라. 서비스 터널로 빠져나온 바니라면 모두 이 명령을 기억한다. 유니온은 가장 신뢰하는 이들에게만 이것을 가르친다.</BG_Psycast_GhostProtocol.description>
+</LanguageData>

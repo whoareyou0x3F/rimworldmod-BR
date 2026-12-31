@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- The apparel defs inherit from ApparelBase, which gives no thing category, so storage filters never listed them. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[starts-with(defName, "BG_Apparel_") and not(thingCategories)]</xpath>
+    <value>
+      <thingCategories>
+        <li>BG_ApparelBunnygirl</li>
+      </thingCategories>
+    </value>
+  </Operation>
+
+</Patch>

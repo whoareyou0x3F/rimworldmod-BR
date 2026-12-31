@@ -1,0 +1,696 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Shuriken (thrown like pila, quicker; higher tiers throw several) and a combat knife for every weapon tier.
+       All made at the prize counter. -->
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>BG_Weapon_NeoShuriken</defName>
+    <label>bunny shuriken</label>
+    <description>A leather pouch of stamped steel throwing stars. Unadorned and light in the palm, they slip easily into the lining of a bunny suit for a quick draw in a dark alley.</description>
+    <techLevel>Neolithic</techLevel>
+    <graphicData>
+      <texPath>Things/Item/Weapon/NeoShuriken</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_BeatFire</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.80</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.25</AccuracyLong>
+      <WorkToMake>3000</WorkToMake>
+      <Mass>0.4</Mass>
+      <MarketValue>60</MarketValue>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>BG_Shuriken_Neo</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>16</range>
+        <soundCast>Interact_BeatFire</soundCast>
+        <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>edge</label>
+        <capacities><li>Cut</li></capacities>
+        <power>6</power>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_NeoRanged</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseProjectileNeolithic">
+    <defName>BG_Shuriken_Neo</defName>
+    <label>bunny shuriken</label>
+    <graphicData>
+      <texPath>Things/Projectile/BG_Shuriken_Neo</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>RangedStab</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>0.05</armorPenetrationBase>
+      <stoppingPower>1</stoppingPower>
+      <speed>40</speed>
+    </projectile>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_NeoCombatKnife</defName>
+    <label>bunny combat knife</label>
+    <description>A utilitarian steel trench knife with a cord-wrapped grip. Short enough to strap inside a boot, it answers close-quarters trouble before a gun can clear its holster.</description>
+    <techLevel>Neolithic</techLevel>
+    <graphicData>
+      <texPath>Things/Item/Weapon/NeoCombatKnife</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <smeltable>false</smeltable>
+    <statBases>
+      <WorkToMake>2500</WorkToMake>
+      <Mass>0.5</Mass>
+      <MarketValue>50</MarketValue>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>blade</label>
+        <capacities><li>Cut</li></capacities>
+        <power>12</power>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities><li>Stab</li></capacities>
+        <power>13</power>
+        <cooldownTime>2.0</cooldownTime>
+        <chanceFactor>0.6</chanceFactor>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_NeoMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>BG_Weapon_MedShuriken</defName>
+    <label>noble bunny shuriken</label>
+    <description>Finely balanced steel stars inlaid with gold around the center ring. Favored by the retainers of noble bunny houses, they fly flat and silent through candlelit halls.</description>
+    <techLevel>Medieval</techLevel>
+    <graphicData>
+      <texPath>Things/Item/Weapon/MedShuriken</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_BeatFire</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.80</AccuracyTouch>
+      <AccuracyShort>0.72</AccuracyShort>
+      <AccuracyMedium>0.48</AccuracyMedium>
+      <AccuracyLong>0.28</AccuracyLong>
+      <WorkToMake>5000</WorkToMake>
+      <Mass>0.4</Mass>
+      <MarketValue>140</MarketValue>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>20</Steel>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_NobleGear</researchPrerequisite>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>BG_Shuriken_Med</defaultProjectile>
+        <warmupTime>1.1</warmupTime>
+        <range>18</range>
+        <soundCast>Interact_BeatFire</soundCast>
+        <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>edge</label>
+        <capacities><li>Cut</li></capacities>
+        <power>6</power>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_NobleRanged</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseProjectileNeolithic">
+    <defName>BG_Shuriken_Med</defName>
+    <label>noble bunny shuriken</label>
+    <graphicData>
+      <texPath>Things/Projectile/BG_Shuriken_Med</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>RangedStab</damageDef>
+      <damageAmountBase>13</damageAmountBase>
+      <armorPenetrationBase>0.1</armorPenetrationBase>
+      <stoppingPower>1</stoppingPower>
+      <speed>40</speed>
+    </projectile>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_MedCombatKnife</defName>
+    <label>noble bunny combat knife</label>
+    <description>A sharp dagger with a swept gold crossguard. Noble house retainers carry it at the small of the back, where it remains accessible in a crowded room.</description>
+    <techLevel>Medieval</techLevel>
+    <graphicData>
+      <texPath>Things/Item/Weapon/MedCombatKnife</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <smeltable>false</smeltable>
+    <statBases>
+      <WorkToMake>5000</WorkToMake>
+      <Mass>0.5</Mass>
+      <MarketValue>140</MarketValue>
+    </statBases>
+    <costList>
+      <Steel>20</Steel>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_NobleGear</researchPrerequisite>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>blade</label>
+        <capacities><li>Cut</li></capacities>
+        <power>13</power>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities><li>Stab</li></capacities>
+        <power>14</power>
+        <cooldownTime>2.0</cooldownTime>
+        <chanceFactor>0.6</chanceFactor>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_NobleMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>BG_Weapon_RoyalShuriken</defName>
+    <label>royal bunny shuriken</label>
+    <description>Green throwing stars with black edges, coated to swallow reflections under casino chandeliers. A practiced flick of the wrist sends them whistling into a target's blind spot.</description>
+    <techLevel>Industrial</techLevel>
+    <graphicData>
+      <texPath>Things/Item/Weapon/RoyalShuriken</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_BeatFire</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.82</AccuracyTouch>
+      <AccuracyShort>0.74</AccuracyShort>
+      <AccuracyMedium>0.50</AccuracyMedium>
+      <AccuracyLong>0.30</AccuracyLong>
+      <WorkToMake>9000</WorkToMake>
+      <Mass>0.4</Mass>
+      <MarketValue>560</MarketValue>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>20</Steel>
+      <Plasteel>10</Plasteel>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_RoyalMelee</researchPrerequisite>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>BG_Shuriken_Royal</defaultProjectile>
+        <warmupTime>1.0</warmupTime>
+        <range>20</range>
+        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+        <soundCast>Interact_BeatFire</soundCast>
+        <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>edge</label>
+        <capacities><li>Cut</li></capacities>
+        <power>7</power>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_RoyalRanged</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseProjectileNeolithic">
+    <defName>BG_Shuriken_Royal</defName>
+    <label>royal bunny shuriken</label>
+    <graphicData>
+      <texPath>Things/Projectile/BG_Shuriken_Royal</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>RangedStab</damageDef>
+      <damageAmountBase>18</damageAmountBase>
+      <armorPenetrationBase>0.20</armorPenetrationBase>
+      <stoppingPower>1</stoppingPower>
+      <speed>40</speed>
+    </projectile>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_RoyalCombatKnife</defName>
+    <label>royal bunny combat knife</label>
+    <description>A matte-black tactical blade with a bright silver edge, issued to Casino Union floor enforcers for quiet work in crowded corridors.</description>
+    <techLevel>Industrial</techLevel>
+    <graphicData>
+      <texPath>Things/Item/Weapon/RoyalCombatKnife</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <smeltable>false</smeltable>
+    <statBases>
+      <WorkToMake>9000</WorkToMake>
+      <Mass>0.5</Mass>
+      <MarketValue>430</MarketValue>
+    </statBases>
+    <costList>
+      <Steel>20</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_RoyalMelee</researchPrerequisite>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>blade</label>
+        <capacities><li>Cut</li></capacities>
+        <power>14</power>
+        <cooldownTime>1.5</cooldownTime>
+          <armorPenetration>0.15</armorPenetration>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities><li>Stab</li></capacities>
+        <power>16</power>
+        <cooldownTime>2.0</cooldownTime>
+          <armorPenetration>0.15</armorPenetration>
+        <chanceFactor>0.6</chanceFactor>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_RoyalMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>BG_Weapon_QueenShuriken</defName>
+    <label>queen bunny shuriken</label>
+    <description>Mirror-polished stars honed to a glittering crystal-blue mono-edge. Released two at a time between the fingers, they punch cleanly through flak vests and carapace alike.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/Weapon/QueenShuriken</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_BeatFire</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.84</AccuracyTouch>
+      <AccuracyShort>0.76</AccuracyShort>
+      <AccuracyMedium>0.53</AccuracyMedium>
+      <AccuracyLong>0.33</AccuracyLong>
+      <WorkToMake>16000</WorkToMake>
+      <Mass>0.4</Mass>
+      <MarketValue>1500</MarketValue>
+      <RangedWeapon_Cooldown>1.4</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Plasteel>20</Plasteel>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_QueenMelee</researchPrerequisite>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>BG_Shuriken_Queen</defaultProjectile>
+        <warmupTime>0.9</warmupTime>
+        <range>22</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+        <soundCast>Interact_BeatFire</soundCast>
+        <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>edge</label>
+        <capacities><li>Cut</li></capacities>
+        <power>8</power>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_QueenRanged</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseProjectileNeolithic">
+    <defName>BG_Shuriken_Queen</defName>
+    <label>queen bunny shuriken</label>
+    <graphicData>
+      <texPath>Things/Projectile/BG_Shuriken_Queen</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>RangedStab</damageDef>
+      <damageAmountBase>16</damageAmountBase>
+      <armorPenetrationBase>0.25</armorPenetrationBase>
+      <stoppingPower>1</stoppingPower>
+      <speed>40</speed>
+    </projectile>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_QueenCombatKnife</defName>
+    <label>queen bunny combat knife</label>
+    <description>A dress-grade combat blade whose crystal-blue edge hums with a faint molecular vibration, sliding between armor plates with surgical ease.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/Weapon/QueenCombatKnife</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <smeltable>false</smeltable>
+    <statBases>
+      <WorkToMake>16000</WorkToMake>
+      <Mass>0.5</Mass>
+      <MarketValue>1500</MarketValue>
+    </statBases>
+    <costList>
+      <Plasteel>20</Plasteel>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_QueenMelee</researchPrerequisite>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>blade</label>
+        <capacities><li>Cut</li></capacities>
+        <power>16</power>
+        <cooldownTime>1.5</cooldownTime>
+        <armorPenetration>0.3</armorPenetration>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities><li>Stab</li></capacities>
+        <power>18</power>
+        <cooldownTime>2.0</cooldownTime>
+        <armorPenetration>0.3</armorPenetration>
+        <chanceFactor>0.6</chanceFactor>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_QueenMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>BG_Weapon_HighQueenShuriken</defName>
+    <label>empress bunny shuriken</label>
+    <description>Gold-inlaid throwing stars with a red jewel at the hub. Made for the Empress's inner guard, each pair is carefully balanced for accurate throws at the gaps in armor.</description>
+    <techLevel>Ultra</techLevel>
+    <graphicData>
+      <texPath>Things/Item/Weapon/HighQueenShuriken</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_BeatFire</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.78</AccuracyShort>
+      <AccuracyMedium>0.56</AccuracyMedium>
+      <AccuracyLong>0.36</AccuracyLong>
+      <WorkToMake>30000</WorkToMake>
+      <Mass>0.4</Mass>
+      <MarketValue>2800</MarketValue>
+      <RangedWeapon_Cooldown>1.3</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Plasteel>20</Plasteel>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_HighQueenMelee</researchPrerequisite>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>BG_Shuriken_HighQueen</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>24</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+        <soundCast>Interact_BeatFire</soundCast>
+        <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>edge</label>
+        <capacities><li>Cut</li></capacities>
+        <power>10</power>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_HighQueenRanged</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseProjectileNeolithic">
+    <defName>BG_Shuriken_HighQueen</defName>
+    <label>empress bunny shuriken</label>
+    <graphicData>
+      <texPath>Things/Projectile/BG_Shuriken_HighQueen</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>RangedStab</damageDef>
+      <damageAmountBase>19</damageAmountBase>
+      <armorPenetrationBase>0.40</armorPenetrationBase>
+      <stoppingPower>1</stoppingPower>
+      <speed>40</speed>
+    </projectile>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_HighQueenCombatKnife</defName>
+    <label>empress bunny combat knife</label>
+    <description>A gold-inlaid stiletto with a crimson jewel set into the pommel. Behind its courtly ornament lies a hyper-dense edge that shears through heavy armor without slowing the wrist.</description>
+    <techLevel>Ultra</techLevel>
+    <graphicData>
+      <texPath>Things/Item/Weapon/HighQueenCombatKnife</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <smeltable>false</smeltable>
+    <statBases>
+      <WorkToMake>30000</WorkToMake>
+      <Mass>0.5</Mass>
+      <MarketValue>2800</MarketValue>
+    </statBases>
+    <costList>
+      <Plasteel>20</Plasteel>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_HighQueenMelee</researchPrerequisite>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>blade</label>
+        <capacities><li>Cut</li></capacities>
+        <power>19</power>
+        <cooldownTime>1.5</cooldownTime>
+        <armorPenetration>0.45</armorPenetration>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities><li>Stab</li></capacities>
+        <power>22</power>
+        <cooldownTime>2.0</cooldownTime>
+        <armorPenetration>0.45</armorPenetration>
+        <chanceFactor>0.6</chanceFactor>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_HighQueenMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+</Defs>

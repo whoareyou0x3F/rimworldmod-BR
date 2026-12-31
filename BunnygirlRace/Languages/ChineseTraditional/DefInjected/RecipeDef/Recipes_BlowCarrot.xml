@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_GrindBlowCarrot.label>研磨嗨蘿蔔</BG_Recipe_GrindBlowCarrot.label>
+  <BG_Recipe_GrindBlowCarrot.description>將一根乾燥嗨蘿蔔磨成四份細膩的藍色嗨粉。</BG_Recipe_GrindBlowCarrot.description>
+  <BG_Recipe_GrindBlowCarrot.jobString>正在研磨嗨蘿蔔。</BG_Recipe_GrindBlowCarrot.jobString>
+  <BG_Recipe_GrindBlowCarrotBulk.label>研磨嗨蘿蔔x4</BG_Recipe_GrindBlowCarrotBulk.label>
+  <BG_Recipe_GrindBlowCarrotBulk.description>一次將四根乾燥嗨蘿蔔磨成十六份細膩的藍色嗨粉。</BG_Recipe_GrindBlowCarrotBulk.description>
+  <BG_Recipe_GrindBlowCarrotBulk.jobString>正在研磨嗨蘿蔔。</BG_Recipe_GrindBlowCarrotBulk.jobString>
+  <BG_Recipe_BlowPowderYayo.label>用嗨粉製作Y他命</BG_Recipe_BlowPowderYayo.label>
+  <BG_Recipe_BlowPowderYayo.description>將四份嗨粉洗煉結晶，製成一份純淨Y他命。</BG_Recipe_BlowPowderYayo.description>
+  <BG_Recipe_BlowPowderYayo.jobString>正在將嗨粉精煉成Y他命。</BG_Recipe_BlowPowderYayo.jobString>
+  <BG_Recipe_BlowCarrotCanape.label>製作嗨蘿蔔小點</BG_Recipe_BlowCarrotCanape.label>
+  <BG_Recipe_BlowCarrotCanape.description>將一口大小的小點擺上銀盤，頂端點綴糖漬嗨蘿蔔薄片。</BG_Recipe_BlowCarrotCanape.description>
+  <BG_Recipe_BlowCarrotCanape.jobString>正在製作嗨蘿蔔小點。</BG_Recipe_BlowCarrotCanape.jobString>
+  <BG_Recipe_BlowCarrotPlatter.label>製作豪客派對拼盤</BG_Recipe_BlowCarrotPlatter.label>
+  <BG_Recipe_BlowCarrotPlatter.description>製作賭場的招牌多層拼盤，盛滿嗨蘿蔔小撻、蜜餞根莖和法式小蛋糕。</BG_Recipe_BlowCarrotPlatter.description>
+  <BG_Recipe_BlowCarrotPlatter.jobString>正在製作豪客派對拼盤。</BG_Recipe_BlowCarrotPlatter.jobString>
+  <BG_Recipe_GlazedBlowCarrot.label>製作糖漬嗨蘿蔔</BG_Recipe_GlazedBlowCarrot.label>
+  <BG_Recipe_GlazedBlowCarrot.description>將嗨蘿蔔與甘甜的普通胡蘿蔔放入濃糖汁中慢燉。加熱會分解生物鹼，使料理不再致癮。</BG_Recipe_GlazedBlowCarrot.description>
+  <BG_Recipe_GlazedBlowCarrot.jobString>正在製作糖漬嗨蘿蔔。</BG_Recipe_GlazedBlowCarrot.jobString>
+
+</LanguageData>

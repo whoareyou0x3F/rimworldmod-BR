@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_BunnySerum.label>バニー血清を作る</BG_Recipe_BunnySerum.label>
+  <BG_Recipe_BunnySerum.description>ブローキャロットのアルカロイドと金チップのエルテックス繊維をニュートロアミンに配合し、バニー血清を1回分合成します。</BG_Recipe_BunnySerum.description>
+  <BG_Recipe_BunnySerum.jobString>バニー血清を作っている。</BG_Recipe_BunnySerum.jobString>
+  <BG_Recipe_AdministerBunnySerum.label>バニー血清を投与する</BG_Recipe_AdministerBunnySerum.label>
+  <BG_Recipe_AdministerBunnySerum.description>患者にバニー血清を投与し、ゼノタイプを恒久的にバニーガールへと書き換えます。</BG_Recipe_AdministerBunnySerum.description>
+  <BG_Recipe_AdministerBunnySerum.jobString>バニー血清を投与している。</BG_Recipe_AdministerBunnySerum.jobString>
+
+</LanguageData>

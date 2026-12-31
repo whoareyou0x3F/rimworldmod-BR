@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BG_Recipe_RoastedCarrotsBulk.label>당근 구이 만들기 x4</BG_Recipe_RoastedCarrotsBulk.label>
+  <BG_Recipe_RoastedCarrotsBulk.description>통당근을 센 불에 구워 천연 당분이 캐러멜화되도록 조리해, 소박하고 빠른 식사 네 접시를 한 번에 만듭니다.</BG_Recipe_RoastedCarrotsBulk.description>
+  <BG_Recipe_RoastedCarrotsBulk.jobString>당근을 굽는 중.</BG_Recipe_RoastedCarrotsBulk.jobString>
+
+  <BG_Recipe_CarrotStewBulk.label>당근 스튜 만들기 x4</BG_Recipe_CarrotStewBulk.label>
+  <BG_Recipe_CarrotStewBulk.description>큼직하게 썬 당근을 진한 육수에 푹 고아 부드럽고 든든한 당근 스튜 네 그릇을 한 번에 끓입니다.</BG_Recipe_CarrotStewBulk.description>
+  <BG_Recipe_CarrotStewBulk.jobString>당근 스튜를 끓이는 중.</BG_Recipe_CarrotStewBulk.jobString>
+
+  <BG_Recipe_CarrotCakeBulk.label>당근 케이크 만들기 x4</BG_Recipe_CarrotCakeBulk.label>
+  <BG_Recipe_CarrotCakeBulk.description>곱게 간 당근으로 구운 촉촉한 시트에 슈거 글레이즈를 입힌 당근 케이크를 한 번에 네 개 굽습니다.</BG_Recipe_CarrotCakeBulk.description>
+  <BG_Recipe_CarrotCakeBulk.jobString>당근 케이크를 굽는 중.</BG_Recipe_CarrotCakeBulk.jobString>
+
+  <BG_Recipe_CasinoSnackBulk.label>카지노 스낵 접시 만들기 x4</BG_Recipe_CasinoSnackBulk.label>
+  <BG_Recipe_CasinoSnackBulk.description>당근을 바삭한 스틱과 한입 거리 핑거 푸드로 손질합니다. 식사가 아니라 게임 중간에 집어 먹는 오락용 다과로, 한 번에 네 접시를 준비합니다.</BG_Recipe_CasinoSnackBulk.description>
+  <BG_Recipe_CasinoSnackBulk.jobString>카지노 스낵을 준비하는 중.</BG_Recipe_CasinoSnackBulk.jobString>
+
+  <BG_Recipe_GlazedBlowCarrotBulk.label>블로우 당근 글레이즈 만들기 x4</BG_Recipe_GlazedBlowCarrotBulk.label>
+  <BG_Recipe_GlazedBlowCarrotBulk.description>블로우 당근을 일반 당근과 함께 진한 설탕 시럽에 조려 한 번에 네 접시를 만듭니다. 열을 가하면 알칼로이드 성분이 분해되어 중독성이 사라집니다.</BG_Recipe_GlazedBlowCarrotBulk.description>
+  <BG_Recipe_GlazedBlowCarrotBulk.jobString>블로우 당근에 글레이즈를 바르는 중.</BG_Recipe_GlazedBlowCarrotBulk.jobString>
+
+  <BG_Recipe_BlowCarrotCanapeBulk.label>블로우 당근 카나페 만들기 x4</BG_Recipe_BlowCarrotCanapeBulk.label>
+  <BG_Recipe_BlowCarrotCanapeBulk.description>윤기 나는 블로우 당근 리본을 얹은 한입 크기의 카나페를 한 번에 네 쟁반 만듭니다.</BG_Recipe_BlowCarrotCanapeBulk.description>
+  <BG_Recipe_BlowCarrotCanapeBulk.jobString>블로우 당근 카나페를 만드는 중.</BG_Recipe_BlowCarrotCanapeBulk.jobString>
+
+  <BG_Recipe_BlowCarrotPlatterBulk.label>하이롤러 파티 플래터 만들기 x4</BG_Recipe_BlowCarrotPlatterBulk.label>
+  <BG_Recipe_BlowCarrotPlatterBulk.description>블로우 당근 타르틀레트와 설탕에 조린 뿌리채소, 쁘띠 푸르를 층층이 쌓은 하우스의 간판 플래터를 한 번에 네 개 차립니다.</BG_Recipe_BlowCarrotPlatterBulk.description>
+  <BG_Recipe_BlowCarrotPlatterBulk.jobString>하이롤러 파티 플래터를 만드는 중.</BG_Recipe_BlowCarrotPlatterBulk.jobString>
+
+</LanguageData>

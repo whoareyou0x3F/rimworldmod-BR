@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <BG_Quest_HorseRacing.questNameRules.rulesStrings>
+    <li>questName-&gt;[cup]</li>
+    <li>questName-&gt;[faction_name] [cup]</li>
+    <li>cup-&gt;황금 당근 컵</li>
+    <li>cup-&gt;림워드 더비</li>
+    <li>cup-&gt;하이롤러 스테이크스</li>
+    <li>cup-&gt;바니 핸디캡</li>
+    <li>cup-&gt;잭팟 스프린트</li>
+  </BG_Quest_HorseRacing.questNameRules.rulesStrings>
+  <BG_Quest_HorseRacing.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[faction_name](이)가 [map_definite] 인근에서 경마 대회를 개최하며 우리 하우스에 초청장을 보내왔습니다.\n\n카지노 칩을 실은 상단을 마권 창구로 보내십시오. 경주마다 배당률이 공개된 여덟 마리의 경주마가 출발선에 서며, 한 경주당 은 50,000 상당의 칩까지 판돈을 받습니다. 제대로 된 복병마에 걸면 판돈의 40배를 거머쥘 수 있지만, 운이 따르지 않는 오후엔 빈 안장 가방만 들고 돌아오게 될지도 모릅니다. 동물을 다뤄 본 눈썰미 좋은 조련사가 함께하면 예시장에서 말들의 컨디션을 훨씬 정확히 읽어 낼 것입니다.\n\n대회는 총 여덟 경주로 치러지며, 마지막 경주가 끝나거나 기한이 지나면 경마장은 막을 내립니다.</li>
+  </BG_Quest_HorseRacing.questDescriptionRules.rulesStrings>
+
+  <BG_Quest_HorseRacing.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>경주 종료: [resolvedQuestName]</BG_Quest_HorseRacing.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+  <BG_Quest_HorseRacing.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>[resolvedQuestName]의 마지막 경주 나팔이 울리고, 마권업자들과 경마장이 철수했습니다.</BG_Quest_HorseRacing.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

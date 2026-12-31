@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== BUNNYGIRL THOUGHTS ===== -->
+
+  <!-- 1. Bunny affinity — another bunnygirl of the same faction within 12 cells -->
+  <ThoughtDef>
+    <defName>BG_Thought_BunnyAffinity</defName>
+    <workerClass>BunnygirlRace.ThoughtWorker_BunnyAffinity</workerClass>
+    <label>among my own</label>
+    <stages>
+      <li>
+        <label>among my own</label>
+        <description>There are other bunnies here. Hearing their footsteps and their laughter makes this place feel more like home.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 2. Carrot meal — mood buff from eating carrot-based food -->
+  <ThoughtDef>
+    <defName>BG_Thought_CarrotMeal</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <label>ate carrot dish</label>
+    <durationDays>1.0</durationDays>
+    <stages>
+      <li>
+        <label>ate carrot dish</label>
+        <description>That was a good carrot dish. Sweet, warm and cooked just right.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 2b. Bunny food — anyone but a carrot lover eating a carrot meal (CarrotLover.cs: CarrotMeal_BunnyFood_Patch) -->
+  <ThoughtDef>
+    <defName>BG_Thought_BunnyFood</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <label>ate bunny food</label>
+    <durationDays>1.0</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>ate bunny food</label>
+        <description>Carrots, carrots and more carrots. The bunnies love it; I'd rather have had a proper meal.</description>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 3. Casino environment — indoors, impressive room (40+) with a casino building -->
+  <ThoughtDef>
+    <defName>BG_Thought_CasinoEnvironment</defName>
+    <workerClass>BunnygirlRace.ThoughtWorker_CasinoEnvironment</workerClass>
+    <label>at home in the casino</label>
+    <stages>
+      <li>
+        <label>at home in the casino</label>
+        <description>Chips clattering, cards being shuffled, a wheel turning nearby. I know these sounds. I can relax here.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 4. Saw Queen — given by BunnygirlRace.MapComponent_SawQueen when a queen-tier pawn is within 10 cells and in sight -->
+  <ThoughtDef>
+    <defName>BG_Thought_SawQueen</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <label>saw the queen</label>
+    <durationDays>3.0</durationDays>
+    <stages>
+      <li>
+        <label>saw the queen</label>
+        <description>One of the house's queens passed by today. Everyone made room for her. I hope I can carry myself like that someday.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 5. Harsh climate — more than 10 C outside the comfortable range -->
+  <ThoughtDef>
+    <defName>BG_Thought_HarshClimate</defName>
+    <workerClass>BunnygirlRace.ThoughtWorker_HarshClimate</workerClass>
+    <label>brutal climate</label>
+    <stages>
+      <li>
+        <label>brutal climate</label>
+        <description>My ears are suffering out here. We were made for indoor work.</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Opinion thought — bunnygirl-to-bunnygirl affinity -->
+  <ThoughtDef>
+    <defName>BG_OpinionOf_Bunnygirl</defName>
+    <thoughtClass>Thought_SituationalSocial</thoughtClass>
+    <workerClass>BunnygirlRace.ThoughtWorker_FellowBunnygirl</workerClass>
+    <label>fellow bunnygirl</label>
+    <stages>
+      <li>
+        <label>fellow bunnygirl</label>
+        <description>Same long ears, same old house slang, same eye for the odds—we don't even have to explain ourselves to each other.</description>
+        <baseOpinionOffset>15</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 7-9. Gambling results — given by the bet patch (Gambling.cs) to whoever placed the bet -->
+  <ThoughtDef>
+    <defName>BG_Thought_GambleWin</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>1.0</durationDays>
+    <stackLimit>3</stackLimit>
+    <stackedEffectMultiplier>0.75</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>won at the tables</label>
+        <description>I won a nice stack of chips. It was good to see the dealer push them my way.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>BG_Thought_GambleJackpot</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>3.0</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>hit the jackpot</label>
+        <description>I hit the jackpot! The tray was overflowing and everyone turned to look. I still can't quite believe it.</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>BG_Thought_GambleLoss</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>0.5</durationDays>
+    <stackLimit>3</stackLimit>
+    <stackedEffectMultiplier>0.75</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>lost at the tables</label>
+        <description>I lost my chips. I keep thinking I should have stopped sooner.</description>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 10-11. Menhera gene (BG_Gene_Menhera) -->
+  <ThoughtDef>
+    <defName>BG_Thought_Menhera</defName>
+    <workerClass>BunnygirlRace.ThoughtWorker_Menhera</workerClass>
+    <stages>
+      <li>
+        <label>someone I love is here</label>
+        <description>They're here. I can see them. As long as they stay, I'll be all right.</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+      <li>
+        <label>nobody wants me</label>
+        <description>Nobody has come to see me. Maybe they don't want me here. I can't stop thinking about it.</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>BG_Thought_MenheraListened</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>1.0</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>someone listened</label>
+        <description>She let me talk until I was finished. I was afraid I'd be a bother, but she stayed.</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 12-13. Fake bunny ears (BG_Apparel_FakeBunnyEars) -->
+  <ThoughtDef>
+    <defName>BG_OpinionOf_FakeEars</defName>
+    <thoughtClass>Thought_SituationalSocial</thoughtClass>
+    <workerClass>BunnygirlRace.ThoughtWorker_FakeEarsOpinion</workerClass>
+    <stages>
+      <li>
+        <label>wears bunny ears like us</label>
+        <baseOpinionOffset>8</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>BG_Thought_FakeEarsCute</defName>
+    <workerClass>BunnygirlRace.ThoughtWorker_FakeEarsCute</workerClass>
+    <stages>
+      <li>
+        <label>cute bunny ears</label>
+        <description>I saw myself in the window with these ears on. They suit me.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 14-15. Carrot lover gene (BG_Gene_CarrotLover) -->
+  <ThoughtDef>
+    <defName>BG_Thought_CarrotLoverAte</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>1.0</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>carrots!</label>
+        <description>A fresh carrot, sweet and crisp. That's exactly what I wanted.</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>BG_Thought_CarrotCraving</defName>
+    <workerClass>BunnygirlRace.ThoughtWorker_CarrotCraving</workerClass>
+    <stages>
+      <li>
+        <label>craving carrots</label>
+        <description>I haven't had a carrot in days. Other food doesn't seem to satisfy me.</description>
+        <baseMoodEffect>-5</baseMoodEffect>
+      </li>
+      <!-- after the bunny serum: sooner and much worse -->
+      <li>
+        <label>desperate for carrots</label>
+        <description>I need a carrot. I haven't had one all day and my jaw won't stop twitching. The serum has made this so much worse.</description>
+        <baseMoodEffect>-15</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <!-- big loss at the horse races (HorseRacing.cs) -->
+  <ThoughtDef>
+    <defName>BG_Thought_RaceFortuneLost</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>4.0</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>lost a fortune at the races</label>
+        <description>We lost so much on that race. I watched our horse fall behind and there was nothing I could do.</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Glory of the Grand Casino: every colonist on a map where it stands (ThoughtWorker_GloryOfTheGrandCasino) -->
+  <ThoughtDef>
+    <defName>BG_Thought_GloryOfTheGrandCasino</defName>
+    <workerClass>BunnygirlRace.ThoughtWorker_GloryOfTheGrandCasino</workerClass>
+    <validWhileDespawned>true</validWhileDespawned>
+    <nullifiedIfNotColonist>true</nullifiedIfNotColonist>
+    <stages>
+      <li>
+        <label>Glory of the Grand Casino</label>
+        <description>We brought the palace back. That statue is ours now, and everyone on the rim knows it.</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

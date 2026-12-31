@@ -1,0 +1,616 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Adulthoods of the named bunnygirls (Defs/PawnBioDefs/Bios_Bunnygirl.xml): never rolled for random pawns. -->
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Roxy</defName>
+    <slot>Adulthood</slot>
+    <title>roulette croupier</title>
+    <titleShort>croupier</titleShort>
+    <description>[PAWN_nameDef] ran roulette tables for years. Regulars liked to believe the ball landed where [PAWN_pronoun] wanted it. [PAWN_pronoun] never corrected them.</description>
+    <skillGains>
+      <Social>5</Social>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <forcedTraits>
+      <NaturalMood>1</NaturalMood>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Ace</defName>
+    <slot>Adulthood</slot>
+    <title>head dealer</title>
+    <titleShort>dealer</titleShort>
+    <description>[PAWN_nameDef] was the senior dealer in a Union casino's high-limit room. Younger staff studied every move, but even they never saw [PAWN_objective] mishandle a deck or give a hand away.</description>
+    <skillGains>
+      <Social>6</Social>
+      <Crafting>2</Crafting>
+    </skillGains>
+    <forcedTraits>
+      <Nerves>1</Nerves>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Jackie</defName>
+    <slot>Adulthood</slot>
+    <title>high roller</title>
+    <titleShort>high roller</titleShort>
+    <description>[PAWN_nameDef] played the Union's VIP rooms and usually left with more chips than [PAWN_pronoun] brought. A quiet count of the cards already played did most of the work.</description>
+    <skillGains>
+      <Social>4</Social>
+      <Intellectual>3</Intellectual>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Velvet</defName>
+    <slot>Adulthood</slot>
+    <title>silver-tongued gambler</title>
+    <titleShort>gambler</titleShort>
+    <description>[PAWN_nameDef] traveled between casinos with bone dice in [PAWN_possessive] pocket. A low voice and an easy manner secured complimentary suites more often than winnings did.</description>
+    <skillGains>
+      <Social>7</Social>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Clover</defName>
+    <slot>Adulthood</slot>
+    <title>lucky charm</title>
+    <titleShort>charm</titleShort>
+    <description>Superstitious gamblers paid [PAWN_nameDef] in gold chips to stand behind them. Away from work, [PAWN_pronoun] fills every sunny windowsill [PAWN_pronoun] can find with pots of four-leaf clover.</description>
+    <skillGains>
+      <Plants>3</Plants>
+      <Social>2</Social>
+      <Medicine>2</Medicine>
+    </skillGains>
+    <forcedTraits>
+      <NaturalMood>1</NaturalMood>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Bella</defName>
+    <slot>Adulthood</slot>
+    <title>all-in gambler</title>
+    <titleShort>gambler</titleShort>
+    <description>[PAWN_nameDef] rarely folded a hand. When the Union collapsed, [PAWN_pronoun] took the same risks with a revolver that had once seemed reasonable at [PAWN_possessive] card table.</description>
+    <skillGains>
+      <Shooting>4</Shooting>
+      <Melee>2</Melee>
+    </skillGains>
+    <forcedTraits>
+      <Nerves>2</Nerves>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Chloe</defName>
+    <slot>Adulthood</slot>
+    <title>chip cashier</title>
+    <titleShort>cashier</titleShort>
+    <description>[PAWN_nameDef] managed a Union casino's cash cage, counting stacks and balancing the books each night. She still recognizes a tampered chip by its weight alone.</description>
+    <skillGains>
+      <Intellectual>4</Intellectual>
+      <Crafting>3</Crafting>
+      <Social>2</Social>
+    </skillGains>
+    <forcedTraits>
+      <Industriousness>1</Industriousness>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Scarlet</defName>
+    <slot>Adulthood</slot>
+    <title>poker champion</title>
+    <titleShort>champion</titleShort>
+    <description>[PAWN_nameDef] won the Union's invitational poker tournament three years running. Other players remember the steady gaze from across the table more clearly than any winning hand.</description>
+    <skillGains>
+      <Social>8</Social>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Belle</defName>
+    <slot>Adulthood</slot>
+    <title>bellhop</title>
+    <titleShort>bellhop</titleShort>
+    <description>[PAWN_nameDef] carried guests' trunks through a grand Union hotel. Even when the service lift broke, she kept smiling on the stairs between the lobby and the tenth-floor suites.</description>
+    <skillGains>
+      <Social>3</Social>
+      <Construction>2</Construction>
+      <Mining>1</Mining>
+    </skillGains>
+    <forcedTraits>
+      <Industriousness>1</Industriousness>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Lola</defName>
+    <slot>Adulthood</slot>
+    <title>front desk manager</title>
+    <titleShort>manager</titleShort>
+    <description>[PAWN_nameDef] ran the front desk of the Union's flagship hotel. She kept guests' aliases, preferred rooms and outstanding complaints in her head, often without needing the ledger.</description>
+    <skillGains>
+      <Social>6</Social>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <forcedTraits>
+      <Kind />
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Penny</defName>
+    <slot>Adulthood</slot>
+    <title>penthouse heiress</title>
+    <titleShort>heiress</titleShort>
+    <description>[PAWN_nameDef] was raised in a Union hotel's top-floor suite. Frontier life has done little to change her expectations of fresh linen and room service.</description>
+    <skillGains>
+      <Social>4</Social>
+      <Artistic>4</Artistic>
+    </skillGains>
+    <forcedTraits>
+      <Greedy />
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Mimi</defName>
+    <slot>Adulthood</slot>
+    <title>room service chef</title>
+    <titleShort>chef</titleShort>
+    <description>[PAWN_nameDef] worked nights in a Union hotel kitchen, preparing steaks and glazed carrot cakes for late guests. Years of practice made even elaborate plating routine.</description>
+    <skillGains>
+      <Cooking>7</Cooking>
+      <Social>1</Social>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Coco</defName>
+    <slot>Adulthood</slot>
+    <title>hotel security warden</title>
+    <titleShort>warden</titleShort>
+    <description>[PAWN_nameDef] held the keys to a Union hotel's finest suites and its basement cells. Guests who caused trouble soon learned to cooperate with [PAWN_objective].</description>
+    <skillGains>
+      <Social>3</Social>
+      <Melee>4</Melee>
+      <Shooting>2</Shooting>
+    </skillGains>
+    <forcedTraits>
+      <Nerves>1</Nerves>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Ivy</defName>
+    <slot>Adulthood</slot>
+    <title>hotel concierge</title>
+    <titleShort>concierge</titleShort>
+    <description>As chief concierge, [PAWN_nameDef] arranged whatever the VIPs requested: opera boxes, discreet shuttle departures or unrecorded crates of blow carrots. She usually found a better price than they expected.</description>
+    <skillGains>
+      <Social>7</Social>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Stella</defName>
+    <slot>Adulthood</slot>
+    <title>head housekeeper</title>
+    <titleShort>housekeeper</titleShort>
+    <description>[PAWN_nameDef] inspected the suites of a Union hotel, checking linen and folding pillows into rabbit ears. [PAWN_pronoun] can still judge a room's standard almost as soon as the door opens.</description>
+    <skillGains>
+      <Crafting>3</Crafting>
+      <Artistic>3</Artistic>
+      <Social>1</Social>
+    </skillGains>
+    <forcedTraits>
+      <Industriousness>1</Industriousness>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Mochi</defName>
+    <slot>Adulthood</slot>
+    <title>casino mascot</title>
+    <titleShort>mascot</titleShort>
+    <description>[PAWN_nameDef] led the lantern parade at a Union casino's moon festival. [PAWN_pronoun] still waves to small gatherings before remembering there is no performance scheduled.</description>
+    <skillGains>
+      <Artistic>4</Artistic>
+      <Social>4</Social>
+    </skillGains>
+    <forcedTraits>
+      <NaturalMood>1</NaturalMood>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Kurumi</defName>
+    <slot>Adulthood</slot>
+    <title>rival idol</title>
+    <titleShort>idol</titleShort>
+    <description>For three seasons, [PAWN_nameDef] saw a smaller name on the bill than the show's headliner. [PAWN_pronoun] insists the solo never mattered much, but still remembers who received the louder applause.</description>
+    <skillGains>
+      <Artistic>5</Artistic>
+      <Melee>3</Melee>
+    </skillGains>
+    <forcedTraits>
+      <Abrasive />
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Hana</defName>
+    <slot>Adulthood</slot>
+    <title>express courier</title>
+    <titleShort>courier</titleShort>
+    <description>[PAWN_nameDef] delivered sealed Union dispatches over rooftops and skybridges. [PAWN_pronoun] still crosses a corridor in a few bounds whenever [PAWN_pronoun] has the room.</description>
+    <skillGains>
+      <Animals>3</Animals>
+      <Plants>2</Plants>
+      <Social>1</Social>
+    </skillGains>
+    <forcedTraits>
+      <SpeedOffset>1</SpeedOffset>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Rin</defName>
+    <slot>Adulthood</slot>
+    <title>rooftop sniper</title>
+    <titleShort>sniper</titleShort>
+    <description>[PAWN_nameDef] kept watch from a Union casino's neon sign with a rifle across her knees. Conversation rarely went beyond target reports.</description>
+    <skillGains>
+      <Shooting>7</Shooting>
+    </skillGains>
+    <forcedTraits>
+      <ShootingAccuracy>1</ShootingAccuracy>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Yuki</defName>
+    <slot>Adulthood</slot>
+    <title>ice princess</title>
+    <titleShort>princess</titleShort>
+    <description>Guests at the Union's alpine resort called [PAWN_nameDef] the Ice Princess. [PAWN_pronoun] dealt with the same calm expression through every desperate bluff.</description>
+    <skillGains>
+      <Artistic>3</Artistic>
+      <Intellectual>3</Intellectual>
+      <Medicine>2</Medicine>
+    </skillGains>
+    <forcedTraits>
+      <Nerves>1</Nerves>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Tomi</defName>
+    <slot>Adulthood</slot>
+    <title>carrot-patch farmer</title>
+    <titleShort>farmer</titleShort>
+    <description>[PAWN_nameDef] grew up in an agricultural warren whose elders called [PAWN_objective] "tokki," little rabbit. [PAWN_pronoun] tended hydroponic carrot beds that supplied a whole Union resort.</description>
+    <skillGains>
+      <Plants>5</Plants>
+      <Cooking>2</Cooking>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Dahye</defName>
+    <slot>Adulthood</slot>
+    <title>jumpy field medic</title>
+    <titleShort>medic</titleShort>
+    <description>[PAWN_nameDef] dragged wounded guards behind overturned roulette tables, flinching at each ricochet. [PAWN_possessive] hands stay steady when stitching an artery, even now that a slammed door can set her shaking.</description>
+    <skillGains>
+      <Medicine>4</Medicine>
+      <Intellectual>2</Intellectual>
+    </skillGains>
+    <forcedTraits>
+      <Nerves>-1</Nerves>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Sora</defName>
+    <slot>Adulthood</slot>
+    <title>blow carrot grower</title>
+    <titleShort>grower</titleShort>
+    <description>[PAWN_nameDef] tended the Union's locked underground beds of blow carrots. [PAWN_pronoun] refuses meat and keeps the seed pouches secured as carefully as ever.</description>
+    <skillGains>
+      <Plants>7</Plants>
+      <Animals>2</Animals>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Glitter</defName>
+    <slot>Adulthood</slot>
+    <title>glitterworld entertainer</title>
+    <titleShort>entertainer</titleShort>
+    <description>[PAWN_nameDef] performed in glitterworld orbital cruise lounges before signing with the Union. Cosmetic bioluminescence remains beneath her skin, and [PAWN_pronoun] glows faintly in the dark.</description>
+    <skillGains>
+      <Artistic>6</Artistic>
+      <Social>3</Social>
+      <Medicine>1</Medicine>
+    </skillGains>
+    <forcedTraits>
+      <Beauty>1</Beauty>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Lucy</defName>
+    <slot>Adulthood</slot>
+    <title>luck addict</title>
+    <titleShort>addict</titleShort>
+    <description>[PAWN_nameDef] has difficulty leaving a game. Each spin and each final card brings the hope of another unlikely win, even after the money is gone.</description>
+    <skillGains>
+      <Social>3</Social>
+      <Shooting>3</Shooting>
+    </skillGains>
+    <forcedTraits>
+      <DrugDesire>1</DrugDesire>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_Bio_Hopper</defName>
+    <slot>Adulthood</slot>
+    <title>demolition bunny</title>
+    <titleShort>demolition</titleShort>
+    <description>[PAWN_nameDef] blasted vault chambers through bedrock for the Union. Careless handling of [PAWN_possessive] detonators could bring on an outburst that the rest of the crew learned to avoid.</description>
+    <skillGains>
+      <Construction>4</Construction>
+      <Mining>3</Mining>
+      <Crafting>2</Crafting>
+    </skillGains>
+    <forcedTraits>
+      <Nerves>-2</Nerves>
+    </forcedTraits>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>False</shuffleable>
+  </BackstoryDef>
+
+</Defs>

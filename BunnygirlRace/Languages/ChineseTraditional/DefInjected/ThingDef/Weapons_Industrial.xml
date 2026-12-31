@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_RoyalPistol.label>皇家級兔女郎手槍</BG_Weapon_RoyalPistol.label>
+  <BG_Weapon_RoyalPistol.description>綠金配色的半自動手槍，握把嵌著金色黑桃紋。出槍俐落，霓虹下格外俊俏，是聯盟每位場內主管的隨身配槍。</BG_Weapon_RoyalPistol.description>
+  <BG_Weapon_RoyalSMG.label>皇家級兔女郎衝鋒槍</BG_Weapon_RoyalSMG.label>
+  <BG_Weapon_RoyalSMG.description>為金庫衛兵與VIP護衛打造的折疊槍托衝鋒槍，槍口補償器勾勒出一對兔耳。狹窄走廊裡，猛烈射速能在幾秒內清出通路。</BG_Weapon_RoyalSMG.description>
+  <BG_Weapon_RoyalAssaultRifle.label>皇家級兔女郎突擊步槍</BG_Weapon_RoyalAssaultRifle.label>
+  <BG_Weapon_RoyalAssaultRifle.description>以牌桌綠與賭場金色塗裝的導氣式突擊步槍，是聯盟武裝應急小隊的主力。塵土、濃煙或碎玻璃中依然可靠，能在中距離持續穩定連射。</BG_Weapon_RoyalAssaultRifle.description>
+  <BG_Weapon_RoyalSniperRifle.label>皇家級兔女郎狙擊步槍</BG_Weapon_RoyalSniperRifle.label>
+  <BG_Weapon_RoyalSniperRifle.description>聯盟屋頂警衛使用的重管精確步槍，綠漆槍托上嵌有黃銅輪盤紋樣。</BG_Weapon_RoyalSniperRifle.description>
+  <BG_Weapon_RoyalMinigun.label>皇家級兔女郎旋轉機槍</BG_Weapon_RoyalMinigun.label>
+  <BG_Weapon_RoyalMinigun.description>劫案演變成圍攻時，便會搬出這挺六管轉管機槍。電機達到全速後，墻壁、牌桌與裝甲匪徒都會被咬碎，整座賭場大廳化為黃銅彈殼與鉛彈的風暴。</BG_Weapon_RoyalMinigun.description>
+  <BG_Weapon_RoyalBaton.label>皇家級兔女郎警棍</BG_Weapon_RoyalBaton.label>
+  <BG_Weapon_RoyalBaton.description>帶防滑握紋的配重鋼警棍，場內保鏢用它平息爭端，免得弄髒地毯。算牌客與輸不起的賭徒，通常會在後樓梯間見識它的厲害。</BG_Weapon_RoyalBaton.description>
+  <BG_Weapon_RoyalPlayingCard.label>皇家級兔女郎撲克牌</BG_Weapon_RoyalPlayingCard.label>
+  <BG_Weapon_RoyalPlayingCard.description>織有細靈質絲線、壓製至賭場標準的鋒利硬質撲克牌。對心靈敏感的荷官能借微弱共鳴穩住手腕，讓每張飛牌彎向目標防禦的空隙。</BG_Weapon_RoyalPlayingCard.description>
+  <BG_Weapon_RoyalPistol.tools.grip.label>握把</BG_Weapon_RoyalPistol.tools.grip.label>
+  <BG_Weapon_RoyalSMG.tools.stock.label>槍托</BG_Weapon_RoyalSMG.tools.stock.label>
+  <BG_Weapon_RoyalAssaultRifle.tools.stock.label>槍托</BG_Weapon_RoyalAssaultRifle.tools.stock.label>
+  <BG_Weapon_RoyalSniperRifle.tools.stock.label>槍托</BG_Weapon_RoyalSniperRifle.tools.stock.label>
+  <BG_Weapon_RoyalMinigun.tools.barrel.label>槍管</BG_Weapon_RoyalMinigun.tools.barrel.label>
+  <BG_Weapon_RoyalBaton.tools.handle.label>握柄</BG_Weapon_RoyalBaton.tools.handle.label>
+  <BG_Weapon_RoyalBaton.tools.tip.label>尖端</BG_Weapon_RoyalBaton.tools.tip.label>
+  <BG_Weapon_RoyalPlayingCard.tools.edge.label>刃緣</BG_Weapon_RoyalPlayingCard.tools.edge.label>
+  <BG_Weapon_RoyalPistol.verbs.Verb_Shoot.label>皇家級兔女郎手槍</BG_Weapon_RoyalPistol.verbs.Verb_Shoot.label>
+  <BG_Weapon_RoyalSMG.verbs.Verb_Shoot.label>皇家級兔女郎衝鋒槍</BG_Weapon_RoyalSMG.verbs.Verb_Shoot.label>
+  <BG_Weapon_RoyalAssaultRifle.verbs.Verb_Shoot.label>皇家級兔女郎突擊步槍</BG_Weapon_RoyalAssaultRifle.verbs.Verb_Shoot.label>
+  <BG_Weapon_RoyalSniperRifle.verbs.Verb_Shoot.label>皇家級兔女郎狙擊步槍</BG_Weapon_RoyalSniperRifle.verbs.Verb_Shoot.label>
+  <BG_Weapon_RoyalMinigun.verbs.Verb_Shoot.label>皇家級兔女郎旋轉機槍</BG_Weapon_RoyalMinigun.verbs.Verb_Shoot.label>
+  <BG_Weapon_RoyalPlayingCard.verbs.Verb_Shoot.label>皇家級兔女郎撲克牌</BG_Weapon_RoyalPlayingCard.verbs.Verb_Shoot.label>
+
+</LanguageData>

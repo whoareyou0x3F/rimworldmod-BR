@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_HotelDesk.label>飯店櫃檯</BG_Building_HotelDesk.label>
+  <BG_Building_HotelDesk.description>配有住客帳簿、鑰匙架和黃銅鈴的櫃檯。保持營業時，友好派系的旅人會前來入住空餘客用床。\n\n客人不參與殖民地勞動，而是食用你儲存的食物，享受賭場與陪侍設施，並在退房時將費用存入附近錢箱。客房越精緻越能吸引闊綽賓客，滿意的客人會提升飯店聲譽與派系好感。可透過櫃檯的指令開啟或暫停營業。</BG_Building_HotelDesk.description>
+  <BG_Building_GuestBed.label>客用床</BG_Building_GuestBed.label>
+  <BG_Building_GuestBed.description>供付費飯店住客使用的床，殖民者不會佔用。每張床增加一個接待名額。佈置在高檔私人臥室中可提高房價、吸引富裕客人。VIP優先入住最好的空套房。</BG_Building_GuestBed.description>
+  <BG_Building_GuestShelter.label>住客避難標記</BG_Building_GuestShelter.label>
+  <BG_Building_GuestShelter.description>將房間指定為飯店避難室的發光標誌。櫃檯下達疏散命令後，住客會進入並留到警報解除。宜安裝在遠離戰鬥的堅固封閉房間內。沒有避難室時，客人會退回自己的臥室。</BG_Building_GuestShelter.description>
+
+</LanguageData>

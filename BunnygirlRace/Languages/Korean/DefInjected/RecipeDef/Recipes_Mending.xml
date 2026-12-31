@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_Mend_White.label>바니 의상 수선 (흰 칩 등급)</BG_Recipe_Mend_White.label>
+  <BG_Recipe_Mend_White.description>흰 칩 등급의 낡은 바니 의상을 유니온 수선소에 맡깁니다. 비용은 흰 칩 1개이며, 하루 뒤 경품 교환소 옆에 도착합니다. 수선 결과에 따라 내구도 회복량과 품질이 달라집니다. 유품 의상은 장인 수선으로만 맡길 수 있습니다.</BG_Recipe_Mend_White.description>
+  <BG_Recipe_Mend_White.jobString>바니 의상 수선 맡기는 중.</BG_Recipe_Mend_White.jobString>
+
+  <BG_Recipe_Mend_Red.label>바니 의상 수선 (빨간 칩 등급)</BG_Recipe_Mend_Red.label>
+  <BG_Recipe_Mend_Red.description>빨간 칩 등급의 낡은 바니 의상을 유니온 수선소에 맡깁니다. 비용은 빨간 칩 1개이며, 하루 뒤 경품 교환소 옆에 도착합니다. 수선 결과에 따라 내구도 회복량과 품질이 달라집니다. 유품 의상은 장인 수선으로만 맡길 수 있습니다.</BG_Recipe_Mend_Red.description>
+  <BG_Recipe_Mend_Red.jobString>바니 의상 수선 맡기는 중.</BG_Recipe_Mend_Red.jobString>
+
+  <BG_Recipe_Mend_Green.label>바니 의상 수선 (초록 칩 등급)</BG_Recipe_Mend_Green.label>
+  <BG_Recipe_Mend_Green.description>초록 칩 등급의 낡은 바니 의상을 유니온 수선소에 맡깁니다. 비용은 초록 칩 1개이며, 하루 뒤 경품 교환소 옆에 도착합니다. 수선 결과에 따라 내구도 회복량과 품질이 달라집니다. 유품 의상은 장인 수선으로만 맡길 수 있습니다.</BG_Recipe_Mend_Green.description>
+  <BG_Recipe_Mend_Green.jobString>바니 의상 수선 맡기는 중.</BG_Recipe_Mend_Green.jobString>
+
+  <BG_Recipe_Mend_Black.label>바니 의상 수선 (검은 칩 등급)</BG_Recipe_Mend_Black.label>
+  <BG_Recipe_Mend_Black.description>검은 칩 등급의 낡은 바니 의상을 유니온 수선소에 맡깁니다. 비용은 검은 칩 1개이며, 하루 뒤 경품 교환소 옆에 도착합니다. 수선 결과에 따라 내구도 회복량과 품질이 달라집니다. 유품 의상은 장인 수선으로만 맡길 수 있습니다.</BG_Recipe_Mend_Black.description>
+  <BG_Recipe_Mend_Black.jobString>바니 의상 수선 맡기는 중.</BG_Recipe_Mend_Black.jobString>
+
+  <BG_Recipe_Mend_Gold.label>바니 의상 수선 (황금 칩 등급)</BG_Recipe_Mend_Gold.label>
+  <BG_Recipe_Mend_Gold.description>황금 칩 등급의 낡은 바니 의상을 유니온 수선소에 맡깁니다. 비용은 황금 칩 1개이며, 하루 뒤 경품 교환소 옆에 도착합니다. 수선 결과에 따라 내구도 회복량과 품질이 달라집니다. 유품 의상은 장인 수선으로만 맡길 수 있습니다.</BG_Recipe_Mend_Gold.description>
+  <BG_Recipe_Mend_Gold.jobString>바니 의상 수선 맡기는 중.</BG_Recipe_Mend_Gold.jobString>
+
+  <BG_Recipe_ArtisanMend_White.label>바니 의상 장인 수선 (흰 칩 등급)</BG_Recipe_ArtisanMend_White.label>
+  <BG_Recipe_ArtisanMend_White.description>흰 칩 등급의 낡거나 유품이 된 바니 의상을 유니온 장인에게 맡깁니다. 비용은 흰 칩 2개이며, 하루 뒤 유품 표시가 사라진 채 경품 교환소 옆에 도착합니다. 일반 수선보다 실패가 적고 대성공이 잦으며, 실패해도 품질은 떨어지지 않습니다.</BG_Recipe_ArtisanMend_White.description>
+  <BG_Recipe_ArtisanMend_White.jobString>바니 의상 장인 수선 맡기는 중.</BG_Recipe_ArtisanMend_White.jobString>
+  <BG_Recipe_ArtisanMend_Red.label>바니 의상 장인 수선 (빨간 칩 등급)</BG_Recipe_ArtisanMend_Red.label>
+  <BG_Recipe_ArtisanMend_Red.description>빨간 칩 등급의 낡거나 유품이 된 바니 의상을 유니온 장인에게 맡깁니다. 비용은 빨간 칩 2개이며, 하루 뒤 유품 표시가 사라진 채 경품 교환소 옆에 도착합니다. 일반 수선보다 실패가 적고 대성공이 잦으며, 실패해도 품질은 떨어지지 않습니다.</BG_Recipe_ArtisanMend_Red.description>
+  <BG_Recipe_ArtisanMend_Red.jobString>바니 의상 장인 수선 맡기는 중.</BG_Recipe_ArtisanMend_Red.jobString>
+  <BG_Recipe_ArtisanMend_Green.label>바니 의상 장인 수선 (초록 칩 등급)</BG_Recipe_ArtisanMend_Green.label>
+  <BG_Recipe_ArtisanMend_Green.description>초록 칩 등급의 낡거나 유품이 된 바니 의상을 유니온 장인에게 맡깁니다. 비용은 초록 칩 2개이며, 하루 뒤 유품 표시가 사라진 채 경품 교환소 옆에 도착합니다. 일반 수선보다 실패가 적고 대성공이 잦으며, 실패해도 품질은 떨어지지 않습니다.</BG_Recipe_ArtisanMend_Green.description>
+  <BG_Recipe_ArtisanMend_Green.jobString>바니 의상 장인 수선 맡기는 중.</BG_Recipe_ArtisanMend_Green.jobString>
+  <BG_Recipe_ArtisanMend_Black.label>바니 의상 장인 수선 (검은 칩 등급)</BG_Recipe_ArtisanMend_Black.label>
+  <BG_Recipe_ArtisanMend_Black.description>검은 칩 등급의 낡거나 유품이 된 바니 의상을 유니온 장인에게 맡깁니다. 비용은 검은 칩 2개이며, 하루 뒤 유품 표시가 사라진 채 경품 교환소 옆에 도착합니다. 일반 수선보다 실패가 적고 대성공이 잦으며, 실패해도 품질은 떨어지지 않습니다.</BG_Recipe_ArtisanMend_Black.description>
+  <BG_Recipe_ArtisanMend_Black.jobString>바니 의상 장인 수선 맡기는 중.</BG_Recipe_ArtisanMend_Black.jobString>
+  <BG_Recipe_ArtisanMend_Gold.label>바니 의상 장인 수선 (황금 칩 등급)</BG_Recipe_ArtisanMend_Gold.label>
+  <BG_Recipe_ArtisanMend_Gold.description>황금 칩 등급의 낡거나 유품이 된 바니 의상을 유니온 장인에게 맡깁니다. 비용은 황금 칩 2개이며, 하루 뒤 유품 표시가 사라진 채 경품 교환소 옆에 도착합니다. 일반 수선보다 실패가 적고 대성공이 잦으며, 실패해도 품질은 떨어지지 않습니다.</BG_Recipe_ArtisanMend_Gold.description>
+  <BG_Recipe_ArtisanMend_Gold.jobString>바니 의상 장인 수선 맡기는 중.</BG_Recipe_ArtisanMend_Gold.jobString>
+
+</LanguageData>

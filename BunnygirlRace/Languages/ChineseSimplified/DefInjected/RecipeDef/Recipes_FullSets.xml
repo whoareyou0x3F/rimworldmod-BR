@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_FullSetNeo.label>兔女郎套装</BG_Recipe_FullSetNeo.label>
+  <BG_Recipe_FullSetNeo.description>订购一整套兔女郎服装。订单完成时，每个部位随机挑选一件，全部使用你提供的布料制作。费用为5枚白筹码。\n\n- 头部：兔耳发箍\n- 腿部：兔女郎布长袜或兔女郎薄纱连裤袜\n- 内衣：兔女郎内衣或兔女郎比基尼\n- 服装：兔女郎皮装或兔女郎皮裙或兔女郎晚礼服\n- 外套：兔女郎薄纱开衫</BG_Recipe_FullSetNeo.description>
+  <BG_Recipe_FullSetNeo.jobString>订购兔女郎套装。</BG_Recipe_FullSetNeo.jobString>
+  <BG_Recipe_FullSetNoble.label>贵族级兔女郎套装</BG_Recipe_FullSetNoble.label>
+  <BG_Recipe_FullSetNoble.description>订购一整套兔女郎服装。订单完成时，每个部位随机挑选一件，全部使用你提供的布料制作。费用为5枚红筹码。\n\n- 头部：贵族级兔耳发箍或贵族级兔女郎装饰帽\n- 腿部：贵族级兔女郎丝质长袜或贵族级兔女郎黑线连裤袜\n- 内衣：兔女郎内衣或兔女郎比基尼\n- 服装：贵族级兔女郎束腰装或贵族级兔女仆裙\n- 外套：贵族级蕾丝长外套</BG_Recipe_FullSetNoble.description>
+  <BG_Recipe_FullSetNoble.jobString>订购贵族级兔女郎套装。</BG_Recipe_FullSetNoble.jobString>
+  <BG_Recipe_FullSetNobleEltex.label>贵族级兔女郎灵质套装</BG_Recipe_FullSetNobleEltex.label>
+  <BG_Recipe_FullSetNobleEltex.description>订购一整套兔女郎服装。订单完成时，每个部位随机挑选一件，全部使用你提供的布料制作。费用为5枚红筹码。\n\n- 头部：贵族级兔耳发箍或贵族级兔女郎装饰帽\n- 腿部：贵族级兔女郎丝质长袜或贵族级兔女郎黑线连裤袜\n- 内衣：兔女郎内衣或兔女郎比基尼\n- 服装：贵族级兔女郎礼裙或贵族级兔女郎晚礼服\n- 外套：贵族级蕾丝长外套</BG_Recipe_FullSetNobleEltex.description>
+  <BG_Recipe_FullSetNobleEltex.jobString>订购贵族级兔女郎灵质套装。</BG_Recipe_FullSetNobleEltex.jobString>
+  <BG_Recipe_FullSetRoyal.label>皇家级兔女郎套装</BG_Recipe_FullSetRoyal.label>
+  <BG_Recipe_FullSetRoyal.description>订购一整套兔女郎服装。订单完成时，每个部位随机挑选一件，全部使用你提供的布料制作。费用为5枚绿筹码。\n\n- 头部：皇家级兔耳发箍或皇家级兔女郎保安帽\n- 腿部：皇家级兔女郎长袜或皇家级兔女郎连裤袜\n- 内衣：兔女郎内衣或兔女郎比基尼或兔女郎连身丝袜或兔女郎吊袜带\n- 服装：皇家级兔女郎装或皇家级兔女仆裙或皇家级兔女郎防弹紧身衣\n- 外套：皇家级薄纱短外套</BG_Recipe_FullSetRoyal.description>
+  <BG_Recipe_FullSetRoyal.jobString>订购皇家级兔女郎套装。</BG_Recipe_FullSetRoyal.jobString>
+  <BG_Recipe_FullSetRoyalEltex.label>皇家级兔女郎灵质套装</BG_Recipe_FullSetRoyalEltex.label>
+  <BG_Recipe_FullSetRoyalEltex.description>订购一整套兔女郎服装。订单完成时，每个部位随机挑选一件，全部使用你提供的布料制作。费用为5枚绿筹码。\n\n- 头部：皇家级兔耳发箍或皇家级兔女郎保安帽\n- 腿部：皇家级兔女郎长袜或皇家级兔女郎连裤袜\n- 内衣：兔女郎内衣或兔女郎比基尼或兔女郎连身丝袜或兔女郎吊袜带\n- 服装：皇家级兔女郎礼裙或皇家级兔女郎晚礼服\n- 外套：皇家级薄纱短外套</BG_Recipe_FullSetRoyalEltex.description>
+  <BG_Recipe_FullSetRoyalEltex.jobString>订购皇家级兔女郎灵质套装。</BG_Recipe_FullSetRoyalEltex.jobString>
+  <BG_Recipe_FullSetWa.label>和风兔女郎套装</BG_Recipe_FullSetWa.label>
+  <BG_Recipe_FullSetWa.description>订购一整套兔女郎服装。订单完成时，每个部位随机挑选一件，全部使用你提供的布料制作。费用为5枚绿筹码。\n\n- 头部：簪饰\n- 腿部：足袋长袜或足袋连裤袜\n- 内衣：兔女郎内衣或兔女郎比基尼\n- 服装：和风兔女郎和服连体衣或振袖兔女郎礼裙或和风兔女郎晚礼服\n- 外套：和风薄纱羽织</BG_Recipe_FullSetWa.description>
+  <BG_Recipe_FullSetWa.jobString>订购和风兔女郎套装。</BG_Recipe_FullSetWa.jobString>
+  <BG_Recipe_FullSetQueen.label>女王级兔女郎套装</BG_Recipe_FullSetQueen.label>
+  <BG_Recipe_FullSetQueen.description>订购一整套兔女郎服装。订单完成时，每个部位随机挑选一件，全部使用你提供的布料制作。费用为5枚黑筹码。\n\n- 头部：女王级兔耳发箍\n- 腿部：女王级兔女郎长袜或女王级兔女郎连裤袜\n- 内衣：女王级丝质内衣或女王级度假泳装\n- 服装：女王级兔女郎装或女王级兔女仆裙或女王级兔女郎紧身衣\n- 外套：女王级薄纱长风衣</BG_Recipe_FullSetQueen.description>
+  <BG_Recipe_FullSetQueen.jobString>订购女王级兔女郎套装。</BG_Recipe_FullSetQueen.jobString>
+  <BG_Recipe_FullSetQueenEltex.label>女王级兔女郎灵质套装</BG_Recipe_FullSetQueenEltex.label>
+  <BG_Recipe_FullSetQueenEltex.description>订购一整套兔女郎服装。订单完成时，每个部位随机挑选一件，全部使用你提供的布料制作。费用为5枚黑筹码。\n\n- 头部：女王级兔女郎冠饰\n- 腿部：女王级兔女郎长袜或女王级兔女郎连裤袜\n- 内衣：女王级丝质内衣或女王级度假泳装\n- 服装：女王级兔女郎主持礼裙或女王级兔女郎晚礼服\n- 外套：女王级薄纱长风衣</BG_Recipe_FullSetQueenEltex.description>
+  <BG_Recipe_FullSetQueenEltex.jobString>订购女王级兔女郎灵质套装。</BG_Recipe_FullSetQueenEltex.jobString>
+  <BG_Recipe_FullSetAngelic.label>天使兔女郎套装</BG_Recipe_FullSetAngelic.label>
+  <BG_Recipe_FullSetAngelic.description>订购一整套兔女郎服装。订单完成时，每个部位随机挑选一件，全部使用你提供的布料制作。费用为5枚黑筹码。\n\n- 头部：天使兔耳发箍\n- 腿部：天使兔女郎长袜或天使兔女郎连裤袜\n- 内衣：女王级丝质内衣或女王级度假泳装\n- 服装：天使兔女郎装或天使兔女仆裙\n- 外套：天使薄纱披肩</BG_Recipe_FullSetAngelic.description>
+  <BG_Recipe_FullSetAngelic.jobString>订购天使兔女郎套装。</BG_Recipe_FullSetAngelic.jobString>
+  <BG_Recipe_FullSetAngelicEltex.label>天使兔女郎灵质套装</BG_Recipe_FullSetAngelicEltex.label>
+  <BG_Recipe_FullSetAngelicEltex.description>订购一整套兔女郎服装。订单完成时，每个部位随机挑选一件，全部使用你提供的布料制作。费用为5枚黑筹码。\n\n- 头部：天使兔女郎光环\n- 腿部：天使兔女郎长袜或天使兔女郎连裤袜\n- 内衣：女王级丝质内衣或女王级度假泳装\n- 服装：天使兔女郎礼裙或天使兔女郎晚礼服\n- 外套：天使薄纱披肩</BG_Recipe_FullSetAngelicEltex.description>
+  <BG_Recipe_FullSetAngelicEltex.jobString>订购天使兔女郎灵质套装。</BG_Recipe_FullSetAngelicEltex.jobString>
+  <BG_Recipe_FullSetHighQueen.label>女皇级兔女郎套装</BG_Recipe_FullSetHighQueen.label>
+  <BG_Recipe_FullSetHighQueen.description>订购一整套兔女郎服装。订单完成时，每个部位随机挑选一件，全部使用你提供的布料制作。费用为5枚金筹码。\n\n- 头部：女皇级兔耳发箍\n- 腿部：女皇级兔女郎相位长袜或女皇级兔女郎相位连裤袜\n- 内衣：女王级丝质内衣或女王级度假泳装\n- 服装：女皇级兔女郎连体衣或女皇级兔女仆裙或女皇级兔女郎相位装或女皇级兔女郎奇点胸甲\n- 外套：女皇级蕾丝披风</BG_Recipe_FullSetHighQueen.description>
+  <BG_Recipe_FullSetHighQueen.jobString>订购女皇级兔女郎套装。</BG_Recipe_FullSetHighQueen.jobString>
+  <BG_Recipe_FullSetHighQueenEltex.label>女皇级兔女郎灵质套装</BG_Recipe_FullSetHighQueenEltex.label>
+  <BG_Recipe_FullSetHighQueenEltex.description>订购一整套兔女郎服装。订单完成时，每个部位随机挑选一件，全部使用你提供的布料制作。费用为5枚金筹码。\n\n- 头部：女皇级兔女郎王冠或女皇级兔耳发箍\n- 腿部：女皇级兔女郎相位长袜或女皇级兔女郎相位连裤袜\n- 内衣：女王级丝质内衣或女王级度假泳装\n- 服装：女皇级兔女郎指挥礼裙或女皇级兔女郎礼裙或女皇级兔女郎晚礼服\n- 外套：女皇级蕾丝披风</BG_Recipe_FullSetHighQueenEltex.description>
+  <BG_Recipe_FullSetHighQueenEltex.jobString>订购女皇级兔女郎灵质套装。</BG_Recipe_FullSetHighQueenEltex.jobString>
+  <BG_Recipe_FullSetSanta.label>圣诞女郎套装</BG_Recipe_FullSetSanta.label>
+  <BG_Recipe_FullSetSanta.description>订购一整套圣诞女郎服装。订单完成时，每个部位随机挑选一件，全部使用你提供的布料制作。费用为5枚绿筹码。\n\n- 头部：圣诞帽\n- 腿部：圣诞女郎长袜\n- 内衣：兔女郎内衣或兔女郎比基尼\n- 服装：圣诞女郎连衣裙或圣诞女郎两件套\n- 外套：圣诞女郎短披肩</BG_Recipe_FullSetSanta.description>
+  <BG_Recipe_FullSetSanta.jobString>订购圣诞女郎套装。</BG_Recipe_FullSetSanta.jobString>
+
+</LanguageData>

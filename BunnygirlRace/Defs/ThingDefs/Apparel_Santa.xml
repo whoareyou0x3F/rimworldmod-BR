@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== SANTA GIRL: the Casino Union's Chipmas costume (industrial, green chips, BG_Research_RoyalApparel) ===== -->
+  <!-- The warmest bunny wear and the lightest armor of its tier (about 60% of the royal pieces). Ordered as a full set at
+       the prize counter, all year; the bunnygirl factions' fighters wear it in Decembary only (ApparelFullSet.factionQuadrum).
+       Fabric only, and always Santa red (UntintedApparel): the art is painted grey, its fur white. No BunnyUnion or
+       RoyalApparel tag, so no pawn is generated in it out of season. -->
+
+  <!-- Santa girl dress: main outfit slot (Middle), the hostess's half of the pair -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_SantaDress</defName>
+    <label>santa girl dress</label>
+    <description>A short velvet dress with white fur at the neckline and hem, belted with a real casino chip. The Union gives its staff the evening off for Chipmas, then schedules them for it in this.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/SantaDress/SantaDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>16000</WorkToMake>
+      <MaxHitPoints>130</MaxHitPoints>
+      <MarketValue>440</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.8</Mass>
+      <ArmorRating_Blunt>0.14</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.34</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.08</ArmorRating_Heat>
+      <Insulation_Cold>4</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.50</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+      <SocialImpact>0.08</SocialImpact>
+      <NegotiationAbility>0.05</NegotiationAbility>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/SantaDress/SantaDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BG_Santa</li>
+      </tags>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>   <!-- else raiders could roll it in any cold snap -->
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel">
+        <color>(0.80, 0.10, 0.12)</color>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- Santa girl two-piece: main outfit slot (Middle), for the one who carries the sack -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_SantaTwoPiece</defName>
+    <label>santa girl two-piece</label>
+    <description>A fur-trimmed velvet top and skirt for the girl who carries the sack. The Union calls it winter wear. The midriff disagrees.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/SantaTwoPiece/SantaTwoPiece</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>16000</WorkToMake>
+      <MaxHitPoints>130</MaxHitPoints>
+      <MarketValue>440</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.4</Mass>
+      <ArmorRating_Blunt>0.14</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.34</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.08</ArmorRating_Heat>
+      <Insulation_Cold>2</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+      <CarryingCapacity>15</CarryingCapacity>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/SantaTwoPiece/SantaTwoPiece</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BG_Santa</li>
+      </tags>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>   <!-- else raiders could roll it in any cold snap -->
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel">
+        <color>(0.80, 0.10, 0.12)</color>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- Stockings: OnSkin, legs -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_SantaStockings</defName>
+    <label>santa girl stockings</label>
+    <description>Velvet stockings with fur cuffs. Tradition says to hang them by the fire and wait for gifts. The House suggests wearing them and waiting for tips.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/SantaStockings/SantaStockings</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>8000</WorkToMake>
+      <MaxHitPoints>90</MaxHitPoints>
+      <MarketValue>250</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.5</Mass>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.13</ArmorRating_Sharp>
+      <Insulation_Cold>4</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.35</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGreen>1</BG_Item_ChipGreen>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/SantaStockings/SantaStockings</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>BG_Santa</li>
+      </tags>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>   <!-- else raiders could roll it in any cold snap -->
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel">
+        <color>(0.80, 0.10, 0.12)</color>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- Santa hat: any race can wear it (not in the race's apparelList), so it is also ordered on its own -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_SantaHat</defName>
+    <label>santa hat</label>
+    <description>A floppy hat with a white pom-pom and a casino chip pinned to the brim. Fits between a pair of bunny ears, or on anyone willing. The House already knows who has been naughty. It keeps records.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/SantaHat/SantaHat</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>6000</WorkToMake>
+      <MaxHitPoints>80</MaxHitPoints>
+      <MarketValue>250</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.3</Mass>
+      <ArmorRating_Blunt>0.13</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.20</ArmorRating_Sharp>
+      <Insulation_Cold>3</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.25</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <costStuffCount>15</costStuffCount>
+    <costList>
+      <BG_Item_ChipGreen>1</BG_Item_ChipGreen>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_RoyalApparel</researchPrerequisite>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/SantaHat/SantaHat</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <!-- small headwear: keep hair and bunny ears visible underneath -->
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BG_Santa</li>
+      </tags>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>   <!-- else raiders could roll it in any cold snap -->
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel">
+        <color>(0.80, 0.10, 0.12)</color>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- Capelet: an opaque short cape (Shell), the warm half of the set -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_SantaCapelet</defName>
+    <label>santa girl capelet</label>
+    <description>A short velvet cape for greeting guests at the door in Decembary. Keeps the shoulders warm and the smile natural.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/SantaCapelet/SantaCapelet</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1.5</Beauty>
+      <WorkToMake>20000</WorkToMake>
+      <MaxHitPoints>110</MaxHitPoints>
+      <MarketValue>528</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.2</Mass>
+      <ArmorRating_Blunt>0.07</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.16</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.04</ArmorRating_Heat>
+      <Insulation_Cold>7</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.20</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.85</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+      <SocialImpact>0.03</SocialImpact>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <costStuffCount>40</costStuffCount>
+    <costList>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/SantaCapelet/SantaCapelet</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <shellRenderedBehindHead>true</shellRenderedBehindHead>
+      <tags>
+        <li>BG_Santa</li>
+      </tags>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>   <!-- else raiders could roll it in any cold snap -->
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel">
+        <color>(0.80, 0.10, 0.12)</color>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

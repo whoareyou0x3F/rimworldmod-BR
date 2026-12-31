@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_ChipExchanger.label>筹码兑换机</BG_Building_ChipExchanger.label>
+  <BG_Building_ChipExchanger.description>设有铁栏的赌场兑换窗口。可用白银按面值购买白、红、绿筹码，也可将筹码兑回白银，庄家收取面值70%的手续费。兑换成较小面额不收手续费；每次兑换成较大面额，都需消耗一张联盟兑换许可证。</BG_Building_ChipExchanger.description>
+
+</LanguageData>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_MedCarrotPike.label>贵族级兔女郎胡萝卜长枪</BG_Weapon_MedCarrotPike.label>
+  <BG_Weapon_MedCarrotPike.description>长白蜡木枪杆顶端装着炼金玻璃化的胡萝卜晶枪头，尖端磨成半透明橙色。贵族赌场卫兵借其长度，将冲来的野兽和匪徒挡在丝绒绳外。</BG_Weapon_MedCarrotPike.description>
+  <BG_Weapon_MedCarrotGreatsword.label>贵族级兔女郎胡萝卜巨剑</BG_Weapon_MedCarrotGreatsword.label>
+  <BG_Weapon_MedCarrotGreatsword.description>整块琥珀般通透的胡萝卜晶体铸成双手巨剑，配鎏金护手。一次夸张挥砍便能劈开锁甲与骨骼，挥动时像彩色玻璃般闪耀。</BG_Weapon_MedCarrotGreatsword.description>
+  <BG_Weapon_MedCarrotWhip.label>贵族级兔女郎胡萝卜鞭</BG_Weapon_MedCarrotWhip.label>
+  <BG_Weapon_MedCarrotWhip.description>树脂固化的胡萝卜纤维编成鞭身，抽响时宛如枪声。古典赌厅主管常将它盘在腰间，用来制止斗殴，也提醒欠债者这是谁的地盘。</BG_Weapon_MedCarrotWhip.description>
+  <BG_Weapon_MedPlayingCard.label>贵族级兔女郎扑克牌</BG_Weapon_MedPlayingCard.label>
+  <BG_Weapon_MedPlayingCard.description>硬化羊皮纸牌，撒有原始灵质粉末，边缘贴着金箔。即使初学者，也能感觉牌组向目标牵引，心绪清明，每次弹指都受到引导。</BG_Weapon_MedPlayingCard.description>
+  <BG_Weapon_MedCeremonialRapier.label>贵族级兔女郎仪式刺剑</BG_Weapon_MedCeremonialRapier.label>
+  <BG_Weapon_MedCeremonialRapier.description>纤细宫廷刺剑，花丝笼式护手仿若卷曲兔耳。贵族兔女郎执法官将其作为职权象征，但针般精细的钢剑尖为决斗而生，绝非仅供仪仗。</BG_Weapon_MedCeremonialRapier.description>
+  <BG_Weapon_MedCarrotPike.tools.shaft.label>杆身</BG_Weapon_MedCarrotPike.tools.shaft.label>
+  <BG_Weapon_MedCarrotPike.tools.tip.label>尖端</BG_Weapon_MedCarrotPike.tools.tip.label>
+  <BG_Weapon_MedCarrotGreatsword.tools.blade.label>刀刃</BG_Weapon_MedCarrotGreatsword.tools.blade.label>
+  <BG_Weapon_MedCarrotGreatsword.tools.tip.label>尖端</BG_Weapon_MedCarrotGreatsword.tools.tip.label>
+  <BG_Weapon_MedCarrotWhip.tools.lash.label>鞭身</BG_Weapon_MedCarrotWhip.tools.lash.label>
+  <BG_Weapon_MedCarrotWhip.tools.handle.label>握柄</BG_Weapon_MedCarrotWhip.tools.handle.label>
+  <BG_Weapon_MedPlayingCard.tools.edge.label>刃缘</BG_Weapon_MedPlayingCard.tools.edge.label>
+  <BG_Weapon_MedCeremonialRapier.tools.blade.label>刀刃</BG_Weapon_MedCeremonialRapier.tools.blade.label>
+  <BG_Weapon_MedCeremonialRapier.tools.tip.label>尖端</BG_Weapon_MedCeremonialRapier.tools.tip.label>
+  <BG_Weapon_MedPlayingCard.verbs.Verb_Shoot.label>贵族级兔女郎扑克牌</BG_Weapon_MedPlayingCard.verbs.Verb_Shoot.label>
+  <BG_Projectile_Card.label>扑克牌</BG_Projectile_Card.label>
+  <BG_Projectile_CardRoyal.label>皇家级扑克牌</BG_Projectile_CardRoyal.label>
+  <BG_Projectile_CardQueen.label>女王级扑克牌</BG_Projectile_CardQueen.label>
+  <BG_Projectile_CardHighQueen.label>女皇级扑克牌</BG_Projectile_CardHighQueen.label>
+
+</LanguageData>

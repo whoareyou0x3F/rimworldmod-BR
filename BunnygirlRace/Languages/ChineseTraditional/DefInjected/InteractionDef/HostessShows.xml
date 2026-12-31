@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Interaction_DrinkSlide.label>滑送酒杯</BG_Interaction_DrinkSlide.label>
+  <BG_Interaction_DrinkSlide.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]把一杯胡蘿蔔雞尾酒沿吧檯滑給了[RECIPIENT_nameDef]。</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]讓[RECIPIENT_nameDef]的酒杯順著檯面滑了過去。</li>
+  </BG_Interaction_DrinkSlide.logRulesInitiator.rulesStrings>
+  <BG_Interaction_Toast.label>碰杯</BG_Interaction_Toast.label>
+  <BG_Interaction_Toast.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]與[RECIPIENT_nameDef]碰了杯。</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]為[RECIPIENT_nameDef]的好運乾了一杯。</li>
+  </BG_Interaction_Toast.logRulesInitiator.rulesStrings>
+  <BG_Interaction_SayAah.label>「啊——」</BG_Interaction_SayAah.label>
+  <BG_Interaction_SayAah.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]把一口胡蘿蔔蛋糕遞到[RECIPIENT_nameDef]嘴邊，說了聲「啊——」。</li>
+  </BG_Interaction_SayAah.logRulesInitiator.rulesStrings>
+  <BG_Interaction_MoeSpell.label>美味魔法</BG_Interaction_MoeSpell.label>
+  <BG_Interaction_MoeSpell.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]轉了個圈，對[RECIPIENT_nameDef]的飲料施展了咖啡廳的美味魔法。</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]在空中畫了顆心，又蹦了一下，好讓[RECIPIENT_nameDef]的飲料更美味。</li>
+  </BG_Interaction_MoeSpell.logRulesInitiator.rulesStrings>
+  <BG_Interaction_CardTrick.label>紙牌魔術</BG_Interaction_CardTrick.label>
+  <BG_Interaction_CardTrick.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]請[RECIPIENT_nameDef]隨便挑一張牌。</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]給[RECIPIENT_nameDef]表演了一個紙牌魔術。</li>
+  </BG_Interaction_CardTrick.logRulesInitiator.rulesStrings>
+  <BG_Interaction_LuckyChip.label>幸運籌碼戲法</BG_Interaction_LuckyChip.label>
+  <BG_Interaction_LuckyChip.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]為[RECIPIENT_nameDef]彈起一枚金色籌碼。</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]在[RECIPIENT_nameDef]面前把一枚幸運籌碼高高拋起。</li>
+  </BG_Interaction_LuckyChip.logRulesInitiator.rulesStrings>
+  <BG_Interaction_ChampagneTower.label>香檳塔</BG_Interaction_ChampagneTower.label>
+  <BG_Interaction_ChampagneTower.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]為[RECIPIENT_nameDef]把六隻酒杯疊成塔，從頂上開始倒酒。</li>
+  </BG_Interaction_ChampagneTower.logRulesInitiator.rulesStrings>
+  <BG_Interaction_BunnyDance.label>兔子舞</BG_Interaction_BunnyDance.label>
+  <BG_Interaction_BunnyDance.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]為[RECIPIENT_nameDef]跳了一段兔子舞。</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]專門為[RECIPIENT_nameDef]跳了一小段舞，又蹦又轉。</li>
+  </BG_Interaction_BunnyDance.logRulesInitiator.rulesStrings>
+  <BG_Interaction_Proposal.label>向陪侍求婚</BG_Interaction_Proposal.label>
+  <BG_Interaction_Proposal.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]捧出一束胡蘿蔔，當場向[RECIPIENT_nameDef]求婚。</li>
+  </BG_Interaction_Proposal.logRulesInitiator.rulesStrings>
+
+</LanguageData>

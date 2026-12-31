@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Splinter Bunny Gang titles, run by Royalty's title system (the faction's royalTitleTags BG_SplinterTitle).
+       Honor is the gang's royal favor ("Splinter rep"): Royalty quest rewards from the gang when it isn't hostile, and
+       the Grand Casino ending. Granted the moment the honor is there; no permits, rooms or apparel demands. -->
+
+  <RoyalTitleDef Abstract="True" Name="BG_SplinterTitleBase">
+    <tags>
+      <li>BG_SplinterTitle</li>
+    </tags>
+    <awardThought>GainedTitle</awardThought>
+    <lostThought>LostTitle</lostThought>
+    <awardWorkerClass>RoyalTitleAwardWorker_Instant</awardWorkerClass>
+    <allowDignifiedMeditationFocus>False</allowDignifiedMeditationFocus>
+    <changeHeirQuestPoints>1000</changeHeirQuestPoints>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_SplinterTitleBase">
+    <defName>BG_SplinterTitle_StreetBunny</defName>
+    <label>street bunny</label>
+    <description>A bunny under the gang's protection. Trusted with messages, street corners and keeping quiet.</description>
+    <seniority>0</seniority>
+    <favorCost>1</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_SplinterTitleBase">
+    <defName>BG_SplinterTitle_Runner</defName>
+    <label>runner</label>
+    <description>A courier between the gang's dens, carrying chips, debt notes and warnings across the rim.</description>
+    <seniority>100</seniority>
+    <favorCost>6</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_SplinterTitleBase">
+    <defName>BG_SplinterTitle_CardShark</defName>
+    <label>card shark</label>
+    <description>A cardsharp who works the gang's back rooms, cheating patrons and skimming the house without drawing attention.</description>
+    <seniority>200</seniority>
+    <favorCost>6</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_SplinterTitleBase">
+    <defName>BG_SplinterTitle_Enforcer</defName>
+    <label>enforcer</label>
+    <description>The bunny sent to collect overdue debts. Her visits rarely need repeating.</description>
+    <seniority>300</seniority>
+    <favorCost>8</favorCost>
+    <minExpectation>Moderate</minExpectation>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_SplinterTitleBase">
+    <defName>BG_SplinterTitle_Lieutenant</defName>
+    <label>lieutenant</label>
+    <description>A trusted gang officer with a crew of her own. She answers directly to the bosses.</description>
+    <seniority>400</seniority>
+    <favorCost>10</favorCost>
+    <minExpectation>Moderate</minExpectation>
+    <canBeInherited>True</canBeInherited>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_SplinterTitleBase">
+    <defName>BG_SplinterTitle_Underboss</defName>
+    <label>underboss</label>
+    <description>The boss's deputy, responsible for keeping the crews in line and collecting their share of the take.</description>
+    <seniority>500</seniority>
+    <favorCost>14</favorCost>
+    <minExpectation>High</minExpectation>
+    <canBeInherited>True</canBeInherited>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_SplinterTitleBase">
+    <defName>BG_SplinterTitle_GangBoss</defName>
+    <label>gang boss</label>
+    <description>The head of the Splinter Bunny Gang, with authority over its crews, hideouts and black-market chip trade.</description>
+    <seniority>600</seniority>
+    <favorCost>20</favorCost>
+    <minExpectation>High</minExpectation>
+    <canBeInherited>True</canBeInherited>
+  </RoyalTitleDef>
+
+</Defs>

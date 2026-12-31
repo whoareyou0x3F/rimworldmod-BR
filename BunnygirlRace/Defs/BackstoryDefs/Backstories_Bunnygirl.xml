@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== CHILDHOOD BACKSTORIES ===== -->
+
+  <BackstoryDef>
+    <defName>BG_Childhood_CasinoHeir</defName>
+    <slot>Childhood</slot>
+    <title>casino heir</title>
+    <titleShort>heir</titleShort>
+    <description>[PAWN_nameDef] grew up in the Casino Union's private corridors. Lessons in etiquette and negotiation taught [PAWN_objective] to remain pleasant even under pressure.</description>
+    <skillGains>
+      <Social>3</Social>
+      <Intellectual>1</Intellectual>
+      <Artistic>1</Artistic>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Childhood_WarrenChild</defName>
+    <slot>Childhood</slot>
+    <title>warren child</title>
+    <titleShort>warren kid</titleShort>
+    <description>[PAWN_nameDef] grew up in the cramped service passages beneath a casino. [PAWN_pronoun] played in ventilation ducts and learned to keep still when the guards passed overhead.</description>
+    <skillGains>
+      <Melee>2</Melee>
+      <Construction>2</Construction>
+      <Animals>1</Animals>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Childhood_DealerApprentice</defName>
+    <slot>Childhood</slot>
+    <title>dealer apprentice</title>
+    <titleShort>apprentice</titleShort>
+    <description>As soon as [PAWN_pronoun] could hold a deck, [PAWN_nameDef] was apprenticed to an old card mechanic. [PAWN_possessive] days were spent practicing false shuffles, calculating odds and reading faces. Those lessons still serve [PAWN_objective] well.</description>
+    <skillGains>
+      <Social>2</Social>
+      <Shooting>2</Shooting>
+      <Crafting>1</Crafting>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Childhood_StrayBunny</defName>
+    <slot>Childhood</slot>
+    <title>stray bunny</title>
+    <titleShort>stray</titleShort>
+    <description>A gang raid left [PAWN_nameDef] orphaned. Frontier settlers took [PAWN_objective] in, far from Union territory. [PAWN_pronoun] grew up fighting for meals and learned to keep few possessions.</description>
+    <skillGains>
+      <Plants>2</Plants>
+      <Cooking>2</Cooking>
+      <Medicine>1</Medicine>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Childhood_PerformerProdigy</defName>
+    <slot>Childhood</slot>
+    <title>performer prodigy</title>
+    <titleShort>prodigy</titleShort>
+    <description>Before [PAWN_pronoun] could keep time, [PAWN_nameDef] was already performing for the Union's entertainment division. [PAWN_pronoun] grew used to applause and learned to win over any audience put before [PAWN_objective]. Empty theaters still make for difficult evenings.</description>
+    <skillGains>
+      <Artistic>3</Artistic>
+      <Social>2</Social>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Childhood_SecurityBrat</defName>
+    <slot>Childhood</slot>
+    <title>security brat</title>
+    <titleShort>guard kid</titleShort>
+    <description>[PAWN_nameDef] grew up in a casino's guard barracks. [PAWN_possessive] mother, a veteran watch captain, kept a strict household. [PAWN_pronoun] learned to strip a pistol and patrol a perimeter before learning to read.</description>
+    <skillGains>
+      <Shooting>3</Shooting>
+      <Melee>2</Melee>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+  <!-- ===== ADULTHOOD BACKSTORIES ===== -->
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_CasinoSurvivor</defName>
+    <slot>Adulthood</slot>
+    <title>casino survivor</title>
+    <titleShort>survivor</titleShort>
+    <description>[PAWN_nameDef] escaped the Union's collapse with little beyond years of floor experience. The high-stakes rooms had taught [PAWN_objective] to handle guests, balance accounts and work through a crisis without losing composure.</description>
+    <skillGains>
+      <Social>4</Social>
+      <Construction>2</Construction>
+      <Cooking>2</Cooking>
+      <Crafting>2</Crafting>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_FloorDealer</defName>
+    <slot>Adulthood</slot>
+    <title>floor dealer</title>
+    <titleShort>dealer</titleShort>
+    <description>[PAWN_nameDef] spent years dealing cards and watching for nervous habits. [PAWN_pronoun] learned to judge how much a stranger could afford to lose, keeping [PAWN_possessive] own thoughts behind a practiced smile.</description>
+    <skillGains>
+      <Social>5</Social>
+      <Intellectual>3</Intellectual>
+      <Shooting>2</Shooting>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_SecurityVeteran</defName>
+    <slot>Adulthood</slot>
+    <title>casino security veteran</title>
+    <titleShort>guard vet</titleShort>
+    <description>For more than a decade, [PAWN_nameDef] escorted drunks off the floor and stopped attempts on the casino vault. [PAWN_pronoun] knows how desperate gamblers behave, and still has scars hidden under the uniform.</description>
+    <skillGains>
+      <Shooting>5</Shooting>
+      <Melee>4</Melee>
+      <Medicine>1</Medicine>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_ShowgirlStar</defName>
+    <slot>Adulthood</slot>
+    <title>showgirl star</title>
+    <titleShort>showgirl</titleShort>
+    <description>[PAWN_nameDef] once headlined the casino revue. [PAWN_possessive] name brought wealthy guests from across the sector, but the contract left little freedom. After the Union broke apart, [PAWN_pronoun] began singing on whatever frontier stage would pay.</description>
+    <skillGains>
+      <Artistic>5</Artistic>
+      <Social>4</Social>
+    </skillGains>
+    <workDisables>ManualDumb</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_BackAlleyRunner</defName>
+    <slot>Adulthood</slot>
+    <title>back-alley runner</title>
+    <titleShort>runner</titleShort>
+    <description>[PAWN_nameDef] carried sealed bags, unrecorded chips and contraband between the casinos and the frontier underworld. Speed and a convincing story kept [PAWN_objective] alive when deliveries went wrong.</description>
+    <skillGains>
+      <Social>3</Social>
+      <Melee>3</Melee>
+      <Crafting>2</Crafting>
+      <Plants>1</Plants>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_PitBossVeteran</defName>
+    <slot>Adulthood</slot>
+    <title>pit boss veteran</title>
+    <titleShort>pit boss</titleShort>
+    <description>[PAWN_nameDef] supervised a full gaming pit, training dealers and spotting card counters. [PAWN_pronoun] settled most disputes before the guards arrived, seldom needing to raise [PAWN_possessive] voice.</description>
+    <skillGains>
+      <Social>5</Social>
+      <Intellectual>4</Intellectual>
+      <Shooting>2</Shooting>
+    </skillGains>
+    <workDisables>ManualDumb</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_ExiledEnforcer</defName>
+    <slot>Adulthood</slot>
+    <title>exiled enforcer</title>
+    <titleShort>enforcer</titleShort>
+    <description>[PAWN_nameDef] collected debts for the Splinter Bunny Gang until one job drove [PAWN_objective] to leave. [PAWN_pronoun] burned away the gang brand, but the close-combat training proved harder to discard.</description>
+    <skillGains>
+      <Melee>5</Melee>
+      <Shooting>3</Shooting>
+      <Social>2</Social>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_CarrotFarmer</defName>
+    <slot>Adulthood</slot>
+    <title>carrot farmer</title>
+    <titleShort>farmer</titleShort>
+    <description>[PAWN_nameDef] left casino work for a quiet carrot farm on the frontier. Splinter raiders eventually burned [PAWN_possessive] sheds and sent [PAWN_objective] back onto the road.</description>
+    <skillGains>
+      <Plants>5</Plants>
+      <Cooking>3</Cooking>
+      <Animals>2</Animals>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_CasinoMedic</defName>
+    <slot>Adulthood</slot>
+    <title>casino medic</title>
+    <titleShort>medic</titleShort>
+    <description>[PAWN_nameDef] staffed a Union casino's infirmary, treating overindulgent VIPs and wounded guards. [PAWN_pronoun] learned to finish before the next shift and keep the patients' business private.</description>
+    <skillGains>
+      <Medicine>5</Medicine>
+      <Intellectual>3</Intellectual>
+      <Social>2</Social>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>BG_Adulthood_ChipArtisan</defName>
+    <slot>Adulthood</slot>
+    <title>chip artisan</title>
+    <titleShort>artisan</titleShort>
+    <description>[PAWN_nameDef] worked in the Union's secure workshops, engraving chips and making eltex-threaded formalwear. [PAWN_possessive] work demanded fine tolerances. [PAWN_pronoun] still carries a velvet roll of jeweler's tools.</description>
+    <skillGains>
+      <Crafting>5</Crafting>
+      <Artistic>3</Artistic>
+      <Construction>2</Construction>
+    </skillGains>
+    <workDisables>None</workDisables>
+    <requiredWorkTags>None</requiredWorkTags>
+    <spawnCategories>
+      <li>BG_BunnygirlStart</li>
+    </spawnCategories>
+    <bodyTypeGlobal>Female</bodyTypeGlobal>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <bodyTypeMale>Female</bodyTypeMale>
+    <shuffleable>True</shuffleable>
+  </BackstoryDef>
+
+</Defs>

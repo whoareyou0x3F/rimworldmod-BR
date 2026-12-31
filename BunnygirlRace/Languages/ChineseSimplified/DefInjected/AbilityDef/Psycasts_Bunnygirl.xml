@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Psycast_Wink.label>媚眼</BG_Psycast_Wink.label>
+  <BG_Psycast_Wink.description>以心灵能力传递亲昵的眨眼，让目标感到自己受到关注。心情与社交自信提升，持续一天。\n\n旧大赌场的大厅兔女郎在上班第一晚就要学会这一招：隔着拥挤的大厅抛去一个眼神，紧张的客人便知道自己受到欢迎。联盟至今仍称之为“赌场的第一份礼物”。</BG_Psycast_Wink.description>
+  <BG_Psycast_KataStance.label>枪斗术架势</BG_Psycast_KataStance.label>
+  <BG_Psycast_KataStance.description>将枪斗术动作印入盟友的运动皮层。短时间内，瞄准耗时减少约三分之一，射击也更加准确。\n\n赌场安保队在换班间隙于后廊苦练枪斗术，企业的心灵教官则学会了把招式直接刻进搭档的肌肉。许多大厅兔女郎在崩塌之后仍坚持着这项训练。</BG_Psycast_KataStance.description>
+  <BG_Psycast_PainkillerKiss.label>止痛之吻</BG_Psycast_PainkillerKiss.label>
+  <BG_Psycast_PainkillerKiss.description>额头上的心灵轻吻使目标平静、安心。六小时内减轻疼痛，减缓疲劳积累。\n\n诞生于赌场末年的地雷系兔女郎之间，用来安抚连班后精疲力竭的同事。联盟认为这有失体面，却没有一只兔女郎因此停用。</BG_Psycast_PainkillerKiss.description>
+  <BG_Psycast_Spotlight.label>聚光灯</BG_Psycast_Spotlight.label>
+  <BG_Psycast_Spotlight.description>将强烈的心灵灯光聚焦于目标地点，范围内的所有人都会短暂目眩，无法移动。\n\n舞台兔女郎每场演出开场都会让大厅沐浴在光芒之中。心灵版本首次使用，是在一群劫匪于演出中途闯入的那一晚：他们在强光中僵住，剩下的交给了安保队。</BG_Psycast_Spotlight.description>
+  <BG_Psycast_Encore.label>安可</BG_Psycast_Encore.label>
+  <BG_Psycast_Encore.description>让一群盟友感受到满场起立喝彩，改善心情与镇定程度，持续一天。效果结束后，会有一段情绪低落期。\n\n把满座大厅的欢呼铭记于心，再分享出去。昔日的头牌把起立鼓掌的感受传给同伴，而随后的寂静，依旧像在后台时一样令人心痛。</BG_Psycast_Encore.description>
+  <BG_Psycast_BulletReading.label>弹道预读</BG_Psycast_BulletReading.label>
+  <BG_Psycast_BulletReading.description>让盟友在命中前察觉子弹与刀刃的轨迹，短暂避开大多数伤害，也更容易闪避近战攻击。\n\n豪客牌桌的荷官受训在牌落下之前读出发牌员的手。有几位用同样的方法学会了读枪口，这门技巧随后在挺过债主突袭的兔女郎之间传开。</BG_Psycast_BulletReading.description>
+  <BG_Psycast_CenterStage.label>舞台中央</BG_Psycast_CenterStage.label>
+  <BG_Psycast_CenterStage.description>使目标位置附近的盟友进入心灵激昂状态，短时间内移动更快、作战更准确，疼痛感也会减轻。效果结束后会感到身心疲惫。\n\n大赌场最后一场盛大演出的终章——赌场女王将所有兔女郎召上舞台的那一刻。联盟元老只把它传授给拥有头衔的人，并把随之而来的疲惫称作“聚光灯的代价”。</BG_Psycast_CenterStage.description>
+
+</LanguageData>

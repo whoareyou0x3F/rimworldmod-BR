@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Role apparel for the two mandatory Ideology roles, in any tier: the leader wears a bunny gala dress (apparel tag
+       BG_LeaderDress), the moral guide a bunny sister habit and veil (BG_SisterHabit, BG_SisterVeil). Only bunnygirl
+       factions' ideologies get these options, and they always get them (RoleApparel.cs): other races can't wear them. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/PreceptDef[defName="IdeoRole_Leader"]/roleApparelRequirements</xpath>
+    <success>Always</success>
+    <value>
+      <li>
+        <requirement>
+          <bodyPartGroupsMatchAny>
+            <li>Torso</li>
+          </bodyPartGroupsMatchAny>
+          <requiredTags>
+            <li>BG_LeaderDress</li>
+          </requiredTags>
+          <groupLabel>bunny gala dress</groupLabel>
+        </requirement>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/PreceptDef[defName="IdeoRole_Moralist"]/roleApparelRequirements</xpath>
+    <success>Always</success>
+    <value>
+      <li>
+        <requirement>
+          <bodyPartGroupsMatchAny>
+            <li>Torso</li>
+          </bodyPartGroupsMatchAny>
+          <requiredTags>
+            <li>BG_SisterHabit</li>
+          </requiredTags>
+          <groupLabel>bunny sister habit</groupLabel>
+        </requirement>
+      </li>
+      <li>
+        <requirement>
+          <bodyPartGroupsMatchAny>
+            <li>UpperHead</li>
+          </bodyPartGroupsMatchAny>
+          <requiredTags>
+            <li>BG_SisterVeil</li>
+          </requiredTags>
+          <groupLabel>bunny sister veil</groupLabel>
+        </requirement>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Scenario_CasinoCollapse.label>庄家规矩</BG_Scenario_CasinoCollapse.label>
+  <BG_Scenario_CasinoCollapse.description>数十年来，兔女郎赌场联盟一直是边缘世界最耀眼的霓虹王冠。直到某一夜，金库见底，帝国瞬间崩塌。三名兔女郎从后勤通道逃出生天，几乎一无所有。\n\n如今，她们降落在一颗未知的边缘星球，带着一袋赌场白银、一台抢救出的轮盘，以及一条不可动摇的信念：庄家总是赢家。\n\n从灰烬中建立新的赌场帝国。</BG_Scenario_CasinoCollapse.description>
+  <BG_Scenario_CasinoCollapse.scenario.name>庄家规矩</BG_Scenario_CasinoCollapse.scenario.name>
+  <BG_Scenario_CasinoCollapse.scenario.summary>三名兔女郎幸存者白手起家，重建陷落的赌场帝国。工业时代开局。</BG_Scenario_CasinoCollapse.scenario.summary>
+  <BG_Scenario_CasinoCollapse.scenario.description>数十年来，兔女郎赌场联盟一直是边缘世界最耀眼的霓虹王冠。直到某一夜，金库见底，帝国瞬间崩塌。三名兔女郎从后勤通道逃出生天，几乎一无所有。\n\n如今，她们降落在一颗未知的边缘星球，带着一袋赌场白银、一台抢救出的轮盘，以及一条不可动摇的信念：庄家总是赢家。\n\n从灰烬中建立新的赌场帝国。</BG_Scenario_CasinoCollapse.scenario.description>
+  <BG_Scenario_CasinoCollapse.scenario.parts.GameStartDialog.text>公告发出时，轮盘不过刚转了一圈。\n\n边缘世界最耀眼的娱乐财团——兔女郎赌场公司，毫无征兆地宣告彻底破产。安保权限被清空，赌局尚未结束，账户就已冻结，所有大赌场的吊灯在同一刻熄灭。\n\n债权人的雇佣兵冲进大堂前，只有你们三个赶上了逃生舱。在这里，旧日等级毫无意义，能依靠的只有胆量、运气，以及身上的衣服。\n\n你们落地时，带着一台轮盘、一大袋白银，还有一笔要清算的旧账。\n\n庄家总是赢家。该开一家新的了。</BG_Scenario_CasinoCollapse.scenario.parts.GameStartDialog.text>
+
+</LanguageData>

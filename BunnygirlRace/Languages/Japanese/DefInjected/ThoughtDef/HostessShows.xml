@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Thought_GuestShow.stages.0.label>失敗した芸</BG_Thought_GuestShow.stages.0.label>
+  <BG_Thought_GuestShow.stages.0.description>わたしのために芸を見せに来てくれたのに、失敗した。お互い、何もなかったふりをした。</BG_Thought_GuestShow.stages.0.description>
+  <BG_Thought_GuestShow.stages.1.label>不器用だけど愛らしい</BG_Thought_GuestShow.stages.1.label>
+  <BG_Thought_GuestShow.stages.1.description>見事に失敗したのに、あんまり申し訳なさそうにするから、笑いが止まらなかった。</BG_Thought_GuestShow.stages.1.description>
+  <BG_Thought_GuestShow.stages.2.label>わたしだけのショー</BG_Thought_GuestShow.stages.2.label>
+  <BG_Thought_GuestShow.stages.2.description>座っていただけなのに、わざわざ来て芸を見せてくれた。ここはいいところだ。</BG_Thought_GuestShow.stages.2.description>
+  <BG_Thought_GuestShow.stages.3.label>見事なショー</BG_Thought_GuestShow.stages.3.label>
+  <BG_Thought_GuestShow.stages.3.description>目の前で見たのに、どうやったのかまだわからない。このホテルのことはみんなに話そう。</BG_Thought_GuestShow.stages.3.description>
+  <BG_Thought_ShowOpinion.stages.0.label>芸を失敗した</BG_Thought_ShowOpinion.stages.0.label>
+  <BG_Thought_ShowOpinion.stages.1.label>不器用で愛らしいホステス</BG_Thought_ShowOpinion.stages.1.label>
+  <BG_Thought_ShowOpinion.stages.2.label>楽しませてくれた</BG_Thought_ShowOpinion.stages.2.label>
+  <BG_Thought_ShowOpinion.stages.3.label>見とれさせてくれた</BG_Thought_ShowOpinion.stages.3.label>
+  <BG_Thought_GoodTip.stages.0.label>チップをはずんでもらった</BG_Thought_GoodTip.stages.0.label>
+  <BG_Thought_GoodTip.stages.0.description>気に入ってくれたお客さんが、自分の財布からチップをくれた。これは店のものではなく、わたしのものだ。</BG_Thought_GoodTip.stages.0.description>
+
+</LanguageData>

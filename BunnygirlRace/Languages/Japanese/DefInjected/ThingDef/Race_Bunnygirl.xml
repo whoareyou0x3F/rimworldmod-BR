@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Race_Bunnygirl.label>バニーガール</BG_Race_Bunnygirl.label>
+  <BG_Race_Bunnygirl.description>足取りが軽く天性の魅力にあふれるバニーガールは、表情豊かなウサギの耳と綿毛のようにふわふわのしっぽで一目でそれとわかる。崩壊したグリッターワールドのカジノ・シンジケートの従業員やエンターテイナーの末裔であり、ネオンの輝きや大勝負、にぎやかな社交場を愛する気風を辺境へ持ち込んだ。ただしショールーム向けに改良された体質のため、凍える夜や猛暑には弱い。</BG_Race_Bunnygirl.description>
+  <BG_Race_Bunnygirl.tools.left_fist.label>左拳</BG_Race_Bunnygirl.tools.left_fist.label>
+  <BG_Race_Bunnygirl.tools.left_fist.labelNoLocation>拳</BG_Race_Bunnygirl.tools.left_fist.labelNoLocation>
+  <BG_Race_Bunnygirl.tools.right_fist.label>右拳</BG_Race_Bunnygirl.tools.right_fist.label>
+  <BG_Race_Bunnygirl.tools.right_fist.labelNoLocation>拳</BG_Race_Bunnygirl.tools.right_fist.labelNoLocation>
+  <BG_Race_Bunnygirl.tools.teeth.label>歯</BG_Race_Bunnygirl.tools.teeth.label>
+  <BG_Race_Bunnygirl.tools.head.label>頭</BG_Race_Bunnygirl.tools.head.label>
+
+</LanguageData>

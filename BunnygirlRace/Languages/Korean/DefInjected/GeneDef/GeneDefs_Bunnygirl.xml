@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Cosmetic: Rabbit Ears -->
+  <BG_Gene_BunnyEars.label>토끼 귀</BG_Gene_BunnyEars.label>
+  <BG_Gene_BunnyEars.labelShortAdj>토끼 귀</BG_Gene_BunnyEars.labelShortAdj>
+  <BG_Gene_BunnyEars.description>작은 소리에도 방향을 바꾸는 길고 유연한 토끼 귀가 자란다. 청각이 예민해지지만 보통 헬멧은 잘 맞지 않는다.</BG_Gene_BunnyEars.description>
+
+  <!-- Cosmetic: Fluffy Tail -->
+  <BG_Gene_FluffyTail.label>복슬복슬한 토끼 꼬리</BG_Gene_FluffyTail.label>
+  <BG_Gene_FluffyTail.labelShortAdj>꼬리 있음</BG_Gene_FluffyTail.labelShortAdj>
+  <BG_Gene_FluffyTail.description>척추 아래쪽에 둥글고 부드러운 꼬리가 자란다. 보온에는 조금 도움이 되며, 멀리서도 바니걸을 알아보게 한다.</BG_Gene_FluffyTail.description>
+
+  <!-- Functional: Fleet-Footed -->
+  <BG_Gene_FleetFooted.label>날렵한 발걸음</BG_Gene_FleetFooted.label>
+  <BG_Gene_FleetFooted.labelShortAdj>신속한</BG_Gene_FleetFooted.labelShortAdj>
+  <BG_Gene_FleetFooted.description>가벼운 뼈와 탄력 있는 다리 힘줄 덕분에 개조하지 않은 인간보다 훨씬 빠르게 달린다.</BG_Gene_FleetFooted.description>
+
+  <!-- Functional: Charming Presence -->
+  <BG_Gene_CharmingPresence.label>매력적인 존재감</BG_Gene_CharmingPresence.label>
+  <BG_Gene_CharmingPresence.labelShortAdj>매력적인</BG_Gene_CharmingPresence.labelShortAdj>
+  <BG_Gene_CharmingPresence.description>표정과 몸짓으로 다른 사람의 긴장을 풀어 준다. 대화를 자연스럽게 이끌고 협상에서도 호감을 얻기 쉽다.</BG_Gene_CharmingPresence.description>
+
+  <!-- Functional: Light Frame -->
+  <BG_Gene_LightFrame.label>가벼운 체형</BG_Gene_LightFrame.label>
+  <BG_Gene_LightFrame.labelShortAdj>날씬한</BG_Gene_LightFrame.labelShortAdj>
+  <BG_Gene_LightFrame.description>날렵한 움직임에 알맞은 가벼운 체격. 묵직한 타격을 가하기는 어렵지만 싸움에서 붙잡히지도 않는다.</BG_Gene_LightFrame.description>
+
+  <!-- Negative: Harsh Climate Weakness -->
+  <BG_Gene_HarshClimateWeakness.label>기후 민감성</BG_Gene_HarshClimateWeakness.label>
+  <BG_Gene_HarshClimateWeakness.labelShortAdj>기후 민감</BG_Gene_HarshClimateWeakness.labelShortAdj>
+  <BG_Gene_HarshClimateWeakness.description>온도가 일정한 카지노 실내를 위해 설계된 몸이다. 극심한 더위와 추위에는 약하다.</BG_Gene_HarshClimateWeakness.description>
+
+  <!-- Optional: Lucky Hand -->
+  <BG_Gene_LuckyHand.label>행운의 손</BG_Gene_LuckyHand.label>
+  <BG_Gene_LuckyHand.labelShortAdj>행운아</BG_Gene_LuckyHand.labelShortAdj>
+  <BG_Gene_LuckyHand.description>손목과 손가락의 세밀한 신경 덕분에 손놀림이 정교하다. 카드나 총을 다룰 때뿐 아니라 섬세한 의료 작업에도 도움이 된다.</BG_Gene_LuckyHand.description>
+
+  <!-- Optional: Showgirl Focus -->
+  <BG_Gene_ShowgirlFocus.label>쇼걸 집중력</BG_Gene_ShowgirlFocus.label>
+  <BG_Gene_ShowgirlFocus.labelShortAdj>집중적인</BG_Gene_ShowgirlFocus.labelShortAdj>
+  <BG_Gene_ShowgirlFocus.description>잘 꾸민 공간과 사람들 사이에서 편안함을 느낀다. 아름다운 방과 대화에서 큰 만족을 얻지만, 삭막하고 텅 빈 곳에서는 견디기 힘들어한다.</BG_Gene_ShowgirlFocus.description>
+
+  <!-- Optional: Eltex Affinity -->
+  <BG_Gene_EltexAffinity.label>엘텍스 친화성</BG_Gene_EltexAffinity.label>
+  <BG_Gene_EltexAffinity.labelShortAdj>정신력 공명</BG_Gene_EltexAffinity.labelShortAdj>
+  <BG_Gene_EltexAffinity.description>정신 감응 직물과 쉽게 공명하는 체질. 몸에 걸치거나 손에 든 엘텍스 의류와 무기가 더 강한 감응장을 만든다.</BG_Gene_EltexAffinity.description>
+
+  <BG_Gene_Menhera.label>멘헤라</BG_Gene_Menhera.label>
+  <BG_Gene_Menhera.labelShortAdj>집착하는</BG_Gene_Menhera.labelShortAdj>
+  <BG_Gene_Menhera.description>감정적으로 예민하고 자주 안심시켜 줄 사람이 필요하다. 애정 표현에서 큰 위안을 얻지만, 혼자 있거나 스트레스를 받으면 쉽게 무너진다. 세심한 접객원과 시간을 보내면 특히 도움이 된다.</BG_Gene_Menhera.description>
+  <BG_Gene_CarrotLover.label>당근 애호가</BG_Gene_CarrotLover.label>
+  <BG_Gene_CarrotLover.labelShortAdj>당근을 좋아하는</BG_Gene_CarrotLover.labelShortAdj>
+  <BG_Gene_CarrotLover.description>날것이든 익힌 것이든 당근을 유난히 좋아한다. 당근이 든 식사를 하면 기분이 좋아지고, 한동안 먹지 못하면 계속 생각난다.</BG_Gene_CarrotLover.description>
+
+  <BG_Gene_FleetFooted.symbolPack.prefixSymbols.0.symbol>질주</BG_Gene_FleetFooted.symbolPack.prefixSymbols.0.symbol>
+  <BG_Gene_FleetFooted.symbolPack.prefixSymbols.1.symbol>날쌘</BG_Gene_FleetFooted.symbolPack.prefixSymbols.1.symbol>
+  <BG_Gene_FleetFooted.symbolPack.prefixSymbols.2.symbol>번개</BG_Gene_FleetFooted.symbolPack.prefixSymbols.2.symbol>
+  <BG_Gene_FleetFooted.symbolPack.prefixSymbols.3.symbol>돌진</BG_Gene_FleetFooted.symbolPack.prefixSymbols.3.symbol>
+  <BG_Gene_FleetFooted.symbolPack.prefixSymbols.4.symbol>재빠른</BG_Gene_FleetFooted.symbolPack.prefixSymbols.4.symbol>
+  <BG_Gene_FleetFooted.symbolPack.suffixSymbols.0.symbol>돌진</BG_Gene_FleetFooted.symbolPack.suffixSymbols.0.symbol>
+  <BG_Gene_FleetFooted.symbolPack.suffixSymbols.1.symbol>주자</BG_Gene_FleetFooted.symbolPack.suffixSymbols.1.symbol>
+  <BG_Gene_FleetFooted.symbolPack.suffixSymbols.2.symbol>번개</BG_Gene_FleetFooted.symbolPack.suffixSymbols.2.symbol>
+  <BG_Gene_CharmingPresence.symbolPack.prefixSymbols.0.symbol>매력</BG_Gene_CharmingPresence.symbolPack.prefixSymbols.0.symbol>
+  <BG_Gene_CharmingPresence.symbolPack.prefixSymbols.1.symbol>우아</BG_Gene_CharmingPresence.symbolPack.prefixSymbols.1.symbol>
+  <BG_Gene_CharmingPresence.symbolPack.prefixSymbols.2.symbol>화려</BG_Gene_CharmingPresence.symbolPack.prefixSymbols.2.symbol>
+  <BG_Gene_CharmingPresence.symbolPack.prefixSymbols.3.symbol>은빛</BG_Gene_CharmingPresence.symbolPack.prefixSymbols.3.symbol>
+  <BG_Gene_CharmingPresence.symbolPack.suffixSymbols.0.symbol>매력</BG_Gene_CharmingPresence.symbolPack.suffixSymbols.0.symbol>
+  <BG_Gene_CharmingPresence.symbolPack.suffixSymbols.1.symbol>우아</BG_Gene_CharmingPresence.symbolPack.suffixSymbols.1.symbol>
+  <BG_Gene_LightFrame.symbolPack.prefixSymbols.0.symbol>가벼운</BG_Gene_LightFrame.symbolPack.prefixSymbols.0.symbol>
+  <BG_Gene_LightFrame.symbolPack.prefixSymbols.1.symbol>날씬</BG_Gene_LightFrame.symbolPack.prefixSymbols.1.symbol>
+  <BG_Gene_LightFrame.symbolPack.prefixSymbols.2.symbol>호리</BG_Gene_LightFrame.symbolPack.prefixSymbols.2.symbol>
+  <BG_Gene_LightFrame.symbolPack.prefixSymbols.3.symbol>민첩</BG_Gene_LightFrame.symbolPack.prefixSymbols.3.symbol>
+  <BG_Gene_HarshClimateWeakness.symbolPack.prefixSymbols.0.symbol>연약</BG_Gene_HarshClimateWeakness.symbolPack.prefixSymbols.0.symbol>
+  <BG_Gene_HarshClimateWeakness.symbolPack.prefixSymbols.1.symbol>여린</BG_Gene_HarshClimateWeakness.symbolPack.prefixSymbols.1.symbol>
+  <BG_Gene_HarshClimateWeakness.symbolPack.prefixSymbols.2.symbol>온실</BG_Gene_HarshClimateWeakness.symbolPack.prefixSymbols.2.symbol>
+  <BG_Gene_HarshClimateWeakness.symbolPack.suffixSymbols.0.symbol>여린</BG_Gene_HarshClimateWeakness.symbolPack.suffixSymbols.0.symbol>
+  <BG_Gene_LuckyHand.symbolPack.prefixSymbols.0.symbol>행운</BG_Gene_LuckyHand.symbolPack.prefixSymbols.0.symbol>
+  <BG_Gene_LuckyHand.symbolPack.prefixSymbols.1.symbol>대박</BG_Gene_LuckyHand.symbolPack.prefixSymbols.1.symbol>
+  <BG_Gene_LuckyHand.symbolPack.prefixSymbols.2.symbol>에이스</BG_Gene_LuckyHand.symbolPack.prefixSymbols.2.symbol>
+  <BG_Gene_LuckyHand.symbolPack.prefixSymbols.3.symbol>잭팟</BG_Gene_LuckyHand.symbolPack.prefixSymbols.3.symbol>
+  <BG_Gene_LuckyHand.symbolPack.suffixSymbols.0.symbol>행운</BG_Gene_LuckyHand.symbolPack.suffixSymbols.0.symbol>
+  <BG_Gene_LuckyHand.symbolPack.suffixSymbols.1.symbol>대박</BG_Gene_LuckyHand.symbolPack.suffixSymbols.1.symbol>
+  <BG_Gene_LuckyHand.symbolPack.suffixSymbols.2.symbol>에이스</BG_Gene_LuckyHand.symbolPack.suffixSymbols.2.symbol>
+  <BG_Gene_ShowgirlFocus.symbolPack.prefixSymbols.0.symbol>무대</BG_Gene_ShowgirlFocus.symbolPack.prefixSymbols.0.symbol>
+  <BG_Gene_ShowgirlFocus.symbolPack.prefixSymbols.1.symbol>쇼</BG_Gene_ShowgirlFocus.symbolPack.prefixSymbols.1.symbol>
+  <BG_Gene_ShowgirlFocus.symbolPack.prefixSymbols.2.symbol>화려</BG_Gene_ShowgirlFocus.symbolPack.prefixSymbols.2.symbol>
+  <BG_Gene_ShowgirlFocus.symbolPack.prefixSymbols.3.symbol>스타</BG_Gene_ShowgirlFocus.symbolPack.prefixSymbols.3.symbol>
+  <BG_Gene_ShowgirlFocus.symbolPack.prefixSymbols.4.symbol>눈부신</BG_Gene_ShowgirlFocus.symbolPack.prefixSymbols.4.symbol>
+  <BG_Gene_ShowgirlFocus.symbolPack.suffixSymbols.0.symbol>스타</BG_Gene_ShowgirlFocus.symbolPack.suffixSymbols.0.symbol>
+  <BG_Gene_ShowgirlFocus.symbolPack.suffixSymbols.1.symbol>눈부심</BG_Gene_ShowgirlFocus.symbolPack.suffixSymbols.1.symbol>
+  <BG_Gene_EltexAffinity.symbolPack.prefixSymbols.0.symbol>초능력</BG_Gene_EltexAffinity.symbolPack.prefixSymbols.0.symbol>
+  <BG_Gene_EltexAffinity.symbolPack.prefixSymbols.1.symbol>엘텍스</BG_Gene_EltexAffinity.symbolPack.prefixSymbols.1.symbol>
+  <BG_Gene_EltexAffinity.symbolPack.prefixSymbols.2.symbol>공명</BG_Gene_EltexAffinity.symbolPack.prefixSymbols.2.symbol>
+  <BG_Gene_EltexAffinity.symbolPack.prefixSymbols.3.symbol>정신</BG_Gene_EltexAffinity.symbolPack.prefixSymbols.3.symbol>
+  <BG_Gene_EltexAffinity.symbolPack.suffixSymbols.0.symbol>감각</BG_Gene_EltexAffinity.symbolPack.suffixSymbols.0.symbol>
+  <BG_Gene_EltexAffinity.symbolPack.suffixSymbols.1.symbol>마음</BG_Gene_EltexAffinity.symbolPack.suffixSymbols.1.symbol>
+  <BG_Gene_Menhera.symbolPack.prefixSymbols.0.symbol>달콤</BG_Gene_Menhera.symbolPack.prefixSymbols.0.symbol>
+  <BG_Gene_Menhera.symbolPack.prefixSymbols.1.symbol>눈물</BG_Gene_Menhera.symbolPack.prefixSymbols.1.symbol>
+  <BG_Gene_Menhera.symbolPack.prefixSymbols.2.symbol>집착</BG_Gene_Menhera.symbolPack.prefixSymbols.2.symbol>
+  <BG_Gene_Menhera.symbolPack.prefixSymbols.3.symbol>하트</BG_Gene_Menhera.symbolPack.prefixSymbols.3.symbol>
+  <BG_Gene_Menhera.symbolPack.suffixSymbols.0.symbol>하트</BG_Gene_Menhera.symbolPack.suffixSymbols.0.symbol>
+  <BG_Gene_Menhera.symbolPack.suffixSymbols.1.symbol>눈물</BG_Gene_Menhera.symbolPack.suffixSymbols.1.symbol>
+  <BG_Gene_CarrotLover.symbolPack.prefixSymbols.0.symbol>당근</BG_Gene_CarrotLover.symbolPack.prefixSymbols.0.symbol>
+  <BG_Gene_CarrotLover.symbolPack.prefixSymbols.1.symbol>아삭</BG_Gene_CarrotLover.symbolPack.prefixSymbols.1.symbol>
+  <BG_Gene_CarrotLover.symbolPack.prefixSymbols.2.symbol>뿌리</BG_Gene_CarrotLover.symbolPack.prefixSymbols.2.symbol>
+  <BG_Gene_CarrotLover.symbolPack.suffixSymbols.0.symbol>당근</BG_Gene_CarrotLover.symbolPack.suffixSymbols.0.symbol>
+  <BG_Gene_CarrotLover.symbolPack.suffixSymbols.1.symbol>냠냠</BG_Gene_CarrotLover.symbolPack.suffixSymbols.1.symbol>
+
+<BG_Gene_BunnyEars.symbolPack.prefixSymbols.0.symbol>바니</BG_Gene_BunnyEars.symbolPack.prefixSymbols.0.symbol>
+  <BG_Gene_BunnyEars.symbolPack.prefixSymbols.1.symbol>토끼</BG_Gene_BunnyEars.symbolPack.prefixSymbols.1.symbol>
+  <BG_Gene_BunnyEars.symbolPack.prefixSymbols.2.symbol>처진귀</BG_Gene_BunnyEars.symbolPack.prefixSymbols.2.symbol>
+  <BG_Gene_BunnyEars.symbolPack.prefixSymbols.3.symbol>귀</BG_Gene_BunnyEars.symbolPack.prefixSymbols.3.symbol>
+  <BG_Gene_BunnyEars.symbolPack.suffixSymbols.0.symbol>귀</BG_Gene_BunnyEars.symbolPack.suffixSymbols.0.symbol>
+  <BG_Gene_BunnyEars.symbolPack.suffixSymbols.1.symbol>바니</BG_Gene_BunnyEars.symbolPack.suffixSymbols.1.symbol>
+  <BG_Gene_FluffyTail.symbolPack.prefixSymbols.0.symbol>보송</BG_Gene_FluffyTail.symbolPack.prefixSymbols.0.symbol>
+  <BG_Gene_FluffyTail.symbolPack.prefixSymbols.1.symbol>퐁퐁</BG_Gene_FluffyTail.symbolPack.prefixSymbols.1.symbol>
+  <BG_Gene_FluffyTail.symbolPack.prefixSymbols.2.symbol>몽당</BG_Gene_FluffyTail.symbolPack.prefixSymbols.2.symbol>
+  <BG_Gene_FluffyTail.symbolPack.suffixSymbols.0.symbol>꼬리</BG_Gene_FluffyTail.symbolPack.suffixSymbols.0.symbol>
+  <BG_Gene_FluffyTail.symbolPack.suffixSymbols.1.symbol>보송</BG_Gene_FluffyTail.symbolPack.suffixSymbols.1.symbol>
+
+</LanguageData>

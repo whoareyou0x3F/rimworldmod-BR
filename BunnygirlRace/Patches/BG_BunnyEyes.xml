@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- The bionic and archotech eyes' render nodes draw a bunnygirl's heart eye (BunnyEyes.cs, Defs/Misc/BunnyEyes_*.xml); for any
+       other race it does exactly what vanilla's does. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/HediffDef[defName="BionicEye" or defName="ArchotechEye"]/renderNodeProperties/li[@Class="PawnRenderNodeProperties_Eye"]/workerClass</xpath>
+    <value>
+      <workerClass>BunnygirlRace.PawnRenderNodeWorker_BunnyEye</workerClass>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/HediffDef[defName="BionicEye" or defName="ArchotechEye"]/renderNodeProperties/li[@Class="PawnRenderNodeProperties_Eye"]</xpath>
+    <value>
+      <nodeClass>BunnygirlRace.PawnRenderNode_BunnyEye</nodeClass>
+    </value>
+  </Operation>
+
+</Patch>

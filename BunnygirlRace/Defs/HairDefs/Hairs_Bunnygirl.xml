@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <HairDef>
+    <defName>BG_Hair_Bunny0</defName>
+    <label>bunny long</label>
+    <texPath>Things/Humanlike/Bunnygirl/Hairs/BunnyHair0</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>BunnygirlHair</li>
+      <li>HairLong</li>
+    </styleTags>
+    <styleGender>Female</styleGender>
+  </HairDef>
+
+  <HairDef>
+    <defName>BG_Hair_Bunny1</defName>
+    <label>bunny long half-up</label>
+    <texPath>Things/Humanlike/Bunnygirl/Hairs/BunnyHair1</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>BunnygirlHair</li>
+      <li>HairLong</li>
+    </styleTags>
+    <styleGender>Female</styleGender>
+  </HairDef>
+
+  <HairDef>
+    <defName>BG_Hair_Bunny2</defName>
+    <label>bunny pony-tail</label>
+    <texPath>Things/Humanlike/Bunnygirl/Hairs/BunnyHair2</texPath>
+    <category>Royal</category>
+    <styleTags>
+      <li>BunnygirlHair</li>
+      <li>HairLong</li>
+    </styleTags>
+    <styleGender>Female</styleGender>
+  </HairDef>
+
+  <HairDef>
+    <defName>BG_Hair_Bunny3</defName>
+    <label>bunny princess braid</label>
+    <texPath>Things/Humanlike/Bunnygirl/Hairs/BunnyHair3</texPath>
+    <category>Urban</category>
+    <styleTags>
+      <li>BunnygirlHair</li>
+      <li>HairShort</li>
+    </styleTags>
+    <styleGender>Female</styleGender>
+  </HairDef>
+
+</Defs>

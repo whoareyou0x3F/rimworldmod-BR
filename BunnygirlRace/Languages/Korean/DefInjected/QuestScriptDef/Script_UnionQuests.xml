@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- BG_Quest_SplinterCamp -->
+  <BG_Quest_SplinterCamp.questNameRules.rulesStrings>
+    <li>questName-&gt;[splinter]의 [camp]</li>
+    <li>questName-&gt;[asker_nameDef](와)과 [camp]</li>
+    <li>questName-&gt;[debt] 청산</li>
+    <li>camp-&gt;소굴</li>
+    <li>camp-&gt;은신처</li>
+    <li>camp-&gt;뒷골목</li>
+    <li>camp-&gt;도박굴</li>
+    <li>splinter-&gt;스플린터</li>
+    <li>splinter-&gt;배신자</li>
+    <li>splinter-&gt;타짜</li>
+    <li>splinter-&gt;사채업자</li>
+    <li>debt-&gt;묵은 빚</li>
+    <li>debt-&gt;하우스의 빚</li>
+    <li>debt-&gt;차용증</li>
+  </BG_Quest_SplinterCamp.questNameRules.rulesStrings>
+  <BG_Quest_SplinterCamp.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_faction_name]의 [asker_faction_leaderTitle] [asker_nameFull](이)가 비공개 주파수로 연락을 보내왔습니다.\n\n옛 카지노 대기업이 무너지던 밤, 배신한 직원 무리가 금고를 털어 어둠 속으로 도주했습니다. 이제 스스로를 [siteFaction_name](이)라 부르는 그들은 [map_definite] 근처에 소굴을 차려 놓고 유니온 상단을 습격하며, 하우스에서 훔쳐 낸 차용증 장부를 암시장에 팔아넘기고 있습니다.\n\n[asker_nameDef](은)는 그 묵은 빚을 피와 연기로 청산해 달라고 요청합니다. 현장의 모든 적과 포탑을 남김없이 쓸어버리십시오. [asker_label]의 정보에 따르면, [sitePart0_description].</li>
+  </BG_Quest_SplinterCamp.questDescriptionRules.rulesStrings>
+  <BG_Quest_SplinterCamp.root.nodes.11.node.nodes.0.label.slateRef>임무 만료: [resolvedQuestName]</BG_Quest_SplinterCamp.root.nodes.11.node.nodes.0.label.slateRef>
+  <BG_Quest_SplinterCamp.root.nodes.11.node.nodes.0.text.slateRef>갱단이 천막을 걷고 새로운 사냥터로 자취를 감췄습니다. 임무 [resolvedQuestName](이)가 만료되었습니다.</BG_Quest_SplinterCamp.root.nodes.11.node.nodes.0.text.slateRef>
+  <BG_Quest_SplinterCamp.root.nodes.12.node.nodes.0.label.slateRef>임무 실패: [resolvedQuestName]</BG_Quest_SplinterCamp.root.nodes.12.node.nodes.0.label.slateRef>
+  <BG_Quest_SplinterCamp.root.nodes.12.node.nodes.0.text.slateRef>낌새를 눈치챈 갱단이 사방으로 뿔뿔이 흩어졌습니다. 임무 [resolvedQuestName](이)가 종료되었습니다.</BG_Quest_SplinterCamp.root.nodes.12.node.nodes.0.text.slateRef>
+  <BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.customLetterLabel.slateRef>보수 도착</BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.customLetterLabel.slateRef>
+  <BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.customLetterText.slateRef>스플린터의 소굴은 잿더미가 되었고, 하우스의 묵은 장부가 깨끗이 정리되었습니다.\n\n[asker_faction_name]에서 약속한 보수가 도착했습니다.</BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.customLetterText.slateRef>
+  <BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.nodeIfChosenPawnSignalUsed.label.slateRef>[asker_faction_royalFavorLabel]</BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.nodeIfChosenPawnSignalUsed.label.slateRef>
+  <BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.nodeIfChosenPawnSignalUsed.text.slateRef>임무 [resolvedQuestName]에서 하우스의 원한을 갚는 데 앞장선 정착민들입니다. [asker_definite](이)가 이번 공로로 수여할 [asker_faction_royalFavorLabel] [royalFavorReward_amount](을)를 누구의 앞으로 달아 둘지 묻고 있습니다.</BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.nodeIfChosenPawnSignalUsed.text.slateRef>
+
+  <!-- BG_Quest_UnionCourier -->
+  <BG_Quest_UnionCourier.questNameRules.rulesStrings>
+    <li>questName-&gt;[courier] [down]</li>
+    <li>questName-&gt;[asker_nameDef]의 [ledger]</li>
+    <li>questName-&gt;[ledger] 수송 작전</li>
+    <li>courier-&gt;운반책</li>
+    <li>courier-&gt;칩 수송선</li>
+    <li>courier-&gt;유니온 왕복선</li>
+    <li>down-&gt;추락</li>
+    <li>down-&gt;불시착</li>
+    <li>down-&gt;비상</li>
+    <li>ledger-&gt;하우스 장부</li>
+    <li>ledger-&gt;퀸의 가방</li>
+    <li>ledger-&gt;차용증 장부</li>
+  </BG_Quest_UnionCourier.questNameRules.rulesStrings>
+  <BG_Quest_UnionCourier.questDescriptionAndNameRules.rulesStrings>
+    <li>pawnLabel->유니온 바니</li>
+    <li>pawnLabelPlural->유니온 바니들</li>
+  </BG_Quest_UnionCourier.questDescriptionAndNameRules.rulesStrings>
+  <BG_Quest_UnionCourier.questDescriptionRules.rulesStrings>
+    <li>pawnLabelSingleOrPlural(civilians_count==1)-&gt;[pawnLabel]</li>
+    <li>pawnLabelSingleOrPlural(civilians_count&gt;=2)-&gt;[pawnLabelPlural]</li>
+    <li>questDescription-&gt;카지노 유니온의 운반 왕복선이 엔진에 대공포화를 맞고 비상 착륙할 곳을 찾고 있습니다. 탑승한 운반책 [asker_nameDef](은)는 옛 카지노가 무너질 때 유니온이 끝까지 지켜 낸 빚과 차용증 장부인 하우스 퀸의 봉인 장부를 품고 있으며, [map_definite]에 착륙 허가를 요청해 왔습니다.\n\n[enemyFaction_name]의 [enemyFaction_pawnsPlural](이)가 그 장부를 탈취하기 위해 연기 자국을 쫓아 추락 지점을 덮칠 것입니다. 바니들을 끝까지 지켜 내야 합니다.\n\n왕복선에는 [asker_nameDef][andOtherCivilians], 그리고 호위 병력인 [soldierCountKinds](이)가 타고 있습니다. 운반책[andCivilians](은)는 반드시 살려서 구출해야 하지만, 교전이 격해질 경우 [soldiers0_kindPlural](은)는 희생되어도 무방합니다.\n\n[rescueDelay_duration] 뒤에 유니온 구출 왕복선이 생존자들을 태우러 내려옵니다. [leaveDelay_duration] 안에 전원 탑승시키십시오.</li>
+    <li>andOtherCivilians(civilians_count==1)-&gt;</li>
+    <li>andOtherCivilians(civilians_count==2)-&gt;, 다른 [pawnLabel] 한 명,</li>
+    <li>andOtherCivilians(civilians_count&gt;=3)-&gt;, 다른 [pawnLabelSingleOrPlural] [civilianCountMinusOne]명,</li>
+    <li>andCivilians(civilians_count==1)-&gt;</li>
+    <li>andCivilians(civilians_count==2)-&gt;과 [pawnLabel]</li>
+    <li>andCivilians(civilians_count&gt;=3)-&gt;과 [pawnLabelPlural]</li>
+    <li>soldierCountKinds(soldiers_count==1)-&gt;[soldiers0_kind] [soldiers_count]명</li>
+    <li>soldierCountKinds(soldiers_count&gt;1)-&gt;[soldiers0_kindPlural] [soldiers_count]명</li>
+  </BG_Quest_UnionCourier.questDescriptionRules.rulesStrings>
+  <BG_Quest_UnionCourier.questContentRules.rulesStrings>
+    <li>failLetterEndingCommon-&gt;임무 '[resolvedQuestName]'에 실패했습니다.</li>
+    <li>successLetterEndingCommon-&gt;임무 '[resolvedQuestName]'(을)를 완료했습니다.</li>
+    <li>goodwillSomeCiviliansLost-&gt;[pawnLabelPlural] 전원을 구출하지는 못했습니다. 남겨진 바니 한 명마다 [asker_faction_name](와)과의 우호도가 하락했습니다.</li>
+    <li>goodwillAllCiviliansLost-&gt;[pawnLabelPlural](을)를 단 한 명도 구출하지 못했습니다. 남겨진 바니 한 명마다 [asker_faction_name](와)과의 우호도가 하락했습니다.</li>
+    <li>courierDesc-&gt;[map_definite]에 불시착한 유니온 운반책 [asker_nameDef]</li>
+    <li>shuttleCrashedLetterLabel-&gt;유니온 왕복선 추락</li>
+    <li>shuttleCrashedLetterText-&gt;카지노 유니온의 운반 왕복선이 지면에 거칠게 불시착했습니다. 구출 왕복선이 도착할 때까지 바니들 주변의 방어선을 지키십시오.</li>
+    <li>raidArrivedLetterLabel-&gt;습격: [enemyFaction_name]</li>
+    <li>raidArrivedLetterText-&gt;[enemyFaction_name]의 [enemyFaction_pawnsPlural](이)가 잔해에서 하우스 퀸의 장부를 뜯어내기 위해 들이닥쳤습니다. [map_definite]에 불시착한 바니들을 공격할 것입니다.\n\n[rescueShuttleAfterRaidDelay_duration] 뒤 구출 왕복선이 내려올 때까지 방어선을 사수하십시오.</li>
+    <li>rescueShuttleArrivedLetterLabel-&gt;유니온 왕복선 도착</li>
+    <li>rescueShuttleArrivedLetterText-&gt;카지노 유니온의 구출 왕복선이 착륙했습니다. [leaveDelay_duration] 뒤 이륙하기 전까지 다음 바니들을 태우십시오:\n\n[civilians]</li>
+    <li>questCompletedSuccessLetterLabel-&gt;임무 완료: [resolvedQuestName]</li>
+    <li>questCompletedSuccessLetterText-&gt;[courierDesc](이)가 무사히 봉인 장부를 품고 귀환길에 올랐습니다. 하우스 퀸은 테이블의 우군을 잊지 않을 것입니다.\n\n[successLetterEndingCommon]</li>
+    <li>questCompletedCiviliansLostSuccessLetterLabel-&gt;임무 완료: [resolvedQuestName]</li>
+    <li>questCompletedCiviliansLostSuccessLetterText-&gt;[courierDesc](이)가 희생을 치른 끝에 장부를 들고 탈출했습니다.\n\n[goodwillSomeCiviliansLost]\n\n[successLetterEndingCommon]</li>
+    <li>askerLostLetterLabel-&gt;임무 실패: [resolvedQuestName]</li>
+    <li>askerLostLetterText-&gt;왕복선이 이륙할 때 [courierDesc](이)가 탑승하지 못한 채 남겨졌습니다.\n\n[goodwillSomeCiviliansLost]\n\n[failLetterEndingCommon]</li>
+    <li>allLostLetterLabel-&gt;임무 실패: [resolvedQuestName]</li>
+    <li>allLostLetterText-&gt;유니온 왕복선이 불시착한 바니를 단 한 명도 태우지 못한 채 이륙했습니다.\n\n[goodwillAllCiviliansLost]\n\n[failLetterEndingCommon]</li>
+    <li>askerDiedLetterLabel-&gt;임무 실패: [resolvedQuestName]</li>
+    <li>askerDiedLetterText-&gt;[courierDesc](이)가 목숨을 잃었습니다.\n\n[failLetterEndingCommon]</li>
+    <li>civilianDiedLetterLabel-&gt;임무 실패: [resolvedQuestName]</li>
+    <li>civilianDiedLetterText-&gt;유니온 바니 중 한 명이 목숨을 잃었습니다.\n\n[failLetterEndingCommon]</li>
+    <li>shuttleDestroyedLetterLabel-&gt;임무 실패: [resolvedQuestName]</li>
+    <li>shuttleDestroyedLetterText-&gt;유니온 구출 왕복선이 고철 더미로 변했습니다. 살아남은 바니들은 이제 걸어서 현장을 빠져나갑니다.\n\n[failLetterEndingCommon]</li>
+    <li>shuttleLeftBehindLetterLabel-&gt;임무 실패: [resolvedQuestName]</li>
+    <li>shuttleLeftBehindLetterText-&gt;유니온 구출 왕복선이 현장에 버려졌습니다. 살아남은 바니들은 이제 걸어서 현장을 빠져나갑니다.\n\n[failLetterEndingCommon]</li>
+    <li>mapRemovedLetterLabel-&gt;임무 실패: [resolvedQuestName]</li>
+    <li>mapRemovedLetterText-&gt;바니들을 구출하기 전에 현장을 철수했습니다. 살아남은 바니들은 이제 걸어서 현장을 빠져나갑니다.\n\n[failLetterEndingCommon]</li>
+  </BG_Quest_UnionCourier.questContentRules.rulesStrings>
+
+  <!-- BG_Quest_UnionTithe -->
+  <BG_Quest_UnionTithe.questNameRules.rulesStrings>
+    <li>questName-&gt;[queen]의 [tithe]</li>
+    <li>questName-&gt;하우스에 바칠 [tithe]</li>
+    <li>questName-&gt;[asker_nameDef]의 [tithe]</li>
+    <li>queen-&gt;하우스 퀸</li>
+    <li>queen-&gt;퀸</li>
+    <li>tithe-&gt;십일조</li>
+    <li>tithe-&gt;공물</li>
+    <li>tithe-&gt;회비</li>
+    <li>tithe-&gt;하우스 몫</li>
+  </BG_Quest_UnionTithe.questNameRules.rulesStrings>
+  <BG_Quest_UnionTithe.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_faction_name]의 [asker_faction_leaderTitle], [asker_nameFull](이)가 하우스 분담금을 걷고 있습니다. 유니온 소속 카지노는 그랜드 카지노를 되찾기 위한 자금을 함께 부담합니다.\n\n수락하면 유니온 화물 왕복선이 [map_definite]에 착륙해 [titheDays]일 동안 다음 물자를 기다립니다.\n[titheList]\n\n카지노 환산 가치로 약 [titheValue]입니다. 전부 적재하면 왕복선이 즉시 출발합니다. 납품을 마치면 유니온 환전 허가증 2장도 수송 포드로 받습니다. 빈손으로 돌려보내면 하우스와의 관계가 나빠집니다.</li>
+  </BG_Quest_UnionTithe.questDescriptionRules.rulesStrings>
+  <BG_Quest_UnionTithe.questContentRules.rulesStrings>
+    <li>titheShuttleArrivedLetterLabel-&gt;유니온 왕복선 도착</li>
+    <li>titheShuttleArrivedLetterText-&gt;유니온의 십일조 수송 왕복선이 착륙했습니다. [titheDays]일 안에 다음 공물을 화물칸에 실으십시오:\n\n[titheList]</li>
+    <li>titheExpiredLetterLabel-&gt;십일조 미납: [resolvedQuestName]</li>
+    <li>titheExpiredLetterText-&gt;유니온의 십일조 왕복선이 하우스 퀸에게 바칠 공물을 싣지 못한 채 이륙했습니다. [asker_faction_name](이)가 이 결례를 장부에 기록했습니다.</li>
+  </BG_Quest_UnionTithe.questContentRules.rulesStrings>
+
+  <!-- BG_Quest_UnionVip -->
+  <BG_Quest_UnionVip.questNameRules.rulesStrings>
+    <li>questName-&gt;하우스를 위한 [night]</li>
+    <li>questName-&gt;퀸의 [guest]</li>
+    <li>questName-&gt;스위트룸의 [guest]</li>
+    <li>night-&gt;하룻밤</li>
+    <li>night-&gt;주말</li>
+    <li>night-&gt;시즌</li>
+    <li>guest-&gt;손님</li>
+    <li>guest-&gt;하이롤러</li>
+    <li>guest-&gt;특사</li>
+  </BG_Quest_UnionVip.questNameRules.rulesStrings>
+  <BG_Quest_UnionVip.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_faction_name]의 [asker_faction_leaderTitle], [asker_nameFull](이)가 우리 호텔의 수준을 알아보려 합니다. 수락하면 하우스에서 [vipClass] 손님을 보내 [vipNights]박 동안 묵게 합니다.\n\n손님의 등급에 맞는 빈 객실 침대를 준비하고 식사와 오락, 안전에 신경 써야 합니다. 만족도 60% 이상으로 퇴실시키면 유니온 환전 허가증 1장을 수송 포드로 받습니다.\n\n손님이 불만을 품고 떠나거나 이곳에서 죽으면 하우스와의 관계가 나빠집니다.</li>
+  </BG_Quest_UnionVip.questDescriptionRules.rulesStrings>
+  <BG_Quest_UnionVip.questContentRules.rulesStrings>
+    <li>vipSatisfiedLetterLabel-&gt;임무 완료: [resolvedQuestName]</li>
+    <li>vipSatisfiedLetterText-&gt;하우스의 귀빈이 우리 호텔의 접객에 찬사를 보내며 체크아웃했습니다. [asker_nameDef](이)가 무척 흡족해합니다.</li>
+    <li>vipUnsatisfiedLetterLabel-&gt;임무 실패: [resolvedQuestName]</li>
+    <li>vipUnsatisfiedLetterText-&gt;하우스의 귀빈이 싸늘한 평가를 남기고 체크아웃했습니다. [asker_nameDef]의 귀에 세세한 내막이 모두 들어갈 것입니다.</li>
+    <li>vipLostLetterLabel-&gt;임무 실패: [resolvedQuestName]</li>
+    <li>vipLostLetterText-&gt;하우스의 귀빈이 숙박 일정을 끝마치지 못했습니다. 도중에 자리를 박차고 떠났거나, 다쳤거나, 실종되었거나, 묵을 객실조차 준비되어 있지 않았습니다. [asker_faction_name](이)가 노발대발하고 있습니다.</li>
+  </BG_Quest_UnionVip.questContentRules.rulesStrings>
+
+</LanguageData>

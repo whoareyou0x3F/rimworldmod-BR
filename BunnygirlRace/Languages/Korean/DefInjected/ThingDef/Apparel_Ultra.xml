@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_HighQueenPhaseSuit.label>엠프레스 바니 위상 수트</BG_Apparel_HighQueenPhaseSuit.label>
+  <BG_Apparel_HighQueenPhaseSuit.description>새긴 장갑판과 가슴의 다면 보석으로 장식한 엠프레스 방호 레오타드. 위상 섬유 안감이 운동 에너지를 작은 차원의 틈으로 흘려보낸다. 엠프레스 친위대가 즐겨 입는다.</BG_Apparel_HighQueenPhaseSuit.description>
+
+  <BG_Apparel_HighQueenCommandDress.label>엠프레스 바니 지휘 드레스</BG_Apparel_HighQueenCommandDress.label>
+  <BG_Apparel_HighQueenCommandDress.description>엠프레스의 전투용 예복. 세공 무늬가 새겨진 코르셋에 보석을 박은 하우스 문장을 달고 레이스 치마를 겹겹이 달았다. 유니온 장인들이 만든 엘텍스 의상 가운데 가장 뛰어난 물건으로, 착용자의 정신 감응력을 전장에 집중시킨다.</BG_Apparel_HighQueenCommandDress.description>
+
+  <BG_Apparel_HighQueenPhaseStockings.label>엠프레스 바니 위상 스타킹</BG_Apparel_HighQueenPhaseStockings.label>
+  <BG_Apparel_HighQueenPhaseStockings.description>필리그리 금속 문양 밴드로 장식된 오버니 스타킹. 위상 변환 섬유로 직조되어 날아드는 타격의 충격을 무해한 차원 파동으로 흩어버린다.</BG_Apparel_HighQueenPhaseStockings.description>
+
+  <BG_Apparel_HighQueenSingularityBreastplate.label>엠프레스 바니 특이점 흉갑</BG_Apparel_HighQueenSingularityBreastplate.label>
+  <BG_Apparel_HighQueenSingularityBreastplate.description>커다란 다면 보석을 중심으로 정교하게 세공한 흉갑. 보석 안에 가둔 미세 특이점이 중력장으로 날아오는 투사체를 비껴 나가게 한다.</BG_Apparel_HighQueenSingularityBreastplate.description>
+
+  <BG_Apparel_HighQueenCrown.label>엠프레스 바니 크라운</BG_Apparel_HighQueenCrown.label>
+  <BG_Apparel_HighQueenCrown.description>바니 귀 사이에 균형 있게 올리는 작은 왕관. 금속 세공과 다면 보석으로 만들었으며, 하우스의 최고 권위를 나타낸다.</BG_Apparel_HighQueenCrown.description>
+
+  <BG_Apparel_HighQueenDress.label>엠프레스 바니 드레스</BG_Apparel_HighQueenDress.label>
+  <BG_Apparel_HighQueenLeotard.label>엠프레스 바니 레오타드</BG_Apparel_HighQueenLeotard.label>
+
+  <BG_Apparel_HighQueenDress.description>몸에 맞게 재단한 궁정 드레스. 상체를 수놓은 바로크풍 세공 무늬, 목둘레와 밑단의 섬세한 레이스, 가슴의 큼직한 다면 보석이 조화를 이룬다. 엠프레스의 의전 수행단과 비번인 친위대원들이 입는다.</BG_Apparel_HighQueenDress.description>
+  <BG_Apparel_HighQueenLeotard.description>바로크풍 금속 세공과 레이스 테두리, 왕관 문장을 갖춘 엠프레스 레오타드. 위상 섬유 안감 덕분에 장식이 많아도 편안하며 방호력도 높다.</BG_Apparel_HighQueenLeotard.description>
+
+  <BG_Apparel_HighQueenMaidDress.label>엠프레스 바니 메이드 드레스</BG_Apparel_HighQueenMaidDress.label>
+  <BG_Apparel_HighQueenMaidDress.description>보석이 박힌 필리그리 보디스에 레이스 레이어드 스커트, 퍼프 소매와 고급 레이스 앞치마를 매치한 궁정 메이드복. 엠프레스를 지근거리에서 직접 보좌하는 전속 시녀들에게만 허락된다.</BG_Apparel_HighQueenMaidDress.description>
+
+  <BG_Apparel_HighQueenGalaDress.label>엠프레스 바니 갈라 드레스</BG_Apparel_HighQueenGalaDress.label>
+  <BG_Apparel_HighQueenGalaDress.description>바로크 필리그리와 섬세한 레이스, 다면 보석으로 완성한 카지노 유니온 오트쿠튀르의 정점. 치마 한쪽은 발목까지 흐르고 반대쪽은 허벅지 위까지 깊게 트여 있다. 전투용 방호력은 없으나 어떤 협상 테이블에서도 군주다운 위엄을 발하며, 사상 지도자의 최고 격식 역할 의상으로 쓰인다.</BG_Apparel_HighQueenGalaDress.description>
+
+  <BG_Apparel_HighQueenLaceMantle.label>엠프레스 레이스 망토</BG_Apparel_HighQueenLaceMantle.label>
+  <BG_Apparel_HighQueenLaceMantle.description>금속 세공으로 가장자리를 두르고 목에 다면 보석을 채운 반투명 레이스 망토. 바닥까지 내려오면서도 안에 입은 궁정복이 비쳐 보인다. 혹한과 더위로부터 착용자를 보호한다.</BG_Apparel_HighQueenLaceMantle.description>
+
+</LanguageData>

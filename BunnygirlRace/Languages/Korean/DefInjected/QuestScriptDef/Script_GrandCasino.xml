@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Quest_GrandCasino.questNameRules.rulesStrings>
+    <li>questName->그랜드 카지노</li>
+  </BG_Quest_GrandCasino.questNameRules.rulesStrings>
+  <BG_Quest_GrandCasino.questDescriptionRules.rulesStrings>
+    <li>questDescription->그랜드 카지노를 되찾는다.</li>
+  </BG_Quest_GrandCasino.questDescriptionRules.rulesStrings>
+
+</LanguageData>

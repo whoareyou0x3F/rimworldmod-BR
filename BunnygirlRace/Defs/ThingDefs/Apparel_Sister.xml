@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- The moral guide's role apparel (tags BG_SisterHabit / BG_SisterVeil, Patches/BG_RoleApparel.xml): one white
+       jirai-kei habit and one veil for every tier. Made of fabric or leather, which sets their stats, but always drawn
+       white (UntintedApparel: no stuff colour, dye or colour generator). Bunnygirl factions' moral guides always get
+       them (RoleApparel.cs). -->
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_SisterHabit</defName>
+    <label>bunny sister habit</label>
+    <description>A white habit with a broad lace collar, black throat ribbon, laced waist and tiered skirt. A small heart hangs at the front. It offers little protection, but calms the wearer and helps with conversion. Suitable role apparel for a moral guide.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/SisterHabit/SisterHabit</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>15000</WorkToMake>
+      <MaxHitPoints>110</MaxHitPoints>
+      <MarketValue>240</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.8</Mass>
+      <ArmorRating_Blunt>0.11</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.21</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.07</ArmorRating_Heat>
+      <Insulation_Cold>2</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+      <PsychicSensitivity>0.10</PsychicSensitivity>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+      <SocialImpact>0.09</SocialImpact>
+      <ConversionPower MayRequire="Ludeon.RimWorld.Ideology">0.15</ConversionPower>
+      <MentalBreakThreshold>-0.03</MentalBreakThreshold>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_NobleGear</researchPrerequisite>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/SisterHabit/SisterHabit</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>BG_SisterHabit</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel" />   <!-- always white: the material sets the stats, not the colour -->
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_SisterVeil</defName>
+    <label>bunny sister veil</label>
+    <description>A shoulder-length white lace veil with black satin bows and a frilled headband. Openings leave the bunny ears free. Worn with the habit by a moral guide.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/SisterVeil/SisterVeil</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <statBases>
+      <Beauty>0.25</Beauty>
+      <WorkToMake>1320</WorkToMake>
+      <MaxHitPoints>38</MaxHitPoints>
+      <MarketValue>49</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.3</Mass>
+      <ArmorRating_Blunt>0.03</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.05</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.03</ArmorRating_Heat>
+      <Insulation_Cold>1</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.25</PawnBeauty>
+      <SocialImpact>0.03</SocialImpact>
+      <ConversionPower MayRequire="Ludeon.RimWorld.Ideology">0.06</ConversionPower>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>15</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/SisterVeil/SisterVeil</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>BG_SisterVeil</li>
+      </tags>
+    </apparel>
+    <costList>
+      <BG_Item_ChipWhite>1</BG_Item_ChipWhite>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+    </recipeMaker>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel" />   <!-- always white: the material sets the stats, not the colour -->
+    </modExtensions>
+  </ThingDef>
+
+  <!-- High-tier sister wear (2026-10-18): queen (black chips) and empress (gold chips) habits and veils, the same
+       tags, so they also serve as the moral guide's role apparel; the habit has 60% of the tier suit's flat armor
+       (+ x0.30 stuff) and more social impact, conversion power and calm than the noble one. Each has its own art. -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_QueenSisterHabit</defName>
+    <label>queen bunny sister habit</label>
+    <description>A white habit worn in the Union's chapels. Crystal beads edge the lace collar, a rosary hangs from the satin corset, and a tiered lace skirt falls to the floor. It calms the wearer and strengthens her efforts at conversion. Suitable role apparel for a moral guide.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/QueenSisterHabit/QueenSisterHabit</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1.5</Beauty>
+      <WorkToMake>20000</WorkToMake>
+      <MaxHitPoints>215</MaxHitPoints>
+      <MarketValue>1000</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.8</Mass>
+      <ArmorRating_Blunt>0.20</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.40</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.13</ArmorRating_Heat>
+      <Insulation_Cold>3</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+      <PsychicSensitivity>0.15</PsychicSensitivity>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.75</PawnBeauty>
+      <SocialImpact>0.14</SocialImpact>
+      <ConversionPower MayRequire="Ludeon.RimWorld.Ideology">0.25</ConversionPower>
+      <MentalBreakThreshold>-0.05</MentalBreakThreshold>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_QueenApparel</researchPrerequisite>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/QueenSisterHabit/QueenSisterHabit</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>BG_SisterHabit</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel" />   <!-- always white: the material sets the stats, not the colour -->
+      <li Class="BunnygirlRace.TranslucentApparel" />   <!-- the sheer lace skirt: worn, it is drawn blended, as painted (TranslucentApparel.cs) -->
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_HighQueenSisterHabit</defName>
+    <label>empress bunny sister habit</label>
+    <description>A habit made for the Empress's chapel. White silk and lace are edged in fine gold, with a small sunburst at the collar and a long, layered skirt. The House's authority lends weight to its wearer's sermons. Suitable role apparel for a moral guide.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/HighQueenSisterHabit/HighQueenSisterHabit</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>20000</WorkToMake>
+      <MaxHitPoints>255</MaxHitPoints>
+      <MarketValue>2200</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.8</Mass>
+      <ArmorRating_Blunt>0.23</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.39</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.16</ArmorRating_Heat>
+      <Insulation_Cold>3</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+      <PsychicSensitivity>0.20</PsychicSensitivity>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1</PawnBeauty>
+      <SocialImpact>0.18</SocialImpact>
+      <ConversionPower MayRequire="Ludeon.RimWorld.Ideology">0.35</ConversionPower>
+      <MentalBreakThreshold>-0.07</MentalBreakThreshold>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_HighQueenApparel</researchPrerequisite>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/HighQueenSisterHabit/HighQueenSisterHabit</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>BG_SisterHabit</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel" />   <!-- always white: the material sets the stats, not the colour -->
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_QueenSisterVeil</defName>
+    <label>queen bunny sister veil</label>
+    <description>A shoulder-length white lace veil with small crystals along the band and openings for bunny ears. Worn with the queen habit by a moral guide.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/QueenSisterVeil/QueenSisterVeil</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>4000</WorkToMake>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>480</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.3</Mass>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.08</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.04</ArmorRating_Heat>
+      <Insulation_Cold>1</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+      <SocialImpact>0.05</SocialImpact>
+      <ConversionPower MayRequire="Ludeon.RimWorld.Ideology">0.10</ConversionPower>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>15</costStuffCount>
+    <costList>
+      <BG_Item_ChipBlack>1</BG_Item_ChipBlack>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_QueenApparel</researchPrerequisite>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/QueenSisterVeil/QueenSisterVeil</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>BG_SisterVeil</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel" />   <!-- always white: the material sets the stats, not the colour -->
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_HighQueenSisterVeil</defName>
+    <label>empress bunny sister veil</label>
+    <description>A long white silk-and-lace veil with fine gold edging, a small sunburst at the brow and openings for bunny ears. Worn with the empress habit by a moral guide.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/HighQueenSisterVeil/HighQueenSisterVeil</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>4000</WorkToMake>
+      <MaxHitPoints>80</MaxHitPoints>
+      <MarketValue>1050</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.3</Mass>
+      <ArmorRating_Blunt>0.07</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.10</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.05</ArmorRating_Heat>
+      <Insulation_Cold>1</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.75</PawnBeauty>
+      <SocialImpact>0.07</SocialImpact>
+      <ConversionPower MayRequire="Ludeon.RimWorld.Ideology">0.14</ConversionPower>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>15</costStuffCount>
+    <costList>
+      <BG_Item_ChipGold>1</BG_Item_ChipGold>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_HighQueenApparel</researchPrerequisite>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/HighQueenSisterVeil/HighQueenSisterVeil</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>BG_SisterVeil</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.UntintedApparel" />   <!-- always white: the material sets the stats, not the colour -->
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

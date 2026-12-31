@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 종족 이름 -->
+  <Bunnygirl_RaceLabel>바니걸</Bunnygirl_RaceLabel>
+  <Bunnygirl_PluralLabel>바니걸들</Bunnygirl_PluralLabel>
+
+  <!-- 세력 이름 -->
+  <BG_Faction_CasinoUnion_label>바니걸 카지노 유니온</BG_Faction_CasinoUnion_label>
+  <BG_Faction_SplinterGang_label>스플린터 바니 갱단</BG_Faction_SplinterGang_label>
+
+  <!-- 도박 결과 (Gambling.cs). {0} = 칩 개수, {1} = 칩 이름 -->
+  <BG_Gamble_Won>{1} {0}개 획득!</BG_Gamble_Won>
+  <BG_Gamble_Lost>{1} {0}개 잃음</BG_Gamble_Lost>
+  <BG_Gamble_Push>무승부</BG_Gamble_Push>
+  <BG_Gamble_Jackpot>잭팟! {0}(이)가 {2} {1}개를 쓸어담았습니다!</BG_Gamble_Jackpot>
+
+  <!-- 연구 탭 -->
+  <BG_ResearchTab_Casino_label>카지노 유니온</BG_ResearchTab_Casino_label>
+
+  <!-- 카지노 놀이와 용돈 (CasinoFun.cs) -->
+  <BG_PocketMoney>용돈: 은 {0}</BG_PocketMoney>
+  <BG_Fun_Won>은 {0} 획득!</BG_Fun_Won>
+  <BG_GamblingAddicted_Label>도박 중독: {PAWN_labelShort}</BG_GamblingAddicted_Label>
+  <BG_GamblingAddicted_Text>{PAWN_labelShort}에게 도박 중독이 생겼습니다. 이제 {PAWN_labelShort}(은)는 주기적으로 도박하지 않으면 금단 증상을 겪습니다.\n\n도박을 끊으면 예민해지고 집중력이 떨어집니다. 용돈을 지급해 도박을 이어 가게 하거나, 약 한 달 동안 도박판에서 떼어 놓아 회복시킬 수 있습니다.</BG_GamblingAddicted_Text>
+
+  <!-- 모드 설정 -->
+  <BG_Settings_Category>바니걸 종족</BG_Settings_Category>
+  <BG_Settings_Allowance>정착민 1인당 일일 용돈: 은 {0} (매일 아침 비축된 은에서 지급)</BG_Settings_Allowance>
+  <BG_Settings_PocketCap>용돈 저축 한도: 은 {0}</BG_Settings_PocketCap>
+  <BG_Settings_PlayFee>룰렛·카드 테이블의 오락 게임 1회 요금: 은 {0}</BG_Settings_PlayFee>
+  <BG_Settings_Addiction>도박 중독</BG_Settings_Addiction>
+  <BG_Settings_AddictionTip>도박을 자주 즐기는 정착민은 중독에 빠질 수 있으며, 테이블에 앉지 못하면 금단 증상을 겪습니다.</BG_Settings_AddictionTip>
+  <BG_Settings_CarrotMeals>당근 요리는 바니 전용 음식</BG_Settings_CarrotMeals>
+  <BG_Settings_CarrotMealsTip>당근 요리는 당근을 좋아하는 바니걸만 즐깁니다. 다른 정착민은 먹으면 기분이 조금 나빠지고, 다른 식사가 있으면 그쪽을 먼저 먹어 당근 요리를 바니들에게 남겨 둡니다. 당근 술과 간식에는 적용되지 않습니다.</BG_Settings_CarrotMealsTip>
+  <BG_Settings_Sharper>더 선명한 바니걸</BG_Settings_Sharper>
+  <BG_Settings_SharperTip>바니걸과 의상의 외곽선을 더 선명하게 그립니다. 화면에서 가는 선이 아른거리면 끄세요. 게임을 다시 시작하면 적용됩니다.</BG_Settings_SharperTip>
+  <BG_Settings_Marks>감정 표시</BG_Settings_Marks>
+  <BG_Settings_MarksTip>바니걸에게 마음이 움직이는 일이 생기면 머리 옆에 하트, 음표, 눈물 같은 작은 기호가 나타납니다. 끄면 감정이 얼굴에만 나타납니다.</BG_Settings_MarksTip>
+  <BG_Settings_Blink>눈 깜빡임</BG_Settings_Blink>
+  <BG_Settings_BlinkTip>바니걸이 가끔 눈을 깜빡이고, 잠잘 때는 눈을 감습니다. 카메라가 가까울 때 보입니다.</BG_Settings_BlinkTip>
+
+  <!-- Hostess work (Hostess.cs) -->
+  <BG_Hostess_NeedSocial>사교 {0} 이상 필요</BG_Hostess_NeedSocial>
+
+  <!-- 룰렛 해킹 (Hacking.cs) -->
+  <BG_Hack_Tier0>룰렛 공 조작 키트</BG_Hack_Tier0>
+  <BG_Hack_Tier1>노블 룰렛 조작 키트</BG_Hack_Tier1>
+  <BG_Hack_Tier2>로얄 해킹 모듈</BG_Hack_Tier2>
+  <BG_Hack_Tier3>퀸 해킹 모듈</BG_Hack_Tier3>
+  <BG_Hack_Tier4>엠프레스 양자 해킹 모듈</BG_Hack_Tier4>
+  <BG_Hack_Status>해킹 모듈: {0} (남은 사용 횟수: {1}회)</BG_Hack_Status>
+  <BG_Hack_None>해킹 모듈 미장착 ({0} 이상 필요)</BG_Hack_None>
+  <BG_Hack_Installed>{0} 장착됨</BG_Hack_Installed>
+  <BG_Hack_BurnedOut>해킹 모듈이 소진되어 타 버렸습니다.</BG_Hack_BurnedOut>
+  <BG_Hack_NoModule>비축된 {0} 또는 상위 등급 모듈 없음</BG_Hack_NoModule>
+  <BG_Hack_AutoLabel>모듈 자동 장착</BG_Hack_AutoLabel>
+  <BG_Hack_AutoDesc>켜 두면 이 룰렛의 남은 사용 횟수가 적어졌을 때 도박사가 새 해킹 모듈({0} 이상)을 자동으로 몰래 갈아 끼웁니다.</BG_Hack_AutoDesc>
+
+  <!-- 칩 상인 (ChipTrader.cs) -->
+  <BG_ChipTrader_Request>칩 상인 호출 (은 {0})</BG_ChipTrader_Request>
+  <BG_ChipTrader_Requested>"하루 안에 칩 상인이 그쪽으로 갈 겁니다. 칩을 세어 두고 기다리세요. 저희는 은으로 받지 않으니까요."</BG_ChipTrader_Requested>
+  <BG_ChipTrader_OnTheWay>칩 상인이 이미 오는 중임</BG_ChipTrader_OnTheWay>
+  <BG_ChipTrader_NeedSilver>비축된 은 {0} 필요</BG_ChipTrader_NeedSilver>
+  <BG_ChipTrader_Hostile>카지노 유니온과 적대 관계임</BG_ChipTrader_Hostile>
+  <BG_ChipTrader_OnlyChips>칩 상인은 오직 카지노 칩만 취급합니다. 은 대신 칩으로 값을 치르세요.</BG_ChipTrader_OnlyChips>
+  <BG_ChipTrader_KeepsChange>칩 상인이 잔돈인 은 {0} 상당의 칩을 챙깁니다. 거스름돈은 돌려주지 않습니다.</BG_ChipTrader_KeepsChange>
+
+  <!-- 경마 (HorseRacing.cs) -->
+  <BG_HorseNames>당근 혜성, 행운의 클로버, 벨벳 귀, 더블 다운, 로열 플러시, 스네이크 아이즈, 하우스 엣지, 한밤의 깡총, 골드 러시, 잭팟 질, 쉬운 돈, 마지막 칩, 먼지 회오리, 실크 가터, 네온 댄서, 빅 블라인드, 행운의 여신, 림 러너, 밀주 메리, 하이롤러, 대박 래리, 천둥 꼬리, 작은 베팅, 장밋빛 배당</BG_HorseNames>
+  <BG_HorseTrack_Visit>{0} 경마장에서 베팅하기</BG_HorseTrack_Visit>
+  <BG_HorseTrack_Travelling>{0}(으)로 이동 중</BG_HorseTrack_Travelling>
+  <BG_HorseTrack_Bet>경마 베팅</BG_HorseTrack_Bet>
+  <BG_HorseTrack_BetDesc>출전표를 확인하고 상단이 보유한 카지노 칩을 경주마에 겁니다. 경주당 최대 베팅 한도는 {0}입니다.</BG_HorseTrack_BetDesc>
+  <BG_HorseTrack_RacesLeft>남은 경주: {0}회. 경주당 한도 {1}, 카지노 칩 전용.</BG_HorseTrack_RacesLeft>
+  <BG_HorseTrack_MeetOver>{0}의 마지막 경주가 끝났습니다. 경마장이 막을 내립니다.</BG_HorseTrack_MeetOver>
+  <BG_HorseTrack_RaceNo>{1}경주 중 {0}경주</BG_HorseTrack_RaceNo>
+  <BG_HorseTrack_FormNote>경주마를 고르고 판돈을 정하세요. 표시된 컨디션은 동물 기술 {0} 수준에서 판단한 결과입니다. 기술이 높을수록 더 정확하게 파악합니다.</BG_HorseTrack_FormNote>
+  <BG_HorseTrack_Form>컨디션</BG_HorseTrack_Form>
+  <BG_HorseTrack_Held>보유: {0}</BG_HorseTrack_Held>
+  <BG_HorseTrack_Max>전부</BG_HorseTrack_Max>
+  <BG_HorseTrack_NoChips>이 상단에는 판돈으로 걸 카지노 칩이 하나도 없습니다.</BG_HorseTrack_NoChips>
+  <BG_HorseTrack_Stake>판돈: {0} (한도 {1})</BG_HorseTrack_Stake>
+  <BG_HorseTrack_Pays>{0} 우승 시 배당: {1}</BG_HorseTrack_Pays>
+  <BG_HorseTrack_Start>베팅 확정 및 출발</BG_HorseTrack_Start>
+  <BG_HorseTrack_Skip>결승까지 건너뛰기</BG_HorseTrack_Skip>
+  <BG_HorseTrack_Winner>{0}번 {1} 우승!</BG_HorseTrack_Winner>
+  <BG_HorseTrack_YouWon>베팅한 말이 1등으로 들어왔습니다! 칩 {0} 배당 (순이익 {1}).</BG_HorseTrack_YouWon>
+  <BG_HorseTrack_YouLost>베팅한 말이 패배했습니다. 판돈으로 건 칩 {0}(을)를 잃었습니다.</BG_HorseTrack_YouLost>
+  <BG_HorseTrack_NextRace>다음 경주</BG_HorseTrack_NextRace>
+  <BG_HorseTrack_Leave>경마장 떠나기</BG_HorseTrack_Leave>
+
+  <!-- 호텔 (Hotel.cs) -->
+  <BG_Hotel_Open>호텔 영업</BG_Hotel_Open>
+  <BG_Hotel_OpenDesc>호텔 영업을 시작하거나 중단합니다. 영업 중에는 우호 세력의 여행객들이 찾아와 빈 손님용 침대에 투숙합니다. 문을 닫으면 새 손님은 받지 않으며, 투숙 중인 손님은 예정된 체크아웃까지만 머물다 떠납니다.</BG_Hotel_OpenDesc>
+  <BG_Hotel_StateOpen>영업 중</BG_Hotel_StateOpen>
+  <BG_Hotel_StateClosed>휴업 중</BG_Hotel_StateClosed>
+  <BG_Hotel_Inspect>호텔 {0} | 투숙객: {1} | 빈 손님용 침대: {2} | 평판: {3}/100 | 누적 수익: {4}</BG_Hotel_Inspect>
+  <BG_Hotel_ForGuests>손님용</BG_Hotel_ForGuests>
+  <BG_Hotel_ForGuestsDesc>이 침대를 호텔 투숙객 전용으로 지정합니다. 정착민은 이 침대를 비워 주며, 손님용 침대 하나당 투숙객을 한 명씩 더 받을 수 있습니다.</BG_Hotel_ForGuestsDesc>
+  <BG_Hotel_BedFree>손님용 침대: 비어 있음</BG_Hotel_BedFree>
+  <BG_Hotel_BedTaken>손님용 침대: {0}</BG_Hotel_BedTaken>
+  <BG_Hotel_CantArrive>손님을 받을 수 없습니다. 영업 중인 프런트 데스크, 빈 손님용 침대, 그리고 우호 세력이 필요합니다.</BG_Hotel_CantArrive>
+  <BG_Hotel_AidWarning>호텔에 {1} 소속 손님이 묵고 있으며, 이들은 {0}(와)과 적대 관계입니다. 지원군은 손님을 보는 즉시 공격합니다. 도망친 손님은 숙박비를 내지 않고 호텔 평판이 떨어지며, 손님이 죽으면 평판과 해당 세력과의 우호도가 떨어집니다.
+
+그래도 지원군을 부르겠습니까?</BG_Hotel_AidWarning>
+  <BG_Hotel_GuestsArrive>호텔 손님 도착</BG_Hotel_GuestsArrive>
+  <BG_Hotel_GuestsArriveText>{1}에서 온 손님 {0}명이 호텔에 {2}박 일정으로 체크인했습니다.
+
+손님들은 쉬면서 비축된 식사를 먹고 카지노와 접객 시설을 이용합니다. 바는 20시에 열며, 3성 이상이면 재고가 있을 때 손님마다 블로우 당근 파티 요리도 하나씩 주문합니다. 극진히 대접하면 체크아웃할 때 두둑한 숙박비와 팁을 남기고 갈 것입니다.</BG_Hotel_GuestsArriveText>
+  <BG_Hotel_VipArrive>VIP 호텔 손님 도착</BG_Hotel_VipArrive>
+  <BG_Hotel_VipArriveText>{1}의 VIP 손님 {0}명이 호텔에 {2}박 일정으로 체크인했습니다!
+
+VIP는 기본 객실 요금의 세 배에 가까운 돈을 지불하고 카지노에서 쓸 자금도 두둑히 챙겨 오지만, 그만큼 눈높이가 까다롭습니다. 호화로운 객실과 훌륭한 식사, 풍성한 유흥거리를 기대합니다. VIP를 만족시키면 호텔 평판이 크게 치솟지만, 실망시키면 그만큼 혹독한 대가를 치르게 됩니다.</BG_Hotel_VipArriveText>
+  <BG_Hotel_Checkout>{0}(이)가 체크아웃하며 카지노 칩으로 {1}(을)를 지불했습니다 (만족도: {2}%).</BG_Hotel_Checkout>
+  <BG_Hotel_Fled>{0}(이)가 숙박비를 내지 않고 호텔에서 도망쳤습니다. 호텔 평판이 떨어집니다.</BG_Hotel_Fled>
+
+  <!-- 그랜드 카지노 엔딩 (GrandCasino.cs) -->
+  <BG_GrandCasino_Progress>그랜드 카지노: 5성 호텔 {0}, 최종 공격 {1}</BG_GrandCasino_Progress>
+  <BG_GrandCasino_Confirm>{0}의 이름으로 그랜드 카지노를 인수하시겠습니까?\n\n{0}(이)가 카지노 유니온과 스플린터 바니 갱단 양쪽의 수장이 됩니다. 모든 정착민은 두 세력에서 명예를 얻습니다. 엔딩 크레딧이 나온 뒤에도 계속 플레이할 수 있습니다.</BG_GrandCasino_Confirm>
+  <BG_GrandCasino_EndIntro>그랜드 카지노가 다시 당신의 것이 되었습니다!</BG_GrandCasino_EndIntro>
+  <BG_GrandCasino_EndText>옛 본점 카지노의 계단에서 유니온의 전령이 {0}에게 궁전의 열쇠를 건넸습니다. 패배한 스플린터의 보스들은 무릎을 꿇고, 한때 버렸던 일터로 돌아갔습니다.\n\n그 계절이 끝나기 전에 크리스털 샹들리에의 덮개가 걷혔습니다. 룰렛이 다시 돌고 벨벳 테이블에 하이롤러들이 모였습니다. 돔 아래에는 샴페인 잔이 탑을 이루었습니다. 바니들이 되살린 궁전을 보려고 변방 곳곳에서 여행자들이 찾아왔습니다. 이번에는 그곳에서 일하는 이들이 궁전의 주인이었습니다.</BG_GrandCasino_EndText>
+  <BG_GrandCasino_StartLabel>스플린터 갱단의 최종 공격</BG_GrandCasino_StartLabel>
+  <BG_GrandCasino_StartText>호텔이 {0}성을 달성했습니다. 이제 그랜드 카지노를 인수할 날도 머지않았습니다.\n\n스플린터 바니 갱단도 소식을 들었습니다. 그들은 남은 조직을 모두 모아 호텔을 공격할 준비를 하고 있습니다. 약 이틀 뒤면 들이닥칠 것입니다.\n\n공격을 물리치고 호텔의 {0}성을 유지하십시오. 이후 금고에서 그랜드 카지노를 인수할 수 있습니다.</BG_GrandCasino_StartText>
+  <BG_GrandCasino_DefendedLabel>스플린터 총공격 격퇴</BG_GrandCasino_DefendedLabel>
+  <BG_GrandCasino_DefendedText>스플린터 바니 갱단의 마지막 공격을 물리쳤습니다. 그 소식은 이미 변방의 유니온 하우스들에 전해졌습니다.\n\n호텔이 5성을 유지하는 동안 금고를 선택해 "그랜드 카지노 인수"를 누르십시오. 유니온과 패배한 갱단 모두 새로운 주인을 인정할 것입니다.</BG_GrandCasino_DefendedText>
+  <BG_GrandCasino_Claim>그랜드 카지노 인수</BG_GrandCasino_Claim>
+  <BG_GrandCasino_ClaimDesc>그랜드 카지노의 소유권을 인수합니다. {0}성 호텔을 운영하고 스플린터 바니 갱단의 최종 공격을 격퇴해야 합니다.\n\n선택한 정착민은 카지노 유니온과 스플린터 바니 갱단 양쪽의 최고 작위를 얻습니다. 모든 정착민이 두 세력에서 명예를 각각 {1}씩 얻고, 갱단과 화친합니다. 유니온은 궁전의 대형 조각상 '그랜드 카지노의 영광'을 보내 줍니다. 엔딩 크레딧이 나온 뒤에도 계속 플레이할 수 있습니다.</BG_GrandCasino_ClaimDesc>
+  <BG_GrandCasino_NotDefended>아직 스플린터 바니 갱단의 최종 공격을 격퇴하지 못했습니다.</BG_GrandCasino_NotDefended>
+  <BG_GrandCasino_NeedStars>인수하려면 호텔이 {0}성이어야 합니다.</BG_GrandCasino_NeedStars>
+  <BG_GrandCasino_Claimed>그랜드 카지노는 이미 당신의 것입니다.</BG_GrandCasino_Claimed>
+  <BG_GrandCasino_ChooseHeir>누가 그랜드 카지노의 열쇠를 받겠습니까?</BG_GrandCasino_ChooseHeir>
+  <BG_GrandCasino_AssaultComing>{0} 후 예상</BG_GrandCasino_AssaultComing>
+  <BG_GrandCasino_AssaultHere>진행 중</BG_GrandCasino_AssaultHere>
+  <BG_GrandCasino_AssaultBeaten>격퇴함</BG_GrandCasino_AssaultBeaten>
+  <BG_GrandCasino_QuestName>그랜드 카지노</BG_GrandCasino_QuestName>
+  <BG_GrandCasino_QuestStory>대붕괴 이전, 그랜드 카지노는 옛 카지노 기업의 본점이었습니다. 크리스털 돔 아래 궁전에서 바니 직원들이 카드를 돌리고 샴페인을 따르며 구역에서 손꼽히는 부자들을 맞았습니다. 기업이 무너지자 직원들은 흩어졌습니다. 일부는 바니걸 카지노 유니온을 세웠고, 금고를 털고 떠난 이들은 스플린터 바니 갱단이 되었습니다.\n\n궁전은 아직 봉인되어 있고, 소유권 증서는 유니온이 보관하고 있습니다. 당신의 3성 호텔 소식이 하우스 퀸에게 전해졌습니다. 유니온은 5성 호텔을 운영할 실력을 증명한 하우스에 그랜드 카지노를 넘길 생각입니다.</BG_GrandCasino_QuestStory>
+  <BG_GrandCasino_QuestGoals>목표:</BG_GrandCasino_QuestGoals>
+  <BG_GrandCasino_QuestGoalStars>호텔을 {0}성으로 올리기 (현재 최고: {1}성).</BG_GrandCasino_QuestGoalStars>
+  <BG_GrandCasino_QuestGoalAssault>스플린터 바니 갱단의 최종 공격 격퇴: {0}.</BG_GrandCasino_QuestGoalAssault>
+  <BG_GrandCasino_QuestGoalClaim>금고에서 그랜드 카지노 인수하기.</BG_GrandCasino_QuestGoalClaim>
+  <BG_GrandCasino_AssaultNotYet>호텔이 {0}성이 되면 시작</BG_GrandCasino_AssaultNotYet>
+  <BG_GrandCasino_GloryArrived>카지노 유니온이 궁전의 대형 조각상 '그랜드 카지노의 영광'을 금고 옆에 보내왔습니다. 정착지 어디에든 설치할 수 있습니다.</BG_GrandCasino_GloryArrived>
+  <BG_GrandCasino_EndTagline>하우스는 언제나 승리한다. 그리고 이번에는, 바로 그녀들이 하우스다.</BG_GrandCasino_EndTagline>
+  <BG_GrandCasino_EndOwners>\n\n그랜드 카지노의 새로운 주인들:\n\n{0}</BG_GrandCasino_EndOwners>
+
+  <!-- 없던 바니걸 세력이 세계에 합류 (BunnyFactions.cs) -->
+  <BG_FactionArrived>변방에 자리 잡은 {0}</BG_FactionArrived>
+  <BG_FactionArrivedText>{0}({1}) 세력이 이 행성에 거점을 마련했습니다. 이제 세계 지도에서 그들의 정착지를 확인할 수 있습니다.\n\n변방 어디든 바니걸들이 모이는 곳에는 두 세력이 자리 잡기 마련입니다. 정식 교역과 경마장을 운영하는 '바니걸 카지노 유니온', 그리고 총구로 판돈을 챙기는 쪽을 선호하는 '스플린터 바니 갱단'입니다.</BG_FactionArrivedText>
+
+  <!-- apparel policy (Assign tab) -->
+  <BG_ApparelPolicyBunnygirl>바니걸</BG_ApparelPolicyBunnygirl>
+  <BG_Apparel_AdultsOnly>성인(18세 이상) 전용</BG_Apparel_AdultsOnly>
+  <BG_Apparel_PolicyAdultsOnly>{0}(은)는 18세 미만이라 "{1}" 복장 정책을 사용할 수 없습니다.</BG_Apparel_PolicyAdultsOnly>
+
+
+  <!-- 호텔 등급 (HotelStars.cs) -->
+  <BG_Hotel_Stars>{0}성 {1}</BG_Hotel_Stars>
+  <BG_Hotel_StarName_1>게스트하우스</BG_Hotel_StarName_1>
+  <BG_Hotel_StarName_2>여관</BG_Hotel_StarName_2>
+  <BG_Hotel_StarName_3>호텔</BG_Hotel_StarName_3>
+  <BG_Hotel_StarName_4>리조트</BG_Hotel_StarName_4>
+  <BG_Hotel_StarName_5>그랜드 호텔</BG_Hotel_StarName_5>
+  <BG_Hotel_Class_Traveller>여행자</BG_Hotel_Class_Traveller>
+  <BG_Hotel_Class_Merchant>상인</BG_Hotel_Class_Merchant>
+  <BG_Hotel_Class_Vip>VIP</BG_Hotel_Class_Vip>
+  <BG_Hotel_Class_Noble>귀족</BG_Hotel_Class_Noble>
+  <BG_Hotel_Class_HighRoller>하이롤러</BG_Hotel_Class_HighRoller>
+  <BG_Hotel_GuestClasses>손님 계층: {0}</BG_Hotel_GuestClasses>
+  <BG_Hotel_StarsButton>호텔 등급</BG_Hotel_StarsButton>
+  <BG_Hotel_StarsButtonDesc>호텔의 현재 등급을 유지하는 조건과 다음 등급으로 승급하기 위한 조건을 확인합니다.</BG_Hotel_StarsButtonDesc>
+  <BG_Hotel_Window_Guests>손님 계층: {0}</BG_Hotel_Window_Guests>
+  <BG_Hotel_Window_Rate>객실 요금: x{0}</BG_Hotel_Window_Rate>
+  <BG_Hotel_Window_Keep>{0} 유지 조건:</BG_Hotel_Window_Keep>
+  <BG_Hotel_Window_Unmet>조건 미달 상태가 {0}일째 이어지고 있습니다. {1}일이 되기 전에 개선하지 못하면 별 하나를 잃습니다.</BG_Hotel_Window_Unmet>
+  <BG_Hotel_Window_Next>{0} 승급 조건:</BG_Hotel_Window_Next>
+  <BG_Hotel_Window_Max>호텔이 도달할 수 있는 최고 등급입니다.</BG_Hotel_Window_Max>
+  <BG_Hotel_Status_Inspecting>현재 카지노 유니온 평가관이 투숙 중입니다. 최상의 대접을 제공하세요.</BG_Hotel_Status_Inspecting>
+  <BG_Hotel_Status_NotMet>위의 모든 조건을 충족하면 카지노 유니온 평가관을 초청할 수 있습니다.</BG_Hotel_Status_NotMet>
+  <BG_Hotel_Status_Cooldown>조건 충족 완료. {0} 뒤에 다음 평가를 신청할 수 있습니다.</BG_Hotel_Status_Cooldown>
+  <BG_Hotel_Status_Soon>조건 충족 완료. 곧 카지노 유니온 평가관이 체크인합니다 (빈 손님용 침대 필요).</BG_Hotel_Status_Soon>
+  <BG_Hotel_Req_Dining>식당</BG_Hotel_Req_Dining>
+  <BG_Hotel_Spec>인상 {0}+, 재산 {1}+, 공간 {2}+, 아름다움 {3}+</BG_Hotel_Spec>
+  <BG_Hotel_RoomStats>인상 {0}, 재산 {1}, 공간 {2}, 아름다움 {3}</BG_Hotel_RoomStats>
+  <BG_Hotel_BestRoom>가장 좋은 방: {0}</BG_Hotel_BestRoom>
+  <BG_Hotel_NoRoom>아직 해당하는 방이 없음</BG_Hotel_NoRoom>
+  <BG_Hotel_Window_RoomNote>방 종류는 방 역할(G 키)로 판정됩니다. 손님용 침대 1개인 독실은 일반 객실이며, 인상 65+는 VIP 스위트룸, 85+는 귀족 스위트룸, 120+는 하이롤러 스위트룸입니다. 프런트 데스크 방은 로비, 룰렛·카드 테이블 방은 카지노로 분류됩니다. 등급 판정 시 방 인상은 청결도를 제외하고 계산됩니다.</BG_Hotel_Window_RoomNote>
+  <BG_Hotel_Req_Shelter>손님 대피소 (대피소 표지가 있는 가장 큰 방의 칸 수)</BG_Hotel_Req_Shelter>
+  <BG_Hotel_Evacuate>손님 대피</BG_Hotel_Evacuate>
+  <BG_Hotel_EvacuateDesc>해제 명령을 내릴 때까지 모든 호텔 투숙객을 손님 대피소(대피소 표지가 있는 방, 없을 경우 각자의 객실)로 대피시킵니다. 손님들은 이 명령이 내려졌을 때만 대피합니다. 손님이 다치면 숙박비를 내지 않고 도망치며, 호텔 평판과 해당 세력의 우호도가 모두 하락하니 주의하십시오.</BG_Hotel_EvacuateDesc>
+  <BG_Hotel_Sheltering>호텔 손님들이 대피하고 있습니다.</BG_Hotel_Sheltering>
+  <BG_Hotel_Req_RecRoom>오락실</BG_Hotel_Req_RecRoom>
+  <BG_Hotel_Req_MaidCafe>메이드 카페 테이블</BG_Hotel_Req_MaidCafe>
+  <BG_Hotel_Req_Bar>바니 바</BG_Hotel_Req_Bar>
+  <BG_Hotel_Req_VipTable>VIP 호스티스 테이블</BG_Hotel_Req_VipTable>
+  <BG_Hotel_Req_QueenRoulette>퀸 룰렛</BG_Hotel_Req_QueenRoulette>
+    <BG_Hotel_Req_StaffRoyal>로얄 등급 이상의 바니 의상을 입은 정착민</BG_Hotel_Req_StaffRoyal>
+  <BG_Hotel_Req_StaffQueen>퀸 등급 이상의 바니 의상을 입은 정착민</BG_Hotel_Req_StaffQueen>
+  <BG_Hotel_Req_Reputation>평판</BG_Hotel_Req_Reputation>
+  <BG_Hotel_InspectorArrive>호텔 평가관 도착</BG_Hotel_InspectorArrive>
+  <BG_Hotel_InspectorArriveText>카지노 유니온의 평가관 {0}(이)가 우리 호텔이 {1}(으)로 승급할 자격이 있는지 심사하기 위해 체크인했습니다.
+
+평가관은 까다로운 {2} 등급 손님과 동일한 수준의 대우를 기대합니다. 격에 맞는 객실과 훌륭한 식사, 풍부한 즐길 거리, 그리고 완벽한 안전을 제공하십시오. 체크아웃할 때까지 만족도를 높게 유지하면 새로운 별을 획득합니다.</BG_Hotel_InspectorArriveText>
+  <BG_Hotel_Promoted>호텔 승급!</BG_Hotel_Promoted>
+  <BG_Hotel_PromotedText>유니온 평가관이 깊은 인상을 받고 돌아갔습니다. 이제 우리 호텔은 당당한 {0}입니다!
+
+방문하는 손님 계층: {1}. 별이 늘어날수록 객실 요금도 함께 인상됩니다. 단, 승급 조건을 계속 유지하지 못하면 등급이 강등될 수 있으니 관리에 신경 쓰십시오.</BG_Hotel_PromotedText>
+  <BG_Hotel_PromotedHonor>{2}에서 승급을 치하합니다: {0}(이)가 명예 {1}(을)를 얻었습니다.</BG_Hotel_PromotedHonor>
+  <BG_Hotel_PromotedNoHonor>{0}에서 이미 이 등급에 대한 명예를 수여했습니다. 명예를 다시 받지는 않습니다.</BG_Hotel_PromotedNoHonor>
+  <BG_Hotel_InspectionFailed>평가 실패</BG_Hotel_InspectionFailed>
+  <BG_Hotel_InspectionFailedText>승급 심사를 통과하지 못했습니다:
+{0}
+
+{1}일 뒤에 재심사를 요청할 수 있습니다.</BG_Hotel_InspectionFailedText>
+  <BG_Hotel_StarWarning>호텔 강등 위기</BG_Hotel_StarWarning>
+  <BG_Hotel_StarWarningText>호텔이 더 이상 {0}의 유지 기준을 충족하지 못하고 있습니다. {1}일 안에 문제를 해결하지 않으면 별을 하나 잃게 됩니다. 프런트 데스크에서 상세 조건을 확인하세요.</BG_Hotel_StarWarningText>
+  <BG_Hotel_Demoted>호텔 등급 강등</BG_Hotel_Demoted>
+  <BG_Hotel_DemotedText>오랜 기간 기준을 충족하지 못해 호텔 등급이 {0}(으)로 강등되었습니다.</BG_Hotel_DemotedText>
+  <BG_Hotel_FavourNoUnion>카지노 유니온과 우호 관계가 아닙니다.</BG_Hotel_FavourNoUnion>
+
+  <BG_Hotel_GuestInspect>호텔 투숙객 ({0}) — 체크아웃까지 {1}. 현재 만족도: {2}%. 기대 방 인상 {3}+ (배정된 방: {4}).</BG_Hotel_GuestInspect>
+  <BG_Hotel_GuestInspector>{0} 승급을 심사 중인 카지노 유니온 평가관입니다. 만족도를 60% 이상으로 유지하세요.</BG_Hotel_GuestInspector>
+  <BG_Hotel_BedRoomNotAlone>방 상태: 객실 요건 미달 (벽으로 둘러싸인 방에 손님용 침대가 이것 하나만 있어야 함).</BG_Hotel_BedRoomNotAlone>
+  <BG_Hotel_Stat_Impressiveness>인상</BG_Hotel_Stat_Impressiveness>
+  <BG_Hotel_Stat_Wealth>재산</BG_Hotel_Stat_Wealth>
+  <BG_Hotel_Stat_Space>공간</BG_Hotel_Stat_Space>
+  <BG_Hotel_Stat_Beauty>아름다움</BG_Hotel_Stat_Beauty>
+  <BG_Hotel_Window_ClassTable>손님 계층 (회색: 아직 방문하지 않음)</BG_Hotel_Window_ClassTable>
+  <BG_Hotel_Window_ClassRow>{0} ({1}성 이상) — 객실 요금 x{2}, 용돈 {3}~{4}, {6} 기대 (인상 {5} 이상)</BG_Hotel_Window_ClassRow>
+  <BG_Hotel_Window_ClassParty>, 저녁 파티도 기대</BG_Hotel_Window_ClassParty>
+
+  <!-- 카지노 유니온 인력 고용 (Contracts.cs) -->
+  <BG_Contract_Button>유니온 인력 채용</BG_Contract_Button>
+  <BG_Contract_ButtonDesc>카지노 유니온을 통해 바니걸 직원을 채용합니다. 계약금을 선불하는 1년 계약과 정착지에 영구히 합류하는 종신 계약을 선택할 수 있습니다. 색에 관계없이 카지노 칩을 액면가로 지불하며, 거스름돈은 소액 칩으로 돌려받습니다.</BG_Contract_ButtonDesc>
+  <BG_Contract_Title>카지노 유니온 인력 채용</BG_Contract_Title>
+  <BG_Contract_Summary>계약직 인원: {0} / {1} ({2} 한도) | 비축 칩: {3} | 신규 후보 갱신까지 {4}</BG_Contract_Summary>
+  <BG_Contract_Grade_Rookie>신입</BG_Contract_Grade_Rookie>
+  <BG_Contract_Grade_Skilled>숙련</BG_Contract_Grade_Skilled>
+  <BG_Contract_Grade_Veteran>베테랑</BG_Contract_Grade_Veteran>
+  <BG_Contract_Grade_Star>스타</BG_Contract_Grade_Star>
+  <BG_Contract_Traits>특성: {0}</BG_Contract_Traits>
+  <BG_Contract_Info>정보</BG_Contract_Info>
+  <BG_Contract_HireYear>1년: {0}</BG_Contract_HireYear>
+  <BG_Contract_HireLife>종신: {0}</BG_Contract_HireLife>
+  <BG_Contract_NeedStars>호텔 등급이 {0} 이상이어야 합니다.</BG_Contract_NeedStars>
+  <BG_Contract_NeedGoodwill>카지노 유니온 우호도 {0} 이상이 필요합니다 (현재 {1}).</BG_Contract_NeedGoodwill>
+  <BG_Contract_Full>이미 {1}에서 고용할 수 있는 최대 인원인 {0}명의 계약직이 근무 중입니다. 호텔 등급을 올리면 정원이 늘어납니다.</BG_Contract_Full>
+  <BG_Contract_NeedChips>최소 {0} 필요 (현재 보유: {1}).</BG_Contract_NeedChips>
+  <BG_Contract_NeedDays>최소 {0}일 근무해야 합니다 (현재 {1}일).</BG_Contract_NeedDays>
+  <BG_Contract_NeedMood>계약 기간 평균 기분 {0}% 이상이 필요합니다 (현재 {1}%).</BG_Contract_NeedMood>
+  <BG_Contract_Hired>새 직원</BG_Contract_Hired>
+  <BG_Contract_HiredText>카지노 유니온의 {1} 등급 직원 {0}(이)가 {2}에 1년 계약을 맺고 정착지로 오고 있습니다.
+
+계약 기간에는 일반 정착민과 똑같이 일합니다. 만료 전에 직원을 선택해 계약을 1년 연장하거나 종신 계약으로 전환할 수 있습니다. 기분이 극도로 낮은 상태가 사흘 연속 이어지면 계약을 파기하고 떠납니다.</BG_Contract_HiredText>
+  <BG_Contract_HiredLifeText>카지노 유니온의 {1} 등급 직원 {0}(이)가 {2}에 종신 계약을 맺었습니다. 정착지의 영구 구성원으로 합류하러 오고 있습니다.</BG_Contract_HiredLifeText>
+  <BG_Contract_Renew>계약 갱신 ({0})</BG_Contract_Renew>
+  <BG_Contract_RenewDesc>계약 기간을 1년 연장합니다 (현재 계약 만료까지 {0}). 갱신 비용은 최초 계약금의 80%입니다.</BG_Contract_RenewDesc>
+  <BG_Contract_Renewed>{0}(이)가 계약을 1년 더 갱신했습니다.</BG_Contract_Renewed>
+  <BG_Contract_MakeLife>종신 계약 ({0})</BG_Contract_MakeLife>
+  <BG_Contract_MakeLifeDesc>유니온 계약을 완전히 인수해 영구적인 정착민으로 맞이합니다. 최소 {0}일 이상 근무하고 기간 중 평균 기분이 {1}% 이상이어야 합니다.</BG_Contract_MakeLifeDesc>
+  <BG_Contract_Life>종신 계약 체결</BG_Contract_Life>
+  <BG_Contract_LifeText>{0}의 종신 계약 인수가 완료되었습니다. 이제 유니온을 떠나 우리 정착지의 영구한 가족이 되었습니다.</BG_Contract_LifeText>
+  <BG_Contract_Ending>계약 만료 임박</BG_Contract_Ending>
+  <BG_Contract_EndingText>{0}의 유니온 계약이 {1} 후 만료됩니다. 떠나기 전에 직원을 선택해 1년 연장({2})이나 종신 계약({3})을 진행하십시오.</BG_Contract_EndingText>
+  <BG_Contract_Left>계약직 퇴사</BG_Contract_Left>
+  <BG_Contract_EndText>{0}의 계약 기간이 만료되었습니다. 입고 있는 의상만 걸친 채 무기와 소지품을 내려놓고 카지노 유니온으로 복귀합니다.</BG_Contract_EndText>
+  <BG_Contract_QuitText>{0}(이)가 열악한 처우와 우울함을 견디지 못하고 계약을 파기했습니다. 무기와 소지품을 내려놓고 카지노 유니온으로 돌아갑니다.</BG_Contract_QuitText>
+  <BG_Contract_Lost>계약 직원 사망 또는 피랍</BG_Contract_Lost>
+  <BG_Contract_LostText>카지노 유니온 계약직 {0}(이)가 사망하거나 포로로 붙잡혔습니다. 유니온 측이 크게 분노하며, 호텔 평판에도 먹칠이 되었습니다.</BG_Contract_LostText>
+  <BG_Contract_Inspect>계약직 ({0}): {1} 뒤 계약 종료.</BG_Contract_Inspect>
+  <BG_ChipCount>{1} {0}개</BG_ChipCount>
+  <BG_ChipValue>칩 {0}어치</BG_ChipValue>
+  <BG_ChipTrader_PriceInChips>칩 결제액 (거래상은 칩을 액면가로 받음): {0}</BG_ChipTrader_PriceInChips>
+  <BG_ChipTrader_Need>추가로 필요한 칩 (다음 중 한 종류): {0}</BG_ChipTrader_Need>
+  <BG_ChipTrader_Covered>결제 금액 충족. 상인이 가져가는 잔돈: {0} 상당.</BG_ChipTrader_Covered>
+  <BG_ChipTrader_Even>칩 한 개 오차도 없이 정확히 치렀습니다.</BG_ChipTrader_Even>
+  <BG_Hotel_RequestInspection>평가 요청</BG_Hotel_RequestInspection>
+  <BG_Hotel_RequestInspectionDesc>{0} 승급 심사를 위해 카지노 유니온 평가관을 {1}박 일정으로 초청합니다. 별을 획득하려면:
+- 평가관이 만족도 60% 이상으로 체크아웃할 것
+- 심사 기간 중 다른 투숙객 {2}명 이상이 만족도 60% 이상으로 체크아웃할 것
+- 심사 기간 중 다치거나 도망치거나 사망하는 손님이 단 한 명도 없을 것
+- 체크아웃 시점까지 모든 시설 및 직원 조건을 유지할 것</BG_Hotel_RequestInspectionDesc>
+  <BG_Hotel_InspectionFee>유니온 평가 수수료: {0}. 평가관을 부를 때 색에 관계없이 카지노 칩으로 지불합니다.</BG_Hotel_InspectionFee>
+  <BG_Hotel_InspectionNeedChips>평가 수수료: {0} (현재 비축 칩 가치: {1}).</BG_Hotel_InspectionNeedChips>
+  <BG_Hotel_FinalAssaultWarning>경고: 호텔이 {0}성을 달성하면 약 이틀 뒤 스플린터 바니 갱단이 이 호텔에 최후의 공격을 감행합니다. 규모는 평소 습격의 약 두 배입니다. 평가 전에 방어를 준비하십시오.</BG_Hotel_FinalAssaultWarning>
+  <BG_Hotel_FinalAssaultConfirm>그래도 평가를 요청하시겠습니까?</BG_Hotel_FinalAssaultConfirm>
+  <BG_Hotel_Status_Ready>모든 조건 충족 완료. 프런트 데스크에서 평가를 요청하면 승급 심사가 시작됩니다.</BG_Hotel_Status_Ready>
+  <BG_Hotel_Status_Busy>이미 승급 심사가 진행 중입니다.</BG_Hotel_Status_Busy>
+  <BG_Hotel_Status_Mission>승급 심사 — 평가관 만족도: {0}% (60% 필요) | 만족한 손님: {1}/{2} | 손님 안전: {3}</BG_Hotel_Status_Mission>
+  <BG_Hotel_Mission_Safe>다친 손님 없음</BG_Hotel_Mission_Safe>
+  <BG_Hotel_Mission_Harmed>실패 — 손님이 다침</BG_Hotel_Mission_Harmed>
+  <BG_Hotel_MissionText>카지노 유니온의 평가관 {0}(이)가 우리 호텔의 {1} 승급 자격을 심사하기 위해 {3}박 일정으로 체크인했습니다.
+
+심사 목표: 평가관의 만족도를 60% 이상으로 유지하고({2} 손님 기준으로 평가), 평가관이 떠나기 전까지 다른 손님 {4}명 이상을 만족도 60% 이상으로 체크아웃시키며, 단 한 명의 손님도 다치지 않게 보호하십시오. 진행 상황은 호텔 등급 창에서 확인할 수 있습니다.</BG_Hotel_MissionText>
+  <BG_Hotel_Missed_Inspector>평가관 만족도가 {0}%에 그쳤습니다 (60% 이상 필요)</BG_Hotel_Missed_Inspector>
+  <BG_Hotel_Missed_Guests>다른 투숙객 {1}명 중 {0}명만 만족한 채 체크아웃했습니다</BG_Hotel_Missed_Guests>
+  <BG_Hotel_Missed_Harm>투숙객 중 다치거나 도망치거나 사망한 사람이 발생했습니다</BG_Hotel_Missed_Harm>
+  <BG_Hotel_Missed_Requirements>심사가 끝나기 전에 호텔이 목표 등급의 조건을 유지하지 못했습니다</BG_Hotel_Missed_Requirements>
+  <BG_Hotel_Req_Decor>호텔 장식: {0} 이상</BG_Hotel_Req_Decor>
+  <BG_Hotel_Req_Social>정착민 사교 기술 합계</BG_Hotel_Req_Social>
+  <BG_Title_None>없음</BG_Title_None>
+  <BG_Luxury_Note>유니온 고급 물품을 거래하려면 작위를 지닌 협상가가 필요합니다 (현재: {0}) — 와풍 및 퀸 장비는 {1}, 엔젤릭 세트는 {2}, 엠프레스 예복 및 장비는 {3} 필요.</BG_Luxury_Note>
+  <BG_Quest_VipNoRoom>유니온 VIP가 체크인하지 못했습니다. 호텔에 영업 중인 프런트 데스크와 빈 손님용 침대가 필요합니다.</BG_Quest_VipNoRoom>
+  <BG_Quest_VipArrive>유니온 VIP 도착</BG_Quest_VipArrive>
+  <BG_Quest_VipArriveText>하우스 퀸이 직접 보낸 {1} {0}(이)가 {2}박 일정으로 체크인합니다. 각별히 모시십시오. 그녀의 감상이 곧장 윗선으로 보고됩니다.</BG_Quest_VipArriveText>
+  <BG_Permit_ChipTraderCalled>칩 상인이 오고 있습니다.</BG_Permit_ChipTraderCalled>
+  <BG_Tribute_Request>유니온 공물 징수인 호출 (금과 칩을 바치고 유니온 명예 획득)</BG_Tribute_Request>
+  <BG_Tribute_Cooldown>{0} 뒤에 다시 부를 수 있습니다.</BG_Tribute_Cooldown>
+  <BG_Tribute_Requested>유니온 공물 징수인이 하루 안에 도착합니다. 금과 카지노 칩을 바치고 유니온 명예를 얻을 수 있습니다.</BG_Tribute_Requested>
+
+  <BG_PrizeOrder_Label>{0} 교환</BG_PrizeOrder_Label>
+  <BG_PrizeOrder_Desc>{0}(으)로 교환합니다.</BG_PrizeOrder_Desc>
+  <BG_PrizeOrder_Job>{0} 주문하는 중.</BG_PrizeOrder_Job>
+  <BG_PrizeOrder_Gathering>주문: {0} (재료 기다리는 중)</BG_PrizeOrder_Gathering>
+  <BG_PrizeOrder_Current>주문: {0}</BG_PrizeOrder_Current>
+  <BG_PrizeOrder_Ready>{1}에 주문한 {0}(이)가 교환소 옆에 도착했습니다.</BG_PrizeOrder_Ready>
+  <BG_Beauty_QualityPart>품질 ({0}): x{1}</BG_Beauty_QualityPart>
+  <BG_Hotel_StaffBeauty>직원 외모: {0} (객실 요금 {1})</BG_Hotel_StaffBeauty>
+  <BG_Hotel_Secrets>시크릿 메크: {0} / {1} (객실 요금 {2})</BG_Hotel_Secrets>
+  <BG_Hotel_Req_GuestRooms>{0} 이상 (품질이 {1} 이상인 손님용 침대 하나를 갖춘 독실)</BG_Hotel_Req_GuestRooms>
+  <BG_Hotel_Req_Lobby>호텔 로비 (프런트 데스크가 있는 방)</BG_Hotel_Req_Lobby>
+  <BG_Hotel_Req_Casino>카지노 (룰렛이나 카드 테이블 {0}대 이상)</BG_Hotel_Req_Casino>
+  <BG_Hotel_BedRoomType>방 분류: {0} — {1} 손님용 (인상 {2}).</BG_Hotel_BedRoomType>
+  <BG_Hotel_BedRoomNextType>{0}(으)로 인정받으려면 인상 {1} 이상 필요.</BG_Hotel_BedRoomNextType>
+  <BG_Bio_Roxy_Name>록시|룰렛|베인</BG_Bio_Roxy_Name>
+  <BG_Bio_Ace_Name>에이스|럭키|스페이드</BG_Bio_Ace_Name>
+  <BG_Bio_Jackie_Name>재키|잭팟|로열</BG_Bio_Jackie_Name>
+  <BG_Bio_Velvet_Name>벨벳|다이스|루주</BG_Bio_Velvet_Name>
+  <BG_Bio_Clover_Name>클로버|세븐|라크루아</BG_Bio_Clover_Name>
+  <BG_Bio_Bella_Name>벨라|올인|포르투나</BG_Bio_Bella_Name>
+  <BG_Bio_Chloe_Name>클로이|칩스|모나코</BG_Bio_Chloe_Name>
+  <BG_Bio_Scarlet_Name>스칼렛|블러프|다이아몬드</BG_Bio_Scarlet_Name>
+  <BG_Bio_Belle_Name>벨|벨홉|스위트</BG_Bio_Belle_Name>
+  <BG_Bio_Lola_Name>롤라|로비|그랜드</BG_Bio_Lola_Name>
+  <BG_Bio_Penny_Name>페니|펜트하우스|애스터</BG_Bio_Penny_Name>
+  <BG_Bio_Mimi_Name>미미|서비스|리첼</BG_Bio_Mimi_Name>
+  <BG_Bio_Coco_Name>코코|키카드|말로</BG_Bio_Coco_Name>
+  <BG_Bio_Ivy_Name>아이비|컨시어지|할워스</BG_Bio_Ivy_Name>
+  <BG_Bio_Stella_Name>스텔라|턴다운|밴스</BG_Bio_Stella_Name>
+  <BG_Bio_Mochi_Name>모치|문홉|우사미</BG_Bio_Mochi_Name>
+  <BG_Bio_Kurumi_Name>쿠루미|쿠루|츠키시로</BG_Bio_Kurumi_Name>
+  <BG_Bio_Hana_Name>하나|뿅|시라타마</BG_Bio_Hana_Name>
+  <BG_Bio_Rin_Name>린|분분|코가네</BG_Bio_Rin_Name>
+  <BG_Bio_Yuki_Name>유키|스노우번|아마네</BG_Bio_Yuki_Name>
+  <BG_Bio_Tomi_Name>토미|토끼|한</BG_Bio_Tomi_Name>
+  <BG_Bio_Dahye_Name>다혜|깡총|윤</BG_Bio_Dahye_Name>
+  <BG_Bio_Sora_Name>소라|캐럿|미카즈키</BG_Bio_Sora_Name>
+  <BG_Bio_Glitter_Name>글리터|버니|스타라이트</BG_Bio_Glitter_Name>
+  <BG_Bio_Lucy_Name>루시|루시퍼|베일</BG_Bio_Lucy_Name>
+  <BG_Bio_Hopper_Name>호퍼|부말로프|케스</BG_Bio_Hopper_Name>
+
+  <BG_RoleApparel_BunnyOnly>바니걸 세력의 사상만 바니 갈라 드레스를 요구할 수 있습니다.</BG_RoleApparel_BunnyOnly>
+
+  <!-- 바니 혈청 (BunnySerum.cs) -->
+  <BG_BunnySerum_NoGenes>{0}에게는 재작성할 유전자가 없습니다 (바이오테크 DLC 필요).</BG_BunnySerum_NoGenes>
+  <BG_BunnySerum_NotHuman>바니 혈청은 인간에게만 작용합니다.</BG_BunnySerum_NotHuman>
+  <BG_BunnySerum_Already>{0}(은)는 이미 바니걸입니다.</BG_BunnySerum_Already>
+  <BG_BunnySerum_DoneLabel>{0}: 바니걸</BG_BunnySerum_DoneLabel>
+  <BG_BunnySerum_Done>혈청이 {0}의 몸을 여성 바니걸로 재구성했습니다. 긴 토끼 귀와 부드러운 꼬리가 생기고 당근을 몹시 좋아하게 되었으며, 몸의 상처와 질병이 치유되고 최근 감정 기억·저항심·노예 의지·사상 믿음이 지워졌습니다. 확고한 충성심이 있었다면 그대로 남습니다.\n\n대신 영구적인 블로우 당근 의존증과 잦은 당근 갈망이 남았으며, 블로우 당근을 먹지 못하면 심한 금단 증상을 겪습니다. 이 후유증을 없애려면 회복 혈청 같은 특수 치료가 필요합니다.</BG_BunnySerum_Done>
+
+  <!-- 경품 교환소의 바니 메크 애프터서비스 (MechAfterService.cs) -->
+  <BG_MechAS_ReadyLabel>{0} 수리 완료</BG_MechAS_ReadyLabel>
+  <BG_MechAS_Ready>{0}의 카지노 유니온 정비가 끝났습니다. 경품 교환소 옆에서 대기 중이며, {1}의 지휘를 받습니다.</BG_MechAS_Ready>
+  <BG_MechAS_ReadyNoOverseer>{0}의 카지노 유니온 정비가 끝나 경품 교환소 옆에서 대기 중입니다. 연결할 대역폭이 남는 메카니터가 없습니다. 대역폭을 확보한 뒤 직접 연결하세요.</BG_MechAS_ReadyNoOverseer>
+
+  <!-- 경품 교환소 바니 의상 수선 (ApparelMending.cs) -->
+  <BG_Mend_Needs>내구도 {0} 미만인 의상을 받습니다.</BG_Mend_Needs>
+  <BG_Mend_NeedsArtisan>내구도 {0} 미만인 의상을 받습니다. 유품 의상은 상태와 상관없이 받습니다.</BG_Mend_NeedsArtisan>
+  <BG_Mend_OddsTitle>결과는 운에 달렸습니다:</BG_Mend_OddsTitle>
+  <BG_Mend_OddsLine>{0} {1}: 손상의 {2} 회복, {3}</BG_Mend_OddsLine>
+  <BG_Mend_QualityFalls>품질 한 단계 하락</BG_Mend_QualityFalls>
+  <BG_Mend_QualityStays>품질 유지</BG_Mend_QualityStays>
+  <BG_Mend_QualityRises>품질 한 단계 상승(최대 {0})</BG_Mend_QualityRises>
+  <BG_Mend_ResultFail>실패</BG_Mend_ResultFail>
+  <BG_Mend_ResultSuccess>성공</BG_Mend_ResultSuccess>
+  <BG_Mend_ResultGreat>대성공</BG_Mend_ResultGreat>
+  <BG_Mend_Chances>확률: 실패 {0}, 성공 {1}, 대성공 {2}</BG_Mend_Chances>
+  <BG_Mend_Back>수선 {0}: {1}(이)가 경품 교환소 옆에 돌아왔습니다. 내구도 {2} -> {3}. {4}</BG_Mend_Back>
+  <BG_Mend_BackQuality>수선 {0}: {1}(이)가 경품 교환소 옆에 돌아왔습니다. 내구도 {2} -> {3}, 품질 {4} -> {5}. {6}</BG_Mend_BackQuality>
+  <BG_Mend_Fail1>이번 판은 하우스가 이겼습니다.</BG_Mend_Fail1>
+  <BG_Mend_Fail2>재단사가 엉뚱한 솔기에 더블다운했습니다.</BG_Mend_Fail2>
+  <BG_Mend_Fail3>최악의 눈이 떴습니다. 재단사의 바늘은 카지노에서 출입 정지를 당했습니다.</BG_Mend_Fail3>
+  <BG_Mend_Success1>본전입니다. 솔기는 튼튼합니다.</BG_Mend_Success1>
+  <BG_Mend_Success2>재단사가 안전하게 걸었고, 바느질도 안전합니다.</BG_Mend_Success2>
+  <BG_Mend_Success3>잭팟은 아니지만 소매를 잃은 사람도 없습니다.</BG_Mend_Success3>
+  <BG_Mend_Great1>잭팟! 재단사가 은근히 팁을 바라고 있습니다.</BG_Mend_Great1>
+  <BG_Mend_Great2>내추럴 블랙잭. 바늘땀 하나 어긋나지 않았습니다.</BG_Mend_Great2>
+  <BG_Mend_Great3>재봉틀에 777이 떴습니다!</BG_Mend_Great3>
+
+  <!-- hotel room blueprints (HotelBlueprint.cs) -->
+  <BG_Blueprint_Label>{0} 설계도</BG_Blueprint_Label>
+  <BG_Blueprint_Desc>가구와 장식을 갖춘 {2} x {3} 크기의 {0} 설계도를 한 번에 배치합니다(목표 인상 {1}, 품질 평범, 청결 유지 기준). 침대는 손님용으로 지정됩니다. 미연구 가구는 기본 가구로 대체되며, Q / E로 회전합니다.</BG_Blueprint_Desc>
+  <BG_Blueprint_NoMaterial>방의 벽을 지을 건축 재료가 없습니다.</BG_Blueprint_NoMaterial>
+  <BG_Blueprint_OutOfBounds>이곳에는 방이 들어가지 않습니다.</BG_Blueprint_OutOfBounds>
+  <BG_Blueprint_Fallback>아직 연구하지 않아 더 소박한 것으로 대체했습니다: {0}</BG_Blueprint_Fallback>
+  <BG_Blueprint_Readout>양식과 재료: {0}\n목표 인상: {1}</BG_Blueprint_Readout>
+  <BG_Blueprint_Style_Casino>카지노 양식</BG_Blueprint_Style_Casino>
+  <BG_Blueprint_Style_Wa>와풍 양식</BG_Blueprint_Style_Wa>
+  <BG_Blueprint_Style_Medieval>중세풍 양식</BG_Blueprint_Style_Medieval>
+
+  <!-- head hunting (HeadHunting.cs) -->
+  <BG_HeadHunt_Title>헤드헌팅</BG_HeadHunt_Title>
+  <BG_HeadHunt_Desc>카지노 유니온의 헤드헌터에게 원하는 바니걸을 주문합니다. 원하는 기술, 특성, 나이를 정하고 카지노 칩으로 선불합니다. 며칠 뒤 조건에 모두 맞는 후보들을 데려오며, 그중 한 명이 영구히 합류합니다.</BG_HeadHunt_Desc>
+  <BG_HeadHunt_Intro>필요한 조건을 정하고 선불하세요. 헤드헌터가 조건에 모두 맞는 바니걸 {0}명을 데려오며, 그중 한 명이 정착지에 영구히 합류합니다. 아무도 고르지 않아도 수수료는 돌려받지 못합니다.</BG_HeadHunt_Intro>
+  <BG_HeadHunt_Skills>기술 (최대 {0}개). 주문 가능한 최고 레벨: {1} ({2} 호텔, 별이 많을수록 더 뛰어난 인재를 찾습니다)</BG_HeadHunt_Skills>
+  <BG_HeadHunt_AtLeast>최소 {0}</BG_HeadHunt_AtLeast>
+  <BG_HeadHunt_AddSkill>+ 기술 추가</BG_HeadHunt_AddSkill>
+  <BG_HeadHunt_Passion_None>열정 무관</BG_HeadHunt_Passion_None>
+  <BG_HeadHunt_Passion_Minor>관심 이상</BG_HeadHunt_Passion_Minor>
+  <BG_HeadHunt_Passion_Major>불타는 열정</BG_HeadHunt_Passion_Major>
+  <BG_HeadHunt_Wanted>꼭 있어야 할 특성 (최대 {0}개)</BG_HeadHunt_Wanted>
+  <BG_HeadHunt_Unwanted>피할 특성 (최대 {0}개)</BG_HeadHunt_Unwanted>
+  <BG_HeadHunt_AddTrait>+ 특성 추가</BG_HeadHunt_AddTrait>
+  <BG_HeadHunt_Age>나이: {0}</BG_HeadHunt_Age>
+  <BG_HeadHunt_AnyAge>무관</BG_HeadHunt_AnyAge>
+  <BG_HeadHunt_Empty>기술이나 특성을 하나 이상 정하세요.</BG_HeadHunt_Empty>
+  <BG_HeadHunt_Clash>{0} 특성으로는 {1} 조건을 맞출 수 없습니다.</BG_HeadHunt_Clash>
+  <BG_HeadHunt_Price>가격: {0} (약 {1}일 뒤 귀환)</BG_HeadHunt_Price>
+  <BG_HeadHunt_Stored>보관 중인 칩: {0}</BG_HeadHunt_Stored>
+  <BG_HeadHunt_Send>헤드헌터 보내기</BG_HeadHunt_Send>
+  <BG_HeadHunt_Sent>헤드헌터가 출발했습니다. {0}일 뒤 돌아올 예정입니다.</BG_HeadHunt_Sent>
+  <BG_HeadHunt_With>필수: {0}</BG_HeadHunt_With>
+  <BG_HeadHunt_Without>제외: {0}</BG_HeadHunt_Without>
+  <BG_HeadHunt_Searching>헤드헌터가 찾고 있는 조건:\n{0}\n\n지불: {1}\n귀환까지 {2}.</BG_HeadHunt_Searching>
+  <BG_HeadHunt_ReadyLabel>헤드헌터의 후보</BG_HeadHunt_ReadyLabel>
+  <BG_HeadHunt_ReadyText>헤드헌터가 조건에 맞는 후보 {0}명을 데리고 돌아왔습니다:\n{1}\n\n후보들은 {2}일 동안 답을 기다립니다. 호텔 프런트 데스크에서도 만날 수 있습니다.</BG_HeadHunt_ReadyText>
+  <BG_HeadHunt_See>후보 보기</BG_HeadHunt_See>
+  <BG_HeadHunt_Choose>주문: {0}\n한 명을 고르면 나머지는 돌아갑니다. 앞으로 {1} 동안 기다립니다.</BG_HeadHunt_Choose>
+  <BG_HeadHunt_Hire>고용</BG_HeadHunt_Hire>
+  <BG_HeadHunt_Decline>아무도 고르지 않기</BG_HeadHunt_Decline>
+  <BG_HeadHunt_DeclineConfirm>후보를 모두 돌려보낼까요? 수수료 {0}(은)는 돌려받지 못합니다.</BG_HeadHunt_DeclineConfirm>
+  <BG_HeadHunt_Left>헤드헌터의 후보들이 기다리다 지쳐 돌아갔습니다.</BG_HeadHunt_Left>
+  <BG_HeadHunt_HiredLabel>{0} 합류</BG_HeadHunt_HiredLabel>
+  <BG_HeadHunt_HiredText>헤드헌터가 찾아낸 {0}(이)가 일자리를 받아들여 정착지에 영구히 합류하러 오고 있습니다.</BG_HeadHunt_HiredText>
+  <BG_HeadHunt_NoneLabel>헤드헌팅 실패</BG_HeadHunt_NoneLabel>
+  <BG_HeadHunt_NoneText>헤드헌터가 조건에 맞는 사람을 찾지 못했습니다:\n{0}\n\n수수료 {1}(을)를 돌려받았습니다.</BG_HeadHunt_NoneText>
+
+  <!-- the Grand Gamble ritual (GrandGamble.cs) -->
+  <BG_GrandGamble_NeedChips>그랜드 갬블을 열려면 창고에 칩이 최소 {0} 이상 있어야 합니다 (보유: {1}).</BG_GrandGamble_NeedChips>
+  <BG_GrandGamble_Stake>판돈은 창고에 보관된 칩의 10분의 1인 {0}입니다. 지면 하우스가 가져가고, 본전이면 돌려받으며, 잭팟이 터지면 {1}배로 받습니다. 정산은 의식이 끝날 때 이루어집니다.</BG_GrandGamble_Stake>
+  <BG_GrandGamble_Lost>하우스가 판돈 {0}(을)를 가져갔습니다.</BG_GrandGamble_Lost>
+  <BG_GrandGamble_Returned>판돈 {0}(을)를 돌려받았습니다.</BG_GrandGamble_Returned>
+  <BG_GrandGamble_Won>돌려받은 판돈에 더해 하우스가 {0}(을)를 지급했습니다.</BG_GrandGamble_Won>
+  <BG_GrandGamble_Streak>참여한 모든 이가 3일 동안 연승의 기운을 얻습니다.</BG_GrandGamble_Streak>
+  <BG_GrandGamble_Call1>베팅 마감!</BG_GrandGamble_Call1>
+  <BG_GrandGamble_Call2>돌아간다, 돌아가...</BG_GrandGamble_Call2>
+  <BG_GrandGamble_Call3>제발, 럭키 세븐!</BG_GrandGamble_Call3>
+  <BG_GrandGamble_Call4>룰렛에서 손 떼세요!</BG_GrandGamble_Call4>
+  <BG_GrandGamble_Call5>빨강! 빨강! 빨강!</BG_GrandGamble_Call5>
+  <BG_GrandGamble_Call6>아직 돌고 있어.</BG_GrandGamble_Call6>
+  <BG_GrandGamble_Call7>아무도 숨 쉬지 마.</BG_GrandGamble_Call7>
+  <BG_GrandGamble_Call8>나한테 필승법이 있다고!</BG_GrandGamble_Call8>
+</LanguageData>

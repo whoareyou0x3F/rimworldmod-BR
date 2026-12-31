@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Psycast_PokerFace.label>ポーカーフェイス</BG_Psycast_PokerFace.label>
+  <BG_Psycast_PokerFace.description>術者の感情を表に出さなくし、相手を読む感覚を研ぎ澄ます。半日間、会話や取引が得意になり、圧力にも動じにくくなる。\n\n客を装ってハイローラー卓に座っていた企業の秘密要員が、最初に教わる心得。表情を守れないバニーは、秘密も守れない。</BG_Psycast_PokerFace.description>
+  <BG_Psycast_Mark.label>マーキング</BG_Psycast_Mark.label>
+  <BG_Psycast_Mark.description>標的の弱点をサイキック信号で示す。短時間、標的が受けるあらゆるダメージが増える。\n\n秘密要員は音のないサイキック信号でカードの不正師に印をつけ、フロアの警備に知らせていた。崩壊の夜、同じ印が債権者の傭兵へ向けたバニーたちの銃口を導いた。</BG_Psycast_Mark.description>
+  <BG_Psycast_SmokeAndMirrors.label>煙と鏡</BG_Psycast_SmokeAndMirrors.label>
+  <BG_Psycast_SmokeAndMirrors.description>指定地点に粉塵をスキップさせ、濃い雲を作る。雲越しの照準が乱れ、タレットは標的を捕捉できなくなる。\n\nハウスエッジを皮肉るカジノの古い冗談から名づけられた。要員たちはこれでVIP客の脱出を援護し、後にはスプリンター・バニー・ギャングとなった金庫係の逃亡を覆い隠した。</BG_Psycast_SmokeAndMirrors.description>
+  <BG_Psycast_ShadowStep.label>シャドウステップ</BG_Psycast_ShadowStep.label>
+  <BG_Psycast_ShadowStep.description>術者か味方を一瞬の空間のひだに通し、近くの見える地点へ移す。遮蔽物への移動や、敵の射線を横切る際に役立つ。\n\n要員たちは、客が一度も目にしたことのない従業員通路でカジノのフロアを行き来した。サイキック版には通路さえ要らない。</BG_Psycast_ShadowStep.description>
+  <BG_Psycast_AgentCloak.label>エージェントクローク</BG_Psycast_AgentCloak.label>
+  <BG_Psycast_AgentCloak.description>周囲の者の視覚認識を歪め、決定的な数秒のあいだ術者の姿を誰にも知覚されないように隠蔽する。\n\nハイローラールームを見張る要員の標準装備だった。ユニオンは今も大きな卓ごとに姿を消したバニーを一人置いている。もっとも、その姿を見た者はいない。</BG_Psycast_AgentCloak.description>
+  <BG_Psycast_Tranquilizer.label>トランキライザー</BG_Psycast_Tranquilizer.label>
+  <BG_Psycast_Tranquilizer.description>至近距離の標的の神経系を乱し、1、2時間の深い昏睡に陥らせる。メカノイドや精神的無反応の相手には効かない。\n\n要員が騒ぎを起こさずに厄介な客を片づける方法。首筋に触れれば静かに崩れ落ち、「酔った」客は肩を貸されて部屋へ戻る。至近距離でしか効かないため、要員はまず姿を消すことから覚えた。</BG_Psycast_Tranquilizer.description>
+  <BG_Psycast_GhostProtocol.label>ゴーストプロトコル</BG_Psycast_GhostProtocol.label>
+  <BG_Psycast_GhostProtocol.description>指定範囲の味方を数秒間、敵の認識から隠す。その間に退却したり、奇襲を準備したりできる。\n\n崩壊の夜に下された緊急命令。消えろ、集まれ、脱出しろ。従業員用トンネルから逃げ延びたバニーは皆、この命令を覚えている。ユニオンは最も信頼する者にしかこれを教えない。</BG_Psycast_GhostProtocol.description>
+
+</LanguageData>

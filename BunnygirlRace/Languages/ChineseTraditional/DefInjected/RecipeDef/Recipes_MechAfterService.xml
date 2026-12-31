@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_MechAS_MechMaid.label>售後維修：兔女僕機械體</BG_Recipe_MechAS_MechMaid.label>
+  <BG_Recipe_MechAS_MechMaid.description>將損毀的兔女僕機械體送回賭場聯盟維修站。替換零件由賭場保修承擔，只需支付2枚綠籌碼的手續費，修好的單位就會在一天後空投回櫃檯附近。</BG_Recipe_MechAS_MechMaid.description>
+  <BG_Recipe_MechAS_MechMaid.jobString>正在將兔女僕機械體送交售後維修。</BG_Recipe_MechAS_MechMaid.jobString>
+  <BG_Recipe_MechAS_MechHeadMaid.label>售後維修：兔女僕長機械體</BG_Recipe_MechAS_MechHeadMaid.label>
+  <BG_Recipe_MechAS_MechHeadMaid.description>將損毀的兔女僕長機械體送回賭場聯盟維修站。替換零件由賭場保修承擔，只需支付2枚黑籌碼的手續費，修好的單位就會在一天後空投回櫃檯附近。</BG_Recipe_MechAS_MechHeadMaid.description>
+  <BG_Recipe_MechAS_MechHeadMaid.jobString>正在將兔女僕長機械體送交售後維修。</BG_Recipe_MechAS_MechHeadMaid.jobString>
+  <BG_Recipe_MechAS_MechSecret.label>售後維修：兔女郎秘密機械體</BG_Recipe_MechAS_MechSecret.label>
+  <BG_Recipe_MechAS_MechSecret.description>將損毀的兔女郎秘密機械體送回賭場聯盟維修站。替換零件由賭場保修承擔，只需支付2枚黑籌碼的手續費，修好的單位就會在一天後空投回櫃檯附近。</BG_Recipe_MechAS_MechSecret.description>
+  <BG_Recipe_MechAS_MechSecret.jobString>正在將兔女郎秘密機械體送交售後維修。</BG_Recipe_MechAS_MechSecret.jobString>
+  <BG_Recipe_MechAS_MechAce.label>售後維修：兔女郎王牌機械體</BG_Recipe_MechAS_MechAce.label>
+  <BG_Recipe_MechAS_MechAce.description>將損毀的兔女郎王牌機械體送回賭場聯盟維修站。替換零件由賭場保修承擔，只需支付2枚綠籌碼的手續費，修好的單位就會在一天後空投回櫃檯附近。</BG_Recipe_MechAS_MechAce.description>
+  <BG_Recipe_MechAS_MechAce.jobString>正在將兔女郎王牌機械體送交售後維修。</BG_Recipe_MechAS_MechAce.jobString>
+  <BG_Recipe_MechAS_MechBreacher.label>售後維修：兔女郎破門機械體</BG_Recipe_MechAS_MechBreacher.label>
+  <BG_Recipe_MechAS_MechBreacher.description>將損毀的兔女郎破門機械體送回賭場聯盟維修站。替換零件由賭場保修承擔，只需支付2枚綠籌碼的手續費，修好的單位就會在一天後空投回櫃檯附近。</BG_Recipe_MechAS_MechBreacher.description>
+  <BG_Recipe_MechAS_MechBreacher.jobString>正在將兔女郎破門機械體送交售後維修。</BG_Recipe_MechAS_MechBreacher.jobString>
+  <BG_Recipe_MechAS_MechSuppressor.label>售後維修：兔女郎壓制機械體</BG_Recipe_MechAS_MechSuppressor.label>
+  <BG_Recipe_MechAS_MechSuppressor.description>將損毀的兔女郎壓制機械體送回賭場聯盟維修站。替換零件由賭場保修承擔，只需支付2枚黑籌碼的手續費，修好的單位就會在一天後空投回櫃檯附近。</BG_Recipe_MechAS_MechSuppressor.description>
+  <BG_Recipe_MechAS_MechSuppressor.jobString>正在將兔女郎壓制機械體送交售後維修。</BG_Recipe_MechAS_MechSuppressor.jobString>
+  <BG_Recipe_MechAS_MechOverwatch.label>售後維修：兔女郎哨戒機械體</BG_Recipe_MechAS_MechOverwatch.label>
+  <BG_Recipe_MechAS_MechOverwatch.description>將損毀的兔女郎哨戒機械體送回賭場聯盟維修站。替換零件由賭場保修承擔，只需支付2枚黑籌碼的手續費，修好的單位就會在一天後空投回櫃檯附近。</BG_Recipe_MechAS_MechOverwatch.description>
+  <BG_Recipe_MechAS_MechOverwatch.jobString>正在將兔女郎哨戒機械體送交售後維修。</BG_Recipe_MechAS_MechOverwatch.jobString>
+  <BG_Recipe_MechAS_MechQueensBlade.label>售後維修：女王之刃機械體</BG_Recipe_MechAS_MechQueensBlade.label>
+  <BG_Recipe_MechAS_MechQueensBlade.description>將損毀的女王之刃機械體送回賭場聯盟維修站。替換零件由賭場保修承擔，只需支付2枚金籌碼的手續費，修好的單位就會在一天後空投回櫃檯附近。</BG_Recipe_MechAS_MechQueensBlade.description>
+  <BG_Recipe_MechAS_MechQueensBlade.jobString>正在將女王之刃機械體送交售後維修。</BG_Recipe_MechAS_MechQueensBlade.jobString>
+  <BG_Recipe_MechAS_MechSecretAgent.label>售後維修：兔女郎特工機械體</BG_Recipe_MechAS_MechSecretAgent.label>
+  <BG_Recipe_MechAS_MechSecretAgent.description>將損毀的兔女郎特工機械體送回賭場聯盟維修站。替換零件由賭場保修承擔，只需支付2枚黑籌碼的手續費，修好的單位就會在一天後空投回櫃檯附近。</BG_Recipe_MechAS_MechSecretAgent.description>
+  <BG_Recipe_MechAS_MechSecretAgent.jobString>正在將兔女郎特工機械體送交售後維修。</BG_Recipe_MechAS_MechSecretAgent.jobString>
+
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Mech_Maid.label>バニーメイドメカ</BG_Mech_Maid.label>
+  <BG_Mech_HeadMaid.label>バニーヘッドメイドメカ</BG_Mech_HeadMaid.label>
+  <BG_Mech_Secret.label>バニーシークレットメカ</BG_Mech_Secret.label>
+  <BG_Mech_Ace.label>バニーエースメカ</BG_Mech_Ace.label>
+  <BG_Mech_Breacher.label>バニーブリーチャーメカ</BG_Mech_Breacher.label>
+  <BG_Mech_Suppressor.label>バニーサプレッサーメカ</BG_Mech_Suppressor.label>
+  <BG_Mech_Overwatch.label>バニーオーバーウォッチメカ</BG_Mech_Overwatch.label>
+  <BG_Mech_QueensBlade.label>クイーンズブレードメカ</BG_Mech_QueensBlade.label>
+  <BG_Mech_SecretAgent.label>バニーシークレットエージェントメカ</BG_Mech_SecretAgent.label>
+
+</LanguageData>

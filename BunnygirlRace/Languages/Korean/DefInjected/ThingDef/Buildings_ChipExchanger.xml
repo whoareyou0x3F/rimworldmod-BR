@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_ChipExchanger.label>칩 교환소</BG_Building_ChipExchanger.label>
+  <BG_Building_ChipExchanger.description>창살을 두른 카지노 환전 창구. 은으로 흰·빨간·초록 칩을 액면가에 사고, 칩을 은으로 바꿀 수 있다. 은으로 바꿀 때는 하우스가 액면가의 70%를 수수료로 가져간다. 소액 칩으로 쪼개는 데에는 수수료가 없으며, 상위 액면가로 바꿀 때마다 유니온 환전 허가증 1장을 소모한다.</BG_Building_ChipExchanger.description>
+
+</LanguageData>

@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== NEOLITHIC: 바니 (Bunny) WEAPONS ===== -->
+  <!-- Melee weapons crafted from carrots at the prize counter. No research beyond the prize counter itself. -->
+
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_NeoCarrotClub</defName>
+    <label>bunny carrot club</label>
+    <description>An overgrown taproot soaked in pine resin and baked until it rings like ironwood. Rough-hewn and top-heavy, it has cracked skulls in the lower warrens since long before the first casinos went up.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/NeoCarrotClub</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <statBases>
+      <WorkToMake>2000</WorkToMake>
+      <Mass>1.0</Mass>
+      <MarketValue>40</MarketValue>
+    </statBases>
+    <costList>
+      <BG_Item_Carrot>10</BG_Item_Carrot>
+      <BlocksGranite>5</BlocksGranite>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>8</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+      <li>
+        <label>tip</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>12</power>
+        <cooldownTime>2.0</cooldownTime>
+        <chanceFactor>1.5</chanceFactor>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_NeoMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_NeoCarrotSword</defName>
+    <label>bunny carrot sword</label>
+    <description>A slender taproot cured in mineral salts until it turns translucent and hard as flint, then ground to a keen twin edge. Light in the hand and glowing warm orange against the sun, it is the prized sidearm of warren outriders.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/NeoCarrotSword</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <statBases>
+      <WorkToMake>3000</WorkToMake>
+      <Mass>0.9</Mass>
+      <MarketValue>65</MarketValue>
+    </statBases>
+    <costList>
+      <BG_Item_Carrot>15</BG_Item_Carrot>
+      <Leather_Plain>10</Leather_Plain>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>blade</label>
+        <capacities><li>Cut</li></capacities>
+        <power>13</power>
+        <cooldownTime>1.6</cooldownTime>
+      </li>
+      <li>
+        <label>tip</label>
+        <capacities><li>Stab</li></capacities>
+        <power>14</power>
+        <cooldownTime>1.8</cooldownTime>
+        <chanceFactor>0.5</chanceFactor>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_NeoMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_NeoCarrotDagger</defName>
+    <label>bunny carrot dagger</label>
+    <description>A palm-sized shard of crystallized carrot root bound with rawhide at the tang. Light enough to pass a casual pat-down, it stays popular with back-alley runners and couriers who travel light.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/NeoCarrotDagger</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <statBases>
+      <WorkToMake>1500</WorkToMake>
+      <Mass>0.5</Mass>
+      <MarketValue>35</MarketValue>
+    </statBases>
+    <costList>
+      <BG_Item_Carrot>8</BG_Item_Carrot>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>blade</label>
+        <capacities><li>Cut</li></capacities>
+        <power>9</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+      <li>
+        <label>tip</label>
+        <capacities><li>Stab</li></capacities>
+        <power>11</power>
+        <cooldownTime>1.4</cooldownTime>
+        <chanceFactor>0.5</chanceFactor>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_NeoMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_NeoCarrotSpear</defName>
+    <label>bunny carrot spear</label>
+    <description>A stout wooden shaft lashed to a tapered point of mineralized carrot crystal. Cheap to fashion and wickedly sharp, rows of these spears have held many a warren entrance against predators and raiders.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/NeoCarrotSpear</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-25</equippedAngleOffset>
+    <statBases>
+      <WorkToMake>2500</WorkToMake>
+      <Mass>1.5</Mass>
+      <MarketValue>55</MarketValue>
+    </statBases>
+    <costList>
+      <BG_Item_Carrot>12</BG_Item_Carrot>
+      <WoodLog>15</WoodLog>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>shaft</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>8</power>
+        <cooldownTime>1.8</cooldownTime>
+      </li>
+      <li>
+        <label>tip</label>
+        <capacities><li>Stab</li></capacities>
+        <power>16</power>
+        <cooldownTime>2.0</cooldownTime>
+        <chanceFactor>0.5</chanceFactor>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_NeoMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+</Defs>

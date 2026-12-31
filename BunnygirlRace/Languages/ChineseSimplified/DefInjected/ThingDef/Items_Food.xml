@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Item_CarrotCake.label>胡萝卜蛋糕</BG_Item_CarrotCake.label>
+  <BG_Item_CarrotCake.description>香料胡萝卜蛋糕，口感湿润，覆着厚糖霜。赌场糕点房的常见点心，长班之后尤其受欢迎。</BG_Item_CarrotCake.description>
+  <BG_Item_CarrotStew.label>胡萝卜炖汤</BG_Item_CarrotStew.label>
+  <BG_Item_CarrotStew.description>胡萝卜与香草炖成的热菜，赌场员工厨房常做的家常饭，吃着饱足。</BG_Item_CarrotStew.description>
+  <BG_Item_CasinoSnack.label>赌场小食</BG_Item_CasinoSnack.label>
+  <BG_Item_CasinoSnack.description>摆在赌桌旁的胡萝卜条和咸味小食，像巧克力一样供消遣食用。营养只有原料三根生胡萝卜的分量，不能代替正餐。</BG_Item_CasinoSnack.description>
+  <BG_Item_CarrotLiquor.label>胡萝卜酒</BG_Item_CarrotLiquor.label>
+  <BG_Item_CarrotLiquor.description>由发酵胡萝卜蒸馏的清酒，成本低，入口不烈，常见于员工下班后聚集的小酒馆。</BG_Item_CarrotLiquor.description>
+  <BG_Item_BunnyPunch.label>兔兔潘趣酒</BG_Item_BunnyPunch.label>
+  <BG_Item_BunnyPunch.description>甜味果酒，酒劲比尝起来更足。中档赌场酒吧很受欢迎，能增添自信，让人更愿意交谈。</BG_Item_BunnyPunch.description>
+  <BG_Item_CarrotCocktail.label>胡萝卜鸡尾酒</BG_Item_CarrotCocktail.label>
+  <BG_Item_CarrotCocktail.description>以陈年胡萝卜烈酒和柑橘苦酒调成的招牌鸡尾酒，联盟各赌场普遍供应。</BG_Item_CarrotCocktail.description>
+  <BG_Item_LuxuryCarrotCocktail.label>奢华胡萝卜鸡尾酒</BG_Item_LuxuryCarrotCocktail.label>
+  <BG_Item_LuxuryCarrotCocktail.description>加入稀有胡萝卜精华与芳香草本的VIP鸡尾酒，可大幅改善心情，并帮助恢复精神力。</BG_Item_LuxuryCarrotCocktail.description>
+  <BG_Item_HighRollerReserve.label>豪客珍藏酒</BG_Item_HighRollerReserve.label>
+  <BG_Item_HighRollerReserve.description>在炭化胡萝卜木桶中陈酿、为联盟最富裕的客人调配的老酒。能大幅改善心情与精神力，但对身体负担也重。</BG_Item_HighRollerReserve.description>
+  <BG_Item_DealerSpecial.label>荷官特饮</BG_Item_DealerSpecial.label>
+  <BG_Item_DealerSpecial.description>长班结束后供荷官饮用的温和睡前酒，安定神经、帮助交谈，又不至于口齿不清。</BG_Item_DealerSpecial.description>
+  <BG_Item_HouseMoonshine.label>赌场私酿酒</BG_Item_HouseMoonshine.label>
+  <BG_Item_HouseMoonshine.description>斯普林特帮众在后巷蒸馏的私酒，便宜又呛人。带来强烈愉悦，却损害协调与判断，成瘾风险也高。</BG_Item_HouseMoonshine.description>
+  <BG_Item_RoastedCarrots.label>烤胡萝卜</BG_Item_RoastedCarrots.label>
+  <BG_Item_RoastedCarrots.description>五根烤至糖分焦化的胡萝卜。做法简单，营养与生吃一样，味道却好得多。</BG_Item_RoastedCarrots.description>
+
+</LanguageData>

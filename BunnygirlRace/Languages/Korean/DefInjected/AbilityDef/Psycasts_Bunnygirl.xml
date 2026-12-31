@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Psycast_Wink.label>윙크</BG_Psycast_Wink.label>
+  <BG_Psycast_Wink.description>윙크에 애정 어린 정신 감응을 실어 보낸다. 대상은 하루 동안 기분이 좋아지고 사교에 자신감을 얻는다.\n\n옛 그랜드 카지노의 플로어 바니들이 첫 출근 날 배우던 기술이다. 붐비는 홀 너머로 보내는 윙크 한 번이면 긴장한 손님도 환영받고 있음을 알았다. 유니온은 지금도 이것을 '하우스의 첫 선물'이라 부른다.</BG_Psycast_Wink.description>
+  <BG_Psycast_KataStance.label>건카타 자세</BG_Psycast_KataStance.label>
+  <BG_Psycast_KataStance.description>아군의 운동 피질에 건카타 동작을 새긴다. 잠시 동안 조준 시간이 약 3분의 1 줄어들고 사격이 정교해진다.\n\n카지노 경비대는 교대 사이사이 뒷복도에서 건카타를 연마했고, 기업의 초능력 교관들은 그 동작을 동료의 근육에 곧바로 새겨 넣는 법을 익혔다. 많은 플로어 바니가 붕괴 이후에도 이 훈련을 놓지 않았다.</BG_Psycast_KataStance.description>
+  <BG_Psycast_PainkillerKiss.label>진통 키스</BG_Psycast_PainkillerKiss.label>
+  <BG_Psycast_PainkillerKiss.description>이마에 정신 감응 입맞춤을 남겨 대상을 진정시킨다. 여섯 시간 동안 통증이 줄고 피로가 천천히 쌓이며, 보살핌받는 듯한 안도감이 든다.\n\n카지노 말기의 지뢰계 바니들 사이에서 생겨났다. 연속 근무로 지친 동료를 달래 주던 입맞춤이다. 유니온은 품위 없는 짓이라 하지만, 그만둔 바니는 아무도 없다.</BG_Psycast_PainkillerKiss.description>
+  <BG_Psycast_Spotlight.label>스포트라이트</BG_Psycast_Spotlight.label>
+  <BG_Psycast_Spotlight.description>목표 지점에 강한 정신 감응 조명을 비춘다. 빛에 휩싸인 사람은 모두 잠깐 눈이 부셔 움직이지 못한다.\n\n무대 바니들은 쇼를 시작할 때마다 홀을 빛으로 가득 채웠다. 초능력 스포트라이트가 처음 쓰인 것은 공연 도중 강도들이 들이닥친 밤이었다. 강도들은 눈부신 빛 속에 얼어붙었고, 나머지는 경비대가 처리했다.</BG_Psycast_Spotlight.description>
+  <BG_Psycast_Encore.label>앙코르</BG_Psycast_Encore.label>
+  <BG_Psycast_Encore.description>아군 무리에게 기립박수를 받는 듯한 감각을 전한다. 하루 동안 기분과 정신적 안정을 높인다. 효과가 끝나면 한동안 허탈감이 남는다.\n\n만석 홀의 함성을 기억해 두었다가 나눠 주는 기술이다. 왕년의 간판 스타들은 기립 박수의 감각을 동료에게 전하지만, 그 뒤에 찾아오는 고요는 무대 뒤에서처럼 아프다.</BG_Psycast_Encore.description>
+  <BG_Psycast_BulletReading.label>탄도 읽기</BG_Psycast_BulletReading.label>
+  <BG_Psycast_BulletReading.description>아군이 날아오는 탄환과 칼날의 궤적을 미리 감지하게 한다. 잠시 동안 대부분의 피해를 피하고 근접 공격을 쉽게 회피한다.\n\n하이롤러 테이블의 크루피에들은 카드가 떨어지기 전에 딜러의 손을 읽도록 훈련받았다. 몇몇은 같은 방식으로 총구를 읽는 법을 익혔고, 이 요령은 채권자들의 습격에서 살아남은 바니들 사이에 퍼졌다.</BG_Psycast_BulletReading.description>
+  <BG_Psycast_CenterStage.label>센터 스테이지</BG_Psycast_CenterStage.label>
+  <BG_Psycast_CenterStage.description>목표 지점 근처의 아군을 정신 감응으로 고양시킨다. 잠시 동안 이동이 빨라지고 공격이 정교해지며 통증을 덜 느낀다. 효과가 끝나면 심신이 지친다.\n\n그랜드 카지노 마지막 대공연의 피날레, 하우스 퀸이 모든 바니를 무대 위로 불러올렸던 순간이다. 유니온 원로들은 작위를 받은 이에게만 이것을 가르치며, 뒤따르는 탈진을 '스포트라이트의 대가'라 부른다.</BG_Psycast_CenterStage.description>
+</LanguageData>

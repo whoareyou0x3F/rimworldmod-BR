@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- the movement slider in the mod settings (BunnyMotion.cs) -->
+  <BG_Settings_Motion>Bunnygirl movement: {0}</BG_Settings_Motion>
+  <BG_Settings_MotionOff>off</BG_Settings_MotionOff>
+  <BG_Settings_MotionTip>Bunnygirls breathe, twitch their ears, and let their hair sway when viewed up close. Adjust the slider to set the intensity (60% is light, 100% medium, 180% strong), or set it to 0% to turn it off.</BG_Settings_MotionTip>
+</LanguageData>

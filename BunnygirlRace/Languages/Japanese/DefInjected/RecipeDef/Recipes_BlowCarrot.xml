@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_GrindBlowCarrot.label>ブローキャロットを挽く</BG_Recipe_GrindBlowCarrot.label>
+  <BG_Recipe_GrindBlowCarrot.description>乾燥させたブローキャロット1本を細かく挽き、青いブローパウダー4回分にします。</BG_Recipe_GrindBlowCarrot.description>
+  <BG_Recipe_GrindBlowCarrot.jobString>ブローキャロットを挽いている。</BG_Recipe_GrindBlowCarrot.jobString>
+  <BG_Recipe_GrindBlowCarrotBulk.label>ブローキャロットを挽く x4</BG_Recipe_GrindBlowCarrotBulk.label>
+  <BG_Recipe_GrindBlowCarrotBulk.description>乾燥させたブローキャロット4本をまとめて細かく挽き、青いブローパウダー16回分にします。</BG_Recipe_GrindBlowCarrotBulk.description>
+  <BG_Recipe_GrindBlowCarrotBulk.jobString>ブローキャロットを挽いている。</BG_Recipe_GrindBlowCarrotBulk.jobString>
+  <BG_Recipe_BlowPowderYayo.label>ブローパウダーからイェイョを作る</BG_Recipe_BlowPowderYayo.label>
+  <BG_Recipe_BlowPowderYayo.description>ブローパウダー4回分を洗浄・結晶化させ、純粋なイェイョ1回分に精製します。</BG_Recipe_BlowPowderYayo.description>
+  <BG_Recipe_BlowPowderYayo.jobString>ブローパウダーをイェイョに精製している。</BG_Recipe_BlowPowderYayo.jobString>
+  <BG_Recipe_BlowCarrotCanape.label>ブローキャロットのカナッペを作る</BG_Recipe_BlowCarrotCanape.label>
+  <BG_Recipe_BlowCarrotCanape.description>照りのあるブローキャロットをリボン状にのせた一口サイズのカナッペを、銀のトレイに盛り付けます。</BG_Recipe_BlowCarrotCanape.description>
+  <BG_Recipe_BlowCarrotCanape.jobString>ブローキャロットのカナッペを作っている。</BG_Recipe_BlowCarrotCanape.jobString>
+  <BG_Recipe_BlowCarrotPlatter.label>ハイローラーのパーティープレートを作る</BG_Recipe_BlowCarrotPlatter.label>
+  <BG_Recipe_BlowCarrotPlatter.description>ブローキャロットのタルトレット、砂糖漬けの根菜、プティフールを段重ねにし、ハウス自慢の盛り合わせを仕立てます。</BG_Recipe_BlowCarrotPlatter.description>
+  <BG_Recipe_BlowCarrotPlatter.jobString>ハイローラーのパーティープレートを作っている。</BG_Recipe_BlowCarrotPlatter.jobString>
+  <BG_Recipe_GlazedBlowCarrot.label>ブローキャロットのグラッセを作る</BG_Recipe_GlazedBlowCarrot.label>
+  <BG_Recipe_GlazedBlowCarrot.description>ブローキャロットを普通のニンジンと一緒に、濃厚なシュガーシロップで照り焼きにします。熱でアルカロイドが分解されるため、依存性は残りません。</BG_Recipe_GlazedBlowCarrot.description>
+  <BG_Recipe_GlazedBlowCarrot.jobString>ブローキャロットのグラッセを作っている。</BG_Recipe_GlazedBlowCarrot.jobString>
+
+</LanguageData>

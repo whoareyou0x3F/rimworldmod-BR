@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Race_MechMaid.label>バニーメイドメカ</BG_Race_MechMaid.label>
+  <BG_Race_MechMaid.description>ピンクのツインテールと白黒のメイド服が特徴の家事用アンドロイド。昼夜を問わず掃除と運搬を続ける。料理はヘッドメイド型に任せている。</BG_Race_MechMaid.description>
+  <BG_Race_MechMaid.tools.head.label>頭</BG_Race_MechMaid.tools.head.label>
+  <BG_Race_MechHeadMaid.label>バニーヘッドメイドメカ</BG_Race_MechHeadMaid.label>
+  <BG_Race_MechHeadMaid.description>銀紫の編み髪、紺のメイド服、鍵束を備えた上級家事用アンドロイド。掃除や運搬に加え、手の込んだ食事も作る。通常のメイドメカの2倍の帯域幅を使う。</BG_Race_MechHeadMaid.description>
+  <BG_Race_MechHeadMaid.tools.head.label>頭</BG_Race_MechHeadMaid.tools.head.label>
+  <BG_Race_MechSecret.label>バニーシークレットメカ</BG_Race_MechSecret.label>
+  <BG_Race_MechSecret.description>ワインレッドの巻き髪、黒いレースのレオタード、カクテルグラスの髪飾りを備えた接客用アンドロイド。バニーバーとVIP席で働く。マップ上で稼働する1体につき宿泊料が10%上がり、3体で最大30%になる。</BG_Race_MechSecret.description>
+  <BG_Race_MechSecret.tools.head.label>頭</BG_Race_MechSecret.tools.head.label>
+
+</LanguageData>

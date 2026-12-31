@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_SantaDress.label>サンタガールドレス</BG_Apparel_SantaDress.label>
+  <BG_Apparel_SantaDress.description>襟元と裾に白いファーをあしらい、本物のカジノチップをベルトに飾った短いベルベットのドレス。ユニオンはチップスマスの夜に休暇を約束しておきながら、これを着せてシフトを入れてくる。</BG_Apparel_SantaDress.description>
+  <BG_Apparel_SantaTwoPiece.label>サンタガールツーピース</BG_Apparel_SantaTwoPiece.label>
+  <BG_Apparel_SantaTwoPiece.description>プレゼント袋をかつぐ女の子のための、ファー付きベルベットのトップスとスカート。ユニオンは冬服と呼ぶが、露出したお腹はそう思っていない。</BG_Apparel_SantaTwoPiece.description>
+  <BG_Apparel_SantaStockings.label>サンタガールストッキング</BG_Apparel_SantaStockings.label>
+  <BG_Apparel_SantaStockings.description>履き口にファーのついたベルベットのストッキング。言い伝えでは暖炉に吊るして贈り物を待つものだが、ハウスは自分で履いてチップを待つことを勧める。</BG_Apparel_SantaStockings.description>
+  <BG_Apparel_SantaHat.label>サンタ帽</BG_Apparel_SantaHat.label>
+  <BG_Apparel_SantaHat.description>白いポンポンと、つばにカジノチップを留めた垂れ下がる帽子。ウサ耳の間にもすっぽり収まり、かぶりたい人なら誰でもかぶれる。誰が悪い子かなんて、ハウスはもう知っている。ちゃんと記録をつけているのだ。</BG_Apparel_SantaHat.description>
+  <BG_Apparel_SantaCapelet.label>サンタガールケープ</BG_Apparel_SantaCapelet.label>
+  <BG_Apparel_SantaCapelet.description>第四季に玄関先で客を迎えるための短いベルベットのケープ。肩を温かく包み、自然な笑顔を保ってくれる。</BG_Apparel_SantaCapelet.description>
+
+</LanguageData>

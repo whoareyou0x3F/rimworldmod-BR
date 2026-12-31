@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_BlowCarrotGlow.label>蓝色微光</BG_BlowCarrotGlow.label>
+  <BG_BlowCarrotGlow.labelNoun>一抹蓝光</BG_BlowCarrotGlow.labelNoun>
+  <BG_BlowCarrotGlow.description>新鲜嗨萝卜带来如星光汽泡般的欣快，暖洋洋地萦绕眼后，让整个房间都仿佛明亮了起来。</BG_BlowCarrotGlow.description>
+  <BG_BlowCarrotAddiction.label>嗨萝卜依赖</BG_BlowCarrotAddiction.label>
+  <BG_BlowCarrotAddiction.description>后天形成的嗨萝卜瘾。不吃会坐立不安，但普通成瘾在停用数天后便会消退。</BG_BlowCarrotAddiction.description>
+  <BG_BlowCarrotAddiction.stages.1.label>渴求</BG_BlowCarrotAddiction.stages.1.label>
+
+</LanguageData>

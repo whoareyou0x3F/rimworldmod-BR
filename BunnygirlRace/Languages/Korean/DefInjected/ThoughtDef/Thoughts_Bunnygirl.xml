@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Thought_BunnyAffinity.label>동족과 함께</BG_Thought_BunnyAffinity.label>
+  <BG_Thought_BunnyAffinity.stages.0.label>동족과 함께</BG_Thought_BunnyAffinity.stages.0.label>
+  <BG_Thought_BunnyAffinity.stages.0.description>다른 바니들도 여기 있다. 익숙한 발소리와 웃음소리를 들으니 여기도 집 같아.</BG_Thought_BunnyAffinity.stages.0.description>
+
+  <BG_Thought_BunnyFood.label>바니 음식을 먹었다</BG_Thought_BunnyFood.label>
+  <BG_Thought_BunnyFood.stages.0.label>바니 음식을 먹었다</BG_Thought_BunnyFood.stages.0.label>
+  <BG_Thought_BunnyFood.stages.0.description>당근, 당근, 또 당근. 바니들은 좋아하겠지만, 나는 제대로 된 식사를 하고 싶었어.</BG_Thought_BunnyFood.stages.0.description>
+
+  <BG_Thought_CarrotMeal.label>당근 요리를 먹었다</BG_Thought_CarrotMeal.label>
+  <BG_Thought_CarrotMeal.stages.0.label>당근 요리를 먹었다</BG_Thought_CarrotMeal.stages.0.label>
+  <BG_Thought_CarrotMeal.stages.0.description>당근 요리가 맛있었다. 달고 따뜻하고, 알맞게 익었어.</BG_Thought_CarrotMeal.stages.0.description>
+
+  <BG_Thought_CasinoEnvironment.label>익숙한 카지노</BG_Thought_CasinoEnvironment.label>
+  <BG_Thought_CasinoEnvironment.stages.0.label>익숙한 카지노</BG_Thought_CasinoEnvironment.stages.0.label>
+  <BG_Thought_CasinoEnvironment.stages.0.description>칩을 쌓고, 카드를 섞고, 옆에서 룰렛이 돌아간다. 익숙한 소리를 들으니 마음이 편해져.</BG_Thought_CasinoEnvironment.stages.0.description>
+
+  <BG_Thought_SawQueen.label>퀸을 보았다</BG_Thought_SawQueen.label>
+  <BG_Thought_SawQueen.stages.0.label>퀸을 보았다</BG_Thought_SawQueen.stages.0.label>
+  <BG_Thought_SawQueen.stages.0.description>오늘 하우스의 퀸이 지나갔다. 다들 자연스럽게 길을 비켜 줬어. 나도 언젠가 저렇게 당당해지고 싶다.</BG_Thought_SawQueen.stages.0.description>
+
+  <BG_Thought_HarshClimate.label>혹독한 기후</BG_Thought_HarshClimate.label>
+  <BG_Thought_HarshClimate.stages.0.label>혹독한 기후</BG_Thought_HarshClimate.stages.0.label>
+  <BG_Thought_HarshClimate.stages.0.description>밖에 있으니 귀부터 못 견디겠다. 실내에서 살라고 만든 몸인데.</BG_Thought_HarshClimate.stages.0.description>
+
+  <BG_OpinionOf_Bunnygirl.label>동료 바니걸</BG_OpinionOf_Bunnygirl.label>
+  <BG_OpinionOf_Bunnygirl.stages.0.label>동료 바니걸</BG_OpinionOf_Bunnygirl.stages.0.label>
+  <BG_OpinionOf_Bunnygirl.stages.0.description>같은 긴 귀에, 익숙한 옛 하우스 은어에, 확률을 읽는 눈썰미까지. 우리끼리는 굳이 긴말로 설명할 필요조차 없다니까.</BG_OpinionOf_Bunnygirl.stages.0.description>
+
+  <BG_Thought_GambleWin.stages.0.label>도박에서 이겼다</BG_Thought_GambleWin.stages.0.label>
+  <BG_Thought_GambleWin.stages.0.description>칩을 제법 땄다. 딜러가 내 쪽으로 밀어 줄 때 기분 좋았어.</BG_Thought_GambleWin.stages.0.description>
+
+  <BG_Thought_GambleJackpot.stages.0.label>잭팟을 터뜨렸다</BG_Thought_GambleJackpot.stages.0.label>
+  <BG_Thought_GambleJackpot.stages.0.description>잭팟이 터졌다! 칩이 넘쳐서 다들 돌아봤어. 아직도 실감이 안 나.</BG_Thought_GambleJackpot.stages.0.description>
+
+  <BG_Thought_GambleLoss.stages.0.label>도박에서 졌다</BG_Thought_GambleLoss.stages.0.label>
+  <BG_Thought_GambleLoss.stages.0.description>칩을 잃었다. 아까 그만뒀어야 했다는 생각이 자꾸 든다.</BG_Thought_GambleLoss.stages.0.description>
+
+  <BG_Thought_Menhera.stages.0.label>사랑하는 사람이 곁에 있다</BG_Thought_Menhera.stages.0.label>
+  <BG_Thought_Menhera.stages.0.description>곁에 있어. 눈으로 확인할 수 있어. 떠나지만 않으면 괜찮을 거야.</BG_Thought_Menhera.stages.0.description>
+  <BG_Thought_Menhera.stages.1.label>아무도 날 원하지 않아</BG_Thought_Menhera.stages.1.label>
+  <BG_Thought_Menhera.stages.1.description>아무도 날 보러 오지 않는다. 내가 없는 편이 좋을지도 몰라. 그 생각이 멈추질 않아.</BG_Thought_Menhera.stages.1.description>
+
+  <BG_Thought_MenheraListened.stages.0.label>이야기를 들어 주었다</BG_Thought_MenheraListened.stages.0.label>
+  <BG_Thought_MenheraListened.stages.0.description>끝까지 내 이야기를 들어 줬다. 귀찮아할까 봐 걱정했는데, 자리를 떠나지 않았어.</BG_Thought_MenheraListened.stages.0.description>
+
+  <BG_OpinionOf_FakeEars.stages.0.label>우리처럼 바니 귀를 썼다</BG_OpinionOf_FakeEars.stages.0.label>
+
+  <BG_Thought_FakeEarsCute.stages.0.label>귀여운 바니 귀</BG_Thought_FakeEarsCute.stages.0.label>
+  <BG_Thought_FakeEarsCute.stages.0.description>귀를 달고 창에 비친 모습을 봤다. 나한테 잘 어울리네.</BG_Thought_FakeEarsCute.stages.0.description>
+  <BG_Thought_CarrotLoverAte.stages.0.label>당근이다!</BG_Thought_CarrotLoverAte.stages.0.label>
+  <BG_Thought_CarrotLoverAte.stages.0.description>달고 아삭한 당근을 먹었다. 이게 먹고 싶었어.</BG_Thought_CarrotLoverAte.stages.0.description>
+  <BG_Thought_CarrotCraving.stages.0.label>당근이 먹고 싶다</BG_Thought_CarrotCraving.stages.0.label>
+  <BG_Thought_CarrotCraving.stages.0.description>며칠째 당근을 못 먹었다. 다른 걸 먹어도 뭔가 허전해.</BG_Thought_CarrotCraving.stages.0.description>
+
+
+  <BG_Thought_RaceFortuneLost.stages.0.label>경마에서 한 재산 날렸다</BG_Thought_RaceFortuneLost.stages.0.label>
+  <BG_Thought_RaceFortuneLost.stages.0.description>그 경주에 돈을 너무 많이 잃었다. 말이 뒤처지는 걸 보면서도 아무것도 할 수 없었어.</BG_Thought_RaceFortuneLost.stages.0.description>
+
+  <BG_Thought_CarrotCraving.stages.1.label>당근이 미치도록 먹고 싶다</BG_Thought_CarrotCraving.stages.1.label>
+  <BG_Thought_CarrotCraving.stages.1.description>당근을 먹어야 해. 하루 종일 못 먹었더니 턱이 계속 떨린다. 혈청을 맞은 뒤로 훨씬 심해졌어.</BG_Thought_CarrotCraving.stages.1.description>
+  <BG_Thought_GloryOfTheGrandCasino.stages.0.label>그랜드 카지노의 영광</BG_Thought_GloryOfTheGrandCasino.stages.0.label>
+  <BG_Thought_GloryOfTheGrandCasino.stages.0.description>우리가 궁전을 되찾았다. 저 조각상도 이제 우리 것이다. 변방 사람들 모두가 그걸 안다.</BG_Thought_GloryOfTheGrandCasino.stages.0.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_InstallHackModule.label>安裝入侵模組</BG_InstallHackModule.label>
+  <BG_InstallHackModule.verb>安裝入侵模組</BG_InstallHackModule.verb>
+  <BG_InstallHackModule.gerund>正在安裝入侵模組</BG_InstallHackModule.gerund>
+  <BG_InstallHackModuleBasic.label>安裝入侵模組</BG_InstallHackModuleBasic.label>
+  <BG_InstallHackModuleBasic.verb>安裝入侵模組</BG_InstallHackModuleBasic.verb>
+  <BG_InstallHackModuleBasic.gerund>正在安裝入侵模組</BG_InstallHackModuleBasic.gerund>
+
+</LanguageData>

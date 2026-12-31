@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Thought_GrandGamble_Bust.stages.0.label>グランドギャンブルで大外れ</BG_Thought_GrandGamble_Bust.stages.0.label>
+  <BG_Thought_GrandGamble_Bust.stages.0.description>あれだけのチップを一回しで失うなんて。ニンジンが何本買えたことか。</BG_Thought_GrandGamble_Bust.stages.0.description>
+  <BG_Thought_GrandGamble_HouseWins.stages.0.label>ハウスの勝ち</BG_Thought_GrandGamble_HouseWins.stages.0.label>
+  <BG_Thought_GrandGamble_HouseWins.stages.0.description>ハウスが勝った。私たちがハウスのはずなのに、あのチップはどこへ消えたんだろう？</BG_Thought_GrandGamble_HouseWins.stages.0.description>
+  <BG_Thought_GrandGamble_EvenMoney.stages.0.label>グランドギャンブル</BG_Thought_GrandGamble_EvenMoney.stages.0.label>
+  <BG_Thought_GrandGamble_EvenMoney.stages.0.description>思い切って全部賭けて、踊り明かして、全部戻ってきた。最高の夜だったわ。</BG_Thought_GrandGamble_EvenMoney.stages.0.description>
+  <BG_Thought_GrandGamble_Jackpot.stages.0.label>グランドギャンブル・ジャックポット</BG_Thought_GrandGamble_Jackpot.stages.0.label>
+  <BG_Thought_GrandGamble_Jackpot.stages.0.description>みんなでジャックポットを当てたんだ！ レディ・ラックが本当にあの部屋にいた。私にウィンクしてくれた気がする。</BG_Thought_GrandGamble_Jackpot.stages.0.description>
+
+</LanguageData>

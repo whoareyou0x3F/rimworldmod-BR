@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Bunnygirl Race</name>
+  <author>Whoareyou</author>
+  <packageId>whoareyou.BunnygirlRace</packageId>
+  <modVersion>0.0.5</modVersion>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>erdelf.HumanoidAlienRaces</packageId>
+      <displayName>Humanoid Alien Races</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/839005762</steamWorkshopUrl>
+      <downloadUrl>https://github.com/erdelf/AlienRaces/releases</downloadUrl>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Biotech</packageId>
+      <displayName>RimWorld - Biotech</displayName>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Royalty</packageId>
+      <displayName>RimWorld - Royalty</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>erdelf.HumanoidAlienRaces</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+  </loadAfter>
+  <description>Adds bunnygirls as a playable alien race using Humanoid Alien Races framework.
+
+Bunnygirls are the former employees of a collapsed hyper-advanced casino corporation. Now scattered across the rim, they found or seized casinos of their own — bringing their charm, speed, and casino culture with them.
+
+Features:
+- Bunnygirl playable race with bunny ears and a fluffy tail
+- Casino chip economy (5 tiers: white, red, green, black, gold)
+- Chip exchanger: buy white, red and green chips with silver at face value, change chips between colours (a Union exchange permit to change up), cash them out for 30% of their value
+- Chip mint: press white, red and green chips from steel, plasteel and components
+- Chip traders: Casino Union caravans selling rare goods for casino chips only; call one by comms console for silver, but robbers may come for your chips instead
+- Cashbox: a safe for silver, gold and chips that collects the casino's fees
+- Gambling: bet chips at 4 roulettes (pure luck; newer machines keep more for the house) and the card table (Social skill helps)
+- Roulette hacking: 5 tiers of hacking modules rig a roulette of the same tier or lower for 20 spins
+- Prize counter: order bunny weapons and complete outfits from the Casino Union, delivered after 24 in-game hours; also offers apparel mending and mech overhauls
+- Casino fun: off-duty pawns play at the tables for recreation, paying from their own pocket money (daily allowance, adjustable in mod settings)
+- Gambling addiction: heavy gamblers can get hooked and suffer withdrawal
+- Bunny hotel: open a front desk and guest beds; guests stay a few nights, gamble at your casino and pay in casino chips at checkout. Pass Casino Union inspections to earn up to five stars and better guests
+- Hotel staff contracts: hire Casino Union bunnygirls for a year or for life, paid in chips
+- Horse racing meets: send a caravan of casino chips to Casino Union races and bet up to 50,000 silver per race
+- Hostess work: hostesses staff a maid café table, bunny bar or VIP hostess table; customers pay from pocket money for recreation and a mood boost that grows with the hostess's Social skill
+- Casino Union (civil trader) and Splinter Bunny Gang (hostile) factions
+- 9 Biotech mechs (gestated with casino chips): maid, head maid and secret (bar hostess) mechs, and ace, breacher, suppressor, overwatch, queen's blade and secret agent security mechs
+- Carrot plant, food, and cocktail items
+
+
+Credits:
+- The bunnygirl body textures are based on [NL] Realistic Body by Nals (https://steamcommunity.com/sharedfiles/filedetails/?id=2820615654)
+
+**English**
+Caution:
+- This mod is in alpha. Back up your saves before using it. Use at your own risk; I am not responsible for any issues or save corruption.
+- Psycasts have not been fully tested.
+
+**한국어**
+주의:
+- 이 모드는 알파 버전입니다. 사용하기 전에 세이브 파일을 백업하세요. 사용 중 발생하는 문제나 세이브 파일 손상에 대해서는 책임지지 않습니다.
+- 초능력은 충분한 테스트를 거치지 않았습니다.
+
+**日本語**
+注意：
+- このMODはアルファ版です。使用前にセーブデータをバックアップしてください。自己責任でご利用ください。不具合やセーブデータの破損について、作者は責任を負いません。
+- サイキック能力の動作検証は十分に行われていません。
+
+**简体中文**
+注意：
+- 本模组目前处于 Alpha 测试阶段。使用前请备份存档。使用风险由玩家自行承担，作者不对任何问题或存档损坏负责。
+- 心灵能力尚未经过充分测试。
+
+**繁體中文**
+注意：
+- 本模組目前處於 Alpha 測試階段。使用前請備份存檔。使用風險由玩家自行承擔，作者不對任何問題或存檔損壞負責。
+- 心靈能力尚未經過充分測試。
+
+Languages: English, Korean, Japanese, Simplified Chinese, Traditional Chinese
+Translations: GPT, Gemini
+Artwork: GPT, Gemini
+Coding: Claude
+Development costs: Almost $70 in API and token costs(almost 3 fried chickens).
+Feedback: Please leave feedback in the comments.
+
+Requires: Harmony, Humanoid Alien Races, Biotech DLC, Royalty DLC</description>
+</ModMetaData>

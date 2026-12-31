@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_WaAndonLamp.label>行灯</BG_Building_WaAndonLamp.label>
+  <BG_Building_WaAndonLamp.description>格子に和紙を張った灯り。光の透ける面に小さな兎の紋がある。灯したまま眠れるほど柔らかな明かり。</BG_Building_WaAndonLamp.description>
+  <BG_Building_WaBonsaiStand.label>盆栽台</BG_Building_WaBonsaiStand.label>
+  <BG_Building_WaBonsaiStand.description>ここにいる誰よりも長く生き、それでも小さく仕立てられてきた松。濃い漆塗りの台に載っている。そばでは客も声を落とす。</BG_Building_WaBonsaiStand.description>
+  <BG_Building_WaShojiScreen.label>障子の衝立</BG_Building_WaShojiScreen.label>
+  <BG_Building_WaShojiScreen.description>明るい木と和紙の置き型の間仕切り。部屋を閉ざさずに分け、向こう側の人を影絵に変える。</BG_Building_WaShojiScreen.description>
+  <BG_Building_WaByobuScreen.label>金屏風</BG_Building_WaByobuScreen.label>
+  <BG_Building_WaByobuScreen.description>満月とすすき、跳ねる二羽の兎を描いた四曲の金屏風。和風ホテルで一番の部屋とは、これのある部屋のこと。</BG_Building_WaByobuScreen.description>
+  <BG_Building_WaLowTable.label>ちゃぶ台</BG_Building_WaLowTable.label>
+  <BG_Building_WaLowTable.description>目の細かい淡い色の木で作った低い卓。お茶にも、カードにも、遅い夕食にも似合う。椅子を向けて置くと、ここで食事をとる。</BG_Building_WaLowTable.description>
+  <BG_Building_MedCandelabra.label>鉄の燭台</BG_Building_MedCandelabra.label>
+  <BG_Building_MedCandelabra.description>蜜蝋の蝋燭を五本立てた錬鉄の燭台。軸には兎の頭があしらわれている。蝋燭は毎朝新しくなっているが、誰も自分がやったとは言わない。</BG_Building_MedCandelabra.description>
+  <BG_Building_MedBanner.label>紋章旗</BG_Building_MedBanner.label>
+  <BG_Building_MedBanner.description>緑とクリーム色の燕尾の旗に、立ち上がる金の兎。どのホテルにも歴史はある。ここではそれが刺繍になっている。</BG_Building_MedBanner.description>
+  <BG_Building_MedArmorStatue.label>兎騎士の甲冑</BG_Building_MedArmorStatue.label>
+  <BG_Building_MedArmorStatue.description>樫の台座で見張りに立つ、磨き上げた板金鎧。兜には高く伸びた鋼の耳がある。夜番が何と言おうと、動いたことは一度もない。</BG_Building_MedArmorStatue.description>
+  <BG_Building_MedTapestry.label>兎のタペストリー</BG_Building_MedTapestry.label>
+  <BG_Building_MedTapestry.description>挽き物の樫枠に掛けた織物。深い赤の地に金の花、その中に白い兎。織り手一人がひと冬近くをかけた。</BG_Building_MedTapestry.description>
+  <BG_Building_MedCanopyBed.label>四柱式ベッド</BG_Building_MedCanopyBed.label>
+  <BG_Building_MedCanopyBed.description>彫刻を施した樫の大きなベッド。柱には赤いビロードが束ねられ、金縁のキルトが敷かれ、どの柱にも兎がいる。二人で眠れて、二人とも引き立つ。</BG_Building_MedCanopyBed.description>
+  <BG_Building_WaFutonBed.label>二人用布団</BG_Building_WaFutonBed.label>
+  <BG_Building_WaFutonBed.description>低い朱塗りの台に敷いた厚手の二人用布団。白鶴と紋に収まった一羽の兎を染め抜いた藍色の掛け布団が掛かっている。鶴は長寿を、兎は勝運を願うもの。二人で眠れる。</BG_Building_WaFutonBed.description>
+  <BG_Building_WaTansu.label>和箪笥</BG_Building_WaTansu.label>
+  <BG_Building_WaTansu.description>温かみのある欅材に黒鉄の金具と、すべての錠前に兎をあしらった低い箪笥。引き出しの一つは決まって引っかかり、しかもそれが必ずチップの入った段である。近くのベッドの快適さを高める。通常のタンスとは効果が重複しない。</BG_Building_WaTansu.description>
+  <BG_Building_MedChest.label>樫の木箱</BG_Building_MedChest.label>
+  <BG_Building_MedChest.description>大きな錠前の周りに足跡を彫り込んだ、鉄金具付きの樫の木箱。鍵を持つ者は誰もおらず、臆測だけは皆それぞれ持っている。ベッドの枕元に置くと快適さを高める。エンドテーブルとは効果が重複しない。</BG_Building_MedChest.description>
+  <BG_Building_MedBanquetTable.label>宴会テーブル</BG_Building_MedBanquetTable.label>
+  <BG_Building_MedBanquetTable.description>濃い樫材で作られた長い架台式の宴会テーブル。両端に兎が一羽ずつ彫られており、一羽は家の主のため、もう一羽は勘定を払う誰かのため。椅子を向けて置くと、ここで食事をとる。</BG_Building_MedBanquetTable.description>
+
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Plant_Carrot.label>당근</BG_Plant_Carrot.label>
+  <BG_Plant_Carrot.description>아삭하고 선명한 주황빛 과육을 지닌, 생명력이 강하고 빨리 자라는 뿌리작물이다. 온대 토양에서 잘 자라며, 바니걸 정착지에서는 수프 냄비와 칵테일 셰이커는 물론 무기 장인의 경화 수조에서도 빼놓을 수 없는 재료로 쓰인다.</BG_Plant_Carrot.description>
+
+  <BG_Item_Carrot.label>당근</BG_Item_Carrot.label>
+  <BG_Item_Carrot.description>갓 뽑아낸 당근으로, 달콤하고 아삭해서 날것으로 베어 먹기에도 좋다. 주방에서의 쓰임새 외에도 바니걸 장인들은 이 치밀한 뿌리를 경화·결정화하여 놀라울 만큼 치명적인 무기로 깎아내거나 하우스 칵테일의 재료로 쓴다.</BG_Item_Carrot.description>
+
+</LanguageData>

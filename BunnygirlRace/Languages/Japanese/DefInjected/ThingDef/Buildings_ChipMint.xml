@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_ChipMint.label>チップ鋳造機</BG_Building_ChipMint.label>
+  <BG_Building_ChipMint.description>スチール、プラスチール、コンポーネントからカジノチップを打ち抜く工業用プレス。熟練した労働力と額面の150%にあたる材料が必要で、シルバーで買うより高くつく。シルバーは乏しくても金属やコンポーネントが余っているコロニーには役立つ。作れるのは白・赤・緑チップのみ。黒チップと金チップの保安刻印は、ユニオン中央造幣局でしか施せない。</BG_Building_ChipMint.description>
+
+</LanguageData>

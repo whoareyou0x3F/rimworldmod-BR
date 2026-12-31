@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_Bikini.label>바니 비키니</BG_Apparel_Bikini.label>
+  <BG_Apparel_Bikini.description>라인이 드러나지 않게 바니 의상 안에 받쳐 입거나, 더운 날 수영장에서 단독으로 입기 좋은 심플한 스트랩리스 비키니.</BG_Apparel_Bikini.description>
+  <BG_Apparel_Underwear.label>바니 속옷</BG_Apparel_Underwear.label>
+  <BG_Apparel_Underwear.description>스캘럽 레이스로 가장자리를 장식한 스트랩리스 브라와 브리프 세트. 하이컷 바니 레오타드 밖으로 삐져나오지 않도록 세심하게 재단되었다.</BG_Apparel_Underwear.description>
+  <BG_Apparel_QueenSwimwear.label>퀸 리조트 수영복</BG_Apparel_QueenSwimwear.label>
+  <BG_Apparel_QueenSwimwear.description>VIP 옥상 수영장을 위한 봉제선 없는 하이컷 새틴 수영복. 겉으로 드러나지 않는 방탄 안감이 옷을 두껍게 만들지 않고 몸을 보호한다.</BG_Apparel_QueenSwimwear.description>
+  <BG_Apparel_QueenInnerwear.label>퀸 실크 이너웨어</BG_Apparel_QueenInnerwear.label>
+  <BG_Apparel_QueenInnerwear.description>가장 과감한 이브닝드레스 아래에서도 흔적 없이 감춰지는 섬세한 레이스 마감의 실크 새틴 란제리. 실루엣을 해치지 않으면서도 은밀한 방호력을 제공하는 강화 섬유 안감이 들어가 있다.</BG_Apparel_QueenInnerwear.description>
+
+  <BG_Apparel_Bodystocking.label>바니 바디스타킹</BG_Apparel_Bodystocking.label>
+  <BG_Apparel_Bodystocking.description>목부터 발목까지 몸에 붙는 합성 망사 의류. 속옷과 스타킹을 대신하며 전신에 방호층을 더한다. 움직임은 조금 둔해진다.</BG_Apparel_Bodystocking.description>
+  <BG_Apparel_GarterBelt.label>바니 가터벨트</BG_Apparel_GarterBelt.label>
+  <BG_Apparel_GarterBelt.description>발코넷 브라와 브리프, 새틴 가터벨트가 한 벌을 이루는, 속옷 대신 입는 옷. 네 가닥 끈 끝에는 조그만 카지노 칩 모양 클립이 달려 있어 허벅지까지 오는 스타킹이라면 무엇이든 붙잡아 준다. 스타킹을 신지 않으면 클립은 하는 일이 없지만, 하는 일 없이도 참 보기 좋다.</BG_Apparel_GarterBelt.description>
+
+</LanguageData>

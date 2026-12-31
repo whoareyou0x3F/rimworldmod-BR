@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_SplinterTitle_StreetBunny.label>街頭兔</BG_SplinterTitle_StreetBunny.label>
+  <BG_SplinterTitle_Runner.label>跑腿</BG_SplinterTitle_Runner.label>
+  <BG_SplinterTitle_CardShark.label>老千</BG_SplinterTitle_CardShark.label>
+  <BG_SplinterTitle_Enforcer.label>打手</BG_SplinterTitle_Enforcer.label>
+  <BG_SplinterTitle_Lieutenant.label>頭目</BG_SplinterTitle_Lieutenant.label>
+  <BG_SplinterTitle_Underboss.label>二當家</BG_SplinterTitle_Underboss.label>
+  <BG_SplinterTitle_GangBoss.label>幫主</BG_SplinterTitle_GangBoss.label>
+  <BG_SplinterTitle_StreetBunny.description>受到幫派庇護的兔女郎。可以託付口信、派去守街口，也知道什麼話不該說。</BG_SplinterTitle_StreetBunny.description>
+  <BG_SplinterTitle_Runner.description>往來於幫派據點的信使，替人運送籌碼、欠條，也捎去警告。</BG_SplinterTitle_Runner.description>
+  <BG_SplinterTitle_CardShark.description>在幫派後屋坐莊的老千，既騙賭客的錢，也能悄悄從賭場的進帳裡撈上一筆。</BG_SplinterTitle_CardShark.description>
+  <BG_SplinterTitle_Enforcer.description>專門上門催收欠款的兔女郎，很少需要再跑第二趟。</BG_SplinterTitle_Enforcer.description>
+  <BG_SplinterTitle_Lieutenant.description>受信任的幫派頭目，手下有自己的人馬，直接向上層負責。</BG_SplinterTitle_Lieutenant.description>
+  <BG_SplinterTitle_Underboss.description>幫主的副手，負責管住各路人馬、收齊應交的份錢。</BG_SplinterTitle_Underboss.description>
+  <BG_SplinterTitle_GangBoss.description>斯普林特兔幫的首領，統管旗下各隊、藏身處和黑市籌碼生意。</BG_SplinterTitle_GangBoss.description>
+
+</LanguageData>

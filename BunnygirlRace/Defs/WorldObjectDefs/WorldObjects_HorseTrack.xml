@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Casino Union race meet; caravans bet chips on the races there (Source/BunnygirlRaceMod/HorseRacing.cs) -->
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>BG_HorseTrack</defName>
+    <label>horse racing meet</label>
+    <description>A bustling racecourse hosted by the Casino Union, where thoroughbreds thunder down the turf while fortunes change hands in the grandstands. Dispatch a caravan loaded with casino chips to play the odds—high-roller pools can swing tens of thousands of silver on a single photo finish.</description>
+    <worldObjectClass>BunnygirlRace.HorseTrack</worldObjectClass>
+    <texture>World/WorldObjects/BG_HorseTrack</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/Expanding/BG_HorseTrack</expandingIconTexture>
+    <expandingIconPriority>70</expandingIconPriority>
+  </WorldObjectDef>
+
+</Defs>

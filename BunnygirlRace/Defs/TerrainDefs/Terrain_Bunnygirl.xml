@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== CASINO SILVER FLOOR: silver for looks only. Vanilla's silver tile is beauty 4 + cleanliness 0.2;
+       this one trades the cleanliness for beauty 6 (for hotel suites, lobbies and casino halls). ===== -->
+
+  <TerrainDef ParentName="FloorBase">
+    <defName>BG_Floor_CasinoSilver</defName>
+    <label>casino silver floor</label>
+    <description>Mirror-buffed silver paving laid across the Union's grand casino halls. Built purely for show, it outshines standard silver tile in beauty but offers no extra cleanliness and saves no time with a mop.</description>
+    <texturePath>Terrain/Surfaces/PavedTile</texturePath>
+    <color>(0.78, 0.79, 0.84)</color>
+    <renderPrecedence>243</renderPrecedence>
+    <constructEffect>ConstructMetal</constructEffect>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <Beauty>6</Beauty>
+      <WorkToBuild>800</WorkToBuild>
+    </statBases>
+    <costList>
+      <Silver>70</Silver>
+    </costList>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+    <researchPrerequisites>
+      <li>BG_Research_HotelInteriors</li>
+    </researchPrerequisites>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <uiOrder>2045</uiOrder>
+  </TerrainDef>
+
+  <!-- tatami: the Wa interior's floor; the texture is woven by tools/tatami_floor.py -->
+  <TerrainDef ParentName="FloorBase">
+    <defName>BG_Floor_Tatami</defName>
+    <label>tatami floor</label>
+    <description>Woven rush mats edged in indigo, laid in pairs. Soft, quiet and faintly sweet-smelling. Shoes off, please.</description>
+    <texturePath>Terrain/Surfaces/BG_Tatami</texturePath>
+    <renderPrecedence>244</renderPrecedence>
+    <constructEffect>ConstructWood</constructEffect>
+    <burnedDef>BurnedCarpet</burnedDef>
+    <statBases>
+      <Beauty>5</Beauty>
+      <WorkToBuild>800</WorkToBuild>
+      <Flammability>0.32</Flammability>
+    </statBases>
+    <costList>
+      <Cloth>6</Cloth>
+      <WoodLog>3</WoodLog>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_WaInterior</li>
+    </researchPrerequisites>
+    <uiOrder>2046</uiOrder>
+  </TerrainDef>
+
+</Defs>

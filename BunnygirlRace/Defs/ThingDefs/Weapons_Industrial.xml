@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== INDUSTRIAL: royal 바니 WEAPONS ===== -->
+  <!-- Ranged: BG_Research_BunnyFirearms. Melee: BG_Research_RoyalMelee. -->
+  <!-- All crafted at the prize counter with green chips. -->
+
+  <ThingDef ParentName="BaseGun">
+    <defName>BG_Weapon_RoyalPistol</defName>
+    <label>royal bunny pistol</label>
+    <description>A green and gold semi-automatic pistol with a golden spade inlaid on the grip panels. Crisp on the draw and handsome under neon lights, it rides in the holster of every Union floor officer.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/RoyalPistol</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Revolver</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.80</AccuracyTouch>
+      <AccuracyShort>0.75</AccuracyShort>
+      <AccuracyMedium>0.55</AccuracyMedium>
+      <AccuracyLong>0.40</AccuracyLong>
+      <WorkToMake>12000</WorkToMake>
+      <Mass>0.8</Mass>
+      <MarketValue>470</MarketValue>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_BunnyFirearms</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BG_RoyalRanged</li>
+      <li>BG_RoyalSidearm</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_Revolver</defaultProjectile>
+        <warmupTime>0.3</warmupTime>
+        <range>26</range>
+        <soundCast>Shot_Revolver</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>grip</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>9</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseGun">
+    <defName>BG_Weapon_RoyalSMG</defName>
+    <label>royal bunny SMG</label>
+    <description>A folding-stock submachine gun built for vault guards and VIP escorts, its muzzle compensator cut in the silhouette of a pair of rabbit ears. In tight hallways, its blistering rate of fire clears a path in seconds.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/RoyalSMG</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.65</AccuracyShort>
+      <AccuracyMedium>0.35</AccuracyMedium>
+      <AccuracyLong>0.20</AccuracyLong>
+      <WorkToMake>18000</WorkToMake>
+      <Mass>2.5</Mass>
+      <MarketValue>500</MarketValue>
+      <RangedWeapon_Cooldown>1.65</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_BunnyFirearms</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BG_RoyalRanged</li>
+      <li>BG_RoyalSidearm</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_Autopistol</defaultProjectile>
+        <warmupTime>0.9</warmupTime>
+        <range>23</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>Shot_AssaultRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>9</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseGun">
+    <defName>BG_Weapon_RoyalAssaultRifle</defName>
+    <label>royal bunny assault rifle</label>
+    <description>Finished in card-table green and house gold, this gas-operated assault rifle forms the backbone of the Casino Union's armed response teams. Dependable in dust, smoke, or shattered glass, it delivers steady bursts at medium range.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/RoyalAssaultRifle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.60</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <WorkToMake>22000</WorkToMake>
+      <Mass>3.5</Mass>
+      <MarketValue>530</MarketValue>
+      <RangedWeapon_Cooldown>1.7</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_BunnyFirearms</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BG_RoyalRanged</li>
+      <li>BG_RoyalRifle</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_AssaultRifle</defaultProjectile>
+        <warmupTime>1</warmupTime>
+        <range>31</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>Shot_AssaultRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>9</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseGun">
+    <defName>BG_Weapon_RoyalSniperRifle</defName>
+    <label>royal bunny sniper rifle</label>
+    <description>A heavy-barreled precision rifle used by Union rooftop guards. A brass roulette wheel is worked into the green-lacquered stock.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/RoyalSniperRifle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.50</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.88</AccuracyMedium>
+      <AccuracyLong>0.90</AccuracyLong>
+      <WorkToMake>26000</WorkToMake>
+      <Mass>5.0</Mass>
+      <MarketValue>530</MarketValue>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_BunnyFirearms</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BG_RoyalRanged</li>
+      <li>BG_RoyalSniper</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_SniperRifle</defaultProjectile>
+        <warmupTime>3.5</warmupTime>
+        <range>45</range>
+        <soundCast>Shot_BoltActionRifle</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>9</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+    <comps>
+        <li>
+          <compClass>CompQuality</compClass>
+        </li>
+    </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseGun">
+    <defName>BG_Weapon_RoyalMinigun</defName>
+    <label>royal bunny minigun</label>
+    <description>A six-barreled rotary cannon hauled out when a heist turns into a siege. Once the motor whines to full speed, it chews through walls, tables, and armored raiders alike, turning an entire casino concourse into a storm of brass and lead.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/RoyalMinigun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.30</AccuracyTouch>
+      <AccuracyShort>0.38</AccuracyShort>
+      <AccuracyMedium>0.30</AccuracyMedium>
+      <AccuracyLong>0.22</AccuracyLong>
+      <WorkToMake>35000</WorkToMake>
+      <Mass>12</Mass>
+      <MarketValue>590</MarketValue>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>80</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_BunnyFirearms</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BG_RoyalHeavy</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_Minigun</defaultProjectile>
+        <warmupTime>2</warmupTime>
+        <range>30</range>
+        <burstShotCount>8</burstShotCount>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+        <soundCast>Shot_Minigun</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>barrel</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>10</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <!-- Melee: BG_Research_RoyalMelee -->
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_RoyalBaton</defName>
+    <label>royal bunny baton</label>
+    <description>A weighted steel baton with a knurled grip, carried by floor bouncers to settle disputes without staining the carpets. Card counters and sore losers usually meet the business end in a back stairwell.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/RoyalBaton</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <smeltable>false</smeltable>
+    <statBases>
+      <WorkToMake>10000</WorkToMake>
+      <Mass>1.2</Mass>
+      <MarketValue>470</MarketValue>
+    </statBases>
+    <costList>
+      <Steel>20</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_RoyalMelee</researchPrerequisite>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>11</power>
+        <cooldownTime>1.6</cooldownTime>
+      </li>
+      <li>
+        <label>tip</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>14</power>
+        <cooldownTime>1.8</cooldownTime>
+        <chanceFactor>1.5</chanceFactor>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_RoyalMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <!-- Eltex playing card — industrial tier, prize counter -->
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>BG_Weapon_RoyalPlayingCard</defName>
+    <label>royal bunny playing card</label>
+    <description>A deck of razor-stiff playing cards woven with fine eltex thread and pressed to casino tolerances. In the hands of a sensitive dealer, the faint psychic hum steadies the wrist and curves each thrown card toward a gap in the target's guard.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/RoyalPlayingCard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Revolver</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.80</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.30</AccuracyLong>
+      <WorkToMake>15000</WorkToMake>
+      <Mass>0.2</Mass>
+      <MarketValue>690</MarketValue>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Plasteel>15</Plasteel>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_RoyalEltex</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BG_RoyalRanged</li>
+      <li>BG_RoyalCard</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>BG_Projectile_CardRoyal</defaultProjectile>
+        <warmupTime>0.4</warmupTime>
+        <range>25</range>
+        <soundCast>Interact_BeatFire</soundCast>
+        <muzzleFlashScale>2</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>edge</label>
+        <capacities><li>Cut</li></capacities>
+        <power>9</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+</Defs>

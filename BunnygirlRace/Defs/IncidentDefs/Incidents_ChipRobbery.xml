@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== CHIP ROBBERY — only queued when a call to the chip trader is overheard (ChipTrader.cs) ===== -->
+  <!-- baseChance 0: the storyteller never picks it on its own. Robbers from the Splinter Bunny Gang (or another hostile
+       faction) drop in by transport pod next to the biggest pile of chips, go straight for the nearest casino chips, take them and leave, fighting only defenders nearby. -->
+
+  <IncidentDef>
+    <defName>BG_ChipRobbery</defName>
+    <label>chip robbery</label>
+    <category>ThreatBig</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>BunnygirlRace.IncidentWorker_ChipRobbery</workerClass>
+    <baseChance>0</baseChance>
+    <letterLabel>Chip robbers</letterLabel>
+    <letterText>Someone tapped your comms line to the chip broker. Instead of a trade caravan, a crew of armed stickup artists is dropping right on top of your chip stash in transport pods.\n\nThey're here to stuff their packs with every plaque they can lift and bolt for the border. Lock down the vault!</letterText>
+    <letterDef>ThreatBig</letterDef>
+  </IncidentDef>
+
+  <DutyDef>
+    <defName>BG_StealChips</defName>
+    <alwaysShowWeapon>true</alwaysShowWeapon>
+    <thinkNode Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="JobGiver_AIFightEnemies">
+          <targetAcquireRadius>7</targetAcquireRadius>
+          <targetKeepRadius>10</targetKeepRadius>
+        </li>
+        <li Class="BunnygirlRace.JobGiver_StealChips" />
+        <li Class="JobGiver_ExitMapBest">
+          <defaultLocomotion>Jog</defaultLocomotion>
+        </li>
+      </subNodes>
+    </thinkNode>
+  </DutyDef>
+
+</Defs>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_GamblingHabit.label>賭博習慣</BG_GamblingHabit.label>
+  <BG_GamblingHabit.description>反覆賭博養成的習慣。習慣越深，一晚好運就越容易誘發成癮。遠離賭桌後會逐漸減輕。</BG_GamblingHabit.description>
+  <BG_GamblingHabit.stages.0.label>偶爾娛樂</BG_GamblingHabit.stages.0.label>
+  <BG_GamblingHabit.stages.1.label>常客</BG_GamblingHabit.stages.1.label>
+  <BG_GamblingHabit.stages.2.label>沉迷</BG_GamblingHabit.stages.2.label>
+  <BG_GamblingAddiction.label>賭博成癮</BG_GamblingAddiction.label>
+  <BG_GamblingAddiction.description>無法克制的賭博需求。不賭就煩躁、難以集中精神，也可能挑起爭鬥。需要長期遠離賭桌才能恢復。</BG_GamblingAddiction.description>
+  <BG_GamblingAddiction.stages.1.label>戒斷</BG_GamblingAddiction.stages.1.label>
+
+</LanguageData>

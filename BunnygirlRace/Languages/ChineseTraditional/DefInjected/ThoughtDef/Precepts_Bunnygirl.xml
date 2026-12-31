@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Thought_Gambled_Abhorrent.stages.0.label>參與了賭博</BG_Thought_Gambled_Abhorrent.stages.0.label>
+  <BG_Thought_Gambled_Abhorrent.stages.0.description>我賭博了。像個尋常賭鬼一樣向運氣低了頭。</BG_Thought_Gambled_Abhorrent.stages.0.description>
+  <BG_Thought_Gambled_Know_Abhorrent.stages.0.label>有人賭博</BG_Thought_Gambled_Know_Abhorrent.stages.0.label>
+  <BG_Thought_Gambled_Know_Abhorrent.stages.0.description>這裡有人在賭博。這簡直是一種病。</BG_Thought_Gambled_Know_Abhorrent.stages.0.description>
+  <BG_Thought_Gambled_Disapproved.stages.0.label>參與了賭博</BG_Thought_Gambled_Disapproved.stages.0.label>
+  <BG_Thought_Gambled_Disapproved.stages.0.description>我不該上桌玩的。這是個壞習慣。</BG_Thought_Gambled_Disapproved.stages.0.description>
+  <BG_Thought_Gambled_Respected.stages.0.label>上桌玩了一局</BG_Thought_Gambled_Respected.stages.0.label>
+  <BG_Thought_Gambled_Respected.stages.0.description>痛快的一局。幸運女神一直在注視著。</BG_Thought_Gambled_Respected.stages.0.description>
+  <BG_Thought_Gambled_Sacred.stages.0.label>在牌桌前祈禱</BG_Thought_Gambled_Sacred.stages.0.label>
+  <BG_Thought_Gambled_Sacred.stages.0.description>輪盤每轉一次便是一次祈禱。今天我與幸運女神對話了。</BG_Thought_Gambled_Sacred.stages.0.description>
+  <BG_Thought_WonBet_Blessed.stages.0.label>幸運女神的眷顧</BG_Thought_WonBet_Blessed.stages.0.label>
+  <BG_Thought_WonBet_Blessed.stages.0.description>輪盤回應了我。好運站在我這一邊。</BG_Thought_WonBet_Blessed.stages.0.description>
+  <BG_Thought_NoOnePlays.stages.0.label>沉寂的賭場</BG_Thought_NoOnePlays.stages.0.label>
+  <BG_Thought_NoOnePlays.stages.0.description>已經好幾天沒人上桌下注了。幸運女神怕是以為我們把她忘了。</BG_Thought_NoOnePlays.stages.0.description>
+  <BG_Thought_HostessServed_Disrespected.stages.0.label>出賣笑容</BG_Thought_HostessServed_Disrespected.stages.0.label>
+  <BG_Thought_HostessServed_Disrespected.stages.0.description>我為了錢陪笑討好陌生人。真是屈辱。</BG_Thought_HostessServed_Disrespected.stages.0.description>
+  <BG_Thought_HostessServed_Honorable.stages.0.label>優雅款待</BG_Thought_HostessServed_Honorable.stages.0.label>
+  <BG_Thought_HostessServed_Honorable.stages.0.description>客人笑著離開了。這是堂堂正正做好的體面活。</BG_Thought_HostessServed_Honorable.stages.0.description>
+  <BG_Thought_HostessServed_Sacred.stages.0.label>虔誠侍奉</BG_Thought_HostessServed_Sacred.stages.0.label>
+  <BG_Thought_HostessServed_Sacred.stages.0.description>我為客人獻上了一個完美的夜晚。好運正是這樣傳遞出去的。</BG_Thought_HostessServed_Sacred.stages.0.description>
+  <BG_Thought_ClubEmpty.stages.0.label>空蕩的俱樂部</BG_Thought_ClubEmpty.stages.0.label>
+  <BG_Thought_ClubEmpty.stages.0.description>好幾天都沒有陪侍在廳裡值班了。俱樂部黑燈瞎火的，這是我們所有人的恥辱。</BG_Thought_ClubEmpty.stages.0.description>
+  <BG_Thought_GuestLeftHappy_Respected.stages.0.label>客人滿意離開</BG_Thought_GuestLeftHappy_Respected.stages.0.label>
+  <BG_Thought_GuestLeftHappy_Respected.stages.0.description>有位飯店客人帶著微笑離開了。像樣的賭場就該這麼經營。</BG_Thought_GuestLeftHappy_Respected.stages.0.description>
+  <BG_Thought_GuestLeftHappy_Sacred.stages.0.label>客人滿載祝福離開</BG_Thought_GuestLeftHappy_Sacred.stages.0.label>
+  <BG_Thought_GuestLeftHappy_Sacred.stages.0.description>有位客人開心地離開了本館。他們的喜悅就是我們的祝福。</BG_Thought_GuestLeftHappy_Sacred.stages.0.description>
+  <BG_Thought_GuestDied_Respected.stages.0.label>客人死亡</BG_Thought_GuestDied_Respected.stages.0.label>
+  <BG_Thought_GuestDied_Respected.stages.0.description>有客人在我們屋簷下死了。我們沒能護住他們。</BG_Thought_GuestDied_Respected.stages.0.description>
+  <BG_Thought_GuestDied_Sacred.stages.0.label>客人死亡</BG_Thought_GuestDied_Sacred.stages.0.label>
+  <BG_Thought_GuestDied_Sacred.stages.0.description>有客人在我們屋簷下死了。對一家賭場而言，沒有比這更大的恥辱。</BG_Thought_GuestDied_Sacred.stages.0.description>
+  <BG_Thought_AteCarrot_Preferred.stages.0.label>受祝福的胡蘿蔔</BG_Thought_AteCarrot_Preferred.stages.0.label>
+  <BG_Thought_AteCarrot_Preferred.stages.0.description>飯裡有胡蘿蔔。真是一份小小的恩賜。</BG_Thought_AteCarrot_Preferred.stages.0.description>
+  <BG_Thought_AteCarrot_Required.stages.0.label>聖食胡蘿蔔</BG_Thought_AteCarrot_Required.stages.0.label>
+  <BG_Thought_AteCarrot_Required.stages.0.description>我遵照信仰吃了聖食——胡蘿蔔。</BG_Thought_AteCarrot_Required.stages.0.description>
+  <BG_Thought_AteNonCarrotMeal.stages.0.label>沒有胡蘿蔔的一餐</BG_Thought_AteNonCarrotMeal.stages.0.label>
+  <BG_Thought_AteNonCarrotMeal.stages.0.description>剛才那頓飯裡沒有胡蘿蔔。感覺很不潔淨。</BG_Thought_AteNonCarrotMeal.stages.0.description>
+  <BG_Thought_Bunnified_Abhorrent.stages.0.label>使用了兔女郎血清</BG_Thought_Bunnified_Abhorrent.stages.0.label>
+  <BG_Thought_Bunnified_Abhorrent.stages.0.description>我用那種血清改寫了一個人。原來的那個人因為我而消失了。</BG_Thought_Bunnified_Abhorrent.stages.0.description>
+  <BG_Thought_Bunnified_Know_Abhorrent.stages.0.label>有人被兔女郎化</BG_Thought_Bunnified_Know_Abhorrent.stages.0.label>
+  <BG_Thought_Bunnified_Know_Abhorrent.stages.0.description>這裡有人被兔女郎血清改寫了。太令人髮指了。</BG_Thought_Bunnified_Know_Abhorrent.stages.0.description>
+  <BG_Thought_Bunnified_Honorable.stages.0.label>迎來了新姐妹</BG_Thought_Bunnified_Honorable.stages.0.label>
+  <BG_Thought_Bunnified_Honorable.stages.0.description>又一位兔女郎加入了兔窩。是我贈予了她這份禮物。</BG_Thought_Bunnified_Honorable.stages.0.description>
+  <BG_Thought_Bunnified_Know_Honorable.stages.0.label>新姐妹</BG_Thought_Bunnified_Know_Honorable.stages.0.label>
+  <BG_Thought_Bunnified_Know_Honorable.stages.0.description>又一位兔女郎加入了兔窩。歡迎你，姐妹。</BG_Thought_Bunnified_Know_Honorable.stages.0.description>
+  <BG_Thought_BunnyAttire_Desired.stages.0.label>身著兔女郎裝</BG_Thought_BunnyAttire_Desired.stages.0.label>
+  <BG_Thought_BunnyAttire_Desired.stages.0.description>穿著我的兔女郎裝。這樣感覺才對。</BG_Thought_BunnyAttire_Desired.stages.0.description>
+  <BG_Thought_BunnyAttire_Required.stages.0.label>身著兔女郎裝</BG_Thought_BunnyAttire_Required.stages.0.label>
+  <BG_Thought_BunnyAttire_Required.stages.0.description>我像個虔誠信徒一樣穿著兔女郎裝。</BG_Thought_BunnyAttire_Required.stages.0.description>
+  <BG_Thought_BunnyAttire_Required.stages.1.label>未穿兔女郎裝</BG_Thought_BunnyAttire_Required.stages.1.label>
+  <BG_Thought_BunnyAttire_Required.stages.1.description>我現在沒穿兔女郎裝。感覺自己忘了我是誰。</BG_Thought_BunnyAttire_Required.stages.1.description>
+
+</LanguageData>

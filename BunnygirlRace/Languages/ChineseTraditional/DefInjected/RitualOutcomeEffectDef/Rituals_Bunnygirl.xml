@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_RitualOutcome_GrandGamble.description>視儀式品質而定，參與者將在{MOODDAYS}天內獲得{MINMOOD}至{MAXMOOD}的心情加成。</BG_RitualOutcome_GrandGamble.description>
+  <BG_RitualOutcome_GrandGamble.comps.0.label>首席荷官坐鎮</BG_RitualOutcome_GrandGamble.comps.0.label>
+  <BG_RitualOutcome_GrandGamble.comps.1.label>參與人數</BG_RitualOutcome_GrandGamble.comps.1.label>
+  <BG_RitualOutcome_GrandGamble.comps.2.label>房間印象</BG_RitualOutcome_GrandGamble.comps.2.label>
+  <BG_RitualOutcome_GrandGamble.comps.3.label>在皇家級或女王級輪盤舉行</BG_RitualOutcome_GrandGamble.comps.3.label>
+  <BG_RitualOutcome_GrandGamble.comps.3.expectedThingLabelTip>皇家級或女王級輪盤</BG_RitualOutcome_GrandGamble.comps.3.expectedThingLabelTip>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.0.label>血本無歸</BG_RitualOutcome_GrandGamble.outcomeChances.0.label>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.0.description>{0}徹底砸了。滾珠偏偏停在了全場唯一沒人下注的號碼上，而首席荷官早就點好了香檳。</BG_RitualOutcome_GrandGamble.outcomeChances.0.description>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.0.potentialExtraOutcomeDesc>莊家收走賭注。</BG_RitualOutcome_GrandGamble.outcomeChances.0.potentialExtraOutcomeDesc>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.1.label>莊家通吃</BG_RitualOutcome_GrandGamble.outcomeChances.1.label>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.1.description>{0}以莊家獲勝告終。這本就是常事。大家都一口咬定差一點就贏了，儘管其實差得遠。</BG_RitualOutcome_GrandGamble.outcomeChances.1.description>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.1.potentialExtraOutcomeDesc>莊家收走賭注。</BG_RitualOutcome_GrandGamble.outcomeChances.1.potentialExtraOutcomeDesc>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.2.label>平局保本</BG_RitualOutcome_GrandGamble.outcomeChances.2.label>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.2.description>{0}打了個平手。幸運女神把籌碼原封不動地還了回來，從來沒有誰分文未贏還這麼高興過。</BG_RitualOutcome_GrandGamble.outcomeChances.2.description>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.2.potentialExtraOutcomeDesc>退還全部賭注。</BG_RitualOutcome_GrandGamble.outcomeChances.2.potentialExtraOutcomeDesc>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.3.label>頭獎爆棚</BG_RitualOutcome_GrandGamble.outcomeChances.3.label>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.3.description>中大獎了！滾珠分毫不差地落進了首席荷官指著的那一格，{0}瞬間變成了一片兔耳、籌碼與擁抱的海洋。</BG_RitualOutcome_GrandGamble.outcomeChances.3.description>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.3.potentialExtraOutcomeDesc>按賭注三倍賠付，且所有參與者獲得持續3天的鴻運當頭。</BG_RitualOutcome_GrandGamble.outcomeChances.3.potentialExtraOutcomeDesc>
+
+</LanguageData>

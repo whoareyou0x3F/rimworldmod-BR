@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Plant_BlowCarrot.label>嗨蘿蔔</BG_Plant_BlowCarrot.label>
+  <BG_Plant_BlowCarrot.description>聯盟植物學家秘密培育的藍色胡蘿蔔，需要肥沃土壤，成熟緩慢。甜根既用於昂貴甜點，也可乾燥磨粉，供製作Y他命使用。</BG_Plant_BlowCarrot.description>
+  <BG_Item_BlowCarrot.label>嗨蘿蔔</BG_Item_BlowCarrot.label>
+  <BG_Item_BlowCarrot.description>剛收獲的胡蘿蔔，泛著晶藍光澤。生吃味甜，有輕微成癮性。廚師用它做豪客宴席，藥物合成桌則能將一根磨成四份嗨粉。</BG_Item_BlowCarrot.description>
+  <BG_Item_BlowPowder.label>嗨粉</BG_Item_BlowPowder.label>
+  <BG_Item_BlowPowder.description>乾燥嗨蘿蔔磨成的細藍粉，暗處會微微發光。不能直接使用，四份可在藥物合成桌精煉成一劑Y他命。</BG_Item_BlowPowder.description>
+  <BG_Item_BlowCarrotCanape.label>嗨蘿蔔小點</BG_Item_BlowCarrotCanape.label>
+  <BG_Item_BlowCarrotCanape.description>小圓酥點上放著糖衣藍胡蘿蔔，排在銀托盤中。飯店晚間提供給客人，售價比原料成本高出不少。</BG_Item_BlowCarrotCanape.description>
+  <BG_Item_BlowCarrotPlatter.label>豪客派對拼盤</BG_Item_BlowCarrotPlatter.label>
+  <BG_Item_BlowCarrotPlatter.description>由嗨蘿蔔小撻、蜜餞根莖和藍色甜點組成的宴席拼盤，需要名廚製作。富裕住客願意付出高價，請人在晚間派對上端來。</BG_Item_BlowCarrotPlatter.description>
+  <BG_Item_GlazedBlowCarrot.label>糖漬嗨蘿蔔</BG_Item_GlazedBlowCarrot.label>
+  <BG_Item_GlazedBlowCarrot.description>嗨蘿蔔與普通胡蘿蔔裹著焦糖慢燉而成。加熱分解了成癮的生物鹼，同時保留藍胡蘿蔔帶來的愉悅感。</BG_Item_GlazedBlowCarrot.description>
+  <BG_Item_BlueCigarette.label>藍色捲菸</BG_Item_BlueCigarette.label>
+  <BG_Item_BlueCigarette.description>撒有嗨粉的手工捲菸，燃燒時冒藍煙，兼有捲菸的鎮靜和嗨蘿蔔的愉悅效果。成癮風險高，也會迅速積累捲菸耐受。</BG_Item_BlueCigarette.description>
+  <BG_Item_BlueCigarette.ingestible.ingestCommandString>吸食{0}</BG_Item_BlueCigarette.ingestible.ingestCommandString>
+  <BG_Item_BlueCigarette.ingestible.ingestReportString>正在吸食{0}。</BG_Item_BlueCigarette.ingestible.ingestReportString>
+  <BG_Item_BlueCigarette.ingestible.ingestReportStringEat>正在食用{0}。</BG_Item_BlueCigarette.ingestible.ingestReportStringEat>
+
+</LanguageData>

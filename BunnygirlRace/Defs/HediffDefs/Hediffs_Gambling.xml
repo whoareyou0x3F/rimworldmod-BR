@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== GAMBLING HABIT AND ADDICTION (driven by GamblingHabit in CasinoFun.cs) ===== -->
+  <!-- Every game, fun or a bet, adds 0.06 habit; habit fades 0.05 a day. Above 0.3 habit each game risks addiction
+       (up to ~10% per game at full habit). The addiction works like a vanilla drug addiction: a "gambling" need that
+       empties in about two days, withdrawal when it does, and recovery after roughly a month without games. -->
+
+  <HediffDef>
+    <defName>BG_GamblingHabit</defName>
+    <label>gambling habit</label>
+    <description>The habit built by repeated gambling. As it deepens, a lucky evening is more likely to develop into an addiction. Time away from the tables allows it to fade.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.9, 0.75, 0.3)</defaultLabelColor>
+    <isBad>false</isBad>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.05</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>casual</label>
+      </li>
+      <li>
+        <minSeverity>0.3</minSeverity>
+        <label>regular</label>
+      </li>
+      <li>
+        <minSeverity>0.6</minSeverity>
+        <label>heavy</label>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <NeedDef ParentName="DrugAddictionNeedBase">
+    <defName>BG_Need_Gambling</defName>
+    <needClass>Need_Chemical</needClass>
+    <label>gambling</label>
+    <description>This person needs regular gambling to avoid withdrawal. Every game requires pocket money.</description>
+    <fallPerDay>0.5</fallPerDay>
+    <listPriority>35</listPriority>
+  </NeedDef>
+
+  <HediffDef ParentName="AddictionBase">
+    <defName>BG_GamblingAddiction</defName>
+    <label>gambling addiction</label>
+    <description>A compulsive need to gamble. Going without a game causes irritability and poor concentration, and can provoke fights. Recovery requires a prolonged period away from the tables.</description>
+    <hediffClass>Hediff_Addiction</hediffClass>
+    <chemicalNeed>BG_Need_Gambling</chemicalNeed>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.0333</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+    </comps>
+    <stages>
+      <li>
+      </li>
+      <li>
+        <label>withdrawal</label>
+        <socialFightChanceFactor>2.0</socialFightChanceFactor>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.10</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <ChemicalDef>
+    <defName>BG_Gambling</defName>
+    <label>gambling</label>
+    <addictionHediff>BG_GamblingAddiction</addictionHediff>
+  </ChemicalDef>
+
+  <ThoughtDef>
+    <defName>BG_Thought_GamblingWithdrawal</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>BG_GamblingAddiction</hediff>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <visible>false</visible>
+      </li>
+      <li>
+        <label>gambling withdrawal</label>
+        <description>I keep thinking about the wheel. I can't settle down. One more game would help.</description>
+        <baseMoodEffect>-20</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

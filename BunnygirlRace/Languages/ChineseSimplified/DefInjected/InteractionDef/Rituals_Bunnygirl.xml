@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Speech_GrandGamble.label>开场致辞</BG_Speech_GrandGamble.label>
+  <BG_Speech_GrandGamble.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef][praised][praisetopic]。</li>
+    <li>praisetopic-&gt;幸运女神挑选殖民地的绝佳品味</li>
+    <li>praisetopic-&gt;庄家神圣不可动摇的胜率优势</li>
+    <li>praisetopic-&gt;一套从前差一点就奏效的必胜法</li>
+    <li>praisetopic-&gt;[INITIATOR_pronoun]在梦里见到的那个数字</li>
+    <li>praisetopic-&gt;为什么大奖永远在下一把</li>
+    <li>praisetopic-&gt;那些一去不复返的英勇筹码</li>
+    <li>praisetopic-&gt;要用心下注而不是拿伙食费下注的道理</li>
+  </BG_Speech_GrandGamble.logRulesInitiator.rulesStrings>
+
+</LanguageData>

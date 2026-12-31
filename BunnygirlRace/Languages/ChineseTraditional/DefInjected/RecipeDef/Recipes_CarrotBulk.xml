@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_RoastedCarrotsBulk.label>製作烤胡蘿蔔x4</BG_Recipe_RoastedCarrotsBulk.label>
+  <BG_Recipe_RoastedCarrotsBulk.description>高溫烘烤整根胡蘿蔔，使天然糖分焦糖化，一次製作四盤簡餐。</BG_Recipe_RoastedCarrotsBulk.description>
+  <BG_Recipe_RoastedCarrotsBulk.jobString>正在烤胡蘿蔔。</BG_Recipe_RoastedCarrotsBulk.jobString>
+  <BG_Recipe_CarrotStewBulk.label>製作胡蘿蔔燉湯x4</BG_Recipe_CarrotStewBulk.label>
+  <BG_Recipe_CarrotStewBulk.description>將切好的胡蘿蔔放入濃郁鮮美的高湯中燉軟，一次製作四碗。</BG_Recipe_CarrotStewBulk.description>
+  <BG_Recipe_CarrotStewBulk.jobString>正在烹煮胡蘿蔔燉湯。</BG_Recipe_CarrotStewBulk.jobString>
+  <BG_Recipe_CarrotCakeBulk.label>製作胡蘿蔔蛋糕x4</BG_Recipe_CarrotCakeBulk.label>
+  <BG_Recipe_CarrotCakeBulk.description>一次烘烤四份濕潤的香料胡蘿蔔蛋糕，再淋上光亮的糖霜。</BG_Recipe_CarrotCakeBulk.description>
+  <BG_Recipe_CarrotCakeBulk.jobString>正在烘烤胡蘿蔔蛋糕。</BG_Recipe_CarrotCakeBulk.jobString>
+  <BG_Recipe_CasinoSnackBulk.label>製作賭場小食拼盤x4</BG_Recipe_CasinoSnackBulk.label>
+  <BG_Recipe_CasinoSnackBulk.description>將胡蘿蔔切成爽脆蔬菜棒和鹹味小點，供賭局間隙享用。這是消遣小食，不能代替正餐。一次製作四盤。</BG_Recipe_CasinoSnackBulk.description>
+  <BG_Recipe_CasinoSnackBulk.jobString>正在準備賭場小食。</BG_Recipe_CasinoSnackBulk.jobString>
+  <BG_Recipe_GlazedBlowCarrotBulk.label>製作糖漬嗨蘿蔔x4</BG_Recipe_GlazedBlowCarrotBulk.label>
+  <BG_Recipe_GlazedBlowCarrotBulk.description>將嗨蘿蔔與甘甜的普通胡蘿蔔放入濃糖汁中慢燉，一次製作四份。加熱會分解生物鹼，使料理不再致癮。</BG_Recipe_GlazedBlowCarrotBulk.description>
+  <BG_Recipe_GlazedBlowCarrotBulk.jobString>正在製作糖漬嗨蘿蔔。</BG_Recipe_GlazedBlowCarrotBulk.jobString>
+  <BG_Recipe_BlowCarrotCanapeBulk.label>製作嗨蘿蔔小點x4</BG_Recipe_BlowCarrotCanapeBulk.label>
+  <BG_Recipe_BlowCarrotCanapeBulk.description>一次擺好四盤一口大小的小點，頂端點綴糖漬嗨蘿蔔薄片。</BG_Recipe_BlowCarrotCanapeBulk.description>
+  <BG_Recipe_BlowCarrotCanapeBulk.jobString>正在製作嗨蘿蔔小點。</BG_Recipe_BlowCarrotCanapeBulk.jobString>
+  <BG_Recipe_BlowCarrotPlatterBulk.label>製作豪客派對拼盤x4</BG_Recipe_BlowCarrotPlatterBulk.label>
+  <BG_Recipe_BlowCarrotPlatterBulk.description>一次製作四盤賭場招牌拼盤，盛滿嗨蘿蔔小撻、蜜餞根莖和法式小蛋糕。</BG_Recipe_BlowCarrotPlatterBulk.description>
+  <BG_Recipe_BlowCarrotPlatterBulk.jobString>正在製作豪客派對拼盤。</BG_Recipe_BlowCarrotPlatterBulk.jobString>
+
+</LanguageData>

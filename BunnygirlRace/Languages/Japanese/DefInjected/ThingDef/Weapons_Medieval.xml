@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_MedCarrotPike.label>ノーブルバニーニンジン長槍</BG_Weapon_MedCarrotPike.label>
+  <BG_Weapon_MedCarrotPike.description>錬金術でガラスのように硬く結晶化させたニンジンの穂先を据えた、トネリコ材の長槍。半透明のオレンジ色に輝く鋭い切っ先を備え、ノーブルバニー家の衛兵が突進してくる獣や襲撃者をベルベットロープの手前で食い止めるのに使われる。</BG_Weapon_MedCarrotPike.description>
+  <BG_Weapon_MedCarrotGreatsword.label>ノーブルバニーニンジン大剣</BG_Weapon_MedCarrotGreatsword.label>
+  <BG_Weapon_MedCarrotGreatsword.description>琥珀色に澄んだニンジン結晶の一枚板から削り出し、金色の鍔に据えた両手大剣。劇的な大振りの一撃で鎖帷子ごと骨を断ち切るほどの重みがあり、振るうたびにステンドグラスのように煌めく。</BG_Weapon_MedCarrotGreatsword.description>
+  <BG_Weapon_MedCarrotWhip.label>ノーブルバニーニンジン鞭</BG_Weapon_MedCarrotWhip.label>
+  <BG_Weapon_MedCarrotWhip.description>樹脂で硬化処理したニンジン繊維を編み上げた鞭で、振るえば銃声のような鋭い破裂音が響く。旧時代のピットボスたちは、乱闘を鎮め、暴れる債務者にフロアの主が誰かを思い知らせるためにこれを腰に巻いていた。</BG_Weapon_MedCarrotWhip.description>
+  <BG_Weapon_MedPlayingCard.label>ノーブルバニープレイングカード</BG_Weapon_MedPlayingCard.label>
+  <BG_Weapon_MedPlayingCard.description>硬く仕立てた羊皮紙に未精製のエルテックス粉をまぶし、縁を金箔で仕上げたカード。初心者が手にしても標的に向かってカードが微かに引かれる感触が伝わり、精神を澄ませて指先の投擲を正確に導いてくれる。</BG_Weapon_MedPlayingCard.description>
+  <BG_Weapon_MedCeremonialRapier.label>ノーブルバニー儀礼用レイピア</BG_Weapon_MedCeremonialRapier.label>
+  <BG_Weapon_MedCeremonialRapier.description>丸まったウサギの耳を模した透かし彫りのバスケットヒルトを備えた、細身の宮廷用レイピア。ノーブルバニーの執政官が地位の証として帯びる剣だが、針のように鋭い鋼の切っ先は単なるパレードではなく真剣勝負のために研ぎ澄まされている。</BG_Weapon_MedCeremonialRapier.description>
+  <BG_Weapon_MedCarrotPike.tools.shaft.label>柄</BG_Weapon_MedCarrotPike.tools.shaft.label>
+  <BG_Weapon_MedCarrotPike.tools.tip.label>穂先</BG_Weapon_MedCarrotPike.tools.tip.label>
+  <BG_Weapon_MedCarrotGreatsword.tools.blade.label>刃</BG_Weapon_MedCarrotGreatsword.tools.blade.label>
+  <BG_Weapon_MedCarrotGreatsword.tools.tip.label>切っ先</BG_Weapon_MedCarrotGreatsword.tools.tip.label>
+  <BG_Weapon_MedCarrotWhip.tools.lash.label>鞭の先</BG_Weapon_MedCarrotWhip.tools.lash.label>
+  <BG_Weapon_MedCarrotWhip.tools.handle.label>柄</BG_Weapon_MedCarrotWhip.tools.handle.label>
+  <BG_Weapon_MedPlayingCard.tools.edge.label>縁</BG_Weapon_MedPlayingCard.tools.edge.label>
+  <BG_Weapon_MedCeremonialRapier.tools.blade.label>刃</BG_Weapon_MedCeremonialRapier.tools.blade.label>
+  <BG_Weapon_MedCeremonialRapier.tools.tip.label>切っ先</BG_Weapon_MedCeremonialRapier.tools.tip.label>
+  <BG_Weapon_MedPlayingCard.verbs.Verb_Shoot.label>ノーブルバニープレイングカード</BG_Weapon_MedPlayingCard.verbs.Verb_Shoot.label>
+  <BG_Projectile_Card.label>プレイングカード</BG_Projectile_Card.label>
+  <BG_Projectile_CardRoyal.label>ロイヤルプレイングカード</BG_Projectile_CardRoyal.label>
+  <BG_Projectile_CardQueen.label>クイーンプレイングカード</BG_Projectile_CardQueen.label>
+  <BG_Projectile_CardHighQueen.label>エンプレスプレイングカード</BG_Projectile_CardHighQueen.label>
+
+</LanguageData>

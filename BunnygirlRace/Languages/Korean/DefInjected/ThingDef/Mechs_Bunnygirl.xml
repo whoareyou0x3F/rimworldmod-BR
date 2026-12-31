@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Race_MechMaid.label>바니 메이드 메크</BG_Race_MechMaid.label>
+  <BG_Race_MechMaid.description>분홍 트윈테일과 흑백 메이드복 차림의 가정용 안드로이드. 밤낮없이 청소하고 물자를 나른다. 요리는 헤드 메이드 모델의 몫이다.</BG_Race_MechMaid.description>
+  <BG_Race_MechMaid.tools.head.label>머리</BG_Race_MechMaid.tools.head.label>
+
+  <BG_Race_MechHeadMaid.label>바니 헤드 메이드 메크</BG_Race_MechHeadMaid.label>
+  <BG_Race_MechHeadMaid.description>은빛 연보라 땋은 머리와 남색 메이드복에 열쇠 꾸러미를 단 상급 가정용 안드로이드. 청소와 운반에 더해 좋은 식사도 만든다. 일반 메이드 메크의 두 배에 해당하는 대역폭을 쓴다.</BG_Race_MechHeadMaid.description>
+  <BG_Race_MechHeadMaid.tools.head.label>머리</BG_Race_MechHeadMaid.tools.head.label>
+
+  <BG_Race_MechSecret.label>바니 시크릿 메크</BG_Race_MechSecret.label>
+  <BG_Race_MechSecret.description>와인색 곱슬머리와 검은 레이스 레오타드에 칵테일 잔 머리핀을 한 접객용 안드로이드. 바니 바와 VIP 부스에서 일한다. 지도에서 활동하는 기체마다 호텔 숙박료가 10% 오르며, 세 기까지 합산해 최대 30% 오른다.</BG_Race_MechSecret.description>
+  <BG_Race_MechSecret.tools.head.label>머리</BG_Race_MechSecret.tools.head.label>
+
+</LanguageData>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_WaAndonLamp.label>行灯</BG_Building_WaAndonLamp.label>
+  <BG_Building_WaAndonLamp.description>木格糊上和纸的灯，透光处有一枚小小的兔纹。灯光柔和得可以伴人入睡。</BG_Building_WaAndonLamp.description>
+  <BG_Building_WaBonsaiStand.label>盆景架</BG_Building_WaBonsaiStand.label>
+  <BG_Building_WaBonsaiStand.description>一株老松，比这里任何人都活得久，却一直被养得小巧，摆在深色漆架上。客人在它旁边都会放低声音。</BG_Building_WaBonsaiStand.description>
+  <BG_Building_WaShojiScreen.label>障子屏风</BG_Building_WaShojiScreen.label>
+  <BG_Building_WaShojiScreen.description>浅色木料与和纸制成的立式隔断。它分开房间却不封闭，让后面的人化作剪影。</BG_Building_WaShojiScreen.description>
+  <BG_Building_WaByobuScreen.label>金箔折屏</BG_Building_WaByobuScreen.label>
+  <BG_Building_WaByobuScreen.description>四扇金箔屏风，绘着满月、芒草和两只跃起的兔子。和风酒店里最好的房间，就是摆着它的那一间。</BG_Building_WaByobuScreen.description>
+  <BG_Building_WaLowTable.label>矮桌</BG_Building_WaLowTable.label>
+  <BG_Building_WaLowTable.description>用纹理细密的浅色木料做成的矮桌，适合喝茶、打牌和吃夜宵。摆上朝向桌子的椅子后，人们会在此用餐。</BG_Building_WaLowTable.description>
+  <BG_Building_MedCandelabra.label>铁烛台</BG_Building_MedCandelabra.label>
+  <BG_Building_MedCandelabra.description>插着五支蜂蜡烛的锻铁烛台，灯柱上雕着兔头。蜡烛每天早晨都会换新，却没人承认是自己换的。</BG_Building_MedCandelabra.description>
+  <BG_Building_MedBanner.label>纹章旗</BG_Building_MedBanner.label>
+  <BG_Building_MedBanner.description>绿与奶白相间的燕尾旗，上面是一只扬起前爪的金兔。每家酒店都有历史，这一家把它绣了出来。</BG_Building_MedBanner.description>
+  <BG_Building_MedArmorStatue.label>兔骑士铠甲</BG_Building_MedArmorStatue.label>
+  <BG_Building_MedArmorStatue.description>一套擦得锃亮的板甲，在橡木底座上站岗，头盔上锻着一对高耸的钢耳。不管夜班门房怎么说，它从来没有动过。</BG_Building_MedArmorStatue.description>
+  <BG_Building_MedTapestry.label>兔子挂毯</BG_Building_MedTapestry.label>
+  <BG_Building_MedTapestry.description>挂在车制橡木架上的织毯：深红底色，金色花丛中坐着一只白兔。一位织工花了大半个冬天才织成。</BG_Building_MedTapestry.description>
+  <BG_Building_MedCanopyBed.label>四柱床</BG_Building_MedCanopyBed.label>
+  <BG_Building_MedCanopyBed.description>雕花橡木大床，床柱旁束着红色天鹅绒，铺着金边绗缝被，每根柱顶都有一只兔子。可睡两人，也让两人都更好看。</BG_Building_MedCanopyBed.description>
+  <BG_Building_WaFutonBed.label>双人被褥床</BG_Building_WaFutonBed.label>
+  <BG_Building_WaFutonBed.description>铺在低矮朱漆地台上的厚实双人被褥，盖着靛蓝织被，上面绘有白鹤与一枚家纹兔。白鹤寓意长寿，兔子则代表胜算。可供两人入睡。</BG_Building_WaFutonBed.description>
+  <BG_Building_WaTansu.label>和风箪笥柜</BG_Building_WaTansu.label>
+  <BG_Building_WaTansu.description>温润榉木打造、配黑铁包角且每把锁上都有兔子图案的低矮抽屉柜。总有一个抽屉会卡住，而且偏偏每次都是装着筹码的那一格。可提升附近床铺的舒适度。与矮柜的效果不叠加。</BG_Building_WaTansu.description>
+  <BG_Building_MedChest.label>橡木箱</BG_Building_MedChest.label>
+  <BG_Building_MedChest.description>包铁的橡木大箱，硕大的锁扣周围刻满爪印。谁也没有钥匙，但人人都有一套猜测。摆在床头旁可提升床铺舒适度。与床头柜的效果不叠加。</BG_Building_MedChest.description>
+  <BG_Building_MedBanquetTable.label>宴会长桌</BG_Building_MedBanquetTable.label>
+  <BG_Building_MedBanquetTable.description>深色橡木打造的支架长桌，两端各雕着一只兔子——一只敬庄家之主，另一只敬埋单的金主。摆上朝向桌子的椅子后，人们会在此用餐。</BG_Building_MedBanquetTable.description>
+
+</LanguageData>

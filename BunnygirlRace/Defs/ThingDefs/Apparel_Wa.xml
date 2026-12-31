@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== WA BUNNY: Japanese-style bunny outfit set (industrial, green chips, BG_Research_WaFashion) ===== -->
+  <!-- Not made from a material: fixed stats, equal to the matching Queen item made of steel. -->
+  <!-- Every suit, dress, bodysuit and leotard is in the main outfit slot (Middle): one at a time. Stockings are OnSkin (legs), ears, hairbands and hats Overhead. -->
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_WaKimonoSuit</defName>
+    <label>wa bunny kimono leotard</label>
+    <description>A bunny leotard tailored with a kimono's overlapping collar, short off-shoulder sleeves, and a knotted obi sash—the signature uniform of an eastern-style Union parlor.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/WaKimonoSuit/WaKimonoSuit</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>25000</WorkToMake>
+      <MaxHitPoints>230</MaxHitPoints>
+      <MarketValue>530</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.8</Mass>
+      <ArmorRating_Sharp>0.95</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.40</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.40</ArmorRating_Heat>
+      <Insulation_Cold>7</Insulation_Cold>
+      <Insulation_Heat>6</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.75</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>BG_LuxuryFabric</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/WaKimonoSuit/WaKimonoSuit</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>RoyalApparel</li>
+        <li>WaApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_WaFurisodeDress</defName>
+    <label>furisode bunny dress</label>
+    <description>A short, flared dress inspired by a formal furisode, pairing wide off-shoulder sleeves and an embossed floral brocade with a grand obi bow at the waist.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/WaFurisodeDress/WaFurisodeDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>34000</WorkToMake>
+      <MaxHitPoints>195</MaxHitPoints>
+      <MarketValue>530</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.6</Mass>
+      <ArmorRating_Sharp>0.80</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.34</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.34</ArmorRating_Heat>
+      <Insulation_Cold>5</Insulation_Cold>
+      <Insulation_Heat>6</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.75</PawnBeauty>
+      <SocialImpact>0.10</SocialImpact>
+      <NegotiationAbility>0.05</NegotiationAbility>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>BG_LuxuryFabric</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/WaFurisodeDress/WaFurisodeDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>RoyalApparel</li>
+        <li>WaApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_WaTabiStockings</defName>
+    <label>tabi stockings</label>
+    <description>Split-toed over-the-knee stockings secured below the thigh with neat ribbon ties.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/WaTabiStockings/WaTabiStockings</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>12000</WorkToMake>
+      <MaxHitPoints>130</MaxHitPoints>
+      <MarketValue>530</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.2</Mass>
+      <ArmorRating_Sharp>0.50</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.19</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.09</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold>
+    </statBases>
+    <stuffCategories>
+      <li>BG_LuxuryFabric</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/WaTabiStockings/WaTabiStockings</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>RoyalApparel</li>
+        <li>WaApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_WaKanzashi</defName>
+    <label>kanzashi</label>
+    <description>A pair of slender hairpins crowned with miniature cherry blossoms and dangling bead tassels that sway beside the cheek, positioned to frame a bunnygirl's ears without getting in their way.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/WaKanzashi/WaKanzashi</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>9000</WorkToMake>
+      <MaxHitPoints>80</MaxHitPoints>
+      <MarketValue>410</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.1</Mass>
+      <ArmorRating_Sharp>0.20</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.09</ArmorRating_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.25</PawnBeauty>
+      <SocialImpact>0.04</SocialImpact>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>BG_LuxuryFabric</li>
+    </stuffCategories>
+    <costStuffCount>10</costStuffCount>
+    <costList>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/WaKanzashi/WaKanzashi</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>RoyalApparel</li>
+        <li>WaApparel</li>
+      </tags>
+      <drawData>
+        <defaultData>
+          <layer>95</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>70</layer>
+        </dataNorth>
+      </drawData>
+    </apparel>
+  </ThingDef>
+
+  <!-- wa bunny gala dress: role apparel for Ideology leaders (tag BG_LeaderDress, Patches/BG_RoleApparel.xml) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_WaGalaDress</defName>
+    <label>wa bunny gala dress</label>
+    <description>An asymmetric kimono-inspired gala gown of floral brocade, cinched with an obi sash and cut so one side falls to the ankle while the other parts high up the thigh. Though unsuited for a brawl, it lends refined authority to trade and diplomacy and serves as ceremonial attire for an ideoligion's leader.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/WaGalaDress/WaGalaDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1.5</Beauty>
+      <WorkToMake>42500</WorkToMake>
+      <MaxHitPoints>195</MaxHitPoints>
+      <MarketValue>800</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.6</Mass>
+      <ArmorRating_Sharp>0.57</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.24</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.24</ArmorRating_Heat>
+      <Insulation_Cold>5</Insulation_Cold>
+      <Insulation_Heat>6</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1</PawnBeauty>
+      <SocialImpact>0.15</SocialImpact>
+      <NegotiationAbility>0.12</NegotiationAbility>
+      <TradePriceImprovement>0.06</TradePriceImprovement>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>BG_LuxuryFabric</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGreen>4</BG_Item_ChipGreen>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/WaGalaDress/WaGalaDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>RoyalApparel</li>
+        <li>WaApparel</li>
+        <li>BG_LeaderDress</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <!-- wa sheer haori: a sheer outer layer (Shell) - warmth both ways, beauty, a little armor and casino-hostess trade
+       bonuses; drawn see-through (TranslucentApparel, tinted by dye or material) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_WaSheerHaori</defName>
+    <label>wa sheer haori</label>
+    <description>A waist-cropped summer haori of translucent floral gauze, worn wide open over a wa bunny outfit. Light as mist, it keeps the wearer comfortable in sun or night air while lending the poised hospitality of an ozashiki hostess.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/WaSheerHaori/WaSheerHaori</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1.5</Beauty>
+      <WorkToMake>34000</WorkToMake>
+      <MaxHitPoints>136</MaxHitPoints>
+      <MarketValue>640</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.0</Mass>
+      <ArmorRating_Sharp>0.23</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.10</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.10</ArmorRating_Heat>
+      <Insulation_Cold>10</Insulation_Cold>
+      <Insulation_Heat>5</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+      <SocialImpact>0.06</SocialImpact>
+      <NegotiationAbility>0.06</NegotiationAbility>
+      <TradePriceImprovement>0.03</TradePriceImprovement>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>BG_LuxuryFabric</li>
+    </stuffCategories>
+    <costStuffCount>25</costStuffCount>
+    <costList>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/WaSheerHaori/WaSheerHaori</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <shellRenderedBehindHead>true</shellRenderedBehindHead>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>RoyalApparel</li>
+        <li>WaApparel</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.TranslucentApparel">
+        <tinted>true</tinted>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

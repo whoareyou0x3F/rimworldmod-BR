@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_BlowCarrotGlow.label>青い輝き</BG_BlowCarrotGlow.label>
+  <BG_BlowCarrotGlow.labelNoun>青い輝き</BG_BlowCarrotGlow.labelNoun>
+  <BG_BlowCarrotGlow.description>新鮮なブローキャロットがもたらす、星明かりのように弾ける多幸感。まぶたの奥に心地よいほてりが広がり、視界のすべてが明るくきらめいて見える。</BG_BlowCarrotGlow.description>
+  <BG_BlowCarrotAddiction.label>ブローキャロット依存</BG_BlowCarrotAddiction.label>
+  <BG_BlowCarrotAddiction.description>ブローキャロットへの後天的な依存。断つと落ち着かなくなるが、通常の依存は数日間摂取しなければ薄れていく。</BG_BlowCarrotAddiction.description>
+  <BG_BlowCarrotAddiction.stages.1.label>渇望</BG_BlowCarrotAddiction.stages.1.label>
+
+</LanguageData>

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== CASINO CHIPS — bought at the chip exchanger (white to green), paid by hotel guests; staked at the roulettes and card table; spent at the prize counter and with chip traders ===== -->
+  <!-- Values (2026-10-19): about half a piece of the tier's gear (a piece costs 2 chips, a full set 5); honor 1 per 576 silver of value, as before. Keep tools/gen_casino_recipes.py CHIPS in step. -->
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>BG_Item_ChipWhite</defName>
+    <label>white chip</label>
+    <description>A low-denomination white casino chip bought with silver at the cage. Good for casual spins at the basic roulette wheel, hands at the card table, or cashing back out into coin.</description>
+    <graphicData>
+      <texPath>Things/Item/Chip/ChipWhite</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+
+    <stackLimit>200</stackLimit>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>40</MarketValue>
+      <RoyalFavorValue>0.0694</RoyalFavorValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <!-- chips can't be traded: only the Union's chip traders and its tribute collector take them (ChipTrader.cs) -->
+    <tradeability>None</tradeability>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>BG_Item_ChipRed</defName>
+    <label>red chip</label>
+    <description>A mid-stakes red casino chip bought at the cage. Required for bets at the noble roulette wheel and card table, as well as requisitioning noble bunny gear at the prize counter.</description>
+    <graphicData>
+      <texPath>Things/Item/Chip/ChipRed</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+
+    <stackLimit>200</stackLimit>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>80</MarketValue>
+      <RoyalFavorValue>0.1389</RoyalFavorValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <!-- chips can't be traded: only the Union's chip traders and its tribute collector take them (ChipTrader.cs) -->
+    <tradeability>None</tradeability>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>BG_Item_ChipGreen</defName>
+    <label>green chip</label>
+    <description>A high-denomination green chip from the casino cage. Stakes the royal roulette wheel and card table, and backs requisitions for royal bunny equipment at the prize counter.</description>
+    <graphicData>
+      <texPath>Things/Item/Chip/ChipGreen</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+
+    <stackLimit>200</stackLimit>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>240</MarketValue>
+      <RoyalFavorValue>0.4167</RoyalFavorValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <!-- chips can't be traded: only the Union's chip traders and its tribute collector take them (ChipTrader.cs) -->
+    <tradeability>None</tradeability>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>BG_Item_ChipBlack</defName>
+    <label>black chip</label>
+    <description>A heavy black VIP chip with embedded Union security markings. It cannot be bought with silver. Earn it from high-class hotel guests, Union quests and treasury grants, or exchange green chips with a permit. Used for queen roulette wagers, cards and queen equipment orders.</description>
+    <graphicData>
+      <texPath>Things/Item/Chip/ChipBlack</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+
+    <stackLimit>200</stackLimit>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>480</MarketValue>
+      <RoyalFavorValue>0.8333</RoyalFavorValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <!-- chips can't be traded: only the Union's chip traders and its tribute collector take them (ChipTrader.cs) -->
+    <tradeability>None</tradeability>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>BG_Item_ChipGold</defName>
+    <label>gold chip</label>
+    <description>The Union's highest-value casino chip. It cannot be bought with silver. Earn it from the wealthiest hotel guests, or research gold chips and exchange black chips with a permit. Used for the largest roulette and card wagers, and for Empress equipment orders.</description>
+    <graphicData>
+      <texPath>Things/Item/Chip/ChipGold</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+
+    <stackLimit>200</stackLimit>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>1200</MarketValue>
+      <RoyalFavorValue>2.0833</RoyalFavorValue>
+      <Mass>0.03</Mass>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <!-- chips can't be traded: only the Union's chip traders and its tribute collector take them (ChipTrader.cs) -->
+    <tradeability>None</tradeability>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+  </ThingDef>
+
+  <!-- Union exchange permit: one per order to change chips up at the chip exchanger. Only from trade (the Union's traders),
+       the Union's quests and its treasury drops. -->
+  <ThingDef ParentName="ResourceBase">
+    <defName>BG_Item_ExchangePermit</defName>
+    <label>Union exchange permit</label>
+    <description>A Casino Union permit stamped and sealed in red wax. Consumed when exchanging casino chips for a higher denomination at the cage. The Union distributes them through traders, quests and treasury grants.</description>
+    <graphicData>
+      <texPath>Things/Item/Chip/ExchangePermit</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>20</stackLimit>
+    <statBases>
+      <MaxHitPoints>30</MaxHitPoints>
+      <MarketValue>150</MarketValue>
+      <Mass>0.01</Mass>
+      <Flammability>1</Flammability>
+    </statBases>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+  </ThingDef>
+
+</Defs>

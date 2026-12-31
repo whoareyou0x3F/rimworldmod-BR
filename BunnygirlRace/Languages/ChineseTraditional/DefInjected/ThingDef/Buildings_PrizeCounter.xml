@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_PrizeCounter.label>獎品櫃檯</BG_Building_PrizeCounter.label>
+  <BG_Building_PrizeCounter.description>賭場聯盟的櫃檯，受理兔女郎武器、成套服裝訂購以及機械族檢修與服裝修補。備齊材料下單，24小時後成品便送至櫃檯旁。製作由星外聯盟工匠完成，下單者的製作技能不影響品質。\n\n成套服裝需5枚籌碼，機械族檢修2枚，修補1枚，匠師修補2枚，籌碼顏色因物品而異。每次只處理一份訂單。\n\n死者衣物僅接受匠師修補；基礎兔女郎衣物也可在普通裁縫桌單件縫製。</BG_Building_PrizeCounter.description>
+
+</LanguageData>

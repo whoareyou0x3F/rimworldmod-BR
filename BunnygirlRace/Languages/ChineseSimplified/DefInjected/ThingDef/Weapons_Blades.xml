@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_NeoShuriken.label>兔女郎手里剑</BG_Weapon_NeoShuriken.label>
+  <BG_Weapon_NeoShuriken.description>皮袋中装着冲压钢制飞星，朴素、轻巧，能轻易藏进兔女郎装内衬，在暗巷中迅速抽出。</BG_Weapon_NeoShuriken.description>
+  <BG_Weapon_NeoShuriken.tools.edge.label>刃缘</BG_Weapon_NeoShuriken.tools.edge.label>
+  <BG_Shuriken_Neo.label>兔女郎手里剑</BG_Shuriken_Neo.label>
+  <BG_Weapon_NeoCombatKnife.label>兔女郎战斗刀</BG_Weapon_NeoCombatKnife.label>
+  <BG_Weapon_NeoCombatKnife.description>实用的钢制堑壕刀，握柄缠绳。短得能绑在靴内，枪还没来得及出套，它就能先处理近身麻烦。</BG_Weapon_NeoCombatKnife.description>
+  <BG_Weapon_NeoCombatKnife.tools.blade.label>刀刃</BG_Weapon_NeoCombatKnife.tools.blade.label>
+  <BG_Weapon_NeoCombatKnife.tools.point.label>尖端</BG_Weapon_NeoCombatKnife.tools.point.label>
+  <BG_Weapon_MedShuriken.label>贵族级兔女郎手里剑</BG_Weapon_MedShuriken.label>
+  <BG_Weapon_MedShuriken.description>精细配平的钢制飞星，中心圆环周围嵌有黄金。深受贵族赌场近侍喜爱，能平稳无声地飞过烛光厅堂。</BG_Weapon_MedShuriken.description>
+  <BG_Weapon_MedShuriken.tools.edge.label>刃缘</BG_Weapon_MedShuriken.tools.edge.label>
+  <BG_Shuriken_Med.label>贵族级兔女郎手里剑</BG_Shuriken_Med.label>
+  <BG_Weapon_MedCombatKnife.label>贵族级兔女郎战斗刀</BG_Weapon_MedCombatKnife.label>
+  <BG_Weapon_MedCombatKnife.description>锋利的短匕，配后弯金护手。贵族赌场侍从把它藏在后腰，人群中也能拔出。</BG_Weapon_MedCombatKnife.description>
+  <BG_Weapon_MedCombatKnife.tools.blade.label>刀刃</BG_Weapon_MedCombatKnife.tools.blade.label>
+  <BG_Weapon_MedCombatKnife.tools.point.label>尖端</BG_Weapon_MedCombatKnife.tools.point.label>
+  <BG_Weapon_RoyalShuriken.label>皇家级兔女郎手里剑</BG_Weapon_RoyalShuriken.label>
+  <BG_Weapon_RoyalShuriken.description>黑刃绿身的飞星，涂层能吞没赌场吊灯的反光。手腕熟练一抖，便会呼啸着飞入目标视野死角。</BG_Weapon_RoyalShuriken.description>
+  <BG_Weapon_RoyalShuriken.tools.edge.label>刃缘</BG_Weapon_RoyalShuriken.tools.edge.label>
+  <BG_Shuriken_Royal.label>皇家级兔女郎手里剑</BG_Shuriken_Royal.label>
+  <BG_Weapon_RoyalCombatKnife.label>皇家级兔女郎战斗刀</BG_Weapon_RoyalCombatKnife.label>
+  <BG_Weapon_RoyalCombatKnife.description>哑黑战术刀，银色刃缘明亮。配发给赌场联盟场内打手，方便在拥挤走廊里悄无声息地办事。</BG_Weapon_RoyalCombatKnife.description>
+  <BG_Weapon_RoyalCombatKnife.tools.blade.label>刀刃</BG_Weapon_RoyalCombatKnife.tools.blade.label>
+  <BG_Weapon_RoyalCombatKnife.tools.point.label>尖端</BG_Weapon_RoyalCombatKnife.tools.point.label>
+  <BG_Weapon_QueenShuriken.label>女王级兔女郎手里剑</BG_Weapon_QueenShuriken.label>
+  <BG_Weapon_QueenShuriken.description>镜面抛光飞星，刃缘磨成闪亮的晶蓝单分子锋口。从指间两枚齐发，足以干净穿透防弹背心与甲壳。</BG_Weapon_QueenShuriken.description>
+  <BG_Weapon_QueenShuriken.tools.edge.label>刃缘</BG_Weapon_QueenShuriken.tools.edge.label>
+  <BG_Shuriken_Queen.label>女王级兔女郎手里剑</BG_Shuriken_Queen.label>
+  <BG_Weapon_QueenCombatKnife.label>女王级兔女郎战斗刀</BG_Weapon_QueenCombatKnife.label>
+  <BG_Weapon_QueenCombatKnife.description>可搭配礼服的精致战斗刀，晶蓝刀锋泛着微弱分子振动，能如手术刀般轻松滑入装甲板缝隙。</BG_Weapon_QueenCombatKnife.description>
+  <BG_Weapon_QueenCombatKnife.tools.blade.label>刀刃</BG_Weapon_QueenCombatKnife.tools.blade.label>
+  <BG_Weapon_QueenCombatKnife.tools.point.label>尖端</BG_Weapon_QueenCombatKnife.tools.point.label>
+  <BG_Weapon_HighQueenShuriken.label>女皇级兔女郎手里剑</BG_Weapon_HighQueenShuriken.label>
+  <BG_Weapon_HighQueenShuriken.description>中心嵌红宝石的金镶投星，供女皇近卫使用。每对都经过精密配重，便于准确投向装甲缝隙。</BG_Weapon_HighQueenShuriken.description>
+  <BG_Weapon_HighQueenShuriken.tools.edge.label>刃缘</BG_Weapon_HighQueenShuriken.tools.edge.label>
+  <BG_Shuriken_HighQueen.label>女皇级兔女郎手里剑</BG_Shuriken_HighQueen.label>
+  <BG_Weapon_HighQueenCombatKnife.label>女皇级兔女郎战斗刀</BG_Weapon_HighQueenCombatKnife.label>
+  <BG_Weapon_HighQueenCombatKnife.description>镶金细刺匕首，柄头嵌有猩红宝石。宫廷装饰背后，是切开重甲也不令手腕减速的超致密锋刃。</BG_Weapon_HighQueenCombatKnife.description>
+  <BG_Weapon_HighQueenCombatKnife.tools.blade.label>刀刃</BG_Weapon_HighQueenCombatKnife.tools.blade.label>
+  <BG_Weapon_HighQueenCombatKnife.tools.point.label>尖端</BG_Weapon_HighQueenCombatKnife.tools.point.label>
+
+</LanguageData>

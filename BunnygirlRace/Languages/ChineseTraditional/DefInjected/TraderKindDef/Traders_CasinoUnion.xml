@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Trader_CasinoCaravan.label>賭場聯盟商隊</BG_Trader_CasinoCaravan.label>
+  <BG_Trader_UnionSettlement.label>賭場聯盟聚落</BG_Trader_UnionSettlement.label>
+  <BG_Trader_ChipTrader.label>籌碼商人</BG_Trader_ChipTrader.label>
+  <BG_Trader_UnionTributeCollector.label>聯盟貢品徵收員</BG_Trader_UnionTributeCollector.label>
+  <BG_Trader_SplinterChipTrader.label>黑市籌碼商</BG_Trader_SplinterChipTrader.label>
+
+</LanguageData>

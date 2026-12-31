@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== BUNNY EARS: head-slot accessory, 4 tech levels ===== -->
+  <!-- Overhead layer, dyeable via stuffCategories (Fabric/Leathery). -->
+  <!-- drawData: layer 95 (over hair) on east/south, layer 55 (behind hair, which is 62) on north. -->
+  <!-- renderSkipFlags BG_BunnyEars: the headband replaces the wearer's natural ears. -->
+
+  <!-- Noble (Medieval) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_NobleBunnyEars</defName>
+    <label>noble bunny ears</label>
+    <description>A satin bunny-ear headband finished with fine embroidery along the edges—the traditional hallmark of a noble casino house.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/NobleBunnyEars/NobleBunnyEars</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>0.5</Beauty>
+      <WorkToMake>3000</WorkToMake>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>160</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.2</Mass>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+      <Insulation_Cold>1</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.25</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/NobleBunnyEars/NobleBunnyEars</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>BG_BunnyEars</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NobleApparel</li>
+        <li>BunnyEars</li>
+      </tags>
+      <drawData>
+        <defaultData>
+          <layer>95</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>55</layer>
+        </dataNorth>
+      </drawData>
+    </apparel>
+  </ThingDef>
+
+  <!-- Royal (Industrial) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_RoyalBunnyEars</defName>
+    <label>royal bunny ears</label>
+    <description>A high-gloss bunny-ear headband accented with a miniature casino chip ornament, completing the crisp uniform of the main gaming floor.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/RoyalBunnyEars/RoyalBunnyEars</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>5000</WorkToMake>
+      <MaxHitPoints>80</MaxHitPoints>
+      <MarketValue>440</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.25</Mass>
+      <ArmorRating_Blunt>0.08</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.18</ArmorRating_Sharp>
+      <Insulation_Cold>2</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.25</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/RoyalBunnyEars/RoyalBunnyEars</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>BG_BunnyEars</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>RoyalApparel</li>
+        <li>BunnyEars</li>
+      </tags>
+      <drawData>
+        <defaultData>
+          <layer>95</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>55</layer>
+        </dataNorth>
+      </drawData>
+    </apparel>
+  </ThingDef>
+
+  <!-- Queen (Spacer) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_QueenBunnyEars</defName>
+    <label>queen bunny ears</label>
+    <description>A satin bunny-ear headband set with a band of cut crystal rhinestones that catch the lounge lights. Lightweight, glamorous, and reinforced just enough to turn a glancing blow on the VIP floor.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/QueenBunnyEars/QueenBunnyEars</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1.5</Beauty>
+      <WorkToMake>12000</WorkToMake>
+      <MaxHitPoints>110</MaxHitPoints>
+      <MarketValue>970</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.3</Mass>
+      <ArmorRating_Blunt>0.13</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.28</ArmorRating_Sharp>
+      <Insulation_Cold>3</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.25</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/QueenBunnyEars/QueenBunnyEars</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>BG_BunnyEars</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>QueenApparel</li>
+        <li>BunnyEars</li>
+      </tags>
+      <drawData>
+        <defaultData>
+          <layer>95</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>55</layer>
+        </dataNorth>
+      </drawData>
+    </apparel>
+  </ThingDef>
+
+  <!-- Empress (Ultra) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_HighQueenBunnyEars</defName>
+    <label>empress bunny ears</label>
+    <description>A bunny-ear headband wrought with metal filigree and set with faceted gems. Eltex threads in the lining hum with quiet psychic resonance, marking the wearer as one of the Empress's trusted inner circle.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/HighQueenBunnyEars/HighQueenBunnyEars</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>24000</WorkToMake>
+      <MaxHitPoints>140</MaxHitPoints>
+      <MarketValue>2150</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.3</Mass>
+      <ArmorRating_Blunt>0.17</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.32</ArmorRating_Sharp>
+      <Insulation_Cold>3</Insulation_Cold>
+      <PsychicSensitivity>0.10</PsychicSensitivity>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/HighQueenBunnyEars/HighQueenBunnyEars</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>BG_BunnyEars</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>HighQueenApparel</li>
+        <li>EltexApparel</li>
+        <li>BunnyEars</li>
+      </tags>
+      <drawData>
+        <defaultData>
+          <layer>95</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>55</layer>
+        </dataNorth>
+      </drawData>
+    </apparel>
+  </ThingDef>
+
+  <!-- Fake ears (Neolithic) — a costume headband anyone can wear; NOT in the race's apparel list, so humans can put it on.
+       Bunnygirls warm to non-bunnies wearing them (BG_OpinionOf_FakeEars) and the wearer feels cute (BG_Thought_FakeEarsCute). -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_FakeBunnyEars</defName>
+    <label>fake bunny ears</label>
+    <description>A cheap plastic headband with floppy rabbit ears. Anyone can wear it, although it offers no protection. Popular with casino tourists, and real bunnygirls tend to find it cute.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/FakeBunnyEars/FakeBunnyEars</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <techLevel>Neolithic</techLevel>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>0</Beauty>
+      <WorkToMake>800</WorkToMake>
+      <MaxHitPoints>40</MaxHitPoints>
+      <MarketValue>25</MarketValue>
+      <Mass>0.1</Mass>
+      <Flammability>1.0</Flammability>
+    </statBases>
+    <equippedStatOffsets>
+      <SocialImpact>0.03</SocialImpact>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <costStuffCount>10</costStuffCount>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/FakeBunnyEars/FakeBunnyEars</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>BG_BunnyEars</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyEarsFake</li>
+      </tags>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <drawData>
+        <defaultData>
+          <layer>95</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>55</layer>
+        </dataNorth>
+      </drawData>
+    </apparel>
+  </ThingDef>
+
+</Defs>

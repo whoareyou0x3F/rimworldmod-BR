@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Eltex is psychically active: bunny eltex apparel (tag EltexApparel) also speeds psyfocus gain while meditating,
+       and the eltex playing cards speed neural heat recovery, both by tier. A full empress eltex outfit (dress and
+       headwear) gives about what Biotech's psy-sensitive gene does (+0.1 each). -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[apparel/tags/li="EltexApparel" and apparel/tags/li="NobleApparel"]/equippedStatOffsets</xpath>
+    <value>
+      <MeditationFocusGain>0.03</MeditationFocusGain>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[apparel/tags/li="EltexApparel" and apparel/tags/li="RoyalApparel"]/equippedStatOffsets</xpath>
+    <value>
+      <MeditationFocusGain>0.04</MeditationFocusGain>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[apparel/tags/li="EltexApparel" and apparel/tags/li="QueenApparel"]/equippedStatOffsets</xpath>
+    <value>
+      <MeditationFocusGain>0.06</MeditationFocusGain>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[apparel/tags/li="EltexApparel" and apparel/tags/li="AngelicApparel"]/equippedStatOffsets</xpath>
+    <value>
+      <MeditationFocusGain>0.08</MeditationFocusGain>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[apparel/tags/li="EltexApparel" and apparel/tags/li="HighQueenApparel"]/equippedStatOffsets</xpath>
+    <value>
+      <MeditationFocusGain>0.10</MeditationFocusGain>
+    </value>
+  </Operation>
+
+  <!-- the eltex playing cards: neural heat recovery, for gun-kata casters -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="BG_Weapon_MedPlayingCard"]</xpath>
+    <value>
+      <equippedStatOffsets>
+        <PsychicEntropyRecoveryRate>0.04</PsychicEntropyRecoveryRate>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="BG_Weapon_RoyalPlayingCard"]</xpath>
+    <value>
+      <equippedStatOffsets>
+        <PsychicEntropyRecoveryRate>0.06</PsychicEntropyRecoveryRate>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="BG_Weapon_QueenPlayingCard"]</xpath>
+    <value>
+      <equippedStatOffsets>
+        <PsychicEntropyRecoveryRate>0.08</PsychicEntropyRecoveryRate>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="BG_Weapon_HighQueenPlayingCard"]</xpath>
+    <value>
+      <equippedStatOffsets>
+        <PsychicEntropyRecoveryRate>0.10</PsychicEntropyRecoveryRate>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+
+</Patch>

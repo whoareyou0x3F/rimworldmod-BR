@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Item_HackModuleNeo.label>作弊球套件</BG_Item_HackModuleNeo.label>
+  <BG_Item_HackModuleNeo.description>掌心大小的作弊套件，包括一颗灌铅象牙球和用于轮盘格挡的薄黄铜垫片。偷偷装进基础轮盘，可让接下来20次旋转偏向赌客。但手法太粗糙，无法骗过贵族级及更先进的机构。</BG_Item_HackModuleNeo.description>
+  <BG_Item_HackModuleNoble.label>贵族级轮盘作弊套件</BG_Item_HackModuleNoble.label>
+  <BG_Item_HackModuleNoble.description>一组隐藏感应磁铁与配重轮缘，专为鎏金贵族级轮盘打造。可悄悄让贵族级或基础轮盘接下来20次旋转偏向赌客。</BG_Item_HackModuleNoble.description>
+  <BG_Item_HackModuleRoyal.label>皇家级入侵模块</BG_Item_HackModuleRoyal.label>
+  <BG_Item_HackModuleRoyal.description>直接接入皇家级轮盘电机控制器的旁路电路板，通过微调转速，让球落入高派彩格位。可操纵皇家级及更低级轮盘的20次旋转。</BG_Item_HackModuleRoyal.description>
+  <BG_Item_HackModuleQueen.label>女王级入侵模块</BG_Item_HackModuleQueen.label>
+  <BG_Item_HackModuleQueen.description>玻璃钢制入侵模块，能关闭女王级轮盘的防篡改传感器，并实时计算球的轨迹。可操纵女王级及以下轮盘的20次黑筹码旋转。金筹码赌局采用量子加密，需要女皇级模块。</BG_Item_HackModuleQueen.description>
+  <BG_Item_HackModuleHighQueen.label>女皇级量子入侵模块</BG_Item_HackModuleHighQueen.label>
+  <BG_Item_HackModuleHighQueen.description>在球离开轨道前便改变轮盘行为的量子纠缠概率控制器。可使任意轮盘的20次旋转偏向赌客，包括金筹码赌局。</BG_Item_HackModuleHighQueen.description>
+
+</LanguageData>

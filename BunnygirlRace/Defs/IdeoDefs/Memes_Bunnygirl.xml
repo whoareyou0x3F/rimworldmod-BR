@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- "The Faith of the House" (PLANNING.md -> Religion / Ideoligion): two memes, the rest precepts. Both memes belong
+       to the bunnygirl factions only (factionWhitelist; the editor checks it against the player faction), and those
+       factions always take them (FactionDef requiredMemes). Meme and ritual icons: tools/faith_icons.py. -->
+
+  <MemeDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Meme_House</defName>
+    <label>the House</label>
+    <description>Fortune is a living thing, and the casino is her temple. Lady Luck smiles on those who play, and the house always wins. Gambling is prayer; the high dealer reads her will at the tables.</description>
+    <category>Structure</category>
+    <iconPath>UI/Icons/Faith/BG_Meme_House</iconPath>
+    <impact>0</impact>
+    <worshipRoomLabel>casino hall</worshipRoomLabel>
+    <deityCount>1</deityCount>
+    <!-- each ideoligion takes a deity none of the others has: one per bunnygirl faction and plenty to spare -->
+    <fixedDeityNameTypes>
+      <li><name>Lady Luck</name><type>goddess of fortune</type></li>
+      <li><name>Fortuna</name><type>goddess of chance</type></li>
+      <li><name>the Golden Hare</name><type>spirit of the winning streak</type></li>
+      <li><name>Madame Chance</name><type>mistress of the wheel</type></li>
+      <li><name>the Lucky Seven</name><type>patron of the jackpot</type></li>
+      <li><name>the Silver Moon Rabbit</name><type>guardian of the night tables</type></li>
+      <li><name>Queen of Hearts</name><type>goddess of charm</type></li>
+      <li><name>the Dealer Eternal</name><type>keeper of the house</type></li>
+    </fixedDeityNameTypes>
+    <factionWhitelist>
+      <li>BG_Faction_CasinoUnion</li>
+      <li>BG_Faction_SplinterGang</li>
+      <li>BG_PlayerFaction_CasinoSurvivors</li>
+    </factionWhitelist>
+    <requireOne>
+      <li>
+        <li>BG_Gambling_Respected</li>
+        <li>BG_Gambling_Sacred</li>
+      </li>
+    </requireOne>
+    <generalRules>
+      <rulesStrings>
+        <li>memeHyphenPrefix->luck</li>
+        <li>memeHyphenPrefix->fortune</li>
+        <li>memeCreed->house</li>
+        <li>memeAdjective->lucky</li>
+        <li>memeAdjective->golden</li>
+        <li>memeConcept->fortune</li>
+        <li>memeConcept->the house</li>
+        <li>memeConcept->the wheel</li>
+        <li>memeLeaderNoun(p=4)->dealer</li>
+        <li>memeLeaderNoun->croupier</li>
+        <li>memeLeaderAdjective(p=4)->high</li>
+        <li>memeLeaderAdjective->golden</li>
+        <li>memeMoralist(p=4)->sister</li>
+        <li>memeMoralist->confessor</li>
+      </rulesStrings>
+    </generalRules>
+    <descriptionMaker>
+      <patterns>
+        <li><def>TheistMyth</def></li>
+        <li><def>TheistFounder</def></li>
+      </patterns>
+      <constants>
+        <li><key>structure_theist</key><value>true</value></li>
+        <li><key>structure_theistAbstract</key><value>true</value></li>
+      </constants>
+    </descriptionMaker>
+    <symbolPacks>
+      <li>
+        <ideoName>Faith of the House</ideoName>
+        <theme>fortune</theme>
+        <adjective>lucky</adjective>
+        <member>player</member>
+      </li>
+      <li>
+        <ideoName>Church of Lady Luck</ideoName>
+        <theme>luck</theme>
+        <adjective>fortunate</adjective>
+        <member>gambler</member>
+      </li>
+    </symbolPacks>
+  </MemeDef>
+
+  <MemeDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Meme_Club</defName>
+    <label>the club</label>
+    <description>Serving others well is devotion. A hostess's charm is a gift of fortune, and every guest who leaves happy carries luck back into the world. The club is never closed, and a guest is never harmed.</description>
+    <iconPath>UI/Icons/Faith/BG_Meme_Club</iconPath>
+    <groupDef>Misc</groupDef>
+    <impact>1</impact>
+    <renderOrder>300</renderOrder>
+    <factionWhitelist>
+      <li>BG_Faction_CasinoUnion</li>
+      <li>BG_Faction_SplinterGang</li>
+      <li>BG_PlayerFaction_CasinoSurvivors</li>
+    </factionWhitelist>
+    <requireOne>
+      <li>
+        <li>BG_HostessWork_Honorable</li>
+        <li>BG_HostessWork_Sacred</li>
+      </li>
+      <li>
+        <li>BG_Guests_Respected</li>
+        <li>BG_Guests_Sacred</li>
+      </li>
+    </requireOne>
+    <generalRules>
+      <rulesStrings>
+        <li>memeCreed->club</li>
+        <li>memeAdjective->charming</li>
+        <li>memeAdjective->gracious</li>
+        <li>memeConcept->hospitality</li>
+        <li>memeConcept->the club</li>
+        <li>memeConcept->champagne</li>
+        <li>memeHyphenPrefix->club</li>
+        <li>memeLeaderNoun->host</li>
+        <li>memeMoralist->sister</li>
+      </rulesStrings>
+    </generalRules>
+  </MemeDef>
+
+</Defs>

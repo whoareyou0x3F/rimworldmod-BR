@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Faction_CasinoUnion.label>兔女郎赌场联盟</BG_Faction_CasinoUnion.label>
+  <BG_Faction_CasinoUnion.leaderTitle>赌场女王</BG_Faction_CasinoUnion.leaderTitle>
+  <BG_Faction_CasinoUnion.royalFavorLabel>联盟荣誉</BG_Faction_CasinoUnion.royalFavorLabel>
+  <BG_Faction_CasinoUnion.pawnSingular>赌场干员</BG_Faction_CasinoUnion.pawnSingular>
+  <BG_Faction_CasinoUnion.pawnsPlural>赌场干员们</BG_Faction_CasinoUnion.pawnsPlural>
+  <BG_Faction_CasinoUnion.description>由兔女郎经营的赌场网络，从超科技博彩企业的废墟中重建而来。联盟买卖奢侈品、定制服装、武器和新鲜胡萝卜，也经营赛马。待客很周到，但欠债不还，自会有武装员工上门。</BG_Faction_CasinoUnion.description>
+  <BG_Faction_SplinterGang.label>斯普林特兔帮</BG_Faction_SplinterGang.label>
+  <BG_Faction_SplinterGang.pawnSingular>斯普林特兔帮成员</BG_Faction_SplinterGang.pawnSingular>
+  <BG_Faction_SplinterGang.pawnsPlural>斯普林特兔帮成员们</BG_Faction_SplinterGang.pawnsPlural>
+  <BG_Faction_SplinterGang.description>旧企业倒闭时洗劫金库离去的荷官、打手和其他员工。如今靠袭击联盟商队、向边境聚落勒索过活。有些人早就在赌桌上捞油水，也有人是停薪后才转去抢劫。</BG_Faction_SplinterGang.description>
+  <BG_Faction_CasinoUnion.messageDefendersAttacking>来自{1}的{0}正在攻击你的{2}。</BG_Faction_CasinoUnion.messageDefendersAttacking>
+  <BG_Faction_SplinterGang.messageDefendersAttacking>来自{1}的{0}正在攻击你的{2}。</BG_Faction_SplinterGang.messageDefendersAttacking>
+  <BG_Faction_SplinterGang.leaderTitle>帮主</BG_Faction_SplinterGang.leaderTitle>
+  <BG_PlayerFaction_CasinoSurvivors.label>赌场幸存者</BG_PlayerFaction_CasinoSurvivors.label>
+  <BG_PlayerFaction_CasinoSurvivors.description>来自一座陷落联盟赌场的兔女郎幸存者，押上最后的筹码，决心从灰烬中重建家园。</BG_PlayerFaction_CasinoSurvivors.description>
+  <BG_PlayerFaction_CasinoSurvivors.pawnSingular>兔女郎</BG_PlayerFaction_CasinoSurvivors.pawnSingular>
+  <BG_PlayerFaction_CasinoSurvivors.pawnsPlural>兔女郎们</BG_PlayerFaction_CasinoSurvivors.pawnsPlural>
+  <BG_Faction_SplinterGang.royalFavorLabel>兔帮声望</BG_Faction_SplinterGang.royalFavorLabel>
+
+</LanguageData>

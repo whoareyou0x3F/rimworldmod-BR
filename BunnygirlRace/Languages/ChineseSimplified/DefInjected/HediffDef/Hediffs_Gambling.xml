@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_GamblingHabit.label>赌博习惯</BG_GamblingHabit.label>
+  <BG_GamblingHabit.description>反复赌博养成的习惯。习惯越深，一晚好运就越容易诱发成瘾。远离赌桌后会逐渐减轻。</BG_GamblingHabit.description>
+  <BG_GamblingHabit.stages.0.label>偶尔娱乐</BG_GamblingHabit.stages.0.label>
+  <BG_GamblingHabit.stages.1.label>常客</BG_GamblingHabit.stages.1.label>
+  <BG_GamblingHabit.stages.2.label>沉迷</BG_GamblingHabit.stages.2.label>
+  <BG_GamblingAddiction.label>赌博成瘾</BG_GamblingAddiction.label>
+  <BG_GamblingAddiction.description>无法克制的赌博需求。不赌就烦躁、难以集中精神，也可能挑起争斗。需要长期远离赌桌才能恢复。</BG_GamblingAddiction.description>
+  <BG_GamblingAddiction.stages.1.label>戒断</BG_GamblingAddiction.stages.1.label>
+
+</LanguageData>

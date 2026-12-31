@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== Bunnygirl psycasts (Royalty): idol, maid and gun-kata, one or two per level ===== -->
+  <!-- Balanced against vanilla: combat psycasts cost neural heat like vanilla's of their level; the mood ones
+       (wink, tea time, encore) cost psyfocus like vanilla's word psycasts, so they don't stack into a free
+       permanent mood bonus (all three together: +17 mood for about 0.4 psyfocus a day). -->
+  <!-- XML only: vanilla ability effects (give hediff, stun) and psycast buff hediffs (PsycastHediffBase: timed, scaled
+       by psychic sensitivity). Learned like any psycast (psylink level-ups, psytrainers). The icons are vanilla
+       placeholders. -->
+
+  <!-- L1 idol: wink - one ally feels adored -->
+  <AbilityDef ParentName="PsycastBase">
+    <defName>BG_Psycast_Wink</defName>
+    <label>wink</label>
+    <description>Give the target a psychic impression of personal affection. Their mood and social confidence improve for one day.\n\nFloor bunnies of the old Grand Casino learned it on their first night: a wink across a crowded hall that told a nervous guest they were welcome. The Union still calls it the house's first gift.</description>
+    <level>1</level>
+    <iconPath>UI/Abilities/Beckon</iconPath>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>8</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.05</Ability_PsyfocusCost>
+      <Ability_Duration>1000</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.25</warmupTime>
+      <range>24.9</range>
+      <targetParams>
+        <canTargetSelf>False</canTargetSelf>
+        <canTargetAnimals>False</canTargetAnimals>
+        <canTargetMechs>False</canTargetMechs>
+        <neverTargetHostileFaction>True</neverTargetHostileFaction>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <hediffDef>BG_Psy_Winked</hediffDef>
+        <durationMultiplier>PsychicSensitivity</durationMultiplier>
+        <psychic>True</psychic>
+        <replaceExisting>True</replaceExisting>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <!-- L2 gun-kata: kata stance - an ally aims fast and true -->
+  <AbilityDef ParentName="PsycastBase">
+    <defName>BG_Psycast_KataStance</defName>
+    <label>gun kata stance</label>
+    <description>Imprint gun-kata movements on an ally's motor cortex. For a short time, aiming takes roughly a third less time and shots become more accurate.\n\nCasino security drilled gun kata in the back halls between shifts, and the corporation's psychic trainers learned to press the forms straight into a partner's muscles. Many floor bunnies kept up the drill after the collapse.</description>
+    <level>2</level>
+    <iconPath>UI/Abilities/Skip</iconPath>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>15</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.02</Ability_PsyfocusCost>
+      <Ability_Duration>45</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.25</warmupTime>
+      <range>24.9</range>
+      <targetParams>
+        <canTargetSelf>True</canTargetSelf>
+        <canTargetAnimals>False</canTargetAnimals>
+        <neverTargetHostileFaction>True</neverTargetHostileFaction>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <hediffDef>BG_Psy_KataStance</hediffDef>
+        <durationMultiplier>PsychicSensitivity</durationMultiplier>
+        <psychic>True</psychic>
+        <replaceExisting>True</replaceExisting>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <!-- L3 maid: painkiller kiss - soothes one person (jirai-kei: sweet, a little clingy) -->
+  <AbilityDef ParentName="PsycastBase">
+    <defName>BG_Psycast_PainkillerKiss</defName>
+    <label>painkiller kiss</label>
+    <description>A psychic kiss on the forehead leaves the target calm and comforted. For six hours, pain is dulled and fatigue builds more slowly.\n\nBorn among the jirai-kei bunnies of the casino's last years, who soothed coworkers worn out by double shifts. The Union calls it unprofessional; no bunny has stopped using it.</description>
+    <level>3</level>
+    <iconPath>UI/Abilities/Painblock</iconPath>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>10</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.12</Ability_PsyfocusCost>
+      <Ability_Duration>250</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.5</warmupTime>
+      <range>24.9</range>
+      <targetParams>
+        <canTargetSelf>True</canTargetSelf>
+        <canTargetAnimals>False</canTargetAnimals>
+        <canTargetMechs>False</canTargetMechs>
+        <neverTargetHostileFaction>True</neverTargetHostileFaction>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <hediffDef>BG_Psy_PainkillerKiss</hediffDef>
+        <durationMultiplier>PsychicSensitivity</durationMultiplier>
+        <psychic>True</psychic>
+        <replaceExisting>True</replaceExisting>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <!-- L3 idol: spotlight - everyone at the target point is dazzled (stunned), friend or foe -->
+  <AbilityDef ParentName="PsycastBase">
+    <defName>BG_Psycast_Spotlight</defName>
+    <label>spotlight</label>
+    <description>Focus a bright psychic light on the target point. Everyone caught in it is briefly dazzled and unable to move.\n\nStage bunnies opened every show by flooding the hall with light. The psychic version was first used when robbers burst in mid-performance: they froze in the glare, and security did the rest.</description>
+    <level>3</level>
+    <iconPath>UI/Abilities/BlindingPulse</iconPath>
+    <writeCombatLog>True</writeCombatLog>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>28</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.02</Ability_PsyfocusCost>
+      <Ability_Duration>3</Ability_Duration>
+      <Ability_EffectRadius>2.9</Ability_EffectRadius>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.5</warmupTime>
+      <range>24.9</range>
+      <targetParams>
+        <canTargetSelf>False</canTargetSelf>
+        <canTargetAnimals>True</canTargetAnimals>
+        <canTargetLocations>True</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityEffectWithDuration">
+        <compClass>CompAbilityEffect_Stun</compClass>
+        <durationMultiplier>PsychicSensitivity</durationMultiplier>
+        <psychic>True</psychic>
+        <goodwillImpact>-15</goodwillImpact>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <!-- L4 idol: encore - a crowd of allies cheers up -->
+  <AbilityDef ParentName="PsycastBase">
+    <defName>BG_Psycast_Encore</defName>
+    <label>encore</label>
+    <description>Give nearby allies the feeling of a standing ovation. Their mood and composure improve for one day. A period of low spirits follows when the effect ends.\n\nThe roar of a full hall, remembered and passed on. Old headliners share the feeling of a standing ovation with their friends, and the quiet afterwards hurts as much as it did backstage.</description>
+    <level>4</level>
+    <iconPath>UI/Abilities/SolarPinhole</iconPath>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>25</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.25</Ability_PsyfocusCost>
+      <Ability_Duration>1000</Ability_Duration>
+      <Ability_EffectRadius>5.9</Ability_EffectRadius>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1</warmupTime>
+      <range>24.9</range>
+      <targetParams>
+        <canTargetSelf>True</canTargetSelf>
+        <canTargetAnimals>False</canTargetAnimals>
+        <canTargetMechs>False</canTargetMechs>
+        <canTargetLocations>True</canTargetLocations>
+        <neverTargetHostileFaction>True</neverTargetHostileFaction>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <hediffDef>BG_Psy_Encore</hediffDef>
+        <durationMultiplier>PsychicSensitivity</durationMultiplier>
+        <psychic>True</psychic>
+        <replaceExisting>True</replaceExisting>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <!-- L5 gun-kata: bullet reading - an ally reads every shot coming -->
+  <AbilityDef ParentName="PsycastBase">
+    <defName>BG_Psycast_BulletReading</defName>
+    <label>bullet reading</label>
+    <description>Allow an ally to perceive incoming bullets and blades just before they strike. For a few moments, most damage is avoided and melee attacks are easier to evade.\n\nHigh-roller croupiers trained to read a dealer's hand before the cards fell. A few learned to read a gun muzzle the same way, and the trick spread among the bunnies who survived the creditors' raids.</description>
+    <level>5</level>
+    <iconPath>UI/Abilities/BulletShield</iconPath>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>38</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.03</Ability_PsyfocusCost>
+      <Ability_Duration>25</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <warmupTime>0.25</warmupTime>
+      <range>24.9</range>
+      <targetParams>
+        <canTargetSelf>True</canTargetSelf>
+        <canTargetAnimals>False</canTargetAnimals>
+        <neverTargetHostileFaction>True</neverTargetHostileFaction>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <hediffDef>BG_Psy_BulletReading</hediffDef>
+        <durationMultiplier>PsychicSensitivity</durationMultiplier>
+        <psychic>True</psychic>
+        <replaceExisting>True</replaceExisting>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <!-- L6 idol: center stage - every ally around fights like the star of the show -->
+  <AbilityDef ParentName="PsycastBase">
+    <defName>BG_Psycast_CenterStage</defName>
+    <label>center stage</label>
+    <description>Put allies near the target point into a heightened psychic state. They move faster, fight more accurately and feel less pain for a short time. Physical and emotional exhaustion follows once the effect ends.\n\nThe finale of the Grand Casino's last great show, when the House Queen called every bunny onto the stage. Union elders teach it only to those who hold a title, and call the exhaustion afterwards the price of the spotlight.</description>
+    <level>6</level>
+    <iconPath>UI/Abilities/Invisibility</iconPath>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <statBases>
+      <Ability_EntropyGain>58</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.05</Ability_PsyfocusCost>
+      <Ability_Duration>45</Ability_Duration>
+      <Ability_EffectRadius>7.9</Ability_EffectRadius>
+    </statBases>
+    <verbProperties>
+      <warmupTime>1</warmupTime>
+      <range>24.9</range>
+      <targetParams>
+        <canTargetSelf>True</canTargetSelf>
+        <canTargetAnimals>True</canTargetAnimals>
+        <canTargetLocations>True</canTargetLocations>
+        <neverTargetHostileFaction>True</neverTargetHostileFaction>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <hediffDef>BG_Psy_CenterStage</hediffDef>
+        <durationMultiplier>PsychicSensitivity</durationMultiplier>
+        <psychic>True</psychic>
+        <replaceExisting>True</replaceExisting>
+      </li>
+      <li Class="CompProperties_AbilityFleckOnTarget">
+        <fleckDef>PsycastPsychicEffect</fleckDef>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <!-- ===== the buffs ===== -->
+  <HediffDef ParentName="PsycastHediffBase">
+    <defName>BG_Psy_Winked</defName>
+    <label>winked at</label>
+    <description>The lingering impression of a bunnygirl's affectionate wink has improved this person's mood and confidence.</description>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <statOffsets>
+          <SocialImpact>0.10</SocialImpact>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PsycastHediffBase">
+    <defName>BG_Psy_KataStance</defName>
+    <label>gun kata stance</label>
+    <description>Psychically imprinted movements reduce aiming time by roughly a third and improve shooting accuracy.</description>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <statFactors>
+          <AimingDelayFactor>0.65</AimingDelayFactor>
+        </statFactors>
+        <statOffsets>
+          <ShootingAccuracyPawn>5</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PsycastHediffBase">
+    <defName>BG_Psy_PainkillerKiss</defName>
+    <label>painkiller kiss</label>
+    <description>A psychic sense of comfort dulls pain and slows fatigue.</description>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <painFactor>0.6</painFactor>
+        <restFallFactor>0.5</restFallFactor>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PsycastHediffBase">
+    <defName>BG_Psy_Encore</defName>
+    <label>encore</label>
+    <description>Riding the electric afterglow of a showstopping performance: spirits soaring and nerves steady against the grind.</description>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="BunnygirlRace.HediffCompProperties_ThoughtOnExpire">
+        <thought>BG_Thought_BackstageEmptiness</thought>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MentalBreakThreshold>-0.05</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PsycastHediffBase">
+    <defName>BG_Psy_BulletReading</defName>
+    <label>bullet reading</label>
+    <description>Incoming attacks can be sensed just before they land, giving this person time to move aside.</description>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <statFactors>
+          <IncomingDamageFactor>0.5</IncomingDamageFactor>
+        </statFactors>
+        <statOffsets>
+          <MeleeDodgeChance>20</MeleeDodgeChance>
+          <MoveSpeed>0.5</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="PsycastHediffBase">
+    <defName>BG_Psy_CenterStage</defName>
+    <label>center stage</label>
+    <description>Psychic exhilaration improves movement and combat performance while suppressing pain.</description>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="BunnygirlRace.HediffCompProperties_ThoughtOnExpire">
+        <thought>BG_Thought_BackstageEmptiness</thought>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statFactors>
+          <AimingDelayFactor>0.75</AimingDelayFactor>
+        </statFactors>
+        <statOffsets>
+          <ShootingAccuracyPawn>10</ShootingAccuracyPawn>
+          <MeleeHitChance>4</MeleeHitChance>
+          <MoveSpeed>0.5</MoveSpeed>
+          <PainShockThreshold>0.20</PainShockThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ===== the moods (while the buff lasts) ===== -->
+  <ThoughtDef>
+    <defName>BG_Thought_PsyWinked</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>BG_Psy_Winked</hediff>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <label>winked at</label>
+        <description>She winked at me from across the room. I'm still smiling about it.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>BG_Thought_PsyPainkillerKiss</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>BG_Psy_PainkillerKiss</hediff>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <label>painkiller kiss</label>
+        <description>The pain eased after she kissed my forehead. It feels good to be looked after.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>BG_Thought_PsyEncore</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>BG_Psy_Encore</hediff>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <label>encore!</label>
+        <description>I can still hear the music. I feel like I could finish this shift and dance a little more.</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- after encore or center stage: the empty stage (HediffComp_ThoughtOnExpire, PsycastAftermath.cs) -->
+  <ThoughtDef>
+    <defName>BG_Thought_BackstageEmptiness</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>0.5</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>backstage emptiness</label>
+        <description>It's quiet now. I miss the applause more than I thought I would.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

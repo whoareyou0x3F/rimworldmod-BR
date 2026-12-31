@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Back hair (BackHair.cs): a second hair layer behind the body, for hairstyles with a "_back" sprite. It hangs off
+       the head like the hair (so it follows the head offset, body type and crawling) but draws under the body (layer
+       -3: below the body at 0 and the tail at -2), so long hair falls behind the shoulders, arms and back instead of
+       over them. A tall back sprite (512 x 1024) gets a mesh twice as tall, for hair longer than the hair grid.
+       Facing north it draws just under the hair (61), over the body, and only for styles with a _back_north sprite.
+       Hidden with the hair under headgear.
+       Hair locks: the locks in front of the shoulders, facing north only (a "_locks_north" sprite), always under the
+       body, so the shoulders cover them from behind. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/PawnRenderTreeDef[defName="Humanlike"]/root/children/li[tagDef="Head"]/children</xpath>
+    <value>
+      <li>
+        <debugLabel>Back hair</debugLabel>
+        <nodeClass>BunnygirlRace.PawnRenderNode_BackHair</nodeClass>
+        <workerClass>BunnygirlRace.PawnRenderNodeWorker_BackHair</workerClass>
+        <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        <colorType>Hair</colorType>
+        <skipFlag>Hair</skipFlag>
+        <baseLayer>-3</baseLayer>
+        <drawData>
+          <defaultData>
+            <layer>-3</layer>
+          </defaultData>
+          <dataNorth>
+            <layer>61</layer>
+          </dataNorth>
+        </drawData>
+      </li>
+      <li>
+        <debugLabel>Hair locks</debugLabel>
+        <nodeClass>BunnygirlRace.PawnRenderNode_HairLocks</nodeClass>
+        <workerClass>BunnygirlRace.PawnRenderNodeWorker_HairLocks</workerClass>
+        <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        <colorType>Hair</colorType>
+        <skipFlag>Hair</skipFlag>
+        <baseLayer>-3</baseLayer>
+        <drawData>
+          <defaultData>
+            <layer>-3</layer>
+          </defaultData>
+        </drawData>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

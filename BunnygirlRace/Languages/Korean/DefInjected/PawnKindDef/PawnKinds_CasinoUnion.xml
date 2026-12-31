@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Pawn_Dealer_Medieval.label>카지노 딜러</BG_Pawn_Dealer_Medieval.label>
+  <BG_Pawn_Maid_Medieval.label>카지노 메이드</BG_Pawn_Maid_Medieval.label>
+  <BG_Pawn_Guard_Industrial.label>카지노 경비원</BG_Pawn_Guard_Industrial.label>
+  <BG_Pawn_Porter_Industrial.label>카지노 짐꾼</BG_Pawn_Porter_Industrial.label>
+  <BG_Pawn_PitBoss_Spacer.label>피트 보스</BG_Pawn_PitBoss_Spacer.label>
+  <BG_Pawn_Queen_Ultra.label>하우스 퀸</BG_Pawn_Queen_Ultra.label>
+  <BG_Pawn_Broker.label>카지노 브로커</BG_Pawn_Broker.label>
+
+  <BG_Pawn_Colonist.label>바니걸 정착민</BG_Pawn_Colonist.label>
+
+</LanguageData>

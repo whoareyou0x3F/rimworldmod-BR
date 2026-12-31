@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Casino Union quests (Source/BunnygirlRaceMod/UnionQuests.cs). The Union is a Royalty title faction, so their
+       rewards (like those of any vanilla quest the Union asks for) can be Union honor. -->
+
+  <!-- The House Queen asks the colony to burn out a Splinter Bunny Gang camp: vanilla bandit camp, Union asker. -->
+  <QuestScriptDef>
+    <defName>BG_Quest_SplinterCamp</defName>
+    <rootSelectionWeight>0.7</rootSelectionWeight>
+    <rootMinPoints>350</rootMinPoints>
+    <expireDaysRange>4~8</expireDaysRange>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->The [splinter] [camp]</li>
+        <li>questName->[asker_nameDef] and the [camp]</li>
+        <li>questName->Settling the [debt]</li>
+        <li>camp->Den</li>
+        <li>camp->Hideout</li>
+        <li>camp->Back Alley</li>
+        <li>camp->Card Den</li>
+        <li>splinter->Splinter</li>
+        <li>splinter->Turncoat</li>
+        <li>splinter->Card Shark</li>
+        <li>splinter->Loan Shark</li>
+        <li>debt->Old Debt</li>
+        <li>debt->House Debt</li>
+        <li>debt->Marker</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has reached out on a private frequency.\n\nOn the night the old conglomerate went under, a pack of turncoat staff cracked the vaults and bolted into the dark. They style themselves [siteFaction_name] now, operating out of a fortified den near [map_definite] to bushwhack Union caravans and hawk stolen House marker books to the highest bidder.\n\n[asker_nameDef] wants the debt settled in blood and smoke: wipe out every outlaw and turret at the site. According to [asker_label], [sitePart0_description].</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <root Class="QuestNode_Sequence">
+      <nodes>
+        <li Class="QuestNode_SubScript">
+          <def>Util_RandomizePointsChallengeRating</def>
+          <parms>
+            <pointsFactorTwoStar>1.5</pointsFactorTwoStar>
+            <pointsFactorThreeStar>2</pointsFactorThreeStar>
+          </parms>
+        </li>
+        <li Class="QuestNode_SubScript">
+          <def>Util_AdjustPointsForDistantFight</def>
+        </li>
+
+        <li Class="QuestNode_GetMap" />
+
+        <!-- asker: the House Queen; site: a Splinter Bunny Gang bandit camp -->
+        <li Class="BunnygirlRace.QuestNode_BG_UnionAsker">
+          <splinterCamp>true</splinterCamp>
+        </li>
+
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>siteTile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+        </li>
+
+        <li Class="QuestNode_GetDefaultSitePartsParams">
+          <tile>$siteTile</tile>
+          <faction>$siteFaction</faction>
+          <sitePartDefs>$sitePartDefs</sitePartDefs>
+          <storeSitePartsParamsAs>sitePartsParams</storeSitePartsParamsAs>
+        </li>
+
+        <li Class="QuestNode_GetSiteThreatPoints">
+          <storeAs>sitePoints</storeAs>
+          <sitePartsParams>$sitePartsParams</sitePartsParams>
+        </li>
+        <li Class="QuestNode_SubScript">
+          <def>Util_GetDefaultRewardValueFromPoints</def>
+          <parms>
+            <points>$sitePoints</points>
+          </parms>
+        </li>
+        <li Class="QuestNode_Multiply">
+          <value1>$rewardValue</value1>
+          <value2>1.75</value2>
+          <storeAs>rewardValue</storeAs>
+        </li>
+
+        <li Class="QuestNode_SubScript">
+          <def>Util_GenerateSite</def>
+        </li>
+
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$site</worldObjects>
+        </li>
+
+        <li Class="QuestNode_WorldObjectTimeout">
+          <worldObject>$site</worldObject>
+          <isQuestTimeout>true</isQuestTimeout>
+          <delayTicks>$(randInt(12,28)*60000)</delayTicks>
+          <inSignalDisable>site.MapGenerated</inSignalDisable>
+          <destroyOnCleanup>true</destroyOnCleanup>
+          <node Class="QuestNode_Sequence">
+            <nodes>
+              <li Class="QuestNode_Letter">
+                <label TKey="LetterLabelQuestExpired">Quest expired: [resolvedQuestName]</label>
+                <text TKey="LetterTextQuestExpired">The outlaws folded their tents and slipped away to fresh hunting grounds. The quest [resolvedQuestName] has expired.</text>
+              </li>
+              <li Class="QuestNode_End">
+                <outcome>Fail</outcome>
+              </li>
+            </nodes>
+          </node>
+        </li>
+
+        <li Class="QuestNode_Signal">
+          <inSignal>site.Destroyed</inSignal>
+          <node Class="QuestNode_Sequence">
+            <nodes>
+              <li Class="QuestNode_Letter">
+                <label TKey="LetterLabelQuestFailed">Quest failed: [resolvedQuestName]</label>
+                <text TKey="LetterTextQuestFailed">Tipped off to our approach, the gang scattered into the brush. The quest [resolvedQuestName] has ended.</text>
+              </li>
+              <li Class="QuestNode_End">
+                <outcome>Fail</outcome>
+              </li>
+            </nodes>
+          </node>
+        </li>
+
+        <li Class="QuestNode_Signal">
+          <inSignal>site.AllEnemiesDefeated</inSignal>
+          <node Class="QuestNode_Sequence">
+            <nodes>
+              <li Class="QuestNode_Notify_PlayerRaidedSomeone">
+                <getRaidersFromMapParent>$site</getRaidersFromMapParent>
+              </li>
+              <li Class="QuestNode_GiveRewards">
+                <parms>
+                  <allowGoodwill>true</allowGoodwill>
+                  <allowRoyalFavor>true</allowRoyalFavor>
+                  <chosenPawnSignal>ChosenPawnForReward</chosenPawnSignal>
+                </parms>
+                <addCampLootReward>true</addCampLootReward>
+                <customLetterLabel TKey="LetterLabelPaymentArrived">Payment arrived</customLetterLabel>
+                <customLetterText TKey="LetterTextPaymentArrived">The Splinter den is nothing but ashes, and the House's ledger is balanced.\n\nYour payout from [asker_faction_name] has arrived.</customLetterText>
+                <nodeIfChosenPawnSignalUsed Class="QuestNode_Letter">
+                  <letterDef>ChoosePawn</letterDef>
+                  <label TKey="LetterLabelFavorReceiver">[asker_faction_royalFavorLabel]</label>
+                  <text TKey="LetterTextFavorReceiver">These colonists settled the House's score in the quest [resolvedQuestName]. [asker_definite] asks whose name should be inscribed for the [royalFavorReward_amount] [asker_faction_royalFavorLabel] earned today.</text>
+                  <useColonistsOnMap>$site</useColonistsOnMap>
+                  <chosenPawnSignal>ChosenPawnForReward</chosenPawnSignal>
+                </nodeIfChosenPawnSignalUsed>
+              </li>
+            </nodes>
+          </node>
+        </li>
+        <li Class="QuestNode_End">
+          <inSignal>site.AllEnemiesDefeated</inSignal>
+          <outcome>Success</outcome>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+  <!-- A Union courier shuttle crash-lands with the gang on its tail; hold out until the rescue shuttle. -->
+  <QuestScriptDef>
+    <defName>BG_Quest_UnionCourier</defName>
+    <rootSelectionWeight>0.6</rootSelectionWeight>
+    <rootMinPoints>150</rootMinPoints>
+    <expireDaysRange>0.4~0.6</expireDaysRange>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->[courier] [down]</li>
+        <li>questName->[asker_nameDef]'s [ledger]</li>
+        <li>questName->The [ledger] Run</li>
+        <li>courier->Courier</li>
+        <li>courier->Chip Run</li>
+        <li>courier->Union Shuttle</li>
+        <li>down->Down</li>
+        <li>down->Crash</li>
+        <li>down->Emergency</li>
+        <li>ledger->House Ledgers</li>
+        <li>ledger->Queen's Satchel</li>
+        <li>ledger->Marker Book</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionAndNameRules>
+      <rulesStrings>
+        <li>pawnLabel->Union bunny</li>
+        <li>pawnLabelPlural->Union bunnies</li>
+      </rulesStrings>
+    </questDescriptionAndNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>pawnLabelSingleOrPlural(civilians_count==1)-&gt;[pawnLabel]</li>
+        <li>pawnLabelSingleOrPlural(civilians_count&gt;=2)-&gt;[pawnLabelPlural]</li>
+        <li>questDescription-&gt;A Casino Union courier shuttle has taken flak across its engines and is looking for a place to set down. Its courier, [asker_nameDef], carries the House Queen's sealed ledgers—the old debts and markers the Union salvaged when the Grand Casino fell—and is requesting emergency clearance at [map_definite].\n\n[enemyFaction_pawnsPlural] from [enemyFaction_name] are tracking the smoke trail for those ledgers and will hit the crash site in force. You must hold the line around the bunnies.\n\nAboard the shuttle are [asker_nameDef][andOtherCivilians] and [soldierCountKinds]. The courier [andCivilians] must make it out alive, though the [soldiers0_kindPlural] are expendable if the fighting gets ugly.\n\nAfter [rescueDelay_duration], a Union extraction shuttle will touch down for the survivors. Get them all aboard within [leaveDelay_duration].</li>
+        <li>andOtherCivilians(civilians_count==1)-&gt;</li>
+        <li>andOtherCivilians(civilians_count==2)-&gt;, another [pawnLabel],</li>
+        <li>andOtherCivilians(civilians_count&gt;=3)-&gt;, [civilianCountMinusOne] other [pawnLabelSingleOrPlural],</li>
+        <li>andCivilians(civilians_count==1)-&gt;</li>
+        <li>andCivilians(civilians_count==2)-&gt;and [pawnLabel]</li>
+        <li>andCivilians(civilians_count&gt;=3)-&gt;and [pawnLabelPlural]</li>
+        <li>soldierCountKinds(soldiers_count==1)-&gt;[soldiers_count] [soldiers0_kind]</li>
+        <li>soldierCountKinds(soldiers_count&gt;1)-&gt;[soldiers_count] [soldiers0_kindPlural]</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questContentRules>
+      <rulesStrings>
+        <li>failLetterEndingCommon-&gt;You have failed the quest '[resolvedQuestName]'.</li>
+        <li>successLetterEndingCommon-&gt;You have completed the quest '[resolvedQuestName]'.</li>
+        <li>goodwillSomeCiviliansLost-&gt;Not all of the [pawnLabelPlural] made it out. Your standing with [asker_faction_name] has suffered for every one left behind.</li>
+        <li>goodwillAllCiviliansLost-&gt;None of the [pawnLabelPlural] made it out. Your standing with [asker_faction_name] has suffered for every one left behind.</li>
+        <li>courierDesc-&gt;[asker_nameDef], the Union courier who crash-landed at [map_definite]</li>
+        <li>shuttleCrashedLetterLabel-&gt;Union shuttle crashed</li>
+        <li>shuttleCrashedLetterText-&gt;The Casino Union courier shuttle has hit the dirt hard. Keep your guns around the bunnies until their extraction shuttle arrives.</li>
+        <li>raidArrivedLetterLabel-&gt;Raid: [enemyFaction_name]</li>
+        <li>raidArrivedLetterText-&gt;[enemyFaction_pawnsPlural] from [enemyFaction_name] have closed in to pry the House Queen's ledgers from the wreck. They are moving to assault the bunnies downed at [map_definite].\n\nHold the line until the extraction shuttle touches down in [rescueShuttleAfterRaidDelay_duration].</li>
+        <li>rescueShuttleArrivedLetterLabel-&gt;Union shuttle arrived</li>
+        <li>rescueShuttleArrivedLetterText-&gt;The Casino Union's extraction shuttle has touched down. Get these bunnies aboard before the thrusters fire in [leaveDelay_duration]:\n\n[civilians]</li>
+        <li>questCompletedSuccessLetterLabel-&gt;Quest completed: [resolvedQuestName]</li>
+        <li>questCompletedSuccessLetterText-&gt;[courierDesc], is airborne with the sealed ledgers intact. The House Queen does not forget a friend at the table.\n\n[successLetterEndingCommon]</li>
+        <li>questCompletedCiviliansLostSuccessLetterLabel-&gt;Quest completed: [resolvedQuestName]</li>
+        <li>questCompletedCiviliansLostSuccessLetterText-&gt;[courierDesc], made it out with the ledgers, though the escort bled for it.\n\n[goodwillSomeCiviliansLost]\n\n[successLetterEndingCommon]</li>
+        <li>askerLostLetterLabel-&gt;Quest failed: [resolvedQuestName]</li>
+        <li>askerLostLetterText-&gt;[courierDesc], was left on the ground when the shuttle lifted off.\n\n[goodwillSomeCiviliansLost]\n\n[failLetterEndingCommon]</li>
+        <li>allLostLetterLabel-&gt;Quest failed: [resolvedQuestName]</li>
+        <li>allLostLetterText-&gt;The Union shuttle lifted off without a single one of the crashed bunnies aboard.\n\n[goodwillAllCiviliansLost]\n\n[failLetterEndingCommon]</li>
+        <li>askerDiedLetterLabel-&gt;Quest failed: [resolvedQuestName]</li>
+        <li>askerDiedLetterText-&gt;[courierDesc], has been killed.\n\n[failLetterEndingCommon]</li>
+        <li>civilianDiedLetterLabel-&gt;Quest failed: [resolvedQuestName]</li>
+        <li>civilianDiedLetterText-&gt;One of the Union bunnies has been killed.\n\n[failLetterEndingCommon]</li>
+        <li>shuttleDestroyedLetterLabel-&gt;Quest failed: [resolvedQuestName]</li>
+        <li>shuttleDestroyedLetterText-&gt;The Union extraction shuttle has been reduced to scrap. The surviving bunnies will have to hike out on foot.\n\n[failLetterEndingCommon]</li>
+        <li>shuttleLeftBehindLetterLabel-&gt;Quest failed: [resolvedQuestName]</li>
+        <li>shuttleLeftBehindLetterText-&gt;The Union extraction shuttle was left behind. The surviving bunnies will have to hike out on foot.\n\n[failLetterEndingCommon]</li>
+        <li>mapRemovedLetterLabel-&gt;Quest failed: [resolvedQuestName]</li>
+        <li>mapRemovedLetterText-&gt;The site was abandoned before the bunnies could be extracted. They will have to hike out on foot.\n\n[failLetterEndingCommon]</li>
+      </rulesStrings>
+    </questContentRules>
+    <root Class="BunnygirlRace.QuestNode_Root_BG_UnionCourier" />
+  </QuestScriptDef>
+
+  <!-- The House Queen's tithe: goods loaded onto a Union shuttle. -->
+  <QuestScriptDef>
+    <defName>BG_Quest_UnionTithe</defName>
+    <rootSelectionWeight>0.6</rootSelectionWeight>
+    <rootMinPoints>0</rootMinPoints>
+    <expireDaysRange>2~4</expireDaysRange>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->The [queen]'s [tithe]</li>
+        <li>questName->[tithe] for the House</li>
+        <li>questName->[asker_nameDef]'s [tithe]</li>
+        <li>queen->House Queen</li>
+        <li>queen->Queen</li>
+        <li>tithe->Tithe</li>
+        <li>tithe->Tribute</li>
+        <li>tithe->Dues</li>
+        <li>tithe->Rake</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], is collecting the House levy. Every Union casino contributes to the fund for reclaiming the Grand Casino.\n\nIf we accept, a Union cargo shuttle will land at [map_definite] and wait [titheDays] days for:\n[titheList]\n\nThis is worth roughly [titheValue] at table value. The shuttle leaves as soon as everything is loaded. Completing the shipment also earns two Union exchange permits, delivered by drop pod. Sending the shuttle back empty will damage our standing with the House.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questContentRules>
+      <rulesStrings>
+        <li>titheShuttleArrivedLetterLabel-&gt;Union shuttle arrived</li>
+        <li>titheShuttleArrivedLetterText-&gt;The Union's tithe shuttle has touched down. Load these goods into the hold within [titheDays] days:\n\n[titheList]</li>
+        <li>titheExpiredLetterLabel-&gt;Tithe unpaid: [resolvedQuestName]</li>
+        <li>titheExpiredLetterText-&gt;The Union's tithe shuttle has lifted off without the House Queen's tribute. [asker_faction_name] has taken note of the slight.</li>
+      </rulesStrings>
+    </questContentRules>
+    <root Class="BunnygirlRace.QuestNode_Root_BG_UnionTithe" />
+  </QuestScriptDef>
+
+  <!-- A Union VIP checks in at the hotel and must leave satisfied. -->
+  <QuestScriptDef>
+    <defName>BG_Quest_UnionVip</defName>
+    <rootSelectionWeight>0.6</rootSelectionWeight>
+    <rootMinPoints>0</rootMinPoints>
+    <expireDaysRange>1~2</expireDaysRange>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->A [night] for the House</li>
+        <li>questName->The Queen's [guest]</li>
+        <li>questName->[guest] in the Suite</li>
+        <li>night->Night</li>
+        <li>night->Weekend</li>
+        <li>night->Season</li>
+        <li>guest->Guest</li>
+        <li>guest->High Roller</li>
+        <li>guest->Envoy</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], wants to assess our hotel. If we accept, a [vipClass] from the House will arrive for [vipNights] nights.\n\nHave an available guest bed that meets their class's standards, with good food, entertainment and security. The guest must leave with at least 60% satisfaction. A successful stay earns a Union exchange permit, delivered by drop pod.\n\nIf the guest leaves unhappy or dies here, our standing with the House will suffer.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questContentRules>
+      <rulesStrings>
+        <li>vipSatisfiedLetterLabel-&gt;Quest completed: [resolvedQuestName]</li>
+        <li>vipSatisfiedLetterText-&gt;The House's guest has checked out singing our hotel's praises. [asker_nameDef] is well pleased.</li>
+        <li>vipUnsatisfiedLetterLabel-&gt;Quest failed: [resolvedQuestName]</li>
+        <li>vipUnsatisfiedLetterText-&gt;The House's guest checked out with a cold word for the management. [asker_nameDef] will hear every detail.</li>
+        <li>vipLostLetterLabel-&gt;Quest failed: [resolvedQuestName]</li>
+        <li>vipLostLetterText-&gt;The House's guest never finished the stay—bolting early, coming to harm, vanishing, or finding no suite ready for her. [asker_faction_name] is furious.</li>
+      </rulesStrings>
+    </questContentRules>
+    <root Class="BunnygirlRace.QuestNode_Root_BG_UnionVip" />
+  </QuestScriptDef>
+
+</Defs>

@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== MEDIEVAL: noble BUNNY APPAREL ===== -->
+  <!-- Crafted at the prize counter with red chips (BG_Research_NobleGear). -->
+  <!-- Eltex dress crafted at prize counter (BG_Research_PrizeCounter). -->
+  <!-- Every suit, dress, bodysuit and leotard is in the main outfit slot (Middle): one at a time. Stockings are OnSkin (legs), ears, hairbands and hats Overhead. -->
+
+  <!-- Corset suit: main outfit slot (Middle) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_MedCorsetSuit</defName>
+    <label>noble bunny corset suit</label>
+    <description>A structured corset leotard with exposed boning, lace-trimmed neckline, and a crisp tuxedo collar. The classic formal uniform of an old-world noble casino house.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/MedCorsetSuit/MedCorsetSuit</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>0.5</Beauty>
+      <WorkToMake>9000</WorkToMake>
+      <MaxHitPoints>130</MaxHitPoints>
+      <MarketValue>160</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>2.2</Mass>
+      <ArmorRating_Blunt>0.18</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.36</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.12</ArmorRating_Heat>
+      <Insulation_Cold>3</Insulation_Cold>
+      <Insulation_Heat>3</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/MedCorsetSuit/MedCorsetSuit</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NobleApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <!-- Noble dress: main outfit slot (Middle) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_MedNobleDress</defName>
+    <label>noble bunny dress</label>
+    <description>A corset-bodiced ball gown cut to leotard length, layered with embroidered panels and cascading lace. Threads of eltex worked into the brocade hum with a subtle psychic presence, making it a favorite of senior house aristocrats.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/MedNobleDress/MedNobleDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>0.5</Beauty>
+      <WorkToMake>12000</WorkToMake>
+      <MaxHitPoints>110</MaxHitPoints>
+      <MarketValue>160</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.8</Mass>
+      <ArmorRating_Blunt>0.16</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.31</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.10</ArmorRating_Heat>
+      <Insulation_Cold>2</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+      <PsychicSensitivity>0.10</PsychicSensitivity>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+      <SocialImpact>0.06</SocialImpact>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/MedNobleDress/MedNobleDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NobleApparel</li>
+        <li>EltexApparel</li>
+      </tags>
+    </apparel>
+    <!-- has see-through parts (lace, sheer panels): worn, it is drawn blended, dyed, with the trim in its own colours
+         (TranslucentApparel.cs; the worn masks are written for that shader by tools/sprite_forge/dye_masks.py, SEE_THROUGH) -->
+    <modExtensions>
+      <li Class="BunnygirlRace.TranslucentApparel">
+        <tinted>true</tinted>
+        <trims>true</trims>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- Maid dress: main outfit slot (Middle) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_MedMaidDress</defName>
+    <label>noble bunny maid dress</label>
+    <description>A traditional parlor maid dress with off-shoulder puffed sleeves, a ruffled hem, and a frilled apron, neatly slit at the back to accommodate a fluffy tail. Worn by the household and floor attendants of noble casinos.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/MedMaidDress/MedMaidDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>0.5</Beauty>
+      <WorkToMake>10000</WorkToMake>
+      <MaxHitPoints>95</MaxHitPoints>
+      <MarketValue>160</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>2.0</Mass>
+      <ArmorRating_Blunt>0.13</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.26</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.09</ArmorRating_Heat>
+      <Insulation_Cold>2</Insulation_Cold>
+      <Insulation_Heat>3</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+      <CleaningSpeed>0.10</CleaningSpeed>
+      <CookSpeed>0.05</CookSpeed>
+      <PlantWorkSpeed>0.10</PlantWorkSpeed>
+      <PlantHarvestYield>0.05</PlantHarvestYield>
+      <CarryingCapacity>10</CarryingCapacity>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/MedMaidDress/MedMaidDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NobleApparel</li>
+      </tags>
+    </apparel>
+    <!-- has see-through parts (lace, mesh, sheer panels): worn, it is drawn blended, dyed, with the trim in its own colours
+         (TranslucentApparel.cs; the worn masks are written for that shader by tools/sprite_forge/dye_masks.py, SEE_THROUGH) -->
+    <modExtensions>
+      <li Class="BunnygirlRace.TranslucentApparel">
+        <tinted>true</tinted>
+        <trims>true</trims>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- Silk stockings: Inner, Legs -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_MedSilkStockings</defName>
+    <label>noble bunny silk stockings</label>
+    <description>Fine silk over-the-knee stockings finished with an embroidered garter band—a quiet mark of rank in a noble casino house.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/MedSilkStockings/MedSilkStockings</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>0.5</Beauty>
+      <WorkToMake>5000</WorkToMake>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>160</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.3</Mass>
+      <ArmorRating_Blunt>0.04</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.07</ArmorRating_Sharp>
+      <Insulation_Cold>3</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.30</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/MedSilkStockings/MedSilkStockings</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NobleApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <!-- Decorative hat: Overhead -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_MedOrnamentalHat</defName>
+    <label>noble bunny ornamental hat</label>
+    <description>A petite aristocratic fascinator adorned with a short veil, brooch, and plumes, balanced to sit neatly between a pair of rabbit ears.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/MedOrnamentalHat/MedOrnamentalHat</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>0.5</Beauty>
+      <WorkToMake>4000</WorkToMake>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>160</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.3</Mass>
+      <ArmorRating_Blunt>0.06</ArmorRating_Blunt>
+      <Insulation_Cold>1</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.25</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/MedOrnamentalHat/MedOrnamentalHat</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <!-- small headwear: keep hair and bunny ears visible underneath -->
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NobleApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <!-- noble bunny gala dress: role apparel for Ideology leaders (tag BG_LeaderDress, Patches/BG_RoleApparel.xml) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_MedGalaDress</defName>
+    <label>noble bunny gala dress</label>
+    <description>An asymmetric aristocratic evening gown pairing a lace-and-embroidery corset bodice with a skirt that sweeps the ankle on one side and parts high up the thigh on the other. Too delicate for combat, it lends commanding poise in diplomacy and trade, and serves admirably as role apparel for an ideoligion's leader.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/MedGalaDress/MedGalaDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>15000</WorkToMake>
+      <MaxHitPoints>110</MaxHitPoints>
+      <MarketValue>240</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.8</Mass>
+      <ArmorRating_Blunt>0.11</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.21</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.07</ArmorRating_Heat>
+      <Insulation_Cold>2</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+      <PsychicSensitivity>0.10</PsychicSensitivity>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.75</PawnBeauty>
+      <SocialImpact>0.12</SocialImpact>
+      <NegotiationAbility>0.08</NegotiationAbility>
+      <TradePriceImprovement>0.04</TradePriceImprovement>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <BG_Item_ChipRed>4</BG_Item_ChipRed>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/MedGalaDress/MedGalaDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NobleApparel</li>
+        <li>EltexApparel</li>
+        <li>BG_LeaderDress</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <!-- noble lace overcoat: a sheer outer layer (Shell) - warmth both ways, beauty, a little armor and casino-hostess trade
+       bonuses; drawn see-through (TranslucentApparel, tinted by dye or material) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_MedLaceOvercoat</defName>
+    <label>noble lace overcoat</label>
+    <description>An ankle-length open overcoat of sheer embroidered lace that trails behind a noble bunny outfit. Delicate as cobweb to the eye, it nonetheless shields the wearer from sun and chill alike while projecting the composed grace of a salon hostess.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/MedLaceOvercoat/MedLaceOvercoat</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>12000</WorkToMake>
+      <MaxHitPoints>77</MaxHitPoints>
+      <MarketValue>192</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.0</Mass>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.10</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.03</ArmorRating_Heat>
+      <Insulation_Cold>8</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.20</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.20</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.20</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+      <SocialImpact>0.04</SocialImpact>
+      <NegotiationAbility>0.04</NegotiationAbility>
+      <TradePriceImprovement>0.02</TradePriceImprovement>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <costStuffCount>40</costStuffCount>
+    <costList>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/MedLaceOvercoat/MedLaceOvercoat</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <shellRenderedBehindHead>true</shellRenderedBehindHead>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NobleApparel</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <li Class="BunnygirlRace.TranslucentApparel">
+        <tinted>true</tinted>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>
+

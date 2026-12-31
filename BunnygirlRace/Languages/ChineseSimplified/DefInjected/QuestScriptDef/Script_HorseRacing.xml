@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Quest_HorseRacing.questNameRules.rulesStrings>
+    <li>questName-&gt;[cup]</li>
+    <li>questName-&gt;[faction_name][cup]</li>
+    <li>cup-&gt;金胡萝卜杯</li>
+    <li>cup-&gt;边境德比</li>
+    <li>cup-&gt;豪客锦标赛</li>
+    <li>cup-&gt;兔兔让磅赛</li>
+    <li>cup-&gt;头奖短途赛</li>
+  </BG_Quest_HorseRacing.questNameRules.rulesStrings>
+  <BG_Quest_HorseRacing.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[faction_name]已在[map_definite]附近竖起赛马旗帜，我们的赌场也收到了长期有效的邀请。\n\n派远行队带足赌场筹码前往投注窗口。每场有八匹赛马，并公布各自赔率，每场最多接受价值50,000白银的筹码下注。押中冷门，便可能拿走四十倍的回报；追着连败不放，远行队就只能空袋而归。精通动物的驯兽师，更能看准赛马的临场状态。\n\n本届赛程共有八场，终场号角响起后，赛马场便会收摊。</li>
+  </BG_Quest_HorseRacing.questDescriptionRules.rulesStrings>
+  <BG_Quest_HorseRacing.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>赛事结束：[resolvedQuestName]</BG_Quest_HorseRacing.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+  <BG_Quest_HorseRacing.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>[resolvedQuestName]的终场号角已经响起，庄家们收起了赛道边的投注摊。</BG_Quest_HorseRacing.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== BLOW CARROT: a sweet, glittering blue luxury carrot. Hard to grow (Plants 10), a treat raw, the base of the
+       party dishes hotel guests pay dearly for, and ground into blow powder at a drug lab to make yayo. ===== -->
+
+  <ThingDef ParentName="PlantBase">
+    <defName>BG_Plant_BlowCarrot</defName>
+    <label>blow carrot</label>
+    <description>A blue carrot cultivar developed in secret by Union botanists. It needs rich soil and takes a long time to mature. The sweet roots are used in expensive desserts or dried and ground for yayo production.</description>
+    <statBases>
+      <MaxHitPoints>85</MaxHitPoints>
+      <Nutrition>0.18</Nutrition>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/BlowCarrot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <selectable>true</selectable>
+    <pathCost>14</pathCost>
+    <plant>
+      <growDays>13.5</growDays>
+      <sowMinSkill>10</sowMinSkill>
+      <sowResearchPrerequisites>
+        <li>BG_Research_BlowCarrot</li>
+      </sowResearchPrerequisites>
+      <fertilityMin>0.7</fertilityMin>
+      <fertilitySensitivity>1</fertilitySensitivity>
+      <growMinGlow>0.51</growMinGlow>
+      <growOptimalGlow>1.0</growOptimalGlow>
+      <harvestWork>300</harvestWork>
+      <harvestYield>1.5</harvestYield>
+      <harvestedThingDef>BG_Item_BlowCarrot</harvestedThingDef>
+      <harvestTag>Standard</harvestTag>
+      <dieIfLeafless>true</dieIfLeafless>
+      <purpose>Food</purpose>
+      <humanFoodPlant>true</humanFoodPlant>
+      <sowTags>
+        <li>Ground</li>
+        <li>Hydroponic</li>
+      </sowTags>
+      <topWindExposure>0.1</topWindExposure>
+      <visualSizeRange>0.5~1.0</visualSizeRange>
+    </plant>
+    <ingestible />
+  </ThingDef>
+
+  <ThingDef ParentName="PlantFoodRawBase">
+    <defName>BG_Item_BlowCarrot</defName>
+    <label>blow carrot</label>
+    <description>A freshly harvested carrot with a crystalline blue sheen. Raw, it is sweet and mildly addictive. Cooks use it in high-roller banquets; a drug lab can mill one root into four portions of blow powder.</description>
+    <graphicData>
+      <texPath>Things/Item/Food/BlowCarrot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases>
+      <MaxHitPoints>30</MaxHitPoints>
+      <MarketValue>15</MarketValue>
+      <Mass>0.05</Mass>
+      <Nutrition>0.1</Nutrition>
+    </statBases>
+    <ingestible>
+      <foodType>VegetableOrFruit</foodType>
+      <preferability>RawTasty</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>RawVegetable_Eat</ingestSound>
+      <drugCategory>Social</drugCategory>
+      <joyKind>Gluttonous</joyKind>
+      <joy>0.2</joy>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>BG_BlowCarrotGlow</hediffDef>
+          <severity>0.5</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>30</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+      <li Class="CompProperties_Drug">
+        <chemical>BG_BlowCarrot</chemical>
+        <addictiveness>0.02</addictiveness>
+        <existingAddictionSeverityOffset>0.1</existingAddictionSeverityOffset>
+        <needLevelOffset>0.8</needLevelOffset>
+        <listOrder>1000</listOrder>
+      </li>
+    </comps>
+    <descriptionHyperlinks>
+      <HediffDef>BG_BlowCarrotGlow</HediffDef>
+      <HediffDef>BG_BlowCarrotAddiction</HediffDef>
+    </descriptionHyperlinks>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>BG_Item_BlowPowder</defName>
+    <label>blow powder</label>
+    <description>A fine blue powder made from dried blow carrot, faintly luminous in low light. It cannot be used directly. Four portions can be refined at a drug lab into one dose of yayo.</description>
+    <graphicData>
+      <texPath>Things/Item/Drug/Yayo</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <drawSize>0.75</drawSize>
+      <color>(150,200,255)</color>
+    </graphicData>
+    <stackLimit>150</stackLimit>
+    <statBases>
+      <MaxHitPoints>40</MaxHitPoints>
+      <MarketValue>4.5</MarketValue>
+      <Mass>0.02</Mass>
+      <Flammability>1.0</Flammability>
+    </statBases>
+    <thingCategories>
+      <li>PlantMatter</li>
+    </thingCategories>
+  </ThingDef>
+
+  <!-- Cooked blow carrot is safe: cooking breaks down what makes the raw root habit-forming. -->
+  <ThingDef ParentName="MealBase">
+    <defName>BG_Item_GlazedBlowCarrot</defName>
+    <label>glazed blow carrot</label>
+    <description>Blow carrot slow-cooked with ordinary carrots in a caramel glaze. Heat removes the addictive alkaloids while leaving the pleasant blue-carrot effect intact.</description>
+    <graphicData>
+      <texPath>Things/Item/Food/GlazedBlowCarrot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>28</MarketValue>
+      <Mass>0.5</Mass>
+      <Nutrition>0.9</Nutrition>
+    </statBases>
+    <ingestible>
+      <foodType>Meal</foodType>
+      <preferability>MealFine</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <tasteThought>BG_Thought_CarrotMeal</tasteThought>
+      <optimalityOffsetHumanlikes>10</optimalityOffsetHumanlikes>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>BG_BlowCarrotGlow</hediffDef>
+          <severity>0.5</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>4</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- ===== PARTY FOOD: lavish blow carrot dishes. Hotel guests order one every evening (Hotel.cs, PartyFood). ===== -->
+
+  <ThingDef ParentName="MealBase">
+    <defName>BG_Item_BlowCarrotCanape</defName>
+    <label>blow carrot canapés</label>
+    <description>Small pastry rounds topped with glazed blue carrot, arranged on a silver tray. Hotel guests order them during evening service, at a considerable markup.</description>
+    <graphicData>
+      <texPath>Things/Item/Food/BlowCarrotCanape</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>45</MarketValue>
+      <Mass>0.4</Mass>
+      <Nutrition>0.9</Nutrition>
+    </statBases>
+    <ingestible>
+      <foodType>Meal</foodType>
+      <preferability>MealLavish</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <tasteThought>AteLavishMeal</tasteThought>
+      <joy>0.15</joy>
+      <joyKind>Gluttonous</joyKind>
+      <optimalityOffsetHumanlikes>16</optimalityOffsetHumanlikes>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>BG_BlowCarrotGlow</hediffDef>
+          <severity>0.75</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <modExtensions>
+      <li Class="BunnygirlRace.PartyFood">
+        <hotelPrice>45</hotelPrice>
+      </li>
+    </modExtensions>
+  <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>4</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="MealBase">
+    <defName>BG_Item_BlowCarrotPlatter</defName>
+    <label>high-roller party platter</label>
+    <description>A banquet platter of blow carrot tartlets, candied roots and blue confections. Preparing it takes a master chef. Wealthy hotel guests pay well to have it served at the evening party.</description>
+    <graphicData>
+      <texPath>Things/Item/Food/BlowCarrotPlatter</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>70</MarketValue>
+      <Mass>0.6</Mass>
+      <Nutrition>0.9</Nutrition>
+    </statBases>
+    <ingestible>
+      <foodType>Meal</foodType>
+      <preferability>MealLavish</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <tasteThought>AteLavishMeal</tasteThought>
+      <joy>0.25</joy>
+      <joyKind>Gluttonous</joyKind>
+      <optimalityOffsetHumanlikes>18</optimalityOffsetHumanlikes>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>BG_BlowCarrotGlow</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <modExtensions>
+      <li Class="BunnygirlRace.PartyFood">
+        <hotelPrice>75</hotelPrice>
+      </li>
+    </modExtensions>
+  <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>4</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- ===== BLUE CIGARETTE: a smokeleaf joint laced with blow powder. A hard drug, not party fare: the smokeleaf
+       high plus the blue glow, smokeleaf tolerance and a strong blow carrot dependence risk. ===== -->
+  <ThingDef ParentName="MakeableDrugBase">
+    <defName>BG_Item_BlueCigarette</defName>
+    <label>blue cigarette</label>
+    <description>A hand-rolled smokeleaf joint dusted with blow powder. It burns blue and combines smokeleaf's sedation with blow carrot's euphoria. Highly addictive and quick to build smokeleaf tolerance.</description>
+    <possessionCount>5</possessionCount>
+    <descriptionHyperlinks>
+      <HediffDef>BG_BlowCarrotGlow</HediffDef>
+      <HediffDef>BG_BlowCarrotAddiction</HediffDef>
+      <HediffDef>SmokeleafHigh</HediffDef>
+      <HediffDef>SmokeleafTolerance</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Things/Item/Drug/Joint</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(140,190,255)</color>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <MarketValue>22</MarketValue>
+      <Mass>0.05</Mass>
+      <DeteriorationRate>6</DeteriorationRate>
+      <Flammability>1.3</Flammability>
+    </statBases>
+    <techLevel>Industrial</techLevel>
+    <ingestible>
+      <foodType>Plant, Processed</foodType>
+      <joyKind>Chemical</joyKind>
+      <joy>0.80</joy>
+      <baseIngestTicks>720</baseIngestTicks>
+      <drugCategory>Hard</drugCategory>
+      <ingestSound>Ingest_Smoke</ingestSound>
+      <ingestEffect>Smoke_Joint</ingestEffect>
+      <ingestEffectEat>EatVegetarian</ingestEffectEat>
+      <ingestHoldUsesTable>false</ingestHoldUsesTable>
+      <ingestCommandString>Smoke {0}</ingestCommandString>
+      <ingestReportString>Smoking {0}.</ingestReportString>
+      <ingestReportStringEat>Consuming {0}.</ingestReportStringEat>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>BG_BlowCarrotGlow</hediffDef>
+          <severity>0.75</severity>
+        </li>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>SmokeleafHigh</hediffDef>
+          <severity>0.5</severity>
+          <toleranceChemical>Smokeleaf</toleranceChemical>
+        </li>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>SmokeleafTolerance</hediffDef>
+          <toleranceChemical>Smokeleaf</toleranceChemical>
+          <severity>0.030</severity>
+          <divideByBodySize>true</divideByBodySize>
+          <multiplyByGeneToleranceFactors>true</multiplyByGeneToleranceFactors>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <recipeMaker>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <workSpeedStat>DrugCookingSpeed</workSpeedStat>
+      <workSkill>Cooking</workSkill>
+      <researchPrerequisite>BG_Research_BlowCarrot</researchPrerequisite>
+      <displayPriority>1410</displayPriority>
+    </recipeMaker>
+    <costList>
+      <SmokeleafLeaves>4</SmokeleafLeaves>
+      <BG_Item_BlowPowder>1</BG_Item_BlowPowder>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>BG_BlowCarrot</chemical>
+        <addictiveness>0.06</addictiveness>
+        <existingAddictionSeverityOffset>0.2</existingAddictionSeverityOffset>
+        <needLevelOffset>0.9</needLevelOffset>
+        <listOrder>1001</listOrder>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

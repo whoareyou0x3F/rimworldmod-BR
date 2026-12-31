@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Every bunny weapon can be biocoded (some parents, BaseGun and the melee bases, don't carry the comp;
+       BaseHumanMakeableGun does, and a second copy makes every save with such a weapon log load ID errors): the
+       bunnygirl factions' queen and empress weapons come biocoded to their wielder (FactionGear.cs, and the pawn
+       kinds' biocodeWeaponChance), like the Empire's, so they can't simply be looted. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[starts-with(defName, "BG_Weapon_") and not(@ParentName="BaseHumanMakeableGun") and comps and not(comps/li[@Class="CompProperties_Biocodable"])]/comps</xpath>
+    <value>
+      <li Class="CompProperties_Biocodable" />
+    </value>
+  </Operation>
+
+</Patch>

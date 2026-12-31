@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- The Grand Casino ending as a quest (GrandCasino.cs): issued when a home hotel reaches 3 stars, accepted at once,
+       never rolled at random. Its name and description are written and kept up to date by GameComponent_GrandCasino
+       (Keyed BG_GrandCasino_Quest*): the story, the goals and where they stand. -->
+  <QuestScriptDef>
+    <defName>BG_Quest_GrandCasino</defName>
+    <isRootSpecial>true</isRootSpecial>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <autoAccept>true</autoAccept>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->The Grand Casino</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->Reclaim the Grand Casino.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <root Class="QuestNode_Sequence">
+      <nodes />
+    </root>
+  </QuestScriptDef>
+
+</Defs>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Thought_BunnyAffinity.label>仲間と一緒</BG_Thought_BunnyAffinity.label>
+  <BG_Thought_BunnyAffinity.stages.0.label>仲間と一緒</BG_Thought_BunnyAffinity.stages.0.label>
+  <BG_Thought_BunnyAffinity.stages.0.description>ほかのバニーがいる。聞き慣れた足音や笑い声があると、ここも家らしく思える。</BG_Thought_BunnyAffinity.stages.0.description>
+  <BG_Thought_BunnyFood.label>バニーの食べ物を食べた</BG_Thought_BunnyFood.label>
+  <BG_Thought_BunnyFood.stages.0.label>バニーの食べ物を食べた</BG_Thought_BunnyFood.stages.0.label>
+  <BG_Thought_BunnyFood.stages.0.description>ニンジン、ニンジン、またニンジン。バニーたちは喜ぶだろうけど、ちゃんとした食事がよかった。</BG_Thought_BunnyFood.stages.0.description>
+  <BG_Thought_CarrotMeal.label>ニンジン料理を食べた</BG_Thought_CarrotMeal.label>
+  <BG_Thought_CarrotMeal.stages.0.label>ニンジン料理を食べた</BG_Thought_CarrotMeal.stages.0.label>
+  <BG_Thought_CarrotMeal.stages.0.description>おいしいニンジン料理だった。甘くて温かくて、ちょうどいい火の通り方だ。</BG_Thought_CarrotMeal.stages.0.description>
+  <BG_Thought_CasinoEnvironment.label>居心地のいいカジノ</BG_Thought_CasinoEnvironment.label>
+  <BG_Thought_CasinoEnvironment.stages.0.label>居心地のいいカジノ</BG_Thought_CasinoEnvironment.stages.0.label>
+  <BG_Thought_CasinoEnvironment.stages.0.description>チップの音、カードを切る音、そばで回るルーレット。聞き慣れた音がすると落ち着く。</BG_Thought_CasinoEnvironment.stages.0.description>
+  <BG_Thought_SawQueen.label>クイーンを見た</BG_Thought_SawQueen.label>
+  <BG_Thought_SawQueen.stages.0.label>クイーンを見た</BG_Thought_SawQueen.stages.0.label>
+  <BG_Thought_SawQueen.stages.0.description>今日、ハウスのクイーンが通った。みんな自然に道を空けていた。いつか私もあんなふうに振る舞えたら。</BG_Thought_SawQueen.stages.0.description>
+  <BG_Thought_HarshClimate.label>過酷な気候</BG_Thought_HarshClimate.label>
+  <BG_Thought_HarshClimate.stages.0.label>過酷な気候</BG_Thought_HarshClimate.stages.0.label>
+  <BG_Thought_HarshClimate.stages.0.description>外にいると耳がつらい。室内で暮らすための体なのに。</BG_Thought_HarshClimate.stages.0.description>
+  <BG_OpinionOf_Bunnygirl.label>仲間のバニーガール</BG_OpinionOf_Bunnygirl.label>
+  <BG_OpinionOf_Bunnygirl.stages.0.label>仲間のバニーガール</BG_OpinionOf_Bunnygirl.stages.0.label>
+  <BG_OpinionOf_Bunnygirl.stages.0.description>同じ長い耳に、懐かしいハウスの隠語、それに賭けの目を読む勘どころ。私たち同士なら、いちいち言葉で説明しなくても通じ合える。</BG_OpinionOf_Bunnygirl.stages.0.description>
+  <BG_Thought_GambleWin.stages.0.label>テーブルで勝った</BG_Thought_GambleWin.stages.0.label>
+  <BG_Thought_GambleWin.stages.0.description>チップをずいぶん勝ち取った。ディーラーがこっちに押し出してくれたときは嬉しかった。</BG_Thought_GambleWin.stages.0.description>
+  <BG_Thought_GambleJackpot.stages.0.label>ジャックポットを当てた</BG_Thought_GambleJackpot.stages.0.label>
+  <BG_Thought_GambleJackpot.stages.0.description>ジャックポットだ！ 受け皿からチップがあふれて、みんな振り向いた。まだ信じられない。</BG_Thought_GambleJackpot.stages.0.description>
+  <BG_Thought_GambleLoss.stages.0.label>テーブルで負けた</BG_Thought_GambleLoss.stages.0.label>
+  <BG_Thought_GambleLoss.stages.0.description>チップをすった。もっと早くやめておけばよかったと、何度も考えてしまう。</BG_Thought_GambleLoss.stages.0.description>
+  <BG_Thought_Menhera.stages.0.label>愛する人がそばにいる</BG_Thought_Menhera.stages.0.label>
+  <BG_Thought_Menhera.stages.0.description>ここにいる。ちゃんと見える。そばにいてくれるなら、大丈夫。</BG_Thought_Menhera.stages.0.description>
+  <BG_Thought_Menhera.stages.1.label>誰にも必要とされていない</BG_Thought_Menhera.stages.1.label>
+  <BG_Thought_Menhera.stages.1.description>誰も会いに来ない。ここにいてほしくないのかもしれない。そう考えるのをやめられない。</BG_Thought_Menhera.stages.1.description>
+  <BG_Thought_MenheraListened.stages.0.label>話を聞いてくれた</BG_Thought_MenheraListened.stages.0.label>
+  <BG_Thought_MenheraListened.stages.0.description>最後まで話を聞いてくれた。迷惑かと心配したけれど、そばにいてくれた。</BG_Thought_MenheraListened.stages.0.description>
+  <BG_OpinionOf_FakeEars.stages.0.label>私たちみたいにウサ耳を着けている</BG_OpinionOf_FakeEars.stages.0.label>
+  <BG_Thought_FakeEarsCute.stages.0.label>かわいいウサ耳</BG_Thought_FakeEarsCute.stages.0.label>
+  <BG_Thought_FakeEarsCute.stages.0.description>耳をつけた姿が窓に映った。似合っている。</BG_Thought_FakeEarsCute.stages.0.description>
+  <BG_Thought_CarrotLoverAte.stages.0.label>ニンジン！</BG_Thought_CarrotLoverAte.stages.0.label>
+  <BG_Thought_CarrotLoverAte.stages.0.description>新鮮なニンジンは甘くて歯ざわりがいい。これが食べたかった。</BG_Thought_CarrotLoverAte.stages.0.description>
+  <BG_Thought_CarrotCraving.stages.0.label>ニンジンが食べたい</BG_Thought_CarrotCraving.stages.0.label>
+  <BG_Thought_CarrotCraving.stages.0.description>何日もニンジンを食べていない。ほかの物では物足りない。</BG_Thought_CarrotCraving.stages.0.description>
+  <BG_Thought_RaceFortuneLost.stages.0.label>競馬で大金をすった</BG_Thought_RaceFortuneLost.stages.0.label>
+  <BG_Thought_RaceFortuneLost.stages.0.description>あのレースで大金を失った。馬が遅れていくのを見ているしかなかった。</BG_Thought_RaceFortuneLost.stages.0.description>
+  <BG_Thought_CarrotCraving.stages.1.label>ニンジンが欲しくてたまらない</BG_Thought_CarrotCraving.stages.1.label>
+  <BG_Thought_CarrotCraving.stages.1.description>ニンジンが要る。丸一日食べていなくて、顎の震えが止まらない。血清を打ってから、ずっとひどくなった。</BG_Thought_CarrotCraving.stages.1.description>
+  <BG_Thought_GloryOfTheGrandCasino.stages.0.label>グランドカジノの栄光</BG_Thought_GloryOfTheGrandCasino.stages.0.label>
+  <BG_Thought_GloryOfTheGrandCasino.stages.0.description>私たちが宮殿を取り戻した。あの像はもう私たちのものだ。辺境中に知れ渡っている。</BG_Thought_GloryOfTheGrandCasino.stages.0.description>
+
+</LanguageData>

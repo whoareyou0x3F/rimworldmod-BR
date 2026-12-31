@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_MintWhite.label>白チップ5枚を鋳造</BG_Recipe_MintWhite.label>
+  <BG_Recipe_MintWhite.description>スチールの板材を打ち抜き、白カジノチップを5枚作ります。</BG_Recipe_MintWhite.description>
+  <BG_Recipe_MintWhite.jobString>白チップを鋳造している。</BG_Recipe_MintWhite.jobString>
+  <BG_Recipe_MintRed.label>赤チップ5枚を鋳造</BG_Recipe_MintRed.label>
+  <BG_Recipe_MintRed.description>精密部品を埋め込んだスチールの板材を打ち抜き、赤カジノチップを5枚作ります。</BG_Recipe_MintRed.description>
+  <BG_Recipe_MintRed.jobString>赤チップを鋳造している。</BG_Recipe_MintRed.jobString>
+  <BG_Recipe_MintGreen.label>緑チップ5枚を鋳造</BG_Recipe_MintGreen.label>
+  <BG_Recipe_MintGreen.description>保安用部品を埋め込んだプラスチールの板材を打ち抜き、緑カジノチップを5枚作ります。</BG_Recipe_MintGreen.description>
+  <BG_Recipe_MintGreen.jobString>緑チップを鋳造している。</BG_Recipe_MintGreen.jobString>
+  <BG_Recipe_MintWhiteSingle.label>白チップ1枚を鋳造</BG_Recipe_MintWhiteSingle.label>
+  <BG_Recipe_MintWhiteSingle.description>スチールの板材を打ち抜き、白カジノチップを1枚作ります。</BG_Recipe_MintWhiteSingle.description>
+  <BG_Recipe_MintWhiteSingle.jobString>白チップを鋳造している。</BG_Recipe_MintWhiteSingle.jobString>
+  <BG_Recipe_MintRedSingle.label>赤チップ1枚を鋳造</BG_Recipe_MintRedSingle.label>
+  <BG_Recipe_MintRedSingle.description>精密部品を埋め込んだスチールの板材を打ち抜き、赤カジノチップを1枚作ります。</BG_Recipe_MintRedSingle.description>
+  <BG_Recipe_MintRedSingle.jobString>赤チップを鋳造している。</BG_Recipe_MintRedSingle.jobString>
+  <BG_Recipe_MintGreenSingle.label>緑チップ1枚を鋳造</BG_Recipe_MintGreenSingle.label>
+  <BG_Recipe_MintGreenSingle.description>保安用部品を埋め込んだプラスチールの板材を打ち抜き、緑カジノチップを1枚作ります。</BG_Recipe_MintGreenSingle.description>
+  <BG_Recipe_MintGreenSingle.jobString>緑チップを鋳造している。</BG_Recipe_MintGreenSingle.jobString>
+
+</LanguageData>

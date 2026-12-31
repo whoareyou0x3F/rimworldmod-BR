@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- The interior sets' bed furniture (Buildings_InteriorSets.xml): every bed that takes a dresser takes the tansu chest,
+       every bed that takes an end table takes the oak chest. -->
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/ThingDef/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities[li="Dresser"]</xpath>
+    <value>
+      <li>BG_Building_WaTansu</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/ThingDef/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities[li="EndTable"]</xpath>
+    <value>
+      <li>BG_Building_MedChest</li>
+    </value>
+  </Operation>
+
+</Patch>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Research_Hospitality.label>バニーのおもてなし</BG_Research_Hospitality.label>
+  <BG_Research_Hospitality.description>フロアホステスを育成し、休憩中の入植者に紅茶とケーキ、そして弾む会話を振る舞うメイドカフェテーブルを開きます。バニーカクテルを研究済みなら、バニーバーもあわせて解禁されます。</BG_Research_Hospitality.description>
+  <BG_Research_VIPLounge.label>VIPラウンジ</BG_Research_VIPLounge.label>
+  <BG_Research_VIPLounge.description>ハウスで最も魅力的なホステスがただ1人の貴賓だけにつきっきりで給仕するベルベット張りのブース、VIPホステステーブルを建設します。カジノのおもてなしの極致です。</BG_Research_VIPLounge.description>
+  <BG_Research_HotelInteriors.label>ホテルインテリア</BG_Research_HotelInteriors.label>
+  <BG_Research_HotelInteriors.description>温かみのある真鍮のバニーランタンで廊下を照らし、鏡のように磨き上げたカジノシルバーの床を広間に敷き詰めて、ユニオン流にホテルを彩ります。2つ星以上のホテルなら備えてしかるべき設備です。</BG_Research_HotelInteriors.description>
+  <BG_Research_CasinoFlorals.label>カジノフローラル</BG_Research_CasinoFlorals.label>
+  <BG_Research_CasinoFlorals.description>ハウスの象徴色で彩られた背の高い生花スタンドをホテルの広間に設えます。3つ星以上のホテルにふさわしい華やかな装飾です。</BG_Research_CasinoFlorals.description>
+  <BG_Research_ChampagneService.label>シャンパンサービス</BG_Research_ChampagneService.label>
+  <BG_Research_ChampagneService.description>一晩中泡が絶えないよう注ぎ続けられるクリスタルグラスのピラミッド、きらめくシャンパンタワーを設えます。4つ星リゾートの主役となる装飾です。</BG_Research_ChampagneService.description>
+  <BG_Research_GoldenStatuary.label>黄金の彫像</BG_Research_GoldenStatuary.label>
+  <BG_Research_GoldenStatuary.description>5つ星のユニオン・グランドホテルのロビーに必ず鎮座する、冠を戴いたバニーガールの等身大黄金像を鋳造します。鋳型はユニオンの門外不出の秘密であり、テックプリントが必要です。</BG_Research_GoldenStatuary.description>
+
+</LanguageData>

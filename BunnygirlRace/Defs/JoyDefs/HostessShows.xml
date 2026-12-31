@@ -1,0 +1,829 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== WHAT A HOSTESS AND HER GUEST DO TOGETHER (HostessShows.cs) ===== -->
+  <!-- A show is a few seconds of moving pictures (props), and beats: sounds, flecks, body moves and faces at one tick.
+       A prop's key: tick, place, x and z offset, then arc= (height of the throw to here), scale=, spin= (degrees), scatter=.
+       Places: HostessHand GuestHand HostessMouth GuestMouth HostessHead GuestHead Middle HostessSide GuestSide Left Right
+       (along the counter) OffRight (past its end) Above Floor.
+       stations: 0 maid café, 1 bar, 2 VIP table. onFloor: also for a hotel guest who sits around, by an entertainer who walks up.
+       "on" limits a prop or a beat to some results (Flop, Good, Great). Hostess and guest are always adults. -->
+
+  <!-- a drink slid along the bar -->
+  <BunnygirlRace.HostessShowDef>
+    <defName>BG_Show_DrinkSlide</defName>
+    <ticks>350</ticks>
+    <stations><li>1</li></stations>
+    <weight>1.4</weight>
+    <interaction>BG_Interaction_DrinkSlide</interaction>
+    <flop>BG_ShowSentence_DrinkSlide_Flop</flop>
+    <good>BG_ShowSentence_DrinkSlide_Good</good>
+    <great>BG_ShowSentence_DrinkSlide_Great</great>
+    <props>
+      <li>
+        <tex>Things/Item/Drug/CarrotLiquor</tex>
+        <size>0.66</size>
+        <keys>
+          <li>0 HostessHand</li>
+          <li>30 Left -0.25,0.35</li>
+          <li>45 Left -0.25,0.42 spin=115</li>
+          <li>100 Left -0.25,0.42 spin=115</li>
+          <li>118 Left -0.25,0.3</li>
+          <li>140 HostessHand</li>
+        </keys>
+      </li>
+      <li>
+        <tex>Things/Item/Drug/CarrotCocktail</tex>
+        <size>0.54</size>
+        <on><li>Good</li><li>Great</li></on>
+        <keys>
+          <li>20 Left</li>
+          <li>140 Left</li>
+          <li>195 GuestSide 0.1,0</li>
+          <li>245 GuestSide 0.1,0</li>
+          <li>270 GuestHand</li>
+          <li>295 GuestMouth spin=-35</li>
+          <li>345 GuestMouth spin=-35</li>
+        </keys>
+      </li>
+      <li>
+        <tex>Things/Item/Drug/CarrotCocktail</tex>
+        <size>0.54</size>
+        <on><li>Flop</li></on>
+        <keys>
+          <li>20 Left</li>
+          <li>140 Left</li>
+          <li>185 Right 0.2,0</li>
+          <li>210 OffRight 0.1,-0.35 arc=0.15 spin=160</li>
+        </keys>
+      </li>
+    </props>
+    <beats>
+      <li><tick>45</tick><sound>Brewing_Start</sound><volume>0.6</volume></li>
+      <li><tick>135</tick><sound>Standard_Drop</sound><volume>0.6</volume><hostess>Lean</hostess><moveTicks>40</moveTicks></li>
+      <li><tick>150</tick><on><li>Flop</li></on><guest>Lean</guest><guestFace>Surprised</guestFace><hostessFace>Surprised</hostessFace></li>
+      <li><tick>210</tick><on><li>Flop</li></on><sound>GestatorGlassShattered</sound><volume>0.3</volume><fleck>GroundWaterSplash</fleck><spot>OffRight</spot></li>
+      <li><tick>225</tick><on><li>Flop</li></on><hostess>Bow</hostess><hostessFace>Sad</hostessFace><moveTicks>70</moveTicks></li>
+      <li><tick>250</tick><on><li>Good</li><li>Great</li></on><sound>Standard_Pickup</sound><volume>0.5</volume></li>
+      <li><tick>297</tick><on><li>Good</li><li>Great</li></on><sound>Ingest_Beer_Start</sound></li>
+      <li><tick>310</tick><on><li>Good</li><li>Great</li></on><guestFace>Happy</guestFace><hostessFace>Happy</hostessFace></li>
+      <li><tick>312</tick><on><li>Great</li></on><fleck>Heart</fleck><spot>GuestHead</spot><flecks>2</flecks><fleckScale>0.7</fleckScale><hostess>Hop</hostess><moveTicks>48</moveTicks></li>
+    </beats>
+  </BunnygirlRace.HostessShowDef>
+
+  <!-- a toast over the counter -->
+  <BunnygirlRace.HostessShowDef>
+    <defName>BG_Show_Toast</defName>
+    <ticks>290</ticks>
+    <stations><li>1</li><li>2</li></stations>
+    <interaction>BG_Interaction_Toast</interaction>
+    <flop>BG_ShowSentence_Toast_Flop</flop>
+    <good>BG_ShowSentence_Toast_Good</good>
+    <great>BG_ShowSentence_Toast_Great</great>
+    <props>
+      <li>
+        <tex>Things/Item/Drug/LuxuryCarrotCocktail</tex>
+        <size>0.50</size>
+        <keys>
+          <li>10 HostessSide 0.15,0</li>
+          <li>40 HostessHand</li>
+          <li>60 HostessHand</li>
+          <li>105 Middle -0.15,0.3 spin=12</li>
+          <li>125 Middle -0.15,0.3 spin=12</li>
+          <li>165 HostessHand</li>
+          <li>190 HostessMouth spin=-35</li>
+          <li>260 HostessMouth spin=-35</li>
+        </keys>
+      </li>
+      <li>
+        <tex>Things/Item/Drug/LuxuryCarrotCocktail</tex>
+        <size>0.50</size>
+        <keys>
+          <li>10 GuestSide 0.15,0</li>
+          <li>40 GuestHand</li>
+          <li>60 GuestHand</li>
+          <li>105 Middle 0.15,0.3 spin=-12</li>
+          <li>125 Middle 0.15,0.3 spin=-12</li>
+          <li>165 GuestHand</li>
+          <li>190 GuestMouth spin=-35</li>
+          <li>260 GuestMouth spin=-35</li>
+        </keys>
+      </li>
+    </props>
+    <beats>
+      <li><tick>35</tick><sound>Standard_Pickup</sound><volume>0.5</volume></li>
+      <li><tick>75</tick><hostess>Lean</hostess><guest>Lean</guest><moveTicks>70</moveTicks></li>
+      <li><tick>105</tick><sound>PokerChips</sound><fleck>SparkFlash</fleck><fleckScale>0.35</fleckScale></li>
+      <li><tick>107</tick><on><li>Flop</li></on><fleck>GroundWaterSplash</fleck><spot>GuestSide</spot><guestFace>Surprised</guestFace><hostessFace>Surprised</hostessFace><guest>Shake</guest><moveTicks>40</moveTicks></li>
+      <li><tick>192</tick><sound>Ingest_Beer_Start</sound></li>
+      <li><tick>215</tick><on><li>Flop</li></on><hostess>Bow</hostess><hostessFace>Shy</hostessFace></li>
+      <li><tick>215</tick><on><li>Good</li><li>Great</li></on><hostessFace>Happy</hostessFace><guestFace>Happy</guestFace></li>
+      <li><tick>220</tick><on><li>Great</li></on><fleck>Heart</fleck><spot>GuestHead</spot><flecks>2</flecks><fleckScale>0.7</fleckScale></li>
+    </beats>
+  </BunnygirlRace.HostessShowDef>
+
+  <!-- "say aah": carrot cake from her fork -->
+  <BunnygirlRace.HostessShowDef>
+    <defName>BG_Show_SayAah</defName>
+    <ticks>280</ticks>
+    <stations><li>0</li><li>2</li></stations>
+    <weight>1.3</weight>
+    <interaction>BG_Interaction_SayAah</interaction>
+    <flop>BG_ShowSentence_SayAah_Flop</flop>
+    <good>BG_ShowSentence_SayAah_Good</good>
+    <great>BG_ShowSentence_SayAah_Great</great>
+    <props>
+      <li>
+        <tex>Things/Item/Food/CarrotCake</tex>
+        <size>0.50</size>
+        <on><li>Good</li><li>Great</li></on>
+        <keys>
+          <li>5 HostessSide</li>
+          <li>35 HostessHand 0,0.1</li>
+          <li>60 HostessHand 0,0.1</li>
+          <li>115 GuestMouth 0,0.05</li>
+          <li>140 GuestMouth 0,0.05</li>
+          <li>165 GuestMouth scale=0.15</li>
+        </keys>
+      </li>
+      <!-- the hostess can't resist -->
+      <li>
+        <tex>Things/Item/Food/CarrotCake</tex>
+        <size>0.50</size>
+        <on><li>Flop</li></on>
+        <keys>
+          <li>5 HostessSide</li>
+          <li>35 HostessHand 0,0.1</li>
+          <li>60 HostessHand 0,0.1</li>
+          <li>110 GuestMouth 0,0.15</li>
+          <li>125 GuestMouth 0,0.15</li>
+          <li>155 HostessMouth arc=0.25</li>
+          <li>180 HostessMouth scale=0.15</li>
+        </keys>
+      </li>
+    </props>
+    <beats>
+      <li><tick>30</tick><sound>Standard_Pickup</sound><volume>0.5</volume></li>
+      <li><tick>65</tick><hostess>Lean</hostess><moveTicks>100</moveTicks></li>
+      <li><tick>95</tick><guest>Lean</guest><moveTicks>60</moveTicks></li>
+      <li><tick>140</tick><on><li>Flop</li></on><guestFace>Surprised</guestFace></li>
+      <li><tick>165</tick><on><li>Flop</li></on><hostessFace>Happy</hostessFace><hostess>Hop</hostess><moveTicks>48</moveTicks></li>
+      <li><tick>225</tick><on><li>Flop</li></on><hostessFace>Shy</hostessFace><guestFace>Sad</guestFace><hostess>Bow</hostess></li>
+      <li><tick>165</tick><on><li>Good</li><li>Great</li></on><guestFace>Happy</guestFace><hostessFace>Happy</hostessFace></li>
+      <li><tick>172</tick><on><li>Great</li></on><fleck>Heart</fleck><spot>GuestHead</spot><flecks>3</flecks><fleckScale>0.7</fleckScale><guest>Hop</guest><hostess>Hop</hostess><moveTicks>72</moveTicks></li>
+    </beats>
+  </BunnygirlRace.HostessShowDef>
+
+  <!-- the maid café's spell that makes a drink tastier -->
+  <BunnygirlRace.HostessShowDef>
+    <defName>BG_Show_MoeSpell</defName>
+    <ticks>330</ticks>
+    <stations><li>0</li></stations>
+    <weight>1.3</weight>
+    <interaction>BG_Interaction_MoeSpell</interaction>
+    <flop>BG_ShowSentence_MoeSpell_Flop</flop>
+    <good>BG_ShowSentence_MoeSpell_Good</good>
+    <great>BG_ShowSentence_MoeSpell_Great</great>
+    <props>
+      <li>
+        <tex>Things/Item/Drug/BunnyPunch</tex>
+        <size>0.60</size>
+        <on><li>Good</li><li>Great</li></on>
+        <keys>
+          <li>0 HostessHand</li>
+          <li>30 Middle</li>
+          <li>150 Middle</li>
+          <li>165 Middle 0,0.1 scale=1.35</li>
+          <li>185 Middle</li>
+          <li>215 Middle</li>
+          <li>245 GuestHand</li>
+          <li>265 GuestMouth spin=-25</li>
+          <li>325 GuestMouth spin=-25</li>
+        </keys>
+      </li>
+      <li>
+        <tex>Things/Item/Drug/BunnyPunch</tex>
+        <size>0.60</size>
+        <on><li>Flop</li></on>
+        <keys>
+          <li>0 HostessHand</li>
+          <li>30 Middle</li>
+          <li>125 Middle</li>
+          <li>145 GuestSide 0.15,-0.05 spin=95</li>
+          <li>320 GuestSide 0.15,-0.05 spin=95</li>
+        </keys>
+      </li>
+    </props>
+    <beats>
+      <li><tick>30</tick><sound>Standard_Drop</sound><volume>0.5</volume></li>
+      <li><tick>40</tick><hostess>Twirl</hostess><moveTicks>72</moveTicks></li>
+      <li><tick>60</tick><fleck>Heart</fleck><spot>HostessHead</spot><fleckScale>0.55</fleckScale></li>
+      <li><tick>90</tick><fleck>Heart</fleck><spot>HostessHead</spot><fleckScale>0.55</fleckScale></li>
+      <li><tick>115</tick><on><li>Good</li><li>Great</li></on><hostess>Hop</hostess><hostessFace>Happy</hostessFace><moveTicks>48</moveTicks></li>
+      <li><tick>150</tick><on><li>Good</li><li>Great</li></on><sound>Hacking_Completed</sound><fleck>Heart</fleck><flecks>3</flecks><fleckScale>0.6</fleckScale></li>
+      <li><tick>267</tick><on><li>Good</li><li>Great</li></on><sound>Ingest_Beer_Start</sound></li>
+      <li><tick>285</tick><on><li>Good</li><li>Great</li></on><guestFace>Happy</guestFace></li>
+      <li><tick>288</tick><on><li>Great</li></on><fleck>Heart</fleck><spot>GuestHead</spot><flecks>3</flecks><fleckScale>0.7</fleckScale><guest>Hop</guest><moveTicks>48</moveTicks></li>
+      <li><tick>115</tick><on><li>Flop</li></on><hostess>Lean</hostess><hostessFace>Surprised</hostessFace><moveTicks>40</moveTicks></li>
+      <li><tick>143</tick><on><li>Flop</li></on><sound>Standard_Drop</sound><fleck>GroundWaterSplash</fleck><spot>GuestSide</spot><guestFace>Surprised</guestFace><guest>Shake</guest><moveTicks>40</moveTicks></li>
+      <li><tick>200</tick><on><li>Flop</li></on><hostess>Bow</hostess><hostessFace>Shy</hostessFace><moveTicks>90</moveTicks></li>
+    </beats>
+  </BunnygirlRace.HostessShowDef>
+
+  <!-- pick a card, any card -->
+  <BunnygirlRace.HostessShowDef>
+    <defName>BG_Show_CardTrick</defName>
+    <ticks>340</ticks>
+    <stations><li>0</li><li>1</li><li>2</li></stations>
+    <onFloor>true</onFloor>
+    <interaction>BG_Interaction_CardTrick</interaction>
+    <flop>BG_ShowSentence_CardTrick_Flop</flop>
+    <good>BG_ShowSentence_CardTrick_Good</good>
+    <great>BG_ShowSentence_CardTrick_Great</great>
+    <props>
+      <!-- the fan of cards she holds out -->
+      <li>
+        <tex>Things/Item/Weapon/RoyalPlayingCard</tex>
+        <size>0.50</size>
+        <count>3</count>
+        <fan>26</fan>
+        <spread>0.17</spread>
+        <on><li>Good</li><li>Great</li></on>
+        <keys>
+          <li>0 HostessHand scale=0.7</li>
+          <li>30 HostessSide 0,0.12</li>
+          <li>150 HostessSide 0,0.12</li>
+          <li>175 HostessHand scale=0.7</li>
+          <li>330 HostessHand scale=0.7</li>
+        </keys>
+      </li>
+      <!-- the card the guest takes, and gives back -->
+      <li>
+        <tex>Things/Item/Weapon/QueenPlayingCard</tex>
+        <size>0.43</size>
+        <on><li>Good</li><li>Great</li></on>
+        <keys>
+          <li>70 HostessSide 0.1,0.12</li>
+          <li>95 GuestHand</li>
+          <li>125 GuestHand</li>
+          <li>150 HostessSide 0,0.12 scale=0.6</li>
+        </keys>
+      </li>
+      <!-- and here it is again -->
+      <li>
+        <tex>Things/Item/Weapon/QueenPlayingCard</tex>
+        <size>0.50</size>
+        <on><li>Good</li><li>Great</li></on>
+        <keys>
+          <li>225 HostessHand scale=0.5</li>
+          <li>255 Above spin=720 scale=1.4</li>
+          <li>285 Above spin=720 scale=1.4</li>
+          <li>315 GuestHand spin=1080</li>
+          <li>340 GuestHand spin=1080</li>
+        </keys>
+      </li>
+      <li>
+        <tex>Things/Item/Weapon/RoyalPlayingCard</tex>
+        <size>0.50</size>
+        <count>5</count>
+        <fan>20</fan>
+        <spread>0.14</spread>
+        <on><li>Flop</li></on>
+        <keys>
+          <li>0 HostessHand scale=0.7</li>
+          <li>30 HostessSide 0,0.12</li>
+          <li>150 HostessSide 0,0.12</li>
+          <li>190 Middle 0,-0.1 arc=0.7 scatter=0.95 spin=400 scale=0.8</li>
+          <li>330 Middle 0,-0.1 scatter=0.95 spin=400 scale=0.8</li>
+        </keys>
+      </li>
+    </props>
+    <beats>
+      <li><tick>25</tick><sound>Standard_Pickup</sound><volume>0.5</volume></li>
+      <li><tick>70</tick><guest>Lean</guest><moveTicks>40</moveTicks></li>
+      <li><tick>155</tick><on><li>Good</li><li>Great</li></on><hostess>Sway</hostess><moveTicks>65</moveTicks></li>
+      <li><tick>150</tick><on><li>Flop</li></on><sound>Pawn_MeleeDodge</sound><volume>0.7</volume><hostess>Shake</hostess><hostessFace>Surprised</hostessFace><guestFace>Surprised</guestFace><moveTicks>40</moveTicks></li>
+      <li><tick>220</tick><on><li>Flop</li></on><hostess>Bow</hostess><hostessFace>Shy</hostessFace><moveTicks>100</moveTicks></li>
+      <li><tick>225</tick><on><li>Good</li><li>Great</li></on><sound>Pawn_MeleeDodge</sound><volume>0.6</volume></li>
+      <li><tick>255</tick><on><li>Good</li><li>Great</li></on><fleck>SparkFlash</fleck><spot>Above</spot><fleckScale>0.6</fleckScale><guestFace>Surprised</guestFace></li>
+      <li><tick>300</tick><on><li>Good</li><li>Great</li></on><hostess>Bow</hostess><hostessFace>Happy</hostessFace><moveTicks>40</moveTicks></li>
+      <li><tick>310</tick><on><li>Great</li></on><fleck>Heart</fleck><spot>GuestHead</spot><flecks>2</flecks><fleckScale>0.7</fleckScale><guest>Hop</guest><moveTicks>24</moveTicks></li>
+    </beats>
+  </BunnygirlRace.HostessShowDef>
+
+  <!-- a gold chip that lands where it shouldn't -->
+  <BunnygirlRace.HostessShowDef>
+    <defName>BG_Show_LuckyChip</defName>
+    <ticks>300</ticks>
+    <stations><li>1</li><li>2</li></stations>
+    <onFloor>true</onFloor>
+    <interaction>BG_Interaction_LuckyChip</interaction>
+    <flop>BG_ShowSentence_LuckyChip_Flop</flop>
+    <good>BG_ShowSentence_LuckyChip_Good</good>
+    <great>BG_ShowSentence_LuckyChip_Great</great>
+    <props>
+      <li>
+        <tex>Things/Item/Chip/ChipGold</tex>
+        <size>0.41</size>
+        <on><li>Good</li><li>Great</li></on>
+        <keys>
+          <li>10 HostessHand</li>
+          <li>45 HostessHand</li>
+          <li>105 HostessHand arc=1.2 spin=1080</li>
+          <li>130 HostessHand spin=1080 scale=0.2</li>
+        </keys>
+      </li>
+      <!-- gone from her hand, found behind the guest's ear -->
+      <li>
+        <tex>Things/Item/Chip/ChipGold</tex>
+        <size>0.46</size>
+        <on><li>Good</li><li>Great</li></on>
+        <keys>
+          <li>185 GuestHead 0.2,-0.2 scale=0.3</li>
+          <li>205 GuestHead 0.2,0</li>
+          <li>235 GuestHead 0.2,0</li>
+          <li>270 GuestHand spin=360</li>
+          <li>295 GuestHand spin=360</li>
+        </keys>
+      </li>
+      <li>
+        <tex>Things/Item/Chip/ChipGold</tex>
+        <size>0.41</size>
+        <on><li>Flop</li></on>
+        <keys>
+          <li>10 HostessHand</li>
+          <li>45 HostessHand</li>
+          <li>105 GuestHead 0,-0.15 arc=1.3 spin=1080</li>
+          <li>135 Floor arc=0.35 spin=1440</li>
+          <li>290 Floor spin=1440</li>
+        </keys>
+      </li>
+    </props>
+    <beats>
+      <li><tick>45</tick><sound>PokerChips</sound><hostess>Hop</hostess><moveTicks>24</moveTicks></li>
+      <li><tick>105</tick><on><li>Flop</li></on><sound>PokerChips</sound><guest>Shake</guest><guestFace>Surprised</guestFace><hostessFace>Surprised</hostessFace><moveTicks>40</moveTicks></li>
+      <li><tick>165</tick><on><li>Flop</li></on><hostess>Bow</hostess><hostessFace>Shy</hostessFace><moveTicks>90</moveTicks></li>
+      <li><tick>140</tick><on><li>Good</li><li>Great</li></on><guestFace>Surprised</guestFace></li>
+      <li><tick>160</tick><on><li>Good</li><li>Great</li></on><hostess>Lean</hostess><moveTicks>70</moveTicks></li>
+      <li><tick>205</tick><on><li>Good</li><li>Great</li></on><sound>PokerChips</sound><fleck>SparkFlash</fleck><spot>GuestHead</spot><fleckScale>0.5</fleckScale></li>
+      <li><tick>250</tick><on><li>Good</li><li>Great</li></on><guestFace>Happy</guestFace><hostessFace>Happy</hostessFace></li>
+      <li><tick>255</tick><on><li>Great</li></on><fleck>Heart</fleck><spot>GuestHead</spot><flecks>2</flecks><fleckScale>0.7</fleckScale><guest>Hop</guest><moveTicks>24</moveTicks></li>
+    </beats>
+  </BunnygirlRace.HostessShowDef>
+
+  <!-- six glasses, one bottle, no second try -->
+  <BunnygirlRace.HostessShowDef>
+    <defName>BG_Show_ChampagneTower</defName>
+    <ticks>420</ticks>
+    <stations><li>2</li></stations>
+    <minSocial>10</minSocial>
+    <interaction>BG_Interaction_ChampagneTower</interaction>
+    <flop>BG_ShowSentence_ChampagneTower_Flop</flop>
+    <good>BG_ShowSentence_ChampagneTower_Good</good>
+    <great>BG_ShowSentence_ChampagneTower_Great</great>
+    <props>
+      <li>
+        <tex>Things/Item/Drug/LuxuryCarrotCocktail</tex>
+        <size>0.43</size>
+        <count>6</count>
+        <pyramid>0.29</pyramid>
+        <stagger>16</stagger>
+        <on><li>Good</li><li>Great</li></on>
+        <keys>
+          <li>0 Middle 0,0.25</li>
+          <li>14 Middle 0,-0.12</li>
+          <li>420 Middle 0,-0.12</li>
+        </keys>
+      </li>
+      <!-- built the same way, then down it comes -->
+      <li>
+        <tex>Things/Item/Drug/LuxuryCarrotCocktail</tex>
+        <size>0.43</size>
+        <count>6</count>
+        <pyramid>0.29</pyramid>
+        <stagger>16</stagger>
+        <on><li>Flop</li></on>
+        <keys>
+          <li>0 Middle 0,0.25</li>
+          <li>14 Middle 0,-0.12</li>
+          <li>185 Middle 0,-0.12</li>
+          <li>215 Middle 0,-0.25 arc=0.3 scatter=0.8 spin=170</li>
+        </keys>
+      </li>
+      <li>
+        <tex>Things/Item/Drug/CarrotLiquor</tex>
+        <size>0.66</size>
+        <keys>
+          <li>105 HostessHand</li>
+          <li>130 Middle -0.3,0.85</li>
+          <li>145 Middle -0.3,0.9 spin=115</li>
+          <li>195 Middle -0.3,0.9 spin=115</li>
+          <li>215 Middle -0.3,0.8</li>
+          <li>240 HostessHand</li>
+        </keys>
+      </li>
+    </props>
+    <beats>
+      <li><tick>14</tick><sound>FlickSwitch</sound><volume>0.4</volume></li>
+      <li><tick>46</tick><sound>FlickSwitch</sound><volume>0.4</volume></li>
+      <li><tick>78</tick><sound>FlickSwitch</sound><volume>0.4</volume></li>
+      <li><tick>94</tick><sound>FlickSwitch</sound><volume>0.4</volume><guest>Lean</guest></li>
+      <li><tick>145</tick><sound>Brewing_Start</sound><volume>0.6</volume></li>
+      <li><tick>205</tick><on><li>Flop</li></on><sound>GestatorGlassShattered</sound><volume>0.45</volume><fleck>GroundWaterSplash</fleck><flecks>3</flecks><hostessFace>Surprised</hostessFace><guestFace>Surprised</guestFace><hostess>Shake</hostess><guest>Shake</guest><moveTicks>50</moveTicks></li>
+      <li><tick>290</tick><on><li>Flop</li></on><hostess>Bow</hostess><hostessFace>Sad</hostessFace><moveTicks>110</moveTicks></li>
+      <li><tick>220</tick><on><li>Good</li><li>Great</li></on><sound>Hacking_Completed</sound><fleck>SparkFlash</fleck><flecks>3</flecks><fleckScale>0.6</fleckScale><hostessFace>Happy</hostessFace><guestFace>Surprised</guestFace></li>
+      <li><tick>270</tick><on><li>Good</li><li>Great</li></on><hostess>Bow</hostess><guestFace>Happy</guestFace><moveTicks>70</moveTicks></li>
+      <li><tick>300</tick><on><li>Great</li></on><fleck>Heart</fleck><spot>GuestHead</spot><flecks>3</flecks><fleckScale>0.7</fleckScale><guest>Hop</guest><hostess>Hop</hostess><moveTicks>72</moveTicks></li>
+    </beats>
+  </BunnygirlRace.HostessShowDef>
+
+  <!-- a little dance for a guest who sits around -->
+  <BunnygirlRace.HostessShowDef>
+    <defName>BG_Show_BunnyDance</defName>
+    <ticks>400</ticks>
+    <onFloor>true</onFloor>
+    <weight>1.4</weight>
+    <interaction>BG_Interaction_BunnyDance</interaction>
+    <flop>BG_ShowSentence_BunnyDance_Flop</flop>
+    <good>BG_ShowSentence_BunnyDance_Good</good>
+    <great>BG_ShowSentence_BunnyDance_Great</great>
+    <beats>
+      <li><tick>10</tick><hostess>Sway</hostess><hostessFace>Happy</hostessFace><fleck>Music</fleck><spot>HostessHead</spot><moveTicks>96</moveTicks></li>
+      <li><tick>60</tick><fleck>Music</fleck><spot>HostessHead</spot></li>
+      <li><tick>110</tick><hostess>Hop</hostess><moveTicks>72</moveTicks></li>
+      <li><tick>130</tick><fleck>Music</fleck><spot>HostessHead</spot><guest>Sway</guest><moveTicks>190</moveTicks></li>
+      <li><tick>185</tick><hostess>Twirl</hostess><moveTicks>72</moveTicks></li>
+      <li><tick>200</tick><fleck>Music</fleck><spot>HostessHead</spot></li>
+      <li><tick>258</tick><on><li>Good</li><li>Great</li></on><hostess>Hop</hostess><fleck>Music</fleck><spot>HostessHead</spot><moveTicks>72</moveTicks></li>
+      <li><tick>335</tick><on><li>Good</li><li>Great</li></on><hostess>Bow</hostess><hostessFace>Happy</hostessFace><guestFace>Happy</guestFace></li>
+      <li><tick>340</tick><on><li>Great</li></on><fleck>Heart</fleck><spot>GuestHead</spot><flecks>3</flecks><fleckScale>0.7</fleckScale><guest>Hop</guest><moveTicks>48</moveTicks></li>
+      <!-- dizzy after the twirl -->
+      <li><tick>258</tick><on><li>Flop</li></on><sound>BuildingDestroyed_Wood_Small</sound><volume>0.25</volume><hostess>Shake</hostess><hostessFace>Surprised</hostessFace><guestFace>Surprised</guestFace><moveTicks>50</moveTicks></li>
+      <li><tick>320</tick><on><li>Flop</li></on><hostess>Bow</hostess><hostessFace>Shy</hostessFace><moveTicks>70</moveTicks></li>
+    </beats>
+  </BunnygirlRace.HostessShowDef>
+
+  <!-- ===== after a show ===== -->
+
+  <BunnygirlRace.HostessShowDef>
+    <defName>BG_Show_Tip</defName>
+    <ticks>100</ticks>
+    <props>
+      <li>
+        <tex>Things/Item/Chip/ChipRed</tex>
+        <size>0.38</size>
+        <count>3</count>
+        <stagger>9</stagger>
+        <keys>
+          <li>0 GuestHand</li>
+          <li>12 GuestHand</li>
+          <li>50 HostessHand arc=0.5 spin=360</li>
+          <li>62 HostessHand spin=360 scale=0.4</li>
+        </keys>
+      </li>
+    </props>
+    <beats>
+      <li><tick>8</tick><guest>Lean</guest><moveTicks>40</moveTicks></li>
+      <li><tick>50</tick><sound>PokerChips</sound><hostessFace>Happy</hostessFace></li>
+      <li><tick>60</tick><hostess>Bow</hostess><moveTicks>40</moveTicks></li>
+    </beats>
+  </BunnygirlRace.HostessShowDef>
+
+  <!-- the house always says no -->
+  <BunnygirlRace.HostessShowDef>
+    <defName>BG_Show_Proposal</defName>
+    <ticks>300</ticks>
+    <byGuest>true</byGuest>
+    <interaction>BG_Interaction_Proposal</interaction>
+    <great>BG_ShowSentence_Proposal</great>
+    <props>
+      <li>
+        <tex>Things/Item/Food/Carrot</tex>
+        <size>0.60</size>
+        <keys>
+          <li>20 GuestHand scale=0.5</li>
+          <li>50 GuestHand</li>
+          <li>90 Middle 0,0.1</li>
+          <li>170 Middle 0,0.1</li>
+          <li>200 GuestHand</li>
+          <li>290 GuestHand</li>
+        </keys>
+      </li>
+      <!-- a frequent guest card, as consolation -->
+      <li>
+        <tex>Things/Item/Chip/ExchangePermit</tex>
+        <size>0.43</size>
+        <keys>
+          <li>190 HostessHand</li>
+          <li>240 GuestSide</li>
+          <li>295 GuestSide</li>
+        </keys>
+      </li>
+    </props>
+    <beats>
+      <li><tick>25</tick><guest>Bow</guest><moveTicks>120</moveTicks></li>
+      <li><tick>60</tick><fleck>Heart</fleck><spot>GuestHead</spot><flecks>3</flecks><fleckScale>0.8</fleckScale></li>
+      <li><tick>95</tick><hostessFace>Surprised</hostessFace></li>
+      <li><tick>175</tick><hostess>Bow</hostess><hostessFace>Shy</hostessFace><moveTicks>70</moveTicks></li>
+      <li><tick>245</tick><guest>Shake</guest><guestFace>Sad</guestFace><moveTicks>40</moveTicks></li>
+    </beats>
+  </BunnygirlRace.HostessShowDef>
+
+  <!-- ===== the social log ===== -->
+  <!-- Never picked at random (plain InteractionWorker, weight 0): only a show writes them. The icon in the bubble is the item. -->
+
+  <InteractionDef>
+    <defName>BG_Interaction_DrinkSlide</defName>
+    <label>drink slide</label>
+    <symbol>Things/Item/Drug/CarrotCocktail</symbol>
+    <logRulesInitiator><rulesStrings>
+      <li>r_logentry->[INITIATOR_nameDef] slid a carrot cocktail down the bar to [RECIPIENT_nameDef].</li>
+      <li>r_logentry->[INITIATOR_nameDef] sent [RECIPIENT_nameDef]'s drink sliding along the counter.</li>
+    </rulesStrings></logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>BG_Interaction_Toast</defName>
+    <label>toast</label>
+    <symbol>Things/Item/Drug/LuxuryCarrotCocktail</symbol>
+    <logRulesInitiator><rulesStrings>
+      <li>r_logentry->[INITIATOR_nameDef] raised a glass with [RECIPIENT_nameDef].</li>
+      <li>r_logentry->[INITIATOR_nameDef] drank a toast to [RECIPIENT_nameDef]'s luck.</li>
+    </rulesStrings></logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>BG_Interaction_SayAah</defName>
+    <label>"say aah"</label>
+    <symbol>Things/Item/Food/CarrotCake</symbol>
+    <logRulesInitiator><rulesStrings>
+      <li>r_logentry->[INITIATOR_nameDef] held out a forkful of carrot cake to [RECIPIENT_nameDef] and said "aah".</li>
+    </rulesStrings></logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>BG_Interaction_MoeSpell</defName>
+    <label>tastiness spell</label>
+    <symbol>Things/Item/Drug/BunnyPunch</symbol>
+    <logRulesInitiator><rulesStrings>
+      <li>r_logentry->[INITIATOR_nameDef] cast the café's tastiness spell on [RECIPIENT_nameDef]'s drink, twirl included.</li>
+      <li>r_logentry->[INITIATOR_nameDef] drew a heart in the air and hopped to make [RECIPIENT_nameDef]'s drink tastier.</li>
+    </rulesStrings></logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>BG_Interaction_CardTrick</defName>
+    <label>card trick</label>
+    <symbol>Things/Item/Weapon/RoyalPlayingCard</symbol>
+    <logRulesInitiator><rulesStrings>
+      <li>r_logentry->[INITIATOR_nameDef] asked [RECIPIENT_nameDef] to pick a card, any card.</li>
+      <li>r_logentry->[INITIATOR_nameDef] showed [RECIPIENT_nameDef] a card trick.</li>
+    </rulesStrings></logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>BG_Interaction_LuckyChip</defName>
+    <label>lucky chip trick</label>
+    <symbol>Things/Item/Chip/ChipGold</symbol>
+    <logRulesInitiator><rulesStrings>
+      <li>r_logentry->[INITIATOR_nameDef] flipped a gold chip for [RECIPIENT_nameDef].</li>
+      <li>r_logentry->[INITIATOR_nameDef] tossed a lucky chip high in front of [RECIPIENT_nameDef].</li>
+    </rulesStrings></logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>BG_Interaction_ChampagneTower</defName>
+    <label>champagne tower</label>
+    <symbol>Things/Building/Joy/ChampagneTower</symbol>
+    <logRulesInitiator><rulesStrings>
+      <li>r_logentry->[INITIATOR_nameDef] stacked six glasses into a tower for [RECIPIENT_nameDef] and began to pour from the top.</li>
+    </rulesStrings></logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>BG_Interaction_BunnyDance</defName>
+    <label>bunny dance</label>
+    <symbol>Things/Mote/SpeechSymbols/Chitchat</symbol>
+    <logRulesInitiator><rulesStrings>
+      <li>r_logentry->[INITIATOR_nameDef] danced the bunny hop for [RECIPIENT_nameDef].</li>
+      <li>r_logentry->[INITIATOR_nameDef] gave [RECIPIENT_nameDef] a private little dance number, all hops and twirls.</li>
+    </rulesStrings></logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>BG_Interaction_Proposal</defName>
+    <label>proposal to a hostess</label>
+    <symbol>Things/Item/Food/Carrot</symbol>
+    <logRulesInitiator><rulesStrings>
+      <li>r_logentry->[INITIATOR_nameDef] offered [RECIPIENT_nameDef] a bouquet of carrots and proposed on the spot.</li>
+    </rulesStrings></logRulesInitiator>
+  </InteractionDef>
+
+  <!-- how it went: the second sentence of the log line -->
+
+  <RulePackDef><defName>BG_ShowSentence_DrinkSlide_Flop</defName><rulePack><rulesStrings>
+    <li>sent->It went past [RECIPIENT_nameDef], off the end of the bar and onto the floor.</li>
+    <li>sent->The floor got most of it.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_DrinkSlide_Good</defName><rulePack><rulesStrings>
+    <li>sent->It stopped right at [RECIPIENT_nameDef]'s hand.</li>
+    <li>sent->Not a drop was spilled.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_DrinkSlide_Great</defName><rulePack><rulesStrings>
+    <li>sent->It stopped a finger's width from [RECIPIENT_nameDef]'s hand, and the whole bar clapped.</li>
+    <li>sent->[RECIPIENT_nameDef] swears the glass bowed before it stopped.</li>
+  </rulesStrings></rulePack></RulePackDef>
+
+  <RulePackDef><defName>BG_ShowSentence_Toast_Flop</defName><rulePack><rulesStrings>
+    <li>sent->[INITIATOR_pronoun] clinked too hard, and [RECIPIENT_nameDef] is now wearing the champagne.</li>
+    <li>sent->Half of it landed in [RECIPIENT_nameDef]'s lap.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_Toast_Good</defName><rulePack><rulesStrings>
+    <li>sent->To good cards and better company.</li>
+    <li>sent->They drank to the next win, whoever's it may be.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_Toast_Great</defName><rulePack><rulesStrings>
+    <li>sent->[INITIATOR_pronoun] remembered what [RECIPIENT_nameDef] was celebrating, and [RECIPIENT_nameDef] was touched.</li>
+    <li>sent->For a moment [RECIPIENT_nameDef] felt like the richest guest in the house.</li>
+  </rulesStrings></rulePack></RulePackDef>
+
+  <RulePackDef><defName>BG_ShowSentence_SayAah_Flop</defName><rulePack><rulesStrings>
+    <li>sent->Then [INITIATOR_nameDef] ate it instead. It was very good cake.</li>
+    <li>sent->At the last moment the cake changed direction, and [INITIATOR_nameDef] looked very pleased with it.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_SayAah_Good</defName><rulePack><rulesStrings>
+    <li>sent->[RECIPIENT_nameDef] looked around for witnesses, then took the bite.</li>
+    <li>sent->It tasted better than it would have from a plate.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_SayAah_Great</defName><rulePack><rulesStrings>
+    <li>sent->[RECIPIENT_nameDef] forgot to chew.</li>
+    <li>sent->[RECIPIENT_nameDef] asked if the rest of the cake came the same way.</li>
+  </rulesStrings></rulePack></RulePackDef>
+
+  <RulePackDef><defName>BG_ShowSentence_MoeSpell_Flop</defName><rulePack><rulesStrings>
+    <li>sent->The twirl caught the glass. The spell worked on the tablecloth.</li>
+    <li>sent->The table is now delicious.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_MoeSpell_Good</defName><rulePack><rulesStrings>
+    <li>sent->[RECIPIENT_nameDef] admitted that it did taste a little better.</li>
+    <li>sent->[RECIPIENT_nameDef] pretended not to enjoy it, and failed.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_MoeSpell_Great</defName><rulePack><rulesStrings>
+    <li>sent->[RECIPIENT_nameDef] did the hand signs along with [INITIATOR_objective], and means to deny it.</li>
+    <li>sent->[RECIPIENT_nameDef] now believes in magic.</li>
+  </rulesStrings></rulePack></RulePackDef>
+
+  <RulePackDef><defName>BG_ShowSentence_CardTrick_Flop</defName><rulePack><rulesStrings>
+    <li>sent->The whole deck went up in the air. One of them was the right card.</li>
+    <li>sent->[INITIATOR_pronoun] dropped every card but the one up [INITIATOR_possessive] sleeve.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_CardTrick_Good</defName><rulePack><rulesStrings>
+    <li>sent->It was the right card.</li>
+    <li>sent->[RECIPIENT_nameDef] checked both of [INITIATOR_possessive] sleeves and found nothing.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_CardTrick_Great</defName><rulePack><rulesStrings>
+    <li>sent->The card came out of [RECIPIENT_nameDef]'s own pocket, already signed.</li>
+    <li>sent->[RECIPIENT_nameDef] has decided never to play cards against [INITIATOR_objective].</li>
+  </rulesStrings></rulePack></RulePackDef>
+
+  <RulePackDef><defName>BG_ShowSentence_LuckyChip_Flop</defName><rulePack><rulesStrings>
+    <li>sent->It came down on [RECIPIENT_nameDef]'s head.</li>
+    <li>sent->It bounced off [RECIPIENT_nameDef]'s forehead and rolled away.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_LuckyChip_Good</defName><rulePack><rulesStrings>
+    <li>sent->It vanished, and turned up behind [RECIPIENT_nameDef]'s ear.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_LuckyChip_Great</defName><rulePack><rulesStrings>
+    <li>sent->It vanished, turned up behind [RECIPIENT_nameDef]'s ear, and [RECIPIENT_nameDef] felt lucky for the first time in weeks.</li>
+    <li>sent->It vanished and turned up behind [RECIPIENT_nameDef]'s ear. [RECIPIENT_nameDef] asked for a kiss on the chip, and got one.</li>
+  </rulesStrings></rulePack></RulePackDef>
+
+  <RulePackDef><defName>BG_ShowSentence_ChampagneTower_Flop</defName><rulePack><rulesStrings>
+    <li>sent->The tower lasted four seconds.</li>
+    <li>sent->Gravity won, and the house always pays its debts.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_ChampagneTower_Good</defName><rulePack><rulesStrings>
+    <li>sent->It filled glass by glass and nothing fell over.</li>
+    <li>sent->All six glasses held.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_ChampagneTower_Great</defName><rulePack><rulesStrings>
+    <li>sent->It glittered like a jackpot, and [RECIPIENT_nameDef] felt like one.</li>
+    <li>sent->People at other tables stood up to look, and [RECIPIENT_nameDef] sat a little taller.</li>
+  </rulesStrings></rulePack></RulePackDef>
+
+  <RulePackDef><defName>BG_ShowSentence_BunnyDance_Flop</defName><rulePack><rulesStrings>
+    <li>sent->One twirl too many, and [INITIATOR_pronoun] had to hold on to the furniture.</li>
+    <li>sent->[INITIATOR_pronoun] tripped over [INITIATOR_possessive] own heels and called it the finale.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_BunnyDance_Good</defName><rulePack><rulesStrings>
+    <li>sent->[RECIPIENT_nameDef] tapped a foot to it.</li>
+    <li>sent->[RECIPIENT_nameDef] clapped along, nearly in time.</li>
+  </rulesStrings></rulePack></RulePackDef>
+  <RulePackDef><defName>BG_ShowSentence_BunnyDance_Great</defName><rulePack><rulesStrings>
+    <li>sent->[RECIPIENT_nameDef] has been humming the tune ever since.</li>
+    <li>sent->[RECIPIENT_nameDef] called for an encore, twice.</li>
+  </rulesStrings></rulePack></RulePackDef>
+
+  <RulePackDef><defName>BG_ShowSentence_Proposal</defName><rulePack><rulesStrings>
+    <li>sent->[RECIPIENT_nameDef] declined with a bow and handed over a frequent guest card. Ten stamps, one free drink.</li>
+    <li>sent->[RECIPIENT_nameDef] was very kind about it. It was [RECIPIENT_possessive] third proposal this quadrum.</li>
+  </rulesStrings></rulePack></RulePackDef>
+
+  <RulePackDef><defName>BG_ShowSentence_Forgiven</defName><rulePack><rulesStrings>
+    <li>sent->[INITIATOR_pronoun] looked so sorry that [RECIPIENT_nameDef] forgave her at once.</li>
+    <li>sent->[RECIPIENT_nameDef] found it charming anyway.</li>
+  </rulesStrings></rulePack></RulePackDef>
+
+  <!-- ===== an entertainer walks up to a hotel guest ===== -->
+
+  <WorkGiverDef>
+    <defName>BG_EntertainGuest</defName>
+    <label>entertain hotel guests</label>
+    <giverClass>BunnygirlRace.WorkGiver_EntertainGuest</giverClass>
+    <workType>BG_Hostess</workType>
+    <priorityInType>60</priorityInType>
+    <verb>entertain</verb>
+    <gerund>entertaining</gerund>
+  </WorkGiverDef>
+
+  <JobDef>
+    <defName>BG_Job_EntertainGuest</defName>
+    <driverClass>BunnygirlRace.JobDriver_EntertainGuest</driverClass>
+    <reportString>entertaining TargetA.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <!-- ===== moods and opinions ===== -->
+  <!-- stages: a flop, a forgiven flop, good, great -->
+
+  <ThoughtDef>
+    <defName>BG_Thought_GuestShow</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>0.5</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>botched show</label>
+        <description>An entertainer came over to do a number for me, and it went wrong. We both pretended it hadn't.</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>clumsy but adorable</label>
+        <description>It went completely wrong, and she was so sorry about it that I couldn't stop smiling.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+      <li>
+        <label>a show just for me</label>
+        <description>I was only sitting there, and she came over and did a number for me. Nice place, this.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+      <li>
+        <label>a wonderful show</label>
+        <description>She did it right in front of me and I still don't know how. I'll be telling people about this hotel.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>BG_Thought_ShowOpinion</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>5</durationDays>
+    <stackLimit>20</stackLimit>
+    <stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+    <stages>
+      <li>
+        <label>botched her act for me</label>
+        <baseOpinionOffset>-3</baseOpinionOffset>
+      </li>
+      <li>
+        <label>clumsy, charming hostess</label>
+        <baseOpinionOffset>4</baseOpinionOffset>
+      </li>
+      <li>
+        <label>entertained me</label>
+        <baseOpinionOffset>4</baseOpinionOffset>
+      </li>
+      <li>
+        <label>dazzled me</label>
+        <baseOpinionOffset>8</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>BG_Thought_GoodTip</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>0.5</durationDays>
+    <stackLimit>3</stackLimit>
+    <stackedEffectMultiplier>0.75</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>tipped well</label>
+        <description>The guest liked it enough to tip me out of their own pocket. That one is mine, not the house's.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

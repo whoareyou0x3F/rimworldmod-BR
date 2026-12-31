@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Title_CocktailGirl.label>雞尾酒侍女</BG_Title_CocktailGirl.label>
+  <BG_Title_CocktailGirl.description>兔女郎賭場聯盟的入門頭銜。雞尾酒侍女手托銀盤，穿行於賭廳，負責讓酒杯常滿、賓客常笑。</BG_Title_CocktailGirl.description>
+  <BG_Title_FloorBunny.label>巡場兔女郎</BG_Title_FloorBunny.label>
+  <BG_Title_FloorBunny.description>熟悉賭場每寸地毯的老手，懂得調動氣氛，讓賓客盡興。巡場兔女郎可直接向聯盟倉庫申請新鮮的派對物資。</BG_Title_FloorBunny.description>
+  <BG_Title_CardDealer.label>發牌荷官</BG_Title_CardDealer.label>
+  <BG_Title_CardDealer.description>頭腦冷靜、雙手穩定的專業人員，主持賭局時不露半點破綻。發牌荷官已有足夠地位，可隨時召來聯盟專屬的籌碼商隊。</BG_Title_CardDealer.description>
+  <BG_Title_Ace.label>王牌爵士</BG_Title_Ace.label>
+  <BG_Title_Ace.labelFemale>王牌女爵</BG_Title_Ace.labelFemale>
+  <BG_Title_Ace.description>綠氈賭桌上的明星，名字就能吸引常客。王牌需要符合身份的私人居所，獲准購買和風及女王級禮裝，也可借調聯盟女僕。</BG_Title_Ace.description>
+  <BG_Title_FloorManager.label>賭廳經理</BG_Title_FloorManager.label>
+  <BG_Title_FloorManager.description>統管整個賭廳的權威，荷官、兔女郎與保安都在其監督之下。賭廳經理一聲令下，聯盟便會派出武裝衛隊平息麻煩。</BG_Title_FloorManager.description>
+  <BG_Title_HighRollerHostess.label>豪客女主人</BG_Title_HighRollerHostess.label>
+  <BG_Title_HighRollerHostess.labelFemale>豪客女主人</BG_Title_HighRollerHostess.labelFemale>
+  <BG_Title_HighRollerHostess.description>專門接待頂級豪客的精英主人，他們翻一張牌就可能押上一筆巨款。她獲准購買天使系列，也能直接調用聯盟金庫。</BG_Title_HighRollerHostess.description>
+  <BG_Title_ConciergeRoyale.label>皇家禮賓</BG_Title_ConciergeRoyale.label>
+  <BG_Title_ConciergeRoyale.description>聯盟賭場待客事務的最高裁定者，端坐正式寶座，接待賓客。聯盟最好的窖藏與奢華宴席，都聽憑她調度。</BG_Title_ConciergeRoyale.description>
+  <BG_Title_QueenOfSpades.label>黑桃國王</BG_Title_QueenOfSpades.label>
+  <BG_Title_QueenOfSpades.labelFemale>黑桃女王</BG_Title_QueenOfSpades.labelFemale>
+  <BG_Title_QueenOfSpades.description>聯盟四位紙牌女王之一，只向賭場本部負責。黑桃女王擁有女皇級禮裝的交易權，還能指揮資深賭廳主管小隊。</BG_Title_QueenOfSpades.description>
+  <BG_Title_HouseMatriarch.label>賭場家主</BG_Title_HouseMatriarch.label>
+  <BG_Title_HouseMatriarch.labelFemale>賭場女家主</BG_Title_HouseMatriarch.labelFemale>
+  <BG_Title_HouseMatriarch.description>一整座聯盟賭場的最高所有者，賭廳、大飯店和員工都在其治下。賭場女家主可召來整隊聯盟搬運工，為莊園效力。</BG_Title_HouseMatriarch.description>
+  <BG_Title_HeadBunny.label>首席兔女郎</BG_Title_HeadBunny.label>
+  <BG_Title_HeadBunny.description>聯盟能夠授予的最高頭銜，僅次於賭場女王本人。首席兔女郎可在賭場主桌用餐，並受賭場女王親衛保護。</BG_Title_HeadBunny.description>
+
+</LanguageData>

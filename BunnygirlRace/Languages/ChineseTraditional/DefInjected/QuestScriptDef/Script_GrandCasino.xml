@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Quest_GrandCasino.questNameRules.rulesStrings>
+    <li>questName-&gt;大賭場</li>
+  </BG_Quest_GrandCasino.questNameRules.rulesStrings>
+  <BG_Quest_GrandCasino.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;收回大賭場。</li>
+  </BG_Quest_GrandCasino.questDescriptionRules.rulesStrings>
+
+</LanguageData>

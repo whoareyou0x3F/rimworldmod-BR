@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Shared name lists for all bunnygirl namers -->
+  <RulePackDef Name="BG_NamerBunnygirlBase" Abstract="True">
+    <rulePack>
+      <rulesFiles>
+        <li>BunnyFirstMale->Names/BG_First_Male</li>
+        <li>BunnyFirstFemale->Names/BG_First_Female</li>
+        <li>BunnyNick->Names/BG_Nick</li>
+        <li>BunnyLast->Names/BG_Last</li>
+      </rulesFiles>
+    </rulePack>
+  </RulePackDef>
+
+  <!-- Male name generator -->
+  <RulePackDef ParentName="BG_NamerBunnygirlBase">
+    <defName>NamerPersonBunnygirl_Male</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name(p=3)->[BunnyFirstMale] [BunnyLast]</li>
+        <li>r_name->[BunnyFirstMale] '[BunnyNick]' [BunnyLast]</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <!-- Female name generator -->
+  <RulePackDef ParentName="BG_NamerBunnygirlBase">
+    <defName>NamerPersonBunnygirl_Female</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name(p=3)->[BunnyFirstFemale] [BunnyLast]</li>
+        <li>r_name->[BunnyFirstFemale] '[BunnyNick]' [BunnyLast]</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+</Defs>

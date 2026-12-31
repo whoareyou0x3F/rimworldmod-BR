@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Thought_Gambled_Abhorrent.stages.0.label>ギャンブルしてしまった</BG_Thought_Gambled_Abhorrent.stages.0.label>
+  <BG_Thought_Gambled_Abhorrent.stages.0.description>ギャンブルをしてしまった。ただの中毒者みたいに運に屈してしまった。</BG_Thought_Gambled_Abhorrent.stages.0.description>
+  <BG_Thought_Gambled_Know_Abhorrent.stages.0.label>誰かがギャンブルした</BG_Thought_Gambled_Know_Abhorrent.stages.0.label>
+  <BG_Thought_Gambled_Know_Abhorrent.stages.0.description>ここで誰かがギャンブルをしている。あれは病だ。</BG_Thought_Gambled_Know_Abhorrent.stages.0.description>
+  <BG_Thought_Gambled_Disapproved.stages.0.label>ギャンブルした</BG_Thought_Gambled_Disapproved.stages.0.label>
+  <BG_Thought_Gambled_Disapproved.stages.0.description>遊ばなければよかった。悪い癖だ。</BG_Thought_Gambled_Disapproved.stages.0.description>
+  <BG_Thought_Gambled_Respected.stages.0.label>テーブルで遊んだ</BG_Thought_Gambled_Respected.stages.0.label>
+  <BG_Thought_Gambled_Respected.stages.0.description>いい勝負だった。レディ・ラックが見守っていてくれた。</BG_Thought_Gambled_Respected.stages.0.description>
+  <BG_Thought_Gambled_Sacred.stages.0.label>テーブルで祈った</BG_Thought_Gambled_Sacred.stages.0.label>
+  <BG_Thought_Gambled_Sacred.stages.0.description>ルーレットが回るたび祈りになる。今日はレディ・ラックと語り合えた。</BG_Thought_Gambled_Sacred.stages.0.description>
+  <BG_Thought_WonBet_Blessed.stages.0.label>レディ・ラックの祝福</BG_Thought_WonBet_Blessed.stages.0.label>
+  <BG_Thought_WonBet_Blessed.stages.0.description>ホイールが応えてくれた。幸運は私の味方だ。</BG_Thought_WonBet_Blessed.stages.0.description>
+  <BG_Thought_NoOnePlays.stages.0.label>沈黙したハウス</BG_Thought_NoOnePlays.stages.0.label>
+  <BG_Thought_NoOnePlays.stages.0.description>何日も誰もテーブルで遊んでいない。レディ・ラックに忘れられたと思われてしまう。</BG_Thought_NoOnePlays.stages.0.description>
+  <BG_Thought_HostessServed_Disrespected.stages.0.label>笑顔を売った</BG_Thought_HostessServed_Disrespected.stages.0.label>
+  <BG_Thought_HostessServed_Disrespected.stages.0.description>お金のために見知らぬ人にお世辞を言って時間を費やした。屈辱的だ。</BG_Thought_HostessServed_Disrespected.stages.0.description>
+  <BG_Thought_HostessServed_Honorable.stages.0.label>優雅な接客</BG_Thought_HostessServed_Honorable.stages.0.label>
+  <BG_Thought_HostessServed_Honorable.stages.0.description>お客様が笑顔で帰ってくださった。誇りある仕事をやり遂げたわ。</BG_Thought_HostessServed_Honorable.stages.0.description>
+  <BG_Thought_HostessServed_Sacred.stages.0.label>献身的な接客</BG_Thought_HostessServed_Sacred.stages.0.label>
+  <BG_Thought_HostessServed_Sacred.stages.0.description>お客様に完璧な夜をお届けできた。こうして幸運は分かち合われるの。</BG_Thought_HostessServed_Sacred.stages.0.description>
+  <BG_Thought_ClubEmpty.stages.0.label>空っぽのクラブ</BG_Thought_ClubEmpty.stages.0.label>
+  <BG_Thought_ClubEmpty.stages.0.description>何日もフロアに立つホステスがいない。クラブが暗いままなんて、私たち全員の恥だわ。</BG_Thought_ClubEmpty.stages.0.description>
+  <BG_Thought_GuestLeftHappy_Respected.stages.0.label>客が満足して発った</BG_Thought_GuestLeftHappy_Respected.stages.0.label>
+  <BG_Thought_GuestLeftHappy_Respected.stages.0.description>ホテルのお客様が笑顔で出発された。立派なハウスとはこうあるべきね。</BG_Thought_GuestLeftHappy_Respected.stages.0.description>
+  <BG_Thought_GuestLeftHappy_Sacred.stages.0.label>祝福されて発った客</BG_Thought_GuestLeftHappy_Sacred.stages.0.label>
+  <BG_Thought_GuestLeftHappy_Sacred.stages.0.description>お客様が幸せな気持ちでハウスを後にされた。その喜びこそ私たちの祝福よ。</BG_Thought_GuestLeftHappy_Sacred.stages.0.description>
+  <BG_Thought_GuestDied_Respected.stages.0.label>客が死亡した</BG_Thought_GuestDied_Respected.stages.0.label>
+  <BG_Thought_GuestDied_Respected.stages.0.description>私たちの屋根の下でお客様が亡くなった。守りきれなかった。</BG_Thought_GuestDied_Respected.stages.0.description>
+  <BG_Thought_GuestDied_Sacred.stages.0.label>客が死亡した</BG_Thought_GuestDied_Sacred.stages.0.label>
+  <BG_Thought_GuestDied_Sacred.stages.0.description>私たちの屋根の下でお客様が亡くなった。ハウスにとってこれ以上の恥辱はない。</BG_Thought_GuestDied_Sacred.stages.0.description>
+  <BG_Thought_AteCarrot_Preferred.stages.0.label>祝福のニンジン</BG_Thought_AteCarrot_Preferred.stages.0.label>
+  <BG_Thought_AteCarrot_Preferred.stages.0.description>食事にニンジンが入っていた。ささやかな祝福ね。</BG_Thought_AteCarrot_Preferred.stages.0.description>
+  <BG_Thought_AteCarrot_Required.stages.0.label>聖なるニンジン</BG_Thought_AteCarrot_Required.stages.0.label>
+  <BG_Thought_AteCarrot_Required.stages.0.description>信仰の教えどおり、聖なる食べ物であるニンジンをいただいた。</BG_Thought_AteCarrot_Required.stages.0.description>
+  <BG_Thought_AteNonCarrotMeal.stages.0.label>ニンジンのない食事</BG_Thought_AteNonCarrotMeal.stages.0.label>
+  <BG_Thought_AteNonCarrotMeal.stages.0.description>さっきの食事にニンジンが入っていなかった。不浄な気分がする。</BG_Thought_AteNonCarrotMeal.stages.0.description>
+  <BG_Thought_Bunnified_Abhorrent.stages.0.label>バニー血清を使った</BG_Thought_Bunnified_Abhorrent.stages.0.label>
+  <BG_Thought_Bunnified_Abhorrent.stages.0.description>あの血清で人を書き換えてしまった。元のその人は私のせいで消えたんだ。</BG_Thought_Bunnified_Abhorrent.stages.0.description>
+  <BG_Thought_Bunnified_Know_Abhorrent.stages.0.label>誰かがバニー化された</BG_Thought_Bunnified_Know_Abhorrent.stages.0.label>
+  <BG_Thought_Bunnified_Know_Abhorrent.stages.0.description>ここで誰かがバニー血清で書き換えられた。おぞましいことだ。</BG_Thought_Bunnified_Know_Abhorrent.stages.0.description>
+  <BG_Thought_Bunnified_Honorable.stages.0.label>新しい姉妹を迎えた</BG_Thought_Bunnified_Honorable.stages.0.label>
+  <BG_Thought_Bunnified_Honorable.stages.0.description>また一人、バニーが巣穴に加わった。私がその贈り物を授けたの。</BG_Thought_Bunnified_Honorable.stages.0.description>
+  <BG_Thought_Bunnified_Know_Honorable.stages.0.label>新しい姉妹</BG_Thought_Bunnified_Know_Honorable.stages.0.label>
+  <BG_Thought_Bunnified_Know_Honorable.stages.0.description>また一人、バニーが巣穴に加わった。ようこそ、姉妹よ。</BG_Thought_Bunnified_Know_Honorable.stages.0.description>
+  <BG_Thought_BunnyAttire_Desired.stages.0.label>バニー姿</BG_Thought_BunnyAttire_Desired.stages.0.label>
+  <BG_Thought_BunnyAttire_Desired.stages.0.description>バニー衣装を着ている。やっぱりこれがしっくりくる。</BG_Thought_BunnyAttire_Desired.stages.0.description>
+  <BG_Thought_BunnyAttire_Required.stages.0.label>バニー姿</BG_Thought_BunnyAttire_Required.stages.0.label>
+  <BG_Thought_BunnyAttire_Required.stages.0.description>信者にふさわしくバニー衣装をまとっている。</BG_Thought_BunnyAttire_Required.stages.0.description>
+  <BG_Thought_BunnyAttire_Required.stages.1.label>バニー姿ではない</BG_Thought_BunnyAttire_Required.stages.1.label>
+  <BG_Thought_BunnyAttire_Required.stages.1.description>バニー衣装を着ていない。自分が何者なのか忘れてしまった気がする。</BG_Thought_BunnyAttire_Required.stages.1.description>
+
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_NeoCarrotClub.label>兔女郎胡蘿蔔棍</BG_Weapon_NeoCarrotClub.label>
+  <BG_Weapon_NeoCarrotClub.description>粗大的主根浸過松脂，烘硬到敲擊聲如鐵木。做工粗糙、頭重腳輕，早在第一座賭場興起前，就已在下層兔窩裡敲碎過不少頭骨。</BG_Weapon_NeoCarrotClub.description>
+  <BG_Weapon_NeoCarrotSword.label>兔女郎胡蘿蔔劍</BG_Weapon_NeoCarrotSword.label>
+  <BG_Weapon_NeoCarrotSword.description>細長主根經礦鹽固化，變得半透明且硬如燧石，再磨出鋒利雙刃。手感輕盈，陽光下泛著暖橙，是兔窩巡騎珍愛的隨身武器。</BG_Weapon_NeoCarrotSword.description>
+  <BG_Weapon_NeoCarrotDagger.label>兔女郎胡蘿蔔匕首</BG_Weapon_NeoCarrotDagger.label>
+  <BG_Weapon_NeoCarrotDagger.description>掌心大小的結晶胡蘿蔔碎片，刀莖纏著生皮。輕巧得能躲過隨手搜身，深受暗巷跑腿與輕裝信使喜愛。</BG_Weapon_NeoCarrotDagger.description>
+  <BG_Weapon_NeoCarrotSpear.label>兔女郎胡蘿蔔矛</BG_Weapon_NeoCarrotSpear.label>
+  <BG_Weapon_NeoCarrotSpear.description>結實木桿上綁著尖細的礦化胡蘿蔔晶體。製作便宜，鋒利兇險，成排長矛守住過無數兔窩入口，擋下猛獸與匪徒。</BG_Weapon_NeoCarrotSpear.description>
+  <BG_Weapon_NeoCarrotClub.tools.handle.label>握柄</BG_Weapon_NeoCarrotClub.tools.handle.label>
+  <BG_Weapon_NeoCarrotClub.tools.tip.label>尖端</BG_Weapon_NeoCarrotClub.tools.tip.label>
+  <BG_Weapon_NeoCarrotSword.tools.blade.label>刀刃</BG_Weapon_NeoCarrotSword.tools.blade.label>
+  <BG_Weapon_NeoCarrotSword.tools.tip.label>尖端</BG_Weapon_NeoCarrotSword.tools.tip.label>
+  <BG_Weapon_NeoCarrotDagger.tools.blade.label>刀刃</BG_Weapon_NeoCarrotDagger.tools.blade.label>
+  <BG_Weapon_NeoCarrotDagger.tools.tip.label>尖端</BG_Weapon_NeoCarrotDagger.tools.tip.label>
+  <BG_Weapon_NeoCarrotSpear.tools.shaft.label>桿身</BG_Weapon_NeoCarrotSpear.tools.shaft.label>
+  <BG_Weapon_NeoCarrotSpear.tools.tip.label>尖端</BG_Weapon_NeoCarrotSpear.tools.tip.label>
+
+</LanguageData>

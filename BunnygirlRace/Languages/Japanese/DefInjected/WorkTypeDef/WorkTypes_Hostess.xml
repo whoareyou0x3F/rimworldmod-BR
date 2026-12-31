@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Hostess.labelShort>ホステス</BG_Hostess.labelShort>
+  <BG_Hostess.pawnLabel>ホステス</BG_Hostess.pawnLabel>
+  <BG_Hostess.gerundLabel>接客</BG_Hostess.gerundLabel>
+  <BG_Hostess.description>メイドカフェのカウンターやバニーバー、VIPホステスラウンジに立ち、話し相手を求めて立ち寄った人々にグラスを傾けて気分を盛り上げます。格式の高い席ほど、洗練された社交スキルが求められます。</BG_Hostess.description>
+  <BG_Hostess.verb>接客</BG_Hostess.verb>
+
+</LanguageData>

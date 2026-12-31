@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Faction_CasinoUnion.label>兔女郎賭場聯盟</BG_Faction_CasinoUnion.label>
+  <BG_Faction_CasinoUnion.leaderTitle>賭場女王</BG_Faction_CasinoUnion.leaderTitle>
+  <BG_Faction_CasinoUnion.royalFavorLabel>聯盟榮譽</BG_Faction_CasinoUnion.royalFavorLabel>
+  <BG_Faction_CasinoUnion.pawnSingular>賭場幹員</BG_Faction_CasinoUnion.pawnSingular>
+  <BG_Faction_CasinoUnion.pawnsPlural>賭場幹員們</BG_Faction_CasinoUnion.pawnsPlural>
+  <BG_Faction_CasinoUnion.description>由兔女郎經營的賭場網絡，從超科技博彩企業的廢墟中重建而來。聯盟買賣奢侈品、訂製服裝、武器和新鮮胡蘿蔔，也經營賽馬。待客很周到，但欠債不還，自會有武裝員工上門。</BG_Faction_CasinoUnion.description>
+  <BG_Faction_SplinterGang.label>斯普林特兔幫</BG_Faction_SplinterGang.label>
+  <BG_Faction_SplinterGang.pawnSingular>斯普林特兔幫成員</BG_Faction_SplinterGang.pawnSingular>
+  <BG_Faction_SplinterGang.pawnsPlural>斯普林特兔幫成員們</BG_Faction_SplinterGang.pawnsPlural>
+  <BG_Faction_SplinterGang.description>舊企業倒閉時洗劫金庫離去的荷官、打手和其他員工。如今靠襲擊聯盟商隊、向邊境聚落勒索過活。有些人早就在賭桌上撈油水，也有人是停薪後才轉去搶劫。</BG_Faction_SplinterGang.description>
+  <BG_Faction_CasinoUnion.messageDefendersAttacking>來自{1}的{0}正在攻擊你的{2}。</BG_Faction_CasinoUnion.messageDefendersAttacking>
+  <BG_Faction_SplinterGang.messageDefendersAttacking>來自{1}的{0}正在攻擊你的{2}。</BG_Faction_SplinterGang.messageDefendersAttacking>
+  <BG_Faction_SplinterGang.leaderTitle>幫主</BG_Faction_SplinterGang.leaderTitle>
+  <BG_PlayerFaction_CasinoSurvivors.label>賭場倖存者</BG_PlayerFaction_CasinoSurvivors.label>
+  <BG_PlayerFaction_CasinoSurvivors.description>來自一座陷落聯盟賭場的兔女郎倖存者，押上最後的籌碼，決心從灰燼中重建家園。</BG_PlayerFaction_CasinoSurvivors.description>
+  <BG_PlayerFaction_CasinoSurvivors.pawnSingular>兔女郎</BG_PlayerFaction_CasinoSurvivors.pawnSingular>
+  <BG_PlayerFaction_CasinoSurvivors.pawnsPlural>兔女郎們</BG_PlayerFaction_CasinoSurvivors.pawnsPlural>
+  <BG_Faction_SplinterGang.royalFavorLabel>兔幫聲望</BG_Faction_SplinterGang.royalFavorLabel>
+
+</LanguageData>

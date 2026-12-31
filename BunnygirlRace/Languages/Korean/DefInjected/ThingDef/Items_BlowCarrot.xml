@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Plant_BlowCarrot.label>블로우 당근</BG_Plant_BlowCarrot.label>
+  <BG_Plant_BlowCarrot.description>유니온 식물학자들이 비밀리에 개발한 푸른 당근 품종. 비옥한 흙이 필요하고 자라는 데 오래 걸린다. 단맛이 강한 뿌리는 값비싼 후식에 쓰거나 말려서 야요 원료로 빻는다.</BG_Plant_BlowCarrot.description>
+  <BG_Item_BlowCarrot.label>블로우 당근</BG_Item_BlowCarrot.label>
+  <BG_Item_BlowCarrot.description>결정처럼 푸른 광택이 나는 갓 캔 당근. 날로 먹으면 달고 기분이 좋아지지만 약한 중독성이 있다. 하이롤러 연회 요리에 쓰며, 약물 연구대에서는 뿌리 하나를 블로우 파우더 4개로 빻을 수 있다.</BG_Item_BlowCarrot.description>
+  <BG_Item_BlowPowder.label>블로우 파우더</BG_Item_BlowPowder.label>
+  <BG_Item_BlowPowder.description>말린 블로우 당근을 곱게 빻은 푸른 가루. 어두운 곳에서 희미하게 빛난다. 직접 복용할 수는 없으며, 약물 연구대에서 4개를 정제해 야요 1회분을 만든다.</BG_Item_BlowPowder.description>
+  <BG_Item_BlowCarrotCanape.label>블로우 당근 카나페</BG_Item_BlowCarrotCanape.label>
+  <BG_Item_BlowCarrotCanape.description>글레이즈한 푸른 당근을 작은 페이스트리 위에 얹어 은쟁반에 담았다. 저녁 시간 호텔 손님에게 내며, 재료비에 비해 높은 요금을 받는다.</BG_Item_BlowCarrotCanape.description>
+  <BG_Item_BlowCarrotPlatter.label>하이롤러 파티 플래터</BG_Item_BlowCarrotPlatter.label>
+  <BG_Item_BlowCarrotPlatter.description>블로우 당근 타르트와 설탕절임, 푸른 과자를 모은 연회용 플래터. 숙련된 요리사가 만들어야 한다. 부유한 호텔 손님은 저녁 파티에 이 요리를 내오도록 넉넉한 값을 지불한다.</BG_Item_BlowCarrotPlatter.description>
+
+  <BG_Item_GlazedBlowCarrot.label>블로우 당근 글레이즈</BG_Item_GlazedBlowCarrot.label>
+  <BG_Item_GlazedBlowCarrot.description>블로우 당근과 보통 당근을 캐러멜 글레이즈에 천천히 익혔다. 열이 중독성 알칼로이드를 분해하지만 푸른 당근 특유의 고양감은 남긴다.</BG_Item_GlazedBlowCarrot.description>
+
+  <BG_Item_BlueCigarette.label>푸른 담배</BG_Item_BlueCigarette.label>
+  <BG_Item_BlueCigarette.description>블로우 파우더를 뿌려 손으로 만 연초. 푸른 연기를 내며, 연초의 진정 효과와 블로우 당근의 고양감을 함께 준다. 중독성이 강하고 연초 내성도 빠르게 쌓인다.</BG_Item_BlueCigarette.description>
+  <BG_Item_BlueCigarette.ingestible.ingestCommandString>{0} 피우기</BG_Item_BlueCigarette.ingestible.ingestCommandString>
+  <BG_Item_BlueCigarette.ingestible.ingestReportString>{0} 피우는 중.</BG_Item_BlueCigarette.ingestible.ingestReportString>
+  <BG_Item_BlueCigarette.ingestible.ingestReportStringEat>{0} 먹는 중.</BG_Item_BlueCigarette.ingestible.ingestReportStringEat>
+
+</LanguageData>

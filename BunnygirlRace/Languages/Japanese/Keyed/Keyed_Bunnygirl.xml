@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Bunnygirl_RaceLabel>バニーガール</Bunnygirl_RaceLabel>
+  <Bunnygirl_PluralLabel>バニーガールたち</Bunnygirl_PluralLabel>
+  <BG_Faction_CasinoUnion_label>バニーガール・カジノ・ユニオン</BG_Faction_CasinoUnion_label>
+  <BG_Faction_SplinterGang_label>スプリンター・バニー・ギャング</BG_Faction_SplinterGang_label>
+  <BG_Gamble_Won>{1}を{0}枚獲得！</BG_Gamble_Won>
+  <BG_Gamble_Lost>{1}を{0}枚失った</BG_Gamble_Lost>
+  <BG_Gamble_Push>引き分け</BG_Gamble_Push>
+  <BG_Gamble_Jackpot>ジャックポット！ {0}が{2}を{1}枚総取りしました！</BG_Gamble_Jackpot>
+  <BG_ResearchTab_Casino_label>カジノ・ユニオン</BG_ResearchTab_Casino_label>
+  <BG_PocketMoney>お小遣い: シルバー{0}</BG_PocketMoney>
+  <BG_Fun_Won>シルバー{0}を獲得！</BG_Fun_Won>
+  <BG_GamblingAddicted_Label>ギャンブル依存症: {PAWN_labelShort}</BG_GamblingAddicted_Label>
+  <BG_GamblingAddicted_Text>{PAWN_labelShort}がギャンブル依存症になりました。{PAWN_labelShort}は定期的に賭け事をしないと離脱症状を起こします。\n\n賭け事を断つと苛立ちや集中力の低下が生じます。小遣いを渡して続けさせるか、約1か月間ギャンブルから遠ざけて回復を待ってください。</BG_GamblingAddicted_Text>
+  <BG_Settings_Category>バニーガール種族</BG_Settings_Category>
+  <BG_Settings_Allowance>入植者1人あたりの1日のお小遣い: シルバー{0}（毎朝、備蓄されたシルバーから支給）</BG_Settings_Allowance>
+  <BG_Settings_PocketCap>お小遣いの貯蓄上限: シルバー{0}</BG_Settings_PocketCap>
+  <BG_Settings_PlayFee>ルーレット・カードテーブルの娯楽料金: 1ゲームにつきシルバー{0}</BG_Settings_PlayFee>
+  <BG_Settings_Addiction>ギャンブル依存症</BG_Settings_Addiction>
+  <BG_Settings_AddictionTip>頻繁にギャンブルをするポーンは依存症になる恐れがあり、テーブルから遠ざかると離脱症状に苦しみます。</BG_Settings_AddictionTip>
+  <BG_Settings_CarrotMeals>ニンジン料理はバニー専用</BG_Settings_CarrotMeals>
+  <BG_Settings_CarrotMealsTip>ニンジン料理を楽しめるのはニンジン好きのバニーガールだけです。ほかの入植者は食べると少し気分が下がり、ほかの食事があればそちらを先に選んで、ニンジン料理をバニーたちに残します。ニンジンの酒と軽食は対象外です。</BG_Settings_CarrotMealsTip>
+  <BG_Settings_Sharper>バニーガールをよりくっきり表示</BG_Settings_Sharper>
+  <BG_Settings_SharperTip>バニーガールと衣装の輪郭をよりくっきり描画します。細い線がちらつく場合はオフにしてください。ゲームの再起動後に反映されます。</BG_Settings_SharperTip>
+  <BG_Settings_Marks>感情マーク</BG_Settings_Marks>
+  <BG_Settings_MarksTip>心が動く出来事があると、バニーガールの頭の横にハート、音符、涙などの小さなマークが出ます。オフにすると、感情は表情だけに表れます。</BG_Settings_MarksTip>
+  <BG_Settings_Blink>まばたき</BG_Settings_Blink>
+  <BG_Settings_BlinkTip>バニーガールがときどきまばたきをし、眠るときは目を閉じます。カメラが近いときに見えます。</BG_Settings_BlinkTip>
+  <BG_Hostess_NeedSocial>社交スキル{0}以上が必要</BG_Hostess_NeedSocial>
+  <BG_Hack_Tier0>イカサマボールキット</BG_Hack_Tier0>
+  <BG_Hack_Tier1>ノーブル仕込みホイールキット</BG_Hack_Tier1>
+  <BG_Hack_Tier2>ロイヤルハッキングモジュール</BG_Hack_Tier2>
+  <BG_Hack_Tier3>クイーンハッキングモジュール</BG_Hack_Tier3>
+  <BG_Hack_Tier4>エンプレス量子ハッキングモジュール</BG_Hack_Tier4>
+  <BG_Hack_Status>ハッキングモジュール: {0}（残り{1}回）</BG_Hack_Status>
+  <BG_Hack_None>ハッキングモジュール未装着（{0}以上が必要）</BG_Hack_None>
+  <BG_Hack_Installed>{0}を装着しました</BG_Hack_Installed>
+  <BG_Hack_BurnedOut>ハッキングモジュールが焼き切れました</BG_Hack_BurnedOut>
+  <BG_Hack_NoModule>{0}または上位のモジュールの在庫がありません</BG_Hack_NoModule>
+  <BG_Hack_AutoLabel>モジュール自動装着</BG_Hack_AutoLabel>
+  <BG_Hack_AutoDesc>オンにすると、このルーレットの残り回転数が少なくなるたびに、ギャンブラーが新しいハッキングモジュール（{0}以上）を自動で取り付けます。</BG_Hack_AutoDesc>
+  <BG_ChipTrader_Request>チップ商人を呼ぶ（シルバー{0}）</BG_ChipTrader_Request>
+  <BG_ChipTrader_Requested>「1日以内にチップ商人をそちらへ向かわせます。チップを数えてお待ちください。こちらはシルバーではお支払いいただけませんので。」</BG_ChipTrader_Requested>
+  <BG_ChipTrader_OnTheWay>チップ商人はすでにこちらへ向かっています</BG_ChipTrader_OnTheWay>
+  <BG_ChipTrader_NeedSilver>備蓄されたシルバーが{0}必要</BG_ChipTrader_NeedSilver>
+  <BG_ChipTrader_Hostile>カジノ・ユニオンと敵対している</BG_ChipTrader_Hostile>
+  <BG_ChipTrader_OnlyChips>チップ商人はカジノチップしか扱いません。シルバーではなくチップで支払ってください。</BG_ChipTrader_OnlyChips>
+  <BG_ChipTrader_KeepsChange>チップ商人が端数のチップ（シルバー{0}相当）を受け取ります。お釣りは出ません。</BG_ChipTrader_KeepsChange>
+  <BG_HorseNames>キャロット・コメット, ラッキー・クローバー, ベルベット・イヤーズ, ダブルダウン, ロイヤルフラッシュ, スネークアイズ, ハウスエッジ, ミッドナイト・ホップ, ゴールドラッシュ, ジャックポット・ジル, イージーマネー, ラストチップ, ダストデビル, シルクガーター, ネオンダンサー, ビッグブラインド, レディラック, リムランナー, ムーンシャイン・メアリー, ハイローラー, ロングショット・ラリー, サンダーテイル, リトルベット, ロージーオッズ</BG_HorseNames>
+  <BG_HorseTrack_Visit>{0}の競馬に賭ける</BG_HorseTrack_Visit>
+  <BG_HorseTrack_Travelling>{0}へ移動中</BG_HorseTrack_Travelling>
+  <BG_HorseTrack_Bet>競馬に賭ける</BG_HorseTrack_Bet>
+  <BG_HorseTrack_BetDesc>出走表を開いて、キャラバンが持つカジノチップを賭けます。1レースの賭け金上限は{0}です。</BG_HorseTrack_BetDesc>
+  <BG_HorseTrack_RacesLeft>残りレース数: {0}。1レース上限{1}、カジノチップ払いのみ。</BG_HorseTrack_RacesLeft>
+  <BG_HorseTrack_MeetOver>{0}の最終レースが終了しました。今回の開催はお開きです。</BG_HorseTrack_MeetOver>
+  <BG_HorseTrack_RaceNo>全{1}レース中 第{0}レース</BG_HorseTrack_RaceNo>
+  <BG_HorseTrack_FormNote>馬を選び、賭け金を決めてください。表示される調子は動物スキル{0}での見立てです。スキルが高いほど正確に見抜けます。</BG_HorseTrack_FormNote>
+  <BG_HorseTrack_Form>調子</BG_HorseTrack_Form>
+  <BG_HorseTrack_Held>所持: {0}</BG_HorseTrack_Held>
+  <BG_HorseTrack_Max>全部</BG_HorseTrack_Max>
+  <BG_HorseTrack_NoChips>このキャラバンは賭けに使えるカジノチップを1枚も持っていません。</BG_HorseTrack_NoChips>
+  <BG_HorseTrack_Stake>賭け金: {0}（上限{1}）</BG_HorseTrack_Stake>
+  <BG_HorseTrack_Pays>{0}が勝利した場合の配当: {1}</BG_HorseTrack_Pays>
+  <BG_HorseTrack_Start>賭けを確定して出走</BG_HorseTrack_Start>
+  <BG_HorseTrack_Skip>ゴールまでスキップ</BG_HorseTrack_Skip>
+  <BG_HorseTrack_Winner>{0}番 {1}の勝利！</BG_HorseTrack_Winner>
+  <BG_HorseTrack_YouWon>賭けた馬が1着でゴール！ チップ{0}の払い戻し（純利益{1}）。</BG_HorseTrack_YouWon>
+  <BG_HorseTrack_YouLost>賭けた馬は敗れました。チップ{0}は胴元のものとなりました。</BG_HorseTrack_YouLost>
+  <BG_HorseTrack_NextRace>次のレース</BG_HorseTrack_NextRace>
+  <BG_HorseTrack_Leave>競馬場を去る</BG_HorseTrack_Leave>
+  <BG_Hotel_Open>ホテル営業</BG_Hotel_Open>
+  <BG_Hotel_OpenDesc>ホテルを開業または休業します。営業中は友好派閥の旅行者が訪れ、空いている客用ベッドに宿泊します。休業すると新規の客は来なくなりますが、滞在中の客はチェックアウトまで留まります。</BG_Hotel_OpenDesc>
+  <BG_Hotel_StateOpen>営業中</BG_Hotel_StateOpen>
+  <BG_Hotel_StateClosed>休業中</BG_Hotel_StateClosed>
+  <BG_Hotel_Inspect>ホテル{0} | 宿泊客: {1} | 空きベッド: {2} | 評判: {3}/100 | 累計収益: {4}</BG_Hotel_Inspect>
+  <BG_Hotel_ForGuests>客用</BG_Hotel_ForGuests>
+  <BG_Hotel_ForGuestsDesc>このベッドをホテルの宿泊客専用にします。入植者はベッドを明け渡し、客用ベッド1台につき宿泊客を1人多く受け入れられます。</BG_Hotel_ForGuestsDesc>
+  <BG_Hotel_BedFree>客用ベッド: 空き</BG_Hotel_BedFree>
+  <BG_Hotel_BedTaken>客用ベッド: {0}</BG_Hotel_BedTaken>
+  <BG_Hotel_CantArrive>客を受け入れられません。営業中のフロントデスク、空いている客用ベッド、および友好派閥が必要です。</BG_Hotel_CantArrive>
+  <BG_Hotel_AidWarning>{0}と敵対している{1}の宿泊客がホテルに滞在しています。援軍は宿泊客を見つけ次第攻撃します。逃げ出した客は料金を払わずホテルの評判が下がり、客が死ぬと評判とその派閥の友好度が下がります。
+
+それでも援軍を呼びますか？</BG_Hotel_AidWarning>
+  <BG_Hotel_GuestsArrive>ホテルの宿泊客が到着</BG_Hotel_GuestsArrive>
+  <BG_Hotel_GuestsArriveText>{1}から来た{0}人の客が、{2}泊の予定でチェックインしました。\n\n客はくつろぎながら備蓄の食事をとり、カジノや接客施設を楽しみます。バーは20時に開き、3つ星以上のホテルでは、在庫があれば客ごとにブローキャロットのパーティー料理も1品ずつ注文します。手厚くもてなせば、チェックアウト時に弾んだ宿泊代とチップを残していってくれるでしょう。</BG_Hotel_GuestsArriveText>
+  <BG_Hotel_VipArrive>VIP宿泊客が到着</BG_Hotel_VipArrive>
+  <BG_Hotel_VipArriveText>{1}のVIP客{0}人が、ホテルに{2}泊の予約を入れてやって来ました！\n\nVIPは通常の3倍近い客室料金を支払い、カジノで使う資金もたっぷり持っていますが、求める水準も並大抵ではありません。豪華な部屋、極上の食事、そして充実した娯楽を期待しています。VIPを満足させればホテルの評判は一気に高まりますが、失望させれば評判に深い傷がつくでしょう。</BG_Hotel_VipArriveText>
+  <BG_Hotel_Checkout>{0}がチェックアウトし、カジノチップで{1}を支払いました（満足度: {2}%）。</BG_Hotel_Checkout>
+  <BG_Hotel_Fled>{0}が代金を払わずにホテルから逃げ出しました。ホテルの評判が下がります。</BG_Hotel_Fled>
+  <BG_GrandCasino_Progress>グランドカジノ：5つ星ホテル {0}、最終襲撃 {1}</BG_GrandCasino_Progress>
+  <BG_GrandCasino_Confirm>{0}の名でグランドカジノを引き継ぎますか？\n\n{0}がカジノ・ユニオンとスプリンター・バニー・ギャングの両方を率いることになります。入植者全員が両派閥から名誉を得ます。エンディング後もプレイは続けられます。</BG_GrandCasino_Confirm>
+  <BG_GrandCasino_EndIntro>グランドカジノは再びあなたのものです！</BG_GrandCasino_EndIntro>
+  <BG_GrandCasino_EndText>かつての本店の階段で、ユニオンの使者が{0}に宮殿の鍵を渡しました。敗れたスプリンターの幹部たちはひざまずき、かつて捨てた持ち場へ戻りました。\n\n季節が終わる頃には、クリスタルのシャンデリアから覆いが外されていました。ルーレットが回り、ベルベットのテーブルにハイローラーが集まり、ドームの下にはシャンパンタワーが立ちました。バニーたちがよみがえらせた宮殿を見に、辺境の各地から旅人が訪れました。今度は、そこで働く者たち自身が宮殿の主でした。</BG_GrandCasino_EndText>
+  <BG_GrandCasino_StartLabel>スプリンターの最終襲撃</BG_GrandCasino_StartLabel>
+  <BG_GrandCasino_StartText>ホテルが{0}つ星を獲得しました。グランドカジノの引き継ぎまで、あと一歩です。\n\nスプリンター・バニー・ギャングもこの知らせを聞きつけました。残る仲間を総動員し、ホテルへの最後の襲撃を準備しています。到着は約2日後の見込みです。\n\n襲撃を退け、ホテルの{0}つ星を維持してください。その後、金庫からグランドカジノを引き継げます。</BG_GrandCasino_StartText>
+  <BG_GrandCasino_DefendedLabel>スプリンターの総攻撃を撃退</BG_GrandCasino_DefendedLabel>
+  <BG_GrandCasino_DefendedText>スプリンター・バニー・ギャングの最後の襲撃を退けました。知らせはすでに辺境のユニオン各店へ届いています。\n\nホテルが5つ星を維持している間に、金庫で「グランドカジノを引き継ぐ」を選んでください。ユニオンも敗れたギャングも、新たな主を認めるでしょう。</BG_GrandCasino_DefendedText>
+  <BG_GrandCasino_Claim>グランドカジノを引き継ぐ</BG_GrandCasino_Claim>
+  <BG_GrandCasino_ClaimDesc>グランドカジノの所有権を引き継ぎます。{0}つ星のホテルを運営し、スプリンター・バニー・ギャングの最終襲撃を退けている必要があります。\n\n選んだ入植者がカジノ・ユニオンとスプリンター・バニー・ギャングの双方で最高位の爵位を得ます。入植者全員が両派閥から名誉を{1}ずつ得て、ギャングとは和平を結びます。ユニオンからは宮殿の大彫像「グランドカジノの栄光」が届きます。エンディング後もプレイは続けられます。</BG_GrandCasino_ClaimDesc>
+  <BG_GrandCasino_NotDefended>スプリンター・バニー・ギャングの最終襲撃をまだ退けていません。</BG_GrandCasino_NotDefended>
+  <BG_GrandCasino_NeedStars>手に入れるにはホテルが{0}つ星である必要があります。</BG_GrandCasino_NeedStars>
+  <BG_GrandCasino_Claimed>グランドカジノはすでにあなたのものです。</BG_GrandCasino_Claimed>
+  <BG_GrandCasino_ChooseHeir>グランドカジノの鍵を受け取るのは誰ですか？</BG_GrandCasino_ChooseHeir>
+  <BG_GrandCasino_AssaultComing>{0}後に予想</BG_GrandCasino_AssaultComing>
+  <BG_GrandCasino_AssaultHere>進行中</BG_GrandCasino_AssaultHere>
+  <BG_GrandCasino_AssaultBeaten>撃退済み</BG_GrandCasino_AssaultBeaten>
+  <BG_GrandCasino_QuestName>グランドカジノ</BG_GrandCasino_QuestName>
+  <BG_GrandCasino_QuestStory>大崩壊以前、グランドカジノは旧企業の本店でした。クリスタルのドームに覆われた宮殿で、バニーの従業員たちはカードを配り、シャンパンを注ぎ、宙域でも指折りの富豪を迎えていました。企業が倒れると、従業員は散り散りになりました。一部はバニーガール・カジノ・ユニオンを結成し、金庫を荒らして去った者たちはスプリンター・バニー・ギャングとなりました。\n\n宮殿は今も封鎖され、権利書はユニオンが保管しています。あなたの3つ星ホテルの評判がハウスクイーンに届きました。5つ星のホテルを運営できると証明すれば、ユニオンはグランドカジノを託すつもりです。</BG_GrandCasino_QuestStory>
+  <BG_GrandCasino_QuestGoals>目標：</BG_GrandCasino_QuestGoals>
+  <BG_GrandCasino_QuestGoalStars>ホテルを{0}つ星にする（現在の最高：{1}つ星）。</BG_GrandCasino_QuestGoalStars>
+  <BG_GrandCasino_QuestGoalAssault>スプリンター・バニー・ギャングの最終襲撃を退ける：{0}。</BG_GrandCasino_QuestGoalAssault>
+  <BG_GrandCasino_QuestGoalClaim>金庫からグランドカジノを引き継ぐ。</BG_GrandCasino_QuestGoalClaim>
+  <BG_GrandCasino_AssaultNotYet>ホテルが{0}つ星になると始まる</BG_GrandCasino_AssaultNotYet>
+  <BG_GrandCasino_GloryArrived>カジノ・ユニオンが宮殿の大彫像「グランドカジノの栄光」を金庫の横に届けました。コロニーのどこにでも設置できます。</BG_GrandCasino_GloryArrived>
+  <BG_GrandCasino_EndTagline>ハウスは必ず勝つ。そして今度こそ、彼女たち自身がハウスなのだ。</BG_GrandCasino_EndTagline>
+  <BG_GrandCasino_EndOwners>\n\nグランドカジノの新たなオーナーたち:\n\n{0}</BG_GrandCasino_EndOwners>
+  <BG_FactionArrived>辺境に現れた{0}</BG_FactionArrived>
+  <BG_FactionArrivedText>{0}（{1}）がこの世界に拠点を構え、ワールドマップに彼らの居留地が表示されるようになりました。\n\n辺境のどこであれ、バニーガールが集う場所には必ず2つの派閥が根を下ろします。まっとうな交易と競馬を運営する『バニーガール・カジノ・ユニオン』と、銃口を突きつけて分け前を奪うのを好む『スプリンター・バニー・ギャング』です。</BG_FactionArrivedText>
+  <BG_ApparelPolicyBunnygirl>バニーガール</BG_ApparelPolicyBunnygirl>
+  <BG_Apparel_AdultsOnly>成人(18歳以上)専用</BG_Apparel_AdultsOnly>
+  <BG_Apparel_PolicyAdultsOnly>{0}は18歳未満のため、服装方針「{1}」は使えません。</BG_Apparel_PolicyAdultsOnly>
+  <BG_Hotel_Stars>{0}つ星の{1}</BG_Hotel_Stars>
+  <BG_Hotel_StarName_1>ゲストハウス</BG_Hotel_StarName_1>
+  <BG_Hotel_StarName_2>宿屋</BG_Hotel_StarName_2>
+  <BG_Hotel_StarName_3>ホテル</BG_Hotel_StarName_3>
+  <BG_Hotel_StarName_4>リゾート</BG_Hotel_StarName_4>
+  <BG_Hotel_StarName_5>グランドホテル</BG_Hotel_StarName_5>
+  <BG_Hotel_Class_Traveller>旅行者</BG_Hotel_Class_Traveller>
+  <BG_Hotel_Class_Merchant>商人</BG_Hotel_Class_Merchant>
+  <BG_Hotel_Class_Vip>VIP</BG_Hotel_Class_Vip>
+  <BG_Hotel_Class_Noble>貴族</BG_Hotel_Class_Noble>
+  <BG_Hotel_Class_HighRoller>ハイローラー</BG_Hotel_Class_HighRoller>
+  <BG_Hotel_GuestClasses>客層: {0}</BG_Hotel_GuestClasses>
+  <BG_Hotel_StarsButton>ホテルの星評価</BG_Hotel_StarsButton>
+  <BG_Hotel_StarsButtonDesc>ホテルの現在の星評価と、その維持条件、次の星を獲得するための条件を確認します。</BG_Hotel_StarsButtonDesc>
+  <BG_Hotel_Window_Guests>客層: {0}</BG_Hotel_Window_Guests>
+  <BG_Hotel_Window_Rate>客室料金の倍率: x{0}</BG_Hotel_Window_Rate>
+  <BG_Hotel_Window_Keep>{0}の維持条件:</BG_Hotel_Window_Keep>
+  <BG_Hotel_Window_Unmet>基準を満たさない状態が{0}日続いています。{1}日になる前に改善しなければ、星を1つ失います。</BG_Hotel_Window_Unmet>
+  <BG_Hotel_Window_Next>{0}への昇格条件:</BG_Hotel_Window_Next>
+  <BG_Hotel_Window_Max>このホテルは最高ランクの星を獲得しています。</BG_Hotel_Window_Max>
+  <BG_Hotel_Status_Inspecting>現在カジノ・ユニオンの査察官が滞在中です。抜かりなくもてなしましょう。</BG_Hotel_Status_Inspecting>
+  <BG_Hotel_Status_NotMet>すべての条件を満たすと、カジノ・ユニオンの査察官を招くことができます。</BG_Hotel_Status_NotMet>
+  <BG_Hotel_Status_Cooldown>条件達成。次の査察は{0}後に依頼できます。</BG_Hotel_Status_Cooldown>
+  <BG_Hotel_Status_Soon>条件達成。まもなくカジノ・ユニオンの査察官がチェックインします（空いている客用ベッドが必要です）。</BG_Hotel_Status_Soon>
+  <BG_Hotel_Req_Dining>食堂</BG_Hotel_Req_Dining>
+  <BG_Hotel_Spec>見栄え{0}以上、資産{1}以上、広さ{2}以上、美しさ{3}以上</BG_Hotel_Spec>
+  <BG_Hotel_RoomStats>見栄え{0}、資産{1}、広さ{2}、美しさ{3}</BG_Hotel_RoomStats>
+  <BG_Hotel_BestRoom>最も良い部屋: {0}</BG_Hotel_BestRoom>
+  <BG_Hotel_NoRoom>該当する部屋はまだない</BG_Hotel_NoRoom>
+  <BG_Hotel_Window_RoomNote>部屋の種別は部屋の役割（Gキー）で判定されます。客用ベッド1台の個室は客室となり、見栄え65+でVIPスイート、85+で貴族スイート、120+でハイローラースイートです。フロントデスクのある部屋はロビー、ルーレットやカードテーブルのある部屋はカジノになります。ホテル評価時の見栄えは清潔さを除外して計算されます。</BG_Hotel_Window_RoomNote>
+  <BG_Hotel_Req_Shelter>宿泊客の避難所（避難所マーカーのある最大の部屋のマス数）</BG_Hotel_Req_Shelter>
+  <BG_Hotel_Evacuate>客を避難させる</BG_Hotel_Evacuate>
+  <BG_Hotel_EvacuateDesc>解除するまでの間、すべての宿泊客を避難所（避難所マーカーのある部屋、なければ各自の客室）へ避難させます。客はこの指示があるときのみ避難します。客が負傷すると代金を払わずに逃げ出し、ホテルの評判と出身派閥の友好度がともに低下するため注意してください。</BG_Hotel_EvacuateDesc>
+  <BG_Hotel_Sheltering>ホテルの客が避難しています。</BG_Hotel_Sheltering>
+  <BG_Hotel_Req_RecRoom>娯楽室</BG_Hotel_Req_RecRoom>
+  <BG_Hotel_Req_MaidCafe>メイドカフェのテーブル</BG_Hotel_Req_MaidCafe>
+  <BG_Hotel_Req_Bar>バニーバー</BG_Hotel_Req_Bar>
+  <BG_Hotel_Req_VipTable>VIPホステステーブル</BG_Hotel_Req_VipTable>
+  <BG_Hotel_Req_QueenRoulette>クイーンルーレット</BG_Hotel_Req_QueenRoulette>
+  <BG_Hotel_Req_StaffRoyal>ロイヤル等級以上のバニー衣装を着た入植者</BG_Hotel_Req_StaffRoyal>
+  <BG_Hotel_Req_StaffQueen>クイーン等級以上のバニー衣装を着た入植者</BG_Hotel_Req_StaffQueen>
+  <BG_Hotel_Req_Reputation>評判</BG_Hotel_Req_Reputation>
+  <BG_Hotel_InspectorArrive>ホテル査察官が到着</BG_Hotel_InspectorArrive>
+  <BG_Hotel_InspectorArriveText>カジノ・ユニオンの査察官{0}が、このホテルが{1}にふさわしいか審査するためチェックインしました。\n\n査察官は目の肥えた{2}クラスの客と同じ水準を求めます。格に見合った客室、良質な食事、充実した娯楽、そして万全の安全を提供してください。チェックアウトまで満足させれば、新たな星を獲得できます。</BG_Hotel_InspectorArriveText>
+  <BG_Hotel_Promoted>ホテルの星が増えました！</BG_Hotel_Promoted>
+  <BG_Hotel_PromotedText>ユニオンの査察官はすっかり感銘を受けて帰りました。あなたのホテルは晴れて{0}に昇格です！\n\n訪れる客層: {1}。星が増えるごとに客室料金も上がりますが、基準を維持できなければ降格してしまうため注意してください。</BG_Hotel_PromotedText>
+  <BG_Hotel_PromotedHonor>{2}が昇格を称えました: {0}が名誉{1}を獲得しました。</BG_Hotel_PromotedHonor>
+  <BG_Hotel_PromotedNoHonor>{0}からは、この等級に対する名誉をすでに授与されています。今回は追加されません。</BG_Hotel_PromotedNoHonor>
+  <BG_Hotel_InspectionFailed>査察失敗</BG_Hotel_InspectionFailed>
+  <BG_Hotel_InspectionFailedText>昇格審査に不合格となりました:\n{0}\n\n{1}日後に再査察を依頼できます。</BG_Hotel_InspectionFailedText>
+  <BG_Hotel_StarWarning>ホテル降格の危機</BG_Hotel_StarWarning>
+  <BG_Hotel_StarWarningText>ホテルが{0}の維持基準を下回っています。{1}日以内に改善しなければ星を1つ失います。フロントデスクで条件を確認してください。</BG_Hotel_StarWarningText>
+  <BG_Hotel_Demoted>ホテルの星が減りました</BG_Hotel_Demoted>
+  <BG_Hotel_DemotedText>長期間基準を満たせなかったため、ホテルは{0}に降格されました。</BG_Hotel_DemotedText>
+  <BG_Hotel_FavourNoUnion>カジノ・ユニオンはあなたと友好関係にありません。</BG_Hotel_FavourNoUnion>
+  <BG_Hotel_GuestInspect>ホテルの宿泊客（{0}）— チェックアウトまで{1}。現在の満足度: {2}%。求める部屋の見栄え: {3}以上（現在の部屋: {4}）。</BG_Hotel_GuestInspect>
+  <BG_Hotel_GuestInspector>{0}への昇格を審査中のカジノ・ユニオン査察官。満足度を60%以上に保ってください。</BG_Hotel_GuestInspector>
+  <BG_Hotel_BedRoomNotAlone>部屋の状態: 客室の条件未達（壁で囲まれた部屋に、客用ベッドがこの1台だけある必要があります）。</BG_Hotel_BedRoomNotAlone>
+  <BG_Hotel_Stat_Impressiveness>見栄え</BG_Hotel_Stat_Impressiveness>
+  <BG_Hotel_Stat_Wealth>資産</BG_Hotel_Stat_Wealth>
+  <BG_Hotel_Stat_Space>広さ</BG_Hotel_Stat_Space>
+  <BG_Hotel_Stat_Beauty>美しさ</BG_Hotel_Stat_Beauty>
+  <BG_Hotel_Window_ClassTable>客層（灰色: まだ訪問しない客層）</BG_Hotel_Window_ClassTable>
+  <BG_Hotel_Window_ClassRow>{0}（{1}つ星以上）— 客室料金x{2}、お小遣い{3}～{4}、{6}を希望（見栄え{5}以上）</BG_Hotel_Window_ClassRow>
+  <BG_Hotel_Window_ClassParty>、夜のパーティーも希望</BG_Hotel_Window_ClassParty>
+  <BG_Contract_Button>ユニオン人材派遣</BG_Contract_Button>
+  <BG_Contract_ButtonDesc>カジノ・ユニオンからバニーガールのスタッフを雇います。前払いの1年契約か、コロニーへ永住する終身契約を選べます。料金は色を問わずカジノチップの額面で精算し、お釣りは少額のチップで返されます。</BG_Contract_ButtonDesc>
+  <BG_Contract_Title>カジノ・ユニオン人材派遣</BG_Contract_Title>
+  <BG_Contract_Summary>契約スタッフ: {0} / {1}（{2}の上限） | 備蓄チップ: {3} | 候補者の更新まで{4}</BG_Contract_Summary>
+  <BG_Contract_Grade_Rookie>新人</BG_Contract_Grade_Rookie>
+  <BG_Contract_Grade_Skilled>熟練</BG_Contract_Grade_Skilled>
+  <BG_Contract_Grade_Veteran>ベテラン</BG_Contract_Grade_Veteran>
+  <BG_Contract_Grade_Star>スター</BG_Contract_Grade_Star>
+  <BG_Contract_Traits>特性: {0}</BG_Contract_Traits>
+  <BG_Contract_Info>情報</BG_Contract_Info>
+  <BG_Contract_HireYear>1年: {0}</BG_Contract_HireYear>
+  <BG_Contract_HireLife>終身: {0}</BG_Contract_HireLife>
+  <BG_Contract_NeedStars>ホテルが{0}以上である必要があります。</BG_Contract_NeedStars>
+  <BG_Contract_NeedGoodwill>カジノ・ユニオンの友好度{0}以上が必要です（現在{1}）。</BG_Contract_NeedGoodwill>
+  <BG_Contract_Full>すでに{1}の上限である{0}人の契約スタッフが働いています。星を増やせば雇用枠が広がります。</BG_Contract_Full>
+  <BG_Contract_NeedChips>備蓄に{0}が必要です（現在：{1}）。</BG_Contract_NeedChips>
+  <BG_Contract_NeedDays>{0}日間の勤務が必要です（現在{1}日）。</BG_Contract_NeedDays>
+  <BG_Contract_NeedMood>契約期間中の平均気分{0}%以上が必要です（現在{1}%）。</BG_Contract_NeedMood>
+  <BG_Contract_Hired>新しいスタッフ</BG_Contract_Hired>
+  <BG_Contract_HiredText>カジノ・ユニオンの{1}スタッフ、{0}が{2}で1年契約を結び、こちらへ向かっています。\n\n契約中は通常の入植者と同じように働きます。期限が来る前に本人を選択し、1年の更新か終身契約への切り替えを行えます。気分が極端に低い状態が3日続くと、期限を待たずに辞めてしまいます。</BG_Contract_HiredText>
+  <BG_Contract_HiredLifeText>カジノ・ユニオンの{1}スタッフ、{0}が{2}で終身契約を結びました。コロニーの一員として、こちらへ向かっています。</BG_Contract_HiredLifeText>
+  <BG_Contract_Renew>契約更新（{0}）</BG_Contract_Renew>
+  <BG_Contract_RenewDesc>契約をさらに1年延長します（現在の契約満了まで{0}）。更新費用は新規契約時の80%になります。</BG_Contract_RenewDesc>
+  <BG_Contract_Renewed>{0}が契約をもう1年更新しました。</BG_Contract_Renewed>
+  <BG_Contract_MakeLife>終身契約（{0}）</BG_Contract_MakeLife>
+  <BG_Contract_MakeLifeDesc>ユニオンとの契約を買い取り、コロニーの永住メンバーとして迎え入れます。少なくとも{0}日以上勤務し、期間中の平均気分が{1}%以上である必要があります。</BG_Contract_MakeLifeDesc>
+  <BG_Contract_Life>終身契約締結</BG_Contract_Life>
+  <BG_Contract_LifeText>{0}の終身契約が成立しました。彼女はユニオンを離れ、これからはずっとこのコロニーの一員として暮らします。</BG_Contract_LifeText>
+  <BG_Contract_Ending>契約満了間近</BG_Contract_Ending>
+  <BG_Contract_EndingText>{0}のユニオン契約は{1}後に満了します。出発前に本人を選び、1年の更新（{2}）か終身契約（{3}）の手続きをしてください。</BG_Contract_EndingText>
+  <BG_Contract_Left>契約スタッフが去った</BG_Contract_Left>
+  <BG_Contract_EndText>{0}の契約期間が満了しました。着ている衣装はそのままで、武器と所持品を置いてカジノ・ユニオンへと帰っていきます。</BG_Contract_EndText>
+  <BG_Contract_QuitText>{0}は劣悪な環境に耐えかねて契約を破棄しました。武器と所持品を置いてカジノ・ユニオンへと帰っていきます。</BG_Contract_QuitText>
+  <BG_Contract_Lost>契約スタッフが死亡または捕虜に</BG_Contract_Lost>
+  <BG_Contract_LostText>カジノ・ユニオンの契約スタッフである{0}が死亡、または捕虜になりました。ユニオン側は激怒し、ホテルの評判も大きく損なわれました。</BG_Contract_LostText>
+  <BG_Contract_Inspect>契約スタッフ（{0}）: {1}後に契約終了。</BG_Contract_Inspect>
+  <BG_ChipCount>{1}{0}枚</BG_ChipCount>
+  <BG_ChipValue>チップ{0}相当</BG_ChipValue>
+  <BG_ChipTrader_PriceInChips>チップでの支払額（商人は額面どおりに受け取る）：{0}</BG_ChipTrader_PriceInChips>
+  <BG_ChipTrader_Need>追加で必要なチップ（いずれか1種類）: {0}</BG_ChipTrader_Need>
+  <BG_ChipTrader_Covered>支払額に達しています。商人が受け取るお釣りの相当額: {0}</BG_ChipTrader_Covered>
+  <BG_ChipTrader_Even>支払額ぴったりです。お釣りはありません。</BG_ChipTrader_Even>
+  <BG_Hotel_RequestInspection>査察を依頼</BG_Hotel_RequestInspection>
+  <BG_Hotel_RequestInspectionDesc>{0}への昇格審査のため、カジノ・ユニオンの査察官を{1}泊の予定で招きます。星を獲得する条件:\n- 査察官が満足度60%以上でチェックアウトすること\n- 審査期間中に他の客{2}人以上が満足度60%以上でチェックアウトすること\n- 審査期間中に負傷・逃走・死亡する客が1人も出ないこと\n- 終了時点でもホテルのすべての設備・スタッフ条件を満たしていること</BG_Hotel_RequestInspectionDesc>
+  <BG_Hotel_InspectionFee>ユニオンの査察料：{0}。査察官を呼ぶ際に、色を問わずカジノチップで支払います。</BG_Hotel_InspectionFee>
+  <BG_Hotel_InspectionNeedChips>査察料：{0}（備蓄チップの総額：{1}）。</BG_Hotel_InspectionNeedChips>
+  <BG_Hotel_FinalAssaultWarning>警告：ホテルが{0}つ星を獲得すると、約2日後にスプリンター・バニー・ギャングがこのホテルに最後の襲撃を仕掛けてきます。規模は通常の襲撃のおよそ2倍です。査察の前に防衛を整えてください。</BG_Hotel_FinalAssaultWarning>
+  <BG_Hotel_FinalAssaultConfirm>それでも査察を依頼しますか？</BG_Hotel_FinalAssaultConfirm>
+  <BG_Hotel_Status_Ready>全条件達成。フロントデスクで査察を依頼すると昇格審査が始まります。</BG_Hotel_Status_Ready>
+  <BG_Hotel_Status_Busy>昇格審査はすでに進行中です。</BG_Hotel_Status_Busy>
+  <BG_Hotel_Status_Mission>昇格審査 — 査察官の満足度: {0}%（60%必要） | 満足した客: {1}/{2} | 客の安全: {3}</BG_Hotel_Status_Mission>
+  <BG_Hotel_Mission_Safe>負傷者なし</BG_Hotel_Mission_Safe>
+  <BG_Hotel_Mission_Harmed>失敗 — 客が負傷した</BG_Hotel_Mission_Harmed>
+  <BG_Hotel_MissionText>カジノ・ユニオンの査察官{0}が、ホテルが{1}にふさわしいか審査するため{3}泊の予定でチェックインしました。\n\n審査目標: 査察官の満足度を60%以上に保ち（{2}の客と同じ基準で評価されます）、査察官が帰るまでに他の客{4}人以上を満足度60%以上でチェックアウトさせ、客を1人も傷つけないこと。進行状況は「ホテルの星評価」ウィンドウで確認できます。</BG_Hotel_MissionText>
+  <BG_Hotel_Missed_Inspector>査察官の満足度が{0}%にとどまった（60%以上必要）</BG_Hotel_Missed_Inspector>
+  <BG_Hotel_Missed_Guests>他の客{1}人のうち、満足してチェックアウトしたのは{0}人だけだった</BG_Hotel_Missed_Guests>
+  <BG_Hotel_Missed_Harm>客が負傷したか、逃げ出したか、死亡した</BG_Hotel_Missed_Harm>
+  <BG_Hotel_Missed_Requirements>審査終了時にホテルが星の基準を満たしていなかった</BG_Hotel_Missed_Requirements>
+  <BG_Hotel_Req_Decor>ホテルの装飾: {0}以上</BG_Hotel_Req_Decor>
+  <BG_Hotel_Req_Social>入植者の社交スキルの合計</BG_Hotel_Req_Social>
+  <BG_Title_None>なし</BG_Title_None>
+  <BG_Luxury_Note>ユニオンの高級品を取引するには爵位を持つ交渉人が必要です（現在: {0}）— 和風およびクイーン装備は{1}、エンジェリックセットは{2}、エンプレス装備は{3}が必要。</BG_Luxury_Note>
+  <BG_Quest_VipNoRoom>ユニオンのVIPがチェックインできませんでした。営業中のフロントデスクと空いている客用ベッドが必要です。</BG_Quest_VipNoRoom>
+  <BG_Quest_VipArrive>ユニオンのVIPが到着</BG_Quest_VipArrive>
+  <BG_Quest_VipArriveText>ハウスクイーン直々に派遣された{1}の{0}が、{2}泊の予定でチェックインします。くれぐれも粗相のないように――彼女の報告はトップへ直通です。</BG_Quest_VipArriveText>
+  <BG_Permit_ChipTraderCalled>チップ商人がこちらへ向かっています。</BG_Permit_ChipTraderCalled>
+  <BG_Tribute_Request>ユニオンの献上金徴収官を呼ぶ（金とチップを納めて名誉を獲得）</BG_Tribute_Request>
+  <BG_Tribute_Cooldown>{0}後に再び呼べます。</BG_Tribute_Cooldown>
+  <BG_Tribute_Requested>ユニオンの献上金徴収官が1日以内に到着します。金とカジノチップを納めることでユニオンの名誉を得られます。</BG_Tribute_Requested>
+  <BG_PrizeOrder_Label>{0}と交換</BG_PrizeOrder_Label>
+  <BG_PrizeOrder_Desc>{0}と交換する。</BG_PrizeOrder_Desc>
+  <BG_PrizeOrder_Job>{0}を注文中。</BG_PrizeOrder_Job>
+  <BG_PrizeOrder_Gathering>注文: {0}（材料待ち）</BG_PrizeOrder_Gathering>
+  <BG_PrizeOrder_Current>注文: {0}</BG_PrizeOrder_Current>
+  <BG_PrizeOrder_Ready>{1}に注文した{0}が交換所の横に届きました。</BG_PrizeOrder_Ready>
+  <BG_Beauty_QualityPart>品質（{0}）: x{1}</BG_Beauty_QualityPart>
+  <BG_Hotel_StaffBeauty>スタッフの容姿: {0}（客室料金{1}）</BG_Hotel_StaffBeauty>
+  <BG_Hotel_Secrets>シークレットメカ: {0} / {1}（客室料金{2}）</BG_Hotel_Secrets>
+  <BG_Hotel_Req_GuestRooms>{0}以上（品質{1}以上の客用ベッドを1台備えた個室）</BG_Hotel_Req_GuestRooms>
+  <BG_Hotel_Req_Lobby>ホテルロビー（フロントデスクのある部屋）</BG_Hotel_Req_Lobby>
+  <BG_Hotel_Req_Casino>カジノ（ルーレットかカードテーブル{0}台以上）</BG_Hotel_Req_Casino>
+  <BG_Hotel_BedRoomType>部屋種別: {0} — {1}クラスの客向け（見栄え{2}）。</BG_Hotel_BedRoomType>
+  <BG_Hotel_BedRoomNextType>{0}と認められるには見栄え{1}以上が必要。</BG_Hotel_BedRoomNextType>
+  <BG_RoleApparel_BunnyOnly>バニーガールの派閥の思想のみ、バニーガラドレスを役割衣装に指定できます。</BG_RoleApparel_BunnyOnly>
+  <BG_BunnySerum_NoGenes>{0}には書き換え可能な遺伝子がありません（Biotechが必要です）。</BG_BunnySerum_NoGenes>
+  <BG_BunnySerum_NotHuman>バニー血清は人間にしか作用しません。</BG_BunnySerum_NotHuman>
+  <BG_BunnySerum_Already>{0}はすでにバニーガールです。</BG_BunnySerum_Already>
+  <BG_BunnySerum_DoneLabel>{0}: バニーガール</BG_BunnySerum_DoneLabel>
+  <BG_BunnySerum_Done>血清が{0}の体を女性のバニーガールへ作り変えました。長いウサ耳と柔らかな尻尾が生え、ニンジンを強く好むようになり、傷や病気が治って最近の感情記憶・捕虜の抵抗・奴隷の意志・思想への信仰度も消えました。揺るぎない忠誠心があった場合は、そのまま残ります。\n\n代わりに永久的なブローキャロット依存と頻繁なニンジン渇望が残り、ブローキャロットを摂取しないと重い離脱症状を起こします。これらの後遺症を取り除くには、ヒーラーシーラムのような特殊な治療が必要です。</BG_BunnySerum_Done>
+  <BG_MechAS_ReadyLabel>{0}修理完了</BG_MechAS_ReadyLabel>
+  <BG_MechAS_Ready>{0}がカジノ・ユニオンでの整備を終え、景品交換所のそばに戻りました。現在は{1}の指揮下にあります。</BG_MechAS_Ready>
+  <BG_MechAS_ReadyNoOverseer>{0}がカジノ・ユニオンでの整備を終え、景品交換所のそばで待機しています。接続に必要な帯域幅が足りるメカニターがいません。帯域幅を確保した後、手動で接続してください。</BG_MechAS_ReadyNoOverseer>
+  <BG_Mend_Needs>耐久値{0}未満の衣装を受け付けます。</BG_Mend_Needs>
+  <BG_Mend_NeedsArtisan>耐久値{0}未満の衣装を受け付けます。穢れた衣装は状態を問いません。</BG_Mend_NeedsArtisan>
+  <BG_Mend_OddsTitle>結果は運次第です:</BG_Mend_OddsTitle>
+  <BG_Mend_OddsLine>{0} {1}: 損傷の{2}を回復、{3}</BG_Mend_OddsLine>
+  <BG_Mend_QualityFalls>品質が1段階下がる</BG_Mend_QualityFalls>
+  <BG_Mend_QualityStays>品質はそのまま</BG_Mend_QualityStays>
+  <BG_Mend_QualityRises>品質が1段階上がる（上限: {0}）</BG_Mend_QualityRises>
+  <BG_Mend_ResultFail>失敗</BG_Mend_ResultFail>
+  <BG_Mend_ResultSuccess>成功</BG_Mend_ResultSuccess>
+  <BG_Mend_ResultGreat>大成功</BG_Mend_ResultGreat>
+  <BG_Mend_Chances>確率: 失敗{0}、成功{1}、大成功{2}</BG_Mend_Chances>
+  <BG_Mend_Back>修繕{0}: {1}が景品交換所の横に戻ってきました。耐久値 {2} -&gt; {3}。{4}</BG_Mend_Back>
+  <BG_Mend_BackQuality>修繕{0}: {1}が景品交換所の横に戻ってきました。耐久値 {2} -&gt; {3}、品質 {4} -&gt; {5}。{6}</BG_Mend_BackQuality>
+  <BG_Mend_Fail1>今回はハウスの勝ちです。</BG_Mend_Fail1>
+  <BG_Mend_Fail2>仕立て屋が違う縫い目にダブルダウンしました。</BG_Mend_Fail2>
+  <BG_Mend_Fail3>ピンゾロです。針はカジノから追い出されました。</BG_Mend_Fail3>
+  <BG_Mend_Success1>勝ち負けなし。縫い目はしっかりしています。</BG_Mend_Success1>
+  <BG_Mend_Success2>仕立て屋は手堅く賭け、縫い目も手堅く仕上がりました。</BG_Mend_Success2>
+  <BG_Mend_Success3>ジャックポットではありませんが、袖を失った人もいません。</BG_Mend_Success3>
+  <BG_Mend_Great1>ジャックポット！仕立て屋がチップの上乗せを期待しています。</BG_Mend_Great1>
+  <BG_Mend_Great2>ナチュラル21。縫い目ひとつ乱れていません。</BG_Mend_Great2>
+  <BG_Mend_Great3>ミシンに777が揃いました！</BG_Mend_Great3>
+  <BG_Blueprint_Label>{0}の設計図</BG_Blueprint_Label>
+  <BG_Blueprint_Desc>家具と装飾を備えた{2} x {3}の{0}の設計図をまとめて配置します（目標の見栄え{1}、品質が標準品で清潔な場合）。ベッドは客用に設定されます。未研究の家具は基本の家具に置き換わります。Q / Eで回転。</BG_Blueprint_Desc>
+  <BG_Blueprint_NoMaterial>部屋の壁に使える建材がありません。</BG_Blueprint_NoMaterial>
+  <BG_Blueprint_OutOfBounds>ここには部屋が収まりません。</BG_Blueprint_OutOfBounds>
+  <BG_Blueprint_Fallback>未研究のため、より質素なものに置き換えました：{0}</BG_Blueprint_Fallback>
+  <BG_Blueprint_Readout>様式と素材：{0}\n目標の見栄え：{1}</BG_Blueprint_Readout>
+  <BG_Blueprint_Style_Casino>カジノ風</BG_Blueprint_Style_Casino>
+  <BG_Blueprint_Style_Wa>和風</BG_Blueprint_Style_Wa>
+  <BG_Blueprint_Style_Medieval>中世風</BG_Blueprint_Style_Medieval>
+  <BG_HeadHunt_Title>ヘッドハンティング</BG_HeadHunt_Title>
+  <BG_HeadHunt_Desc>カジノ・ユニオンのヘッドハンターに、望みどおりのバニーガールを注文します。欲しいスキル、特性、年齢を決め、カジノチップで前払いします。数日後、条件をすべて満たす候補を連れて戻り、そのうち一人が永久に加入します。</BG_HeadHunt_Desc>
+  <BG_HeadHunt_Intro>必要な条件を決めて前払いしてください。ヘッドハンターは条件をすべて満たすバニーガールを{0}人連れて戻り、一人がコロニーに永久加入します。誰も選ばなくても料金は返りません。</BG_HeadHunt_Intro>
+  <BG_HeadHunt_Skills>スキル（最大{0}個）。注文できる最高レベル：{1}（{2}ホテル。星が多いほど優秀な人材に届きます）</BG_HeadHunt_Skills>
+  <BG_HeadHunt_AtLeast>最低 {0}</BG_HeadHunt_AtLeast>
+  <BG_HeadHunt_AddSkill>+ スキルを追加</BG_HeadHunt_AddSkill>
+  <BG_HeadHunt_Passion_None>情熱は問わない</BG_HeadHunt_Passion_None>
+  <BG_HeadHunt_Passion_Minor>興味あり以上</BG_HeadHunt_Passion_Minor>
+  <BG_HeadHunt_Passion_Major>燃える情熱</BG_HeadHunt_Passion_Major>
+  <BG_HeadHunt_Wanted>必須の特性（最大{0}個）</BG_HeadHunt_Wanted>
+  <BG_HeadHunt_Unwanted>避けたい特性（最大{0}個）</BG_HeadHunt_Unwanted>
+  <BG_HeadHunt_AddTrait>+ 特性を追加</BG_HeadHunt_AddTrait>
+  <BG_HeadHunt_Age>年齢：{0}</BG_HeadHunt_Age>
+  <BG_HeadHunt_AnyAge>問わない</BG_HeadHunt_AnyAge>
+  <BG_HeadHunt_Empty>スキルか特性を一つ以上指定してください。</BG_HeadHunt_Empty>
+  <BG_HeadHunt_Clash>特性「{0}」では「{1}」の条件を満たせません。</BG_HeadHunt_Clash>
+  <BG_HeadHunt_Price>料金：{0}（約{1}日後に帰還）</BG_HeadHunt_Price>
+  <BG_HeadHunt_Stored>保管中のチップ：{0}</BG_HeadHunt_Stored>
+  <BG_HeadHunt_Send>ヘッドハンターを送る</BG_HeadHunt_Send>
+  <BG_HeadHunt_Sent>ヘッドハンターが出発しました。{0}日後に戻る予定です。</BG_HeadHunt_Sent>
+  <BG_HeadHunt_With>必須：{0}</BG_HeadHunt_With>
+  <BG_HeadHunt_Without>除外：{0}</BG_HeadHunt_Without>
+  <BG_HeadHunt_Searching>ヘッドハンターが探している条件：\n{0}\n\n支払い済み：{1}\n帰還まで{2}。</BG_HeadHunt_Searching>
+  <BG_HeadHunt_ReadyLabel>ヘッドハンターの候補</BG_HeadHunt_ReadyLabel>
+  <BG_HeadHunt_ReadyText>ヘッドハンターが条件を満たす候補を{0}人連れて戻りました：\n{1}\n\n候補は{2}日間返事を待ちます。ホテルのフロントデスクでも会えます。</BG_HeadHunt_ReadyText>
+  <BG_HeadHunt_See>候補を見る</BG_HeadHunt_See>
+  <BG_HeadHunt_Choose>注文：{0}\n一人を選ぶと残りは帰ります。あと{1}待ちます。</BG_HeadHunt_Choose>
+  <BG_HeadHunt_Hire>雇う</BG_HeadHunt_Hire>
+  <BG_HeadHunt_Decline>誰も選ばない</BG_HeadHunt_Decline>
+  <BG_HeadHunt_DeclineConfirm>候補を全員帰しますか？料金{0}は返りません。</BG_HeadHunt_DeclineConfirm>
+  <BG_HeadHunt_Left>ヘッドハンターの候補たちは待ちくたびれて帰りました。</BG_HeadHunt_Left>
+  <BG_HeadHunt_HiredLabel>{0}が加入</BG_HeadHunt_HiredLabel>
+  <BG_HeadHunt_HiredText>ヘッドハンターが見つけた{0}が仕事を引き受け、コロニーに永久加入するため向かっています。</BG_HeadHunt_HiredText>
+  <BG_HeadHunt_NoneLabel>ヘッドハンティング失敗</BG_HeadHunt_NoneLabel>
+  <BG_HeadHunt_NoneText>ヘッドハンターは条件に合う人を見つけられませんでした：\n{0}\n\n料金{1}が返金されました。</BG_HeadHunt_NoneText>
+  <BG_GrandGamble_NeedChips>グランドギャンブルを開くには、備蓄チップが最低{0}必要です（現在：{1}）。</BG_GrandGamble_NeedChips>
+  <BG_GrandGamble_Stake>賭け金は備蓄チップの10分の1にあたる{0}です。負ければハウスが没収し、引き分けなら返還、ジャックポットなら{1}倍になって戻ってきます。精算は儀式の終了時に行われます。</BG_GrandGamble_Stake>
+  <BG_GrandGamble_Lost>ハウスが賭け金{0}を回収しました。</BG_GrandGamble_Lost>
+  <BG_GrandGamble_Returned>賭け金{0}が返還されました。</BG_GrandGamble_Returned>
+  <BG_GrandGamble_Won>返還された賭け金に加えて、ハウスから{0}が払い出されました。</BG_GrandGamble_Won>
+  <BG_GrandGamble_Streak>参加者全員が3日間、幸運の波に乗ります。</BG_GrandGamble_Streak>
+  <BG_GrandGamble_Call1>ベット終了！</BG_GrandGamble_Call1>
+  <BG_GrandGamble_Call2>回れ、回れ……</BG_GrandGamble_Call2>
+  <BG_GrandGamble_Call3>来い、ラッキーセブン！</BG_GrandGamble_Call3>
+  <BG_GrandGamble_Call4>ホイールから手を離して！</BG_GrandGamble_Call4>
+  <BG_GrandGamble_Call5>赤！ 赤！ 赤！</BG_GrandGamble_Call5>
+  <BG_GrandGamble_Call6>まだ回ってる。</BG_GrandGamble_Call6>
+  <BG_GrandGamble_Call7>誰も息をするな。</BG_GrandGamble_Call7>
+  <BG_GrandGamble_Call8>必勝法があるんだ！</BG_GrandGamble_Call8>
+  <BG_Bio_Roxy_Name>ロキシー|ルーレット|ベイン</BG_Bio_Roxy_Name>
+  <BG_Bio_Ace_Name>エース|ラッキー|スペード</BG_Bio_Ace_Name>
+  <BG_Bio_Jackie_Name>ジャッキー|ジャックポット|ロワイヤル</BG_Bio_Jackie_Name>
+  <BG_Bio_Velvet_Name>ベルベット|ダイス|ルージュ</BG_Bio_Velvet_Name>
+  <BG_Bio_Clover_Name>クローバー|セブン|ラクロワ</BG_Bio_Clover_Name>
+  <BG_Bio_Bella_Name>ベラ|オールイン|フォルトゥーナ</BG_Bio_Bella_Name>
+  <BG_Bio_Chloe_Name>クロエ|チップス|モナコ</BG_Bio_Chloe_Name>
+  <BG_Bio_Scarlet_Name>スカーレット|ブラフ|ダイヤモンド</BG_Bio_Scarlet_Name>
+  <BG_Bio_Belle_Name>ベル|ベルホップ|スイート</BG_Bio_Belle_Name>
+  <BG_Bio_Lola_Name>ローラ|ロビー|グランド</BG_Bio_Lola_Name>
+  <BG_Bio_Penny_Name>ペニー|ペントハウス|アスター</BG_Bio_Penny_Name>
+  <BG_Bio_Mimi_Name>ミミ|サービス|リッツェル</BG_Bio_Mimi_Name>
+  <BG_Bio_Coco_Name>ココ|キーカード|マーロウ</BG_Bio_Coco_Name>
+  <BG_Bio_Ivy_Name>アイビー|コンシェルジュ|ホールワース</BG_Bio_Ivy_Name>
+  <BG_Bio_Stella_Name>ステラ|ターンダウン|ヴァンス</BG_Bio_Stella_Name>
+  <BG_Bio_Mochi_Name>もち|ムーンホップ|宇佐美</BG_Bio_Mochi_Name>
+  <BG_Bio_Kurumi_Name>くるみ|くる|月城</BG_Bio_Kurumi_Name>
+  <BG_Bio_Hana_Name>はな|ぴょん|白玉</BG_Bio_Hana_Name>
+  <BG_Bio_Rin_Name>りん|ぶんぶん|黄金</BG_Bio_Rin_Name>
+  <BG_Bio_Yuki_Name>ゆき|スノーバン|天音</BG_Bio_Yuki_Name>
+  <BG_Bio_Tomi_Name>トミ|トッキ|ハン</BG_Bio_Tomi_Name>
+  <BG_Bio_Dahye_Name>ダヘ|カンチョン|ユン</BG_Bio_Dahye_Name>
+  <BG_Bio_Sora_Name>そら|キャロット|三日月</BG_Bio_Sora_Name>
+  <BG_Bio_Glitter_Name>グリッター|バニー|スターライト</BG_Bio_Glitter_Name>
+  <BG_Bio_Lucy_Name>ルーシー|ルシファー|ベイル</BG_Bio_Lucy_Name>
+  <BG_Bio_Hopper_Name>ホッパー|ブーマロープ|ケス</BG_Bio_Hopper_Name>
+
+</LanguageData>

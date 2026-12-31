@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- x4 bulk carrot cooking: 4x ingredients and meals for 3x the work (made from the single recipes). -->
+
+  <RecipeDef>
+    <defName>BG_Recipe_RoastedCarrotsBulk</defName>
+    <label>make roasted carrots x4</label>
+    <description>Char whole carrots over high heat until their natural sugars caramelize, preparing four quick plates at once.</description>
+    <jobString>Roasting carrots.</jobString>
+    <workAmount>750</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>20</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>BG_Item_Carrot</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_RoastedCarrots>4</BG_Item_RoastedCarrots>
+    </products>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_CarrotCrop</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_CarrotStewBulk</defName>
+    <label>make carrot stew x4</label>
+    <description>Simmer chopped carrots in a rich, savory broth until tender, cooking four bowls at once.</description>
+    <jobString>Cooking carrot stew.</jobString>
+    <workAmount>1500</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>40</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>BG_Item_Carrot</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_CarrotStew>4</BG_Item_CarrotStew>
+    </products>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_CarrotCrop</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>3</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_CarrotCakeBulk</defName>
+    <label>make carrot cake x4</label>
+    <description>Bake four moist, spiced carrot cakes finished with a glossy sugar glaze.</description>
+    <jobString>Baking carrot cake.</jobString>
+    <workAmount>2400</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>60</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>BG_Item_Carrot</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_CarrotCake>4</BG_Item_CarrotCake>
+    </products>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_CarrotCrop</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>5</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_CasinoSnackBulk</defName>
+    <label>make casino snack plate x4</label>
+    <description>Slice carrots into crisp sticks and savory canapés meant for nibbling between hands—a recreational treat rather than a meal. Makes four plates at once.</description>
+    <jobString>Preparing casino snacks.</jobString>
+    <workAmount>900</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>12</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>BG_Item_Carrot</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_CasinoSnack>4</BG_Item_CasinoSnack>
+    </products>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_CarrotCrop</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_GlazedBlowCarrotBulk</defName>
+    <label>make glazed blow carrot x4</label>
+    <description>Braise blow carrots alongside sweet orange roots in a thick sugar reduction, cooking four portions at once. Heat breaks down the alkaloids, rendering the dish non-addictive.</description>
+    <jobString>Glazing blow carrot.</jobString>
+    <workAmount>1800</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_BlowCarrot</li></thingDefs></filter>
+        <count>4</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>24</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_BlowCarrot</li>
+        <li>BG_Item_Carrot</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_GlazedBlowCarrot>4</BG_Item_GlazedBlowCarrot>
+    </products>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BlowCarrot</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>5</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_BlowCarrotCanapeBulk</defName>
+    <label>make blow carrot canapés x4</label>
+    <description>Arrange four trays of bite-sized canapés crowned with ribbons of glazed blow carrot.</description>
+    <jobString>Making blow carrot canapés.</jobString>
+    <workAmount>3000</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_BlowCarrot</li></thingDefs></filter>
+        <count>8</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>24</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_BlowCarrot</li>
+        <li>BG_Item_Carrot</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_BlowCarrotCanape>4</BG_Item_BlowCarrotCanape>
+    </products>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BlowCarrot</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>10</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_BlowCarrotPlatterBulk</defName>
+    <label>make high-roller party platter x4</label>
+    <description>Assemble four of the house's showpiece platters of blow carrot tartlets, candied roots, and petit fours.</description>
+    <jobString>Making a high-roller party platter.</jobString>
+    <workAmount>4500</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_BlowCarrot</li></thingDefs></filter>
+        <count>12</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>32</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_BlowCarrot</li>
+        <li>BG_Item_Carrot</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_BlowCarrotPlatter>4</BG_Item_BlowCarrotPlatter>
+    </products>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BlowCarrot</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>12</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+</Defs>

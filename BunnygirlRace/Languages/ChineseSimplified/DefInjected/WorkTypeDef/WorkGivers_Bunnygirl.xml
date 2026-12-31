@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Gambling.labelShort>赌博</BG_Gambling.labelShort>
+  <BG_Gambling.pawnLabel>赌徒</BG_Gambling.pawnLabel>
+  <BG_Gambling.gerundLabel>赌博</BG_Gambling.gerundLabel>
+  <BG_Gambling.description>用殖民地的赌场筹码在轮盘与牌桌下注，争取获利。较高的社交技能能让牌手更有把握战胜庄家。</BG_Gambling.description>
+  <BG_Gambling.verb>赌博</BG_Gambling.verb>
+
+</LanguageData>

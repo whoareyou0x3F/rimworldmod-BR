@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Psy_Winked.label>윙크 받음</BG_Psy_Winked.label>
+  <BG_Psy_Winked.description>바니걸의 다정한 윙크가 남긴 감각 덕분에 기분과 자신감이 좋아졌다.</BG_Psy_Winked.description>
+  <BG_Psy_KataStance.label>건카타 자세</BG_Psy_KataStance.label>
+  <BG_Psy_KataStance.description>정신 감응으로 새겨진 동작이 조준 시간을 약 3분의 1 줄이고 사격 정확도를 높인다.</BG_Psy_KataStance.description>
+  <BG_Psy_PainkillerKiss.label>진통 키스</BG_Psy_PainkillerKiss.label>
+  <BG_Psy_PainkillerKiss.description>정신 감응이 주는 안도감이 통증을 덜고 피로가 쌓이는 속도를 늦춘다.</BG_Psy_PainkillerKiss.description>
+  <BG_Psy_Encore.label>앙코르</BG_Psy_Encore.label>
+  <BG_Psy_Encore.description>무대를 뒤흔든 명공연의 짜릿한 여운이 가시지 않은 상태. 고양된 기분 덕분에 웬만한 스트레스에도 끄떡없이 버텨 낸다.</BG_Psy_Encore.description>
+  <BG_Psy_BulletReading.label>탄도 읽기</BG_Psy_BulletReading.label>
+  <BG_Psy_BulletReading.description>공격이 닿기 직전에 궤적이 느껴져 몸을 피할 수 있다.</BG_Psy_BulletReading.description>
+  <BG_Psy_CenterStage.label>센터 스테이지</BG_Psy_CenterStage.label>
+  <BG_Psy_CenterStage.description>정신 감응에 의한 고양감이 이동과 전투 능력을 높이고 통증을 억누른다.</BG_Psy_CenterStage.description>
+</LanguageData>

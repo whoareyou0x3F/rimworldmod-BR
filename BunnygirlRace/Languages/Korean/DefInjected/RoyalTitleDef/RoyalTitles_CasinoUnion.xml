@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <BG_Title_CocktailGirl.label>칵테일 걸</BG_Title_CocktailGirl.label>
+  <BG_Title_CocktailGirl.description>바니걸 카지노 유니온의 첫 직급입니다. 칵테일 걸은 은쟁반을 들고 게임 플로어 사이를 누비며, 손님들의 잔을 채우고 미소를 유지하는 임무를 맡습니다.</BG_Title_CocktailGirl.description>
+  <BG_Title_FloorBunny.label>플로어 바니</BG_Title_FloorBunny.label>
+  <BG_Title_FloorBunny.description>테이블과 인파 사이를 자연스럽게 오가며 홀의 열기를 돋우는 정식 플로어 요원입니다. 플로어 바니는 유니온 창고에 파티 물자를 직접 요청할 수 있습니다.</BG_Title_FloorBunny.description>
+  <BG_Title_CardDealer.label>카드 딜러</BG_Title_CardDealer.label>
+  <BG_Title_CardDealer.description>흔들림 없는 손놀림과 포커페이스로 하우스의 테이블을 책임지는 프로 딜러입니다. 카드 딜러의 호출에는 유니온의 칩 상단이 즉각 응답합니다.</BG_Title_CardDealer.description>
+  <BG_Title_Ace.label>로드 에이스</BG_Title_Ace.label>
+  <BG_Title_Ace.labelFemale>레이디 에이스</BG_Title_Ace.labelFemale>
+  <BG_Title_Ace.description>단골 고객들이 이름만 듣고도 테이블로 몰려드는 유니온 최고의 간판 스타입니다. 에이스는 위상에 걸맞은 개인 침실을 요구하며, 와풍 및 퀸 장비를 거래하고 유니온 메이드를 파견받을 수 있습니다.</BG_Title_Ace.description>
+  <BG_Title_FloorManager.label>플로어 매니저</BG_Title_FloorManager.label>
+  <BG_Title_FloorManager.description>딜러와 바니, 경비원까지 카지노 플로어 전체의 운영을 총괄하는 책임자입니다. 플로어 매니저의 말 한마디면 유니온이 무장 경비대를 즉시 파견합니다.</BG_Title_FloorManager.description>
+  <BG_Title_HighRollerHostess.label>하이롤러 호스트</BG_Title_HighRollerHostess.label>
+  <BG_Title_HighRollerHostess.labelFemale>하이롤러 호스티스</BG_Title_HighRollerHostess.labelFemale>
+  <BG_Title_HighRollerHostess.description>카드 한 장에 거액을 베팅하는 거물 VIP들을 전담하는 최고급 호스티스입니다. 엔젤릭 컬렉션 거래 권한을 가지며, 유니온 금고에서 칩을 직접 인출할 수 있습니다.</BG_Title_HighRollerHostess.description>
+  <BG_Title_ConciergeRoyale.label>로얄 컨시어지</BG_Title_ConciergeRoyale.label>
+  <BG_Title_ConciergeRoyale.description>유니온 하우스의 접객을 총괄하며 왕좌에서 귀빈을 맞이하는 최고 의전관입니다. 유니온의 최고급 주류와 럭셔리 만찬 서비스를 언제든 호출할 수 있습니다.</BG_Title_ConciergeRoyale.description>
+  <BG_Title_QueenOfSpades.label>스페이드 킹</BG_Title_QueenOfSpades.label>
+  <BG_Title_QueenOfSpades.labelFemale>스페이드 퀸</BG_Title_QueenOfSpades.labelFemale>
+  <BG_Title_QueenOfSpades.description>오직 하우스에만 복종하는 유니온의 네 카드 퀸 중 한 명입니다. 스페이드 퀸은 엠프레스 장비의 거래 권한을 지니며, 노련한 피트 보스 분대를 지휘합니다.</BG_Title_QueenOfSpades.description>
+  <BG_Title_HouseMatriarch.label>하우스의 주인</BG_Title_HouseMatriarch.label>
+  <BG_Title_HouseMatriarch.labelFemale>하우스의 여주인</BG_Title_HouseMatriarch.labelFemale>
+  <BG_Title_HouseMatriarch.description>카지노 홀과 그랜드 호텔, 수많은 직원을 거느린 유니온 하우스 하나를 통째로 이끄는 수장입니다. 유니온 짐꾼 무리를 불러들여 정착지의 노동을 맡길 수 있습니다.</BG_Title_HouseMatriarch.description>
+  <BG_Title_HeadBunny.label>헤드 바니</BG_Title_HeadBunny.label>
+  <BG_Title_HeadBunny.description>유니온이 수여하는 최고위 작위로, 하우스 퀸 바로 다음가는 권위를 지닙니다. 헤드 바니는 하우스의 상석에서 만찬을 즐기며, 하우스 퀸의 직속 친위대로부터 호위를 받습니다.</BG_Title_HeadBunny.description>
+
+</LanguageData>

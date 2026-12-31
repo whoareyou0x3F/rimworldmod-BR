@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Gambling_Abhorrent.label>혐오</BG_Gambling_Abhorrent.label>
+  <BG_Gambling_Abhorrent.description>도박은 병이다. 가진 것을 운에 거는 것은 정직한 노동에 대한 배신이다.</BG_Gambling_Abhorrent.description>
+  <BG_Gambling_Disapproved.label>비난</BG_Gambling_Disapproved.label>
+  <BG_Gambling_Disapproved.description>도박은 악덕이다. 가끔은 용서할 수 있지만, 습관이 되어서는 안 된다.</BG_Gambling_Disapproved.description>
+  <BG_Gambling_Respected.label>존중</BG_Gambling_Respected.label>
+  <BG_Gambling_Respected.description>테이블에서의 한 판은 좋은 것이다. 레이디 럭은 판에 뛰어드는 자를 지켜본다.</BG_Gambling_Respected.description>
+  <BG_Gambling_Sacred.label>신성</BG_Gambling_Sacred.label>
+  <BG_Gambling_Sacred.description>도박은 기도다. 룰렛이 돌 때마다 레이디 럭과 대화하는 것이며, 아무도 판을 벌이지 않는 하우스는 그녀 앞에서 침묵한 것이다.</BG_Gambling_Sacred.description>
+  <BG_HostessWork_Disrespected.label>천시</BG_HostessWork_Disrespected.label>
+  <BG_HostessWork_Disrespected.description>미소를 파는 일은 우리 격에 맞지 않는다. 호스티스는 낯선 이의 하인일 뿐이다.</BG_HostessWork_Disrespected.description>
+  <BG_HostessWork_Honorable.label>명예</BG_HostessWork_Honorable.label>
+  <BG_HostessWork_Honorable.description>호스티스의 매력은 선물이다. 손님을 잘 대접하는 것은 정직하고 명예로운 일이다.</BG_HostessWork_Honorable.description>
+  <BG_HostessWork_Sacred.label>신성</BG_HostessWork_Sacred.label>
+  <BG_HostessWork_Sacred.description>남을 대접하는 것은 신앙이다. 웃으며 클럽을 나서는 손님은 세상에 작은 행운을 나른다. 호스티스가 아무도 없는 클럽은 죄악이다.</BG_HostessWork_Sacred.description>
+  <BG_Guests_Respected.label>존중</BG_Guests_Respected.label>
+  <BG_Guests_Respected.description>우리 지붕 아래의 손님은 우리가 지킨다. 행복한 손님은 행운이고, 죽은 손님은 수치다.</BG_Guests_Respected.description>
+  <BG_Guests_Sacred.label>신성</BG_Guests_Sacred.label>
+  <BG_Guests_Sacred.description>손님은 신성하다. 그들의 기쁨은 우리의 축복이며, 우리 지붕 아래에서 손님이 죽는 것은 하우스가 겪을 수 있는 가장 큰 실패다.</BG_Guests_Sacred.description>
+  <BG_Carrots_Preferred.label>선호</BG_Carrots_Preferred.label>
+  <BG_Carrots_Preferred.description>당근은 축복이다. 당근이 들어간 식사가 더 좋은 식사다.</BG_Carrots_Preferred.description>
+  <BG_Carrots_Required.label>필수</BG_Carrots_Required.label>
+  <BG_Carrots_Required.description>당근은 신성한 음식이다. 당근 없는 식사는 부정하다.</BG_Carrots_Required.description>
+  <BG_BunnyAttire_Desired.label>선호</BG_BunnyAttire_Desired.label>
+  <BG_BunnyAttire_Desired.description>바니 수트는 신앙의 예복이다. 입고 있으면 마음이 편하다.</BG_BunnyAttire_Desired.description>
+  <BG_BunnyAttire_Required.label>필수</BG_BunnyAttire_Required.label>
+  <BG_BunnyAttire_Required.description>신자는 언제나 바니 차림이어야 한다. 그렇지 않으면 우리가 누구인지 잊는 것이다.</BG_BunnyAttire_Required.description>
+  <BG_Bunnification_Abhorrent.label>혐오</BG_Bunnification_Abhorrent.label>
+  <BG_Bunnification_Abhorrent.description>몸과 기억, 의지까지 바니 혈청으로 뒤바꾸는 것은 끔찍한 짓이다.</BG_Bunnification_Abhorrent.description>
+  <BG_Bunnification_Honorable.label>명예</BG_Bunnification_Honorable.label>
+  <BG_Bunnification_Honorable.description>누구나 바니가 될 자격이 있다. 혈청으로 태어나는 새 자매는 모두 세상에 주는 선물이다.</BG_Bunnification_Honorable.description>
+  <BG_Gambling_Sacred.comps.2.description>5일 동안 아무 정착민도 도박하지 않음</BG_Gambling_Sacred.comps.2.description>
+  <BG_HostessWork_Sacred.comps.1.description>4일 동안 호스티스가 접대하지 않음 (정착지에 호스티스 자리가 있을 때)</BG_HostessWork_Sacred.comps.1.description>
+  <BG_BunnyAttire_Desired.comps.0.description>바니 의상을 입고 있음</BG_BunnyAttire_Desired.comps.0.description>
+  <BG_BunnyAttire_Required.comps.0.description>바니 의상을 입었는지 여부</BG_BunnyAttire_Required.comps.0.description>
+  <BG_IdeoRole_ClubMadam.label>클럽 마담</BG_IdeoRole_ClubMadam.label>
+  <BG_IdeoRole_ClubMadam.description>클럽을 운영하는 여인. 호스티스들이 최고의 모습을 유지하게 하며, 그녀가 정착지에 있는 동안 호스티스 요금이 25% 오릅니다. 모든 대화에서 매력적이지만, 거친 일은 남에게 맡깁니다.</BG_IdeoRole_ClubMadam.description>
+  <BG_IdeoRole_ClubMadam.roleApparelRequirements.0.requirement.groupLabel>바니 갈라 드레스</BG_IdeoRole_ClubMadam.roleApparelRequirements.0.requirement.groupLabel>
+
+</LanguageData>

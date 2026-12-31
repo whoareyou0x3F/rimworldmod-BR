@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- The tiers' pantyhose (Defs/ThingDefs/Apparel_Pantyhose.xml): only bunnygirls wear them, like the thighhighs. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="BG_Race_Bunnygirl"]/alienRace/raceRestriction/apparelList</xpath>
+    <value>
+      <li>BG_Apparel_NeoPantyhose</li>
+      <li>BG_Apparel_MedLacePantyhose</li>
+      <li>BG_Apparel_RoyalPantyhose</li>
+      <li>BG_Apparel_WaTabiPantyhose</li>
+      <li>BG_Apparel_QueenPantyhose</li>
+      <li>BG_Apparel_AngelicPantyhose</li>
+      <li>BG_Apparel_HighQueenPhasePantyhose</li>
+    </value>
+  </Operation>
+
+  <!-- The Union's traders: every list that can hold a tier's thighhighs can hold its pantyhose instead, so no trader carries more
+       goods than before. The noble silk stockings have a stock entry of their own; the noble pantyhose go with the noble
+       lace overcoat. UnionLuxury.cs asks for the same titles as for the rest of the tier. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef/stockGenerators/li[thingDefs/li="BG_Apparel_NeoClothStockings"]/thingDefs</xpath>
+    <value>
+      <li>BG_Apparel_NeoPantyhose</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef/stockGenerators/li[thingDefs/li="BG_Apparel_MedLaceOvercoat"]/thingDefs</xpath>
+    <value>
+      <li>BG_Apparel_MedLacePantyhose</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef/stockGenerators/li[thingDefs/li="BG_Apparel_RoyalStockings"]/thingDefs</xpath>
+    <value>
+      <li>BG_Apparel_RoyalPantyhose</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef/stockGenerators/li[thingDefs/li="BG_Apparel_WaTabiStockings"]/thingDefs</xpath>
+    <value>
+      <li>BG_Apparel_WaTabiPantyhose</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef/stockGenerators/li[thingDefs/li="BG_Apparel_QueenStockings"]/thingDefs</xpath>
+    <value>
+      <li>BG_Apparel_QueenPantyhose</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef/stockGenerators/li[thingDefs/li="BG_Apparel_AngelicStockings"]/thingDefs</xpath>
+    <value>
+      <li>BG_Apparel_AngelicPantyhose</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef/stockGenerators/li[thingDefs/li="BG_Apparel_HighQueenPhaseStockings"]/thingDefs</xpath>
+    <value>
+      <li>BG_Apparel_HighQueenPhasePantyhose</li>
+    </value>
+  </Operation>
+
+</Patch>

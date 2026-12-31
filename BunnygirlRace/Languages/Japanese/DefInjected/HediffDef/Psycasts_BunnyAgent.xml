@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Psy_PokerFace.label>ポーカーフェイス</BG_Psy_PokerFace.label>
+  <BG_Psy_PokerFace.description>サイキックの制御で表情が動かなくなり、相手が緊張したときの癖を読み取りやすい。</BG_Psy_PokerFace.description>
+  <BG_Psy_Marked.label>マーキング済み</BG_Psy_Marked.label>
+  <BG_Psy_Marked.description>サイキックの照準を刻まれた状態。装甲の継ぎ目が丸裸にされ、あらゆる刃と銃弾が急所へと吸い込まれていく。</BG_Psy_Marked.description>
+  <BG_Psy_Tranquilized.label>サイキック麻酔</BG_Psy_Tranquilized.label>
+  <BG_Psy_Tranquilized.description>サイキック麻酔のパルスで意識を刈り取られ、夢さえ見ない深い眠りに落ちている。</BG_Psy_Tranquilized.description>
+
+</LanguageData>

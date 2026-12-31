@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Psycast_Wink.label>ウィンク</BG_Psycast_Wink.label>
+  <BG_Psycast_Wink.description>ウィンクに親愛のサイキック感覚を乗せて送る。標的は1日間、気分と社交への自信が高まる。\n\n旧グランドカジノのフロアバニーが最初の夜に教わった技。混み合うホールの向こうから送るウィンクひとつで、緊張した客も歓迎されていると分かった。ユニオンは今もこれを「ハウスの最初の贈り物」と呼ぶ。</BG_Psycast_Wink.description>
+  <BG_Psycast_KataStance.label>ガン＝カタの構え</BG_Psycast_KataStance.label>
+  <BG_Psycast_KataStance.description>味方の運動野にガン＝カタの動きを刻み込む。短時間、照準時間がおよそ3分の1短くなり、射撃の精度が高まる。\n\nカジノの警備隊はシフトの合間に裏の廊下でガン＝カタを鍛え、企業のサイキック教官たちはその型を相棒の筋肉へ直接刻み込む術を身につけた。多くのフロアバニーが崩壊後もこの鍛錬を続けている。</BG_Psycast_KataStance.description>
+  <BG_Psycast_PainkillerKiss.label>鎮痛のキス</BG_Psycast_PainkillerKiss.label>
+  <BG_Psycast_PainkillerKiss.description>額にサイキックの口づけを残し、標的を落ち着かせる。6時間、痛みが和らぎ、疲労がたまりにくくなる。大切にされているような安心感も残る。\n\nカジノ末期の地雷系バニーたちの間で生まれた、連勤で疲れ果てた同僚を慰めるキス。ユニオンは品がないと眉をひそめるが、やめたバニーは一人もいない。</BG_Psycast_PainkillerKiss.description>
+  <BG_Psycast_Spotlight.label>スポットライト</BG_Psycast_Spotlight.label>
+  <BG_Psycast_Spotlight.description>指定地点に強いサイキックの照明を当てる。光を浴びた者は皆、一瞬目をくらませて動けなくなる。\n\nステージバニーはショーの幕開けごとにホールを光で満たした。サイキック版が初めて使われたのは、公演中に強盗が押し入った夜のこと。まばゆい光に強盗たちは凍りつき、あとは警備隊が片づけた。</BG_Psycast_Spotlight.description>
+  <BG_Psycast_Encore.label>アンコール</BG_Psycast_Encore.label>
+  <BG_Psycast_Encore.description>味方の一団に、総立ちの喝采を浴びる感覚を与える。1日間、気分と精神の安定が高まる。効果が切れると、しばらく落ち込む。\n\n満員のホールの歓声を覚えておき、分け与える技。往年の看板スターたちはスタンディングオベーションの感覚を仲間に伝えるが、その後に訪れる静けさは楽屋裏と同じように胸を刺す。</BG_Psycast_Encore.description>
+  <BG_Psycast_BulletReading.label>弾道読み</BG_Psycast_BulletReading.label>
+  <BG_Psycast_BulletReading.description>味方が迫る弾丸や刃の軌道を直前に察知できるようにする。ごく短い間、ほとんどのダメージを避け、接近攻撃もかわしやすくなる。\n\nハイローラー卓のクルピエは、カードが落ちる前にディーラーの手を読むよう訓練された。何人かは同じやり方で銃口を読むことを覚え、その技は債権者の襲撃を生き延びたバニーたちの間に広まった。</BG_Psycast_BulletReading.description>
+  <BG_Psycast_CenterStage.label>センターステージ</BG_Psycast_CenterStage.label>
+  <BG_Psycast_CenterStage.description>指定地点付近の味方をサイキックによる高揚状態にする。短時間、移動と攻撃が速く正確になり、痛みを感じにくくなる。効果が切れると心身の疲労が訪れる。\n\nグランドカジノ最後の大公演のフィナーレ、ハウスクイーンがすべてのバニーを舞台へ呼び上げた瞬間。ユニオンの長老たちは爵位を持つ者にしかこれを教えず、後に来る消耗を「スポットライトの代償」と呼ぶ。</BG_Psycast_CenterStage.description>
+
+</LanguageData>

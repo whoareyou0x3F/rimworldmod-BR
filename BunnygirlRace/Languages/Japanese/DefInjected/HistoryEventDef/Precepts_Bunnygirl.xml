@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Gambled.label>ギャンブルした</BG_Gambled.label>
+  <BG_WonBet.label>賭けに勝った</BG_WonBet.label>
+  <BG_HostessServed.label>ホステスとして接客した</BG_HostessServed.label>
+  <BG_GuestLeftHappy.label>ホテルの客が満足して発った</BG_GuestLeftHappy.label>
+  <BG_GuestDied.label>ホテルの客が死亡した</BG_GuestDied.label>
+  <BG_AteCarrotFood.label>ニンジン料理を食べた</BG_AteCarrotFood.label>
+  <BG_AteNonCarrotMeal.label>ニンジンのない食事をした</BG_AteNonCarrotMeal.label>
+  <BG_Bunnified.label>誰かをバニーガールに変えた</BG_Bunnified.label>
+
+</LanguageData>

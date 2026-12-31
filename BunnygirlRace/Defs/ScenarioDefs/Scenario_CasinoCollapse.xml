@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    House Rules: The Casino Collapse
+    Three bunnygirl survivors of the great casino corporation collapse land on the rim
+    to rebuild their fortune from scratch. Industrial tech start with casino-themed resources.
+    Faction allegiance: Bunnygirl Casino Union.
+    The house always wins, but first they have to build a house.
+  -->
+  <ScenarioDef ParentName="ScenarioBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Scenario_CasinoCollapse</defName>
+    <label>House Rules</label>
+    <description>For decades, the Bunnygirl Casino Union was the brightest neon crown on the rim—until the night the vaults went dry and the empire collapsed in a single stroke. Three bunnygirl survivors slipped out through the service tunnels with their lives and little else.\n\nNow they drop onto an uncharted rimworld carrying a sack of house silver, a salvaged roulette wheel, and one ironclad creed: the house always wins.\n\nRaise a new casino empire from the ashes.</description>
+    <scenario>
+      <summary>Three bunnygirl survivors rebuild a fallen casino empire from the ground up. Industrial start.</summary>
+      <playerFaction>
+        <def>PlayerFaction</def>
+        <!-- own player faction: only bunnygirls can be picked or rolled as starting colonists -->
+        <factionDef>BG_PlayerFaction_CasinoSurvivors</factionDef>
+      </playerFaction>
+      <parts>
+
+        <!-- Starting pawns: 3 bunnygirl colonists -->
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+          <def>ConfigurePawnsKindDefs</def>
+          <pawnChoiceCount>6</pawnChoiceCount>
+          <leftBehindPawnKind>BG_Pawn_Colonist</leftBehindPawnKind>
+          <kindCounts>
+            <li>
+              <kindDef>BG_Pawn_Colonist</kindDef>
+              <count>3</count>
+              <requiredAtStart>true</requiredAtStart>
+            </li>
+          </kindCounts>
+        </li>
+
+        <!-- Arrive via drop pods (escaped in emergency capsules) -->
+        <li Class="ScenPart_PlayerPawnsArriveMethod">
+          <def>PlayerPawnsArriveMethod</def>
+          <method>DropPods</method>
+          <visible>false</visible>
+        </li>
+
+        <!-- Starting research -->
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>BG_Research_Roulette</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>BG_Research_CarrotCrop</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>BG_Research_PrizeCounter</project>
+        </li>
+
+        <!-- Starting resources -->
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>Silver</thingDef>
+          <count>1200</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>Gold</thingDef>
+          <count>40</count>
+        </li>
+        <!-- carrots to live on until the first carrot harvest (6 growing days): bunnygirl metabolism runs -2 to -4
+             (1.5-2x hunger), and carrot lovers eat raw carrots happily. 1000 carrots (45 nutrition, 30 days to rot)
+             plus the survival meals feed the three of them for about 8-10 days. -->
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>BG_Item_Carrot</thingDef>
+          <count>1000</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>BG_Item_ChipWhite</thingDef>
+          <count>5</count>
+        </li>
+        <!-- the salvaged roulette wheel of the story (arrives packed, ready to install) -->
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>BG_Building_Roulette</thingDef>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>MealSurvivalPack</thingDef>
+          <count>30</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>MedicineIndustrial</thingDef>
+          <count>20</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>ComponentIndustrial</thingDef>
+          <count>25</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>BG_Weapon_RoyalPistol</thingDef>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>BG_Weapon_RoyalBaton</thingDef>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>BG_Apparel_RoyalSuit</thingDef>
+          <stuff>Synthread</stuff>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>BG_Apparel_RoyalDress</thingDef>
+          <stuff>Synthread</stuff>
+        </li>
+
+        <!-- Nearby materials -->
+        <li Class="ScenPart_ScatterThingsNearPlayerStart">
+          <def>ScatterThingsNearPlayerStart</def>
+          <thingDef>Steel</thingDef>
+          <count>400</count>
+        </li>
+        <li Class="ScenPart_ScatterThingsNearPlayerStart">
+          <def>ScatterThingsNearPlayerStart</def>
+          <thingDef>WoodLog</thingDef>
+          <count>250</count>
+        </li>
+
+        <!-- Wreckage -->
+        <li Class="ScenPart_ScatterThingsAnywhere">
+          <def>ScatterThingsAnywhere</def>
+          <thingDef>ShipChunk</thingDef>
+          <allowRoofed>false</allowRoofed>
+          <count>3</count>
+        </li>
+        <li Class="ScenPart_ScatterThingsAnywhere">
+          <def>ScatterThingsAnywhere</def>
+          <thingDef>Silver</thingDef>
+          <count>300</count>
+        </li>
+
+        <!-- Opening cinematic text -->
+        <li Class="ScenPart_GameStartDialog">
+          <def>GameStartDialog</def>
+          <text>The notice went out between one spin of the wheel and the next.\n\nWithout warning, the Bunnygirl Casino Corporation—the glitziest entertainment syndicate on the rim—declared total insolvency. Security clearances were wiped, accounts were frozen mid-hand, and the chandeliers of every grand casino went dark at once.\n\nOnly the three of you made it to a pod before the creditors' mercenaries breached the lobby. Out here, old ranks mean nothing—only nerve, luck, and the clothes on your back.\n\nYou hit dirt with a roulette wheel, a heavy sack of silver, and a score to settle.\n\nThe house always wins. Time to open a new one.</text>
+          <closeSound>GameStartSting</closeSound>
+        </li>
+
+      </parts>
+    </scenario>
+  </ScenarioDef>
+
+</Defs>

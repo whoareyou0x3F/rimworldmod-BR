@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Settings_Shows>호스티스 쇼</BG_Settings_Shows>
+  <BG_Settings_ShowsTip>호스티스와 손님이 함께하는 일을 직접 보여 줍니다. 술잔 밀어 보내기, 건배, 카드 마술, 샴페인 타워 등이 있습니다. 끄면 예전처럼 조용히 시간을 보냅니다.</BG_Settings_ShowsTip>
+  <BG_Show_TipText>팁 은 +{0}</BG_Show_TipText>
+  <BG_Show_DrinkSlide_Hostess>{0}에게 술잔을 밀어 보내는 중.</BG_Show_DrinkSlide_Hostess>
+  <BG_Show_DrinkSlide_Guest>{0}(이)가 밀어 보낸 술잔을 기다리는 중.</BG_Show_DrinkSlide_Guest>
+  <BG_Show_Toast_Hostess>{0}(와)과 건배하는 중.</BG_Show_Toast_Hostess>
+  <BG_Show_Toast_Guest>{0}(와)과 건배하는 중.</BG_Show_Toast_Guest>
+  <BG_Show_SayAah_Hostess>{0}에게 당근 케이크를 먹여 주는 중.</BG_Show_SayAah_Hostess>
+  <BG_Show_SayAah_Guest>{0}(이)가 주는 당근 케이크를 받아먹는 중.</BG_Show_SayAah_Guest>
+  <BG_Show_MoeSpell_Hostess>{0}의 음료에 맛있어지는 주문을 거는 중.</BG_Show_MoeSpell_Hostess>
+  <BG_Show_MoeSpell_Guest>{0}(이)가 음료에 주문을 거는 모습을 보는 중.</BG_Show_MoeSpell_Guest>
+  <BG_Show_CardTrick_Hostess>{0}에게 카드 마술을 보여 주는 중.</BG_Show_CardTrick_Hostess>
+  <BG_Show_CardTrick_Guest>{0}의 카드 마술을 유심히 보는 중.</BG_Show_CardTrick_Guest>
+  <BG_Show_LuckyChip_Hostess>{0}에게 행운의 칩 마술을 보여 주는 중.</BG_Show_LuckyChip_Hostess>
+  <BG_Show_LuckyChip_Guest>{0}의 손에 든 칩을 눈으로 좇는 중.</BG_Show_LuckyChip_Guest>
+  <BG_Show_ChampagneTower_Hostess>{0}에게 샴페인 타워를 쌓아 주는 중.</BG_Show_ChampagneTower_Hostess>
+  <BG_Show_ChampagneTower_Guest>{0}(이)가 샴페인 타워를 쌓는 모습을 보는 중.</BG_Show_ChampagneTower_Guest>
+  <BG_Show_BunnyDance_Hostess>{0}에게 춤을 보여 주는 중.</BG_Show_BunnyDance_Hostess>
+  <BG_Show_BunnyDance_Guest>{0}의 춤을 보는 중.</BG_Show_BunnyDance_Guest>
+  <BG_Show_Tip_Hostess>{0}에게 팁을 받는 중.</BG_Show_Tip_Hostess>
+  <BG_Show_Tip_Guest>{0}에게 팁을 주는 중.</BG_Show_Tip_Guest>
+  <BG_Show_Proposal_Hostess>{0}의 청혼을 상냥하게 거절하는 중.</BG_Show_Proposal_Hostess>
+  <BG_Show_Proposal_Guest>당근 꽃다발을 들고 {0}에게 청혼하는 중.</BG_Show_Proposal_Guest>
+
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Plant_Carrot.label>胡萝卜</BG_Plant_Carrot.label>
+  <BG_Plant_Carrot.description>顽强且生长迅速的根茎作物，橙色根肉鲜亮爽脆。在温带土壤中长势旺盛，无论汤锅、调酒器，还是武器匠的固化槽，都能为兔女郎聚落派上用场。</BG_Plant_Carrot.description>
+  <BG_Item_Carrot.label>胡萝卜</BG_Item_Carrot.label>
+  <BG_Item_Carrot.description>刚从地里拔出的胡萝卜，甘甜爽脆，可以直接拿着吃。除了烹饪，兔女郎工匠还会将根茎固化结晶，制成出乎意料的致命武器，或蒸馏成赌场鸡尾酒。</BG_Item_Carrot.description>
+
+</LanguageData>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- The apparel art is plain grey so it can be dyed. Every bunnygirl apparel item is made (crafted, traded, worn by
+       generated pawns) in one of these base colours; the player can still re-dye it at a styling station. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[starts-with(defName, "BG_Apparel_") and not(starts-with(defName, "BG_Apparel_Angelic")) and not(starts-with(defName, "BG_Apparel_Jirai")) and defName != "BG_Apparel_Bodystocking" and not(starts-with(defName, "BG_Apparel_Sister"))]</xpath>
+    <value>
+      <colorGenerator Class="ColorGenerator_Options">
+        <options>
+          <li>
+            <weight>10</weight>
+            <only>(0.26,0.26,0.29,1)</only>   <!-- black (a soft black: the fabric art is grey, so darker hides the shading) -->
+          </li>
+          <li>
+            <weight>10</weight>
+            <only>(0.20,0.33,0.75,1)</only>   <!-- blue -->
+          </li>
+          <li>
+            <weight>10</weight>
+            <only>(0.72,0.13,0.16,1)</only>   <!-- red -->
+          </li>
+          <li>
+            <weight>10</weight>
+            <only>(0.95,0.95,0.95,1)</only>   <!-- white -->
+          </li>
+        </options>
+      </colorGenerator>
+    </value>
+  </Operation>
+
+</Patch>

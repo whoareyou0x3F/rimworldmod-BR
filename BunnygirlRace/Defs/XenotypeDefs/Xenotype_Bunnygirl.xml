@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    Bunnygirl Xenotype — Biotech-compatible playable xenotype.
+    Core package: all six baseline bunnygirl traits.
+    Casino variant: optional extended casino package.
+    Both require Biotech DLC.
+  -->
+
+  <!-- ── CORE BUNNYGIRL XENOTYPE ─────────────────────────── -->
+
+  <XenotypeDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Xenotype_Bunnygirl</defName>
+    <label>bunnygirl</label>
+    <description>Shaped by generations of glitterworld gene-tailoring, bunnygirls are fleet-footed, naturally disarming, and unmistakable for the long rabbit ears and cotton tails that betray their every mood. They dart across a room faster than baseline humans and read social cues with effortless grace, though their parlor-bred metabolism leaves them vulnerable to bitter cold and desert heat.\n\nOn the rim, bunnygirls are an uncommon sight outside neon-lit trade hubs. Those who strike out on their own often make their living as silver-tongued merchants, entertainers, or swift-footed outriders.</description>
+    <iconPath>UI/Icons/Xenotypes/BG_Xenotype_Bunnygirl</iconPath>
+    <inheritable>true</inheritable>
+    <displayPriority>150</displayPriority>
+    <factionlessGenerationWeight>0</factionlessGenerationWeight>
+    <nameMaker>NamerPersonBunnygirl_Female</nameMaker>
+    <nameMakerFemale>NamerPersonBunnygirl_Female</nameMakerFemale>
+    <chanceToUseNameMaker>1</chanceToUseNameMaker>
+    <genes>
+      <li>BG_Gene_BunnyEars</li>
+      <li>BG_Gene_FluffyTail</li>
+      <li>BG_Gene_FleetFooted</li>
+      <li>BG_Gene_CharmingPresence</li>
+      <li>BG_Gene_LightFrame</li>
+      <li>BG_Gene_HarshClimateWeakness</li>
+      <li>BG_Gene_CarrotLover</li>
+    </genes>
+  </XenotypeDef>
+
+  <!-- ── CASINO BUNNYGIRL XENOTYPE ──────────────────────── -->
+
+  <XenotypeDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Xenotype_CasinoBunnygirl</defName>
+    <label>casino bunnygirl</label>
+    <description>A specialized lineage of the bunnygirl xenotype, further refined in corporate gene-clinics to grace the high-roller salons of the old syndicates. Alongside the speed and charm of their kin, casino bunnygirls carry bespoke traits prized on the gaming floor: an uncanny streak of luck and unshakable composure under spotlight glare. That pampered pedigree comes at a cost, however—they require long hours of beauty sleep, wince at the slightest injury, and fold quickly in a fistfight.\n\nRarely seen beyond pleasure domes and syndicate enclaves, nearly every casino bunnygirl on the rim is tied to the Bunnygirl Casino Union by bloodline, contract, or old debt.</description>
+    <iconPath>UI/Icons/Xenotypes/BG_Xenotype_CasinoBunnygirl</iconPath>
+    <inheritable>true</inheritable>
+    <displayPriority>140</displayPriority>
+    <factionlessGenerationWeight>0</factionlessGenerationWeight>
+    <nameMaker>NamerPersonBunnygirl_Female</nameMaker>
+    <nameMakerFemale>NamerPersonBunnygirl_Female</nameMakerFemale>
+    <chanceToUseNameMaker>1</chanceToUseNameMaker>
+    <genes>
+      <li>BG_Gene_BunnyEars</li>
+      <li>BG_Gene_FluffyTail</li>
+      <li>BG_Gene_FleetFooted</li>
+      <li>BG_Gene_CharmingPresence</li>
+      <li>BG_Gene_LightFrame</li>
+      <li>BG_Gene_HarshClimateWeakness</li>
+      <li>BG_Gene_CarrotLover</li>
+      <li>BG_Gene_LuckyHand</li>
+      <li>BG_Gene_ShowgirlFocus</li>
+      <!-- the price of the showroom life: long nights, soft hands -->
+      <li>Sleepy</li>
+      <li>Pain_Extra</li>
+      <li>MeleeDamage_Weak</li>
+    </genes>
+  </XenotypeDef>
+
+</Defs>

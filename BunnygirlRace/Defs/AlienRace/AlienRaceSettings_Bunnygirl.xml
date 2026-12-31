@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Other scenarios (vanilla player colony) never roll bunnygirls at random: chance 0 keeps the race out of the
+       random starting pawns and Randomize, while HAR's starting-race button still lists it, so a player can pick
+       bunnygirls on purpose. No wanderer entry: bunnygirls don't join other colonies on their own.
+       The House Rules scenario has its own player faction whose basic member is the bunnygirl colonist. -->
+  <AlienRace.RaceSettings>
+    <defName>BG_RaceSettings</defName>
+    <pawnKindSettings>
+      <startingColonists>
+        <li>
+          <pawnKindEntries>
+            <li>
+              <kindDefs>
+                <li>BG_Pawn_Colonist</li>
+              </kindDefs>
+              <chance>0</chance>
+            </li>
+          </pawnKindEntries>
+          <factionDefs>
+            <li>PlayerColony</li>
+          </factionDefs>
+        </li>
+      </startingColonists>
+    </pawnKindSettings>
+  </AlienRace.RaceSettings>
+
+</Defs>

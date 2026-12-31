@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_MechAS_MechMaid.label>修理依頼: バニーメイドメカ</BG_Recipe_MechAS_MechMaid.label>
+  <BG_Recipe_MechAS_MechMaid.description>破損した自前のバニーメイドメカをカジノ・ユニオンの整備廠へ送ります。交換部品はハウスの保証で賄われ、サービス料の緑チップ2枚を支払えば、1日後に修理された機体が交換所のそばに戻ってきます。</BG_Recipe_MechAS_MechMaid.description>
+  <BG_Recipe_MechAS_MechMaid.jobString>バニーメイドメカの修理を依頼している。</BG_Recipe_MechAS_MechMaid.jobString>
+  <BG_Recipe_MechAS_MechHeadMaid.label>修理依頼: バニーヘッドメイドメカ</BG_Recipe_MechAS_MechHeadMaid.label>
+  <BG_Recipe_MechAS_MechHeadMaid.description>破損した自前のバニーヘッドメイドメカをカジノ・ユニオンの整備廠へ送ります。交換部品はハウスの保証で賄われ、サービス料の黒チップ2枚を支払えば、1日後に修理された機体が交換所のそばに戻ってきます。</BG_Recipe_MechAS_MechHeadMaid.description>
+  <BG_Recipe_MechAS_MechHeadMaid.jobString>バニーヘッドメイドメカの修理を依頼している。</BG_Recipe_MechAS_MechHeadMaid.jobString>
+  <BG_Recipe_MechAS_MechSecret.label>修理依頼: バニーシークレットメカ</BG_Recipe_MechAS_MechSecret.label>
+  <BG_Recipe_MechAS_MechSecret.description>破損した自前のバニーシークレットメカをカジノ・ユニオンの整備廠へ送ります。交換部品はハウスの保証で賄われ、サービス料の黒チップ2枚を支払えば、1日後に修理された機体が交換所のそばに戻ってきます。</BG_Recipe_MechAS_MechSecret.description>
+  <BG_Recipe_MechAS_MechSecret.jobString>バニーシークレットメカの修理を依頼している。</BG_Recipe_MechAS_MechSecret.jobString>
+  <BG_Recipe_MechAS_MechAce.label>修理依頼: バニーエースメカ</BG_Recipe_MechAS_MechAce.label>
+  <BG_Recipe_MechAS_MechAce.description>破損した自前のバニーエースメカをカジノ・ユニオンの整備廠へ送ります。交換部品はハウスの保証で賄われ、サービス料の緑チップ2枚を支払えば、1日後に修理された機体が交換所のそばに戻ってきます。</BG_Recipe_MechAS_MechAce.description>
+  <BG_Recipe_MechAS_MechAce.jobString>バニーエースメカの修理を依頼している。</BG_Recipe_MechAS_MechAce.jobString>
+  <BG_Recipe_MechAS_MechBreacher.label>修理依頼: バニーブリーチャーメカ</BG_Recipe_MechAS_MechBreacher.label>
+  <BG_Recipe_MechAS_MechBreacher.description>破損した自前のバニーブリーチャーメカをカジノ・ユニオンの整備廠へ送ります。交換部品はハウスの保証で賄われ、サービス料の緑チップ2枚を支払えば、1日後に修理された機体が交換所のそばに戻ってきます。</BG_Recipe_MechAS_MechBreacher.description>
+  <BG_Recipe_MechAS_MechBreacher.jobString>バニーブリーチャーメカの修理を依頼している。</BG_Recipe_MechAS_MechBreacher.jobString>
+  <BG_Recipe_MechAS_MechSuppressor.label>修理依頼: バニーサプレッサーメカ</BG_Recipe_MechAS_MechSuppressor.label>
+  <BG_Recipe_MechAS_MechSuppressor.description>破損した自前のバニーサプレッサーメカをカジノ・ユニオンの整備廠へ送ります。交換部品はハウスの保証で賄われ、サービス料の黒チップ2枚を支払えば、1日後に修理された機体が交換所のそばに戻ってきます。</BG_Recipe_MechAS_MechSuppressor.description>
+  <BG_Recipe_MechAS_MechSuppressor.jobString>バニーサプレッサーメカの修理を依頼している。</BG_Recipe_MechAS_MechSuppressor.jobString>
+  <BG_Recipe_MechAS_MechOverwatch.label>修理依頼: バニーオーバーウォッチメカ</BG_Recipe_MechAS_MechOverwatch.label>
+  <BG_Recipe_MechAS_MechOverwatch.description>破損した自前のバニーオーバーウォッチメカをカジノ・ユニオンの整備廠へ送ります。交換部品はハウスの保証で賄われ、サービス料の黒チップ2枚を支払えば、1日後に修理された機体が交換所のそばに戻ってきます。</BG_Recipe_MechAS_MechOverwatch.description>
+  <BG_Recipe_MechAS_MechOverwatch.jobString>バニーオーバーウォッチメカの修理を依頼している。</BG_Recipe_MechAS_MechOverwatch.jobString>
+  <BG_Recipe_MechAS_MechQueensBlade.label>修理依頼: クイーンズブレードメカ</BG_Recipe_MechAS_MechQueensBlade.label>
+  <BG_Recipe_MechAS_MechQueensBlade.description>破損した自前のクイーンズブレードメカをカジノ・ユニオンの整備廠へ送ります。交換部品はハウスの保証で賄われ、サービス料の金チップ2枚を支払えば、1日後に修理された機体が交換所のそばに戻ってきます。</BG_Recipe_MechAS_MechQueensBlade.description>
+  <BG_Recipe_MechAS_MechQueensBlade.jobString>クイーンズブレードメカの修理を依頼している。</BG_Recipe_MechAS_MechQueensBlade.jobString>
+  <BG_Recipe_MechAS_MechSecretAgent.label>修理依頼: バニーシークレットエージェントメカ</BG_Recipe_MechAS_MechSecretAgent.label>
+  <BG_Recipe_MechAS_MechSecretAgent.description>破損した自前のバニーシークレットエージェントメカをカジノ・ユニオンの整備廠へ送ります。交換部品はハウスの保証で賄われ、サービス料の黒チップ2枚を支払えば、1日後に修理された機体が交換所のそばに戻ってきます。</BG_Recipe_MechAS_MechSecretAgent.description>
+  <BG_Recipe_MechAS_MechSecretAgent.jobString>バニーシークレットエージェントメカの修理を依頼している。</BG_Recipe_MechAS_MechSecretAgent.jobString>
+
+</LanguageData>

@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== FOOD RECIPES (Stove) ===== -->
+
+  <RecipeDef>
+    <defName>BG_Recipe_RoastedCarrots</defName>
+    <label>make roasted carrots</label>
+    <description>Char five whole carrots over high heat until their natural sugars caramelize into a quick, humble meal.</description>
+    <jobString>Roasting carrots.</jobString>
+    <workAmount>250</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>BG_Item_Carrot</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_RoastedCarrots>1</BG_Item_RoastedCarrots>
+    </products>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_CarrotCrop</researchPrerequisite>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_CarrotStew</defName>
+    <label>make carrot stew</label>
+    <description>Simmer chopped carrots in a rich, savory broth until tender.</description>
+    <jobString>Cooking carrot stew.</jobString>
+    <workAmount>500</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>BG_Item_Carrot</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_CarrotStew>1</BG_Item_CarrotStew>
+    </products>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_CarrotCrop</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>3</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_CarrotCake</defName>
+    <label>make carrot cake</label>
+    <description>Bake a moist, spiced sponge of grated carrots and finish it with a glossy sugar glaze.</description>
+    <jobString>Baking carrot cake.</jobString>
+    <workAmount>800</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>BG_Item_Carrot</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_CarrotCake>1</BG_Item_CarrotCake>
+    </products>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_CarrotCrop</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>5</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_CasinoSnack</defName>
+    <label>make casino snack plate</label>
+    <description>Slice three carrots into crisp sticks and savory canapés meant for nibbling between hands—a recreational treat rather than a meal.</description>
+    <jobString>Preparing casino snacks.</jobString>
+    <workAmount>300</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>BG_Item_Carrot</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_CasinoSnack>1</BG_Item_CasinoSnack>
+    </products>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_CarrotCrop</researchPrerequisite>
+  </RecipeDef>
+
+  <!-- ===== DRINK RECIPES (Brewery for basic, Drug Lab for complex) ===== -->
+
+  <RecipeDef>
+    <defName>BG_Recipe_CarrotLiquor</defName>
+    <label>brew carrot liquor</label>
+    <description>Distill fermented carrot mash into a clear, mellow spirit with a subtly sweet finish.</description>
+    <jobString>Brewing carrot liquor.</jobString>
+    <workAmount>600</workAmount>
+    <workSpeedStat>DrugCookingSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>12</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>BG_Item_Carrot</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_CarrotLiquor>5</BG_Item_CarrotLiquor>
+    </products>
+    <recipeUsers>
+      <li>Brewery</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BunnyAlcohol</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>3</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_BunnyPunch</defName>
+    <label>mix bunny punch</label>
+    <description>Blend carrot spirits with bright fruit reductions into a sparkling party punch.</description>
+    <jobString>Mixing bunny punch.</jobString>
+    <workAmount>500</workAmount>
+    <workSpeedStat>DrugCookingSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_CarrotLiquor</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_CarrotLiquor</li>
+        <li>BG_Item_Carrot</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_BunnyPunch>4</BG_Item_BunnyPunch>
+    </products>
+    <recipeUsers>
+      <li>Brewery</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BunnyAlcohol</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>4</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_CarrotCocktail</defName>
+    <label>mix carrot cocktail</label>
+    <description>Shake carrot liquor over ice with bitters and citrus twist—the signature house pour served across the gaming floor.</description>
+    <jobString>Mixing carrot cocktail.</jobString>
+    <workAmount>600</workAmount>
+    <workSpeedStat>DrugCookingSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_CarrotLiquor</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>8</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_CarrotLiquor</li>
+        <li>BG_Item_Carrot</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_CarrotCocktail>4</BG_Item_CarrotCocktail>
+    </products>
+    <recipeUsers>
+      <li>DrugLab</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BunnyAlcohol</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>5</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_DealerSpecial</defName>
+    <label>mix dealer's special</label>
+    <description>Stir a stiff, bracing cocktail traditionally poured for dealers after the last table closes.</description>
+    <jobString>Mixing dealer's special.</jobString>
+    <workAmount>700</workAmount>
+    <workSpeedStat>DrugCookingSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_CarrotLiquor</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>6</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_CarrotLiquor</li>
+        <li>BG_Item_Carrot</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_DealerSpecial>3</BG_Item_DealerSpecial>
+    </products>
+    <recipeUsers>
+      <li>DrugLab</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BunnyAlcohol</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>5</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_LuxuryCarrotCocktail</defName>
+    <label>mix luxury carrot cocktail</label>
+    <description>Layer aged carrot spirits with rare botanical essences and gold leaf for the high-limit lounges.</description>
+    <jobString>Mixing luxury cocktail.</jobString>
+    <workAmount>1000</workAmount>
+    <workSpeedStat>DrugCookingSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_CarrotLiquor</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>10</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Gold</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_CarrotLiquor</li>
+        <li>BG_Item_Carrot</li>
+        <li>Gold</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_LuxuryCarrotCocktail>2</BG_Item_LuxuryCarrotCocktail>
+    </products>
+    <recipeUsers>
+      <li>DrugLab</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BunnyAlcohol</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>8</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_HighRollerReserve</defName>
+    <label>distill high roller reserve</label>
+    <description>Double-distill a potent, velvety reserve spirit kept under lock and key for the house's biggest spenders.</description>
+    <jobString>Distilling high roller reserve.</jobString>
+    <workAmount>1500</workAmount>
+    <workSpeedStat>DrugCookingSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_CarrotLiquor</li></thingDefs></filter>
+        <count>3</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>15</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Gold</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>BG_Item_CarrotLiquor</li>
+        <li>BG_Item_Carrot</li>
+        <li>Gold</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_HighRollerReserve>1</BG_Item_HighRollerReserve>
+    </products>
+    <recipeUsers>
+      <li>DrugLab</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BunnyAlcohol</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>10</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>BG_Recipe_HouseMoonshine</defName>
+    <label>brew house moonshine</label>
+    <description>Run a back-room mash of bruised carrot scraps and sugar through an uncleaned still. Best not to ask what else went into the pot.</description>
+    <jobString>Brewing moonshine.</jobString>
+    <workAmount>400</workAmount>
+    <workSpeedStat>DrugCookingSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>BG_Item_Carrot</li></thingDefs></filter>
+        <count>8</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>BG_Item_Carrot</li></thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <BG_Item_HouseMoonshine>5</BG_Item_HouseMoonshine>
+    </products>
+    <recipeUsers>
+      <li>Brewery</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_BunnyAlcohol</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>1</Cooking>
+    </skillRequirements>
+  </RecipeDef>
+
+</Defs>

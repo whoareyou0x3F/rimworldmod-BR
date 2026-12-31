@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Thought_GuestShow.stages.0.label>망한 쇼</BG_Thought_GuestShow.stages.0.label>
+  <BG_Thought_GuestShow.stages.0.description>나를 위해 뭔가 보여 주러 왔는데 엉망이 됐다. 우리 둘 다 아무 일 없었던 척했다.</BG_Thought_GuestShow.stages.0.description>
+  <BG_Thought_GuestShow.stages.1.label>서툴지만 사랑스러움</BG_Thought_GuestShow.stages.1.label>
+  <BG_Thought_GuestShow.stages.1.description>완전히 엉망이 됐는데, 너무 미안해하는 모습에 웃음이 멈추지 않았다.</BG_Thought_GuestShow.stages.1.description>
+  <BG_Thought_GuestShow.stages.2.label>나만을 위한 쇼</BG_Thought_GuestShow.stages.2.label>
+  <BG_Thought_GuestShow.stages.2.description>그냥 앉아 있었을 뿐인데 다가와서 재주를 보여 줬다. 여기 괜찮은 곳이네.</BG_Thought_GuestShow.stages.2.description>
+  <BG_Thought_GuestShow.stages.3.label>멋진 쇼</BG_Thought_GuestShow.stages.3.label>
+  <BG_Thought_GuestShow.stages.3.description>바로 눈앞에서 봤는데도 어떻게 한 건지 모르겠다. 이 호텔 이야기를 여기저기 해야겠다.</BG_Thought_GuestShow.stages.3.description>
+  <BG_Thought_ShowOpinion.stages.0.label>내 앞에서 쇼를 망침</BG_Thought_ShowOpinion.stages.0.label>
+  <BG_Thought_ShowOpinion.stages.1.label>서툴고 귀여운 호스티스</BG_Thought_ShowOpinion.stages.1.label>
+  <BG_Thought_ShowOpinion.stages.2.label>나를 즐겁게 해 줌</BG_Thought_ShowOpinion.stages.2.label>
+  <BG_Thought_ShowOpinion.stages.3.label>나를 홀딱 반하게 함</BG_Thought_ShowOpinion.stages.3.label>
+  <BG_Thought_GoodTip.stages.0.label>두둑한 팁</BG_Thought_GoodTip.stages.0.label>
+  <BG_Thought_GoodTip.stages.0.description>손님이 마음에 들었는지 자기 주머니에서 팁을 줬다. 이건 하우스가 아니라 내 몫이다.</BG_Thought_GoodTip.stages.0.description>
+
+</LanguageData>

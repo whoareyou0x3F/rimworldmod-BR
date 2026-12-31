@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+<AlienRace.ThingDef_AlienRace ParentName="Human">
+    <defName>BG_Race_Bunnygirl</defName>
+    <label>bunnygirl</label>
+    <description>Quick on their feet and effortlessly charming, bunnygirls are instantly recognizable by their expressive rabbit ears and cotton-soft tails. Descended from the staff and entertainers of a shattered glitterworld casino syndicate, they have carried their love of neon, high stakes, and lively company out to the rim—though their showroom-bred physiology leaves them ill-suited to freezing nights and blistering heat.</description>
+
+    <statBases>
+      <MoveSpeed>4.8</MoveSpeed>
+      <MarketValue>2000</MarketValue>
+      <ComfyTemperatureMin>11</ComfyTemperatureMin>
+      <ComfyTemperatureMax>28</ComfyTemperatureMax>
+    </statBases>
+
+    <!-- face emotions (BunnyEmotions.cs) -->
+    <comps>
+      <li Class="BunnygirlRace.CompProperties_BunnyEmotion" />
+    </comps>
+
+    <alienRace>
+      <generalSettings>
+        <maleGenderProbability>0</maleGenderProbability>
+        <!-- The human surgeries (install / remove body parts and implants, organ harvesting, ...) are only offered to
+             a HAR race that imports them; HAR's default is off. Bunnygirls have the human body, so all of them fit. -->
+        <humanRecipeImport>true</humanRecipeImport>
+        <!-- Every bunnygirl gets the ear/tail genes (which draw the ears and tail), even if she rolls
+             a non-bunny xenotype, e.g. when HAR swaps her into a vanilla scenario. -->
+        <raceGenes>
+          <li>
+            <defName>BG_Gene_BunnyEars</defName>
+            <chance>100</chance>
+          </li>
+          <li>
+            <defName>BG_Gene_FluffyTail</defName>
+            <chance>100</chance>
+          </li>
+          <!-- half of all bunnygirls are menhera (clingy and fragile; +2 metabolism) -->
+          <li>
+            <defName>BG_Gene_Menhera</defName>
+            <chance>50</chance>
+          </li>
+        </raceGenes>
+        <!-- half of all bunnygirls are night owls: casino hours; three in four are bisexual -->
+        <forcedRaceTraitEntries>
+          <li>
+            <defName>NightOwl</defName>
+            <chance>50</chance>
+          </li>
+          <li>
+            <defName>Bisexual</defName>
+            <chance>75</chance>
+          </li>
+        </forcedRaceTraitEntries>
+        <alienPartGenerator>
+          <!-- Head at 94 % (face, hair, ears and headgear together). The offset brings it down so that the chin stays on
+               the neck. The heart eyes' offsets (Defs/Misc/BunnyEyes_*.xml) are for this size: tools/bionic_eye_test.py
+               reads it from here. -->
+          <customHeadDrawSize>(0.94, 0.94)</customHeadDrawSize>
+          <customPortraitHeadDrawSize>(0.94, 0.94)</customPortraitHeadDrawSize>
+          <headFemaleOffset>(0.0037, -0.0132)</headFemaleOffset>
+          <bodyTypes>
+            <li>Female</li>
+          </bodyTypes>
+          <!-- face variants: added by Patches/BG_GenHeads.xml (tools/head_gen.py) - HAR picks one per pawn -->
+          <headTypes>
+          </headTypes>
+          <!-- Ears and tail are drawn by BG_Gene_BunnyEars / BG_Gene_FluffyTail (every bunny pawn kind
+               uses BG_Xenotype_Bunnygirl), so no HAR bodyAddons here to avoid drawing them twice. -->
+        </alienPartGenerator>
+      </generalSettings>
+      <graphicPaths>
+        <head>
+          <path>Things/Humanlike/Bunnygirl/Heads/Face/Face_28</path>
+          <headtypeGraphics>
+            <Male_AverageNormal>Things/Humanlike/Bunnygirl/Heads/Face/Face_28</Male_AverageNormal>
+            <Male_AveragePointy>Things/Humanlike/Bunnygirl/Heads/Face/Face_29</Male_AveragePointy>
+            <Male_AverageWide>Things/Humanlike/Bunnygirl/Heads/Face/Face_30</Male_AverageWide>
+            <Male_NarrowNormal>Things/Humanlike/Bunnygirl/Heads/Face/Face_31</Male_NarrowNormal>
+            <Male_NarrowPointy>Things/Humanlike/Bunnygirl/Heads/Face/Face_29</Male_NarrowPointy>
+            <Male_NarrowWide>Things/Humanlike/Bunnygirl/Heads/Face/Face_30</Male_NarrowWide>
+            <Female_AverageNormal>Things/Humanlike/Bunnygirl/Heads/Face/Face_28</Female_AverageNormal>
+            <Female_AveragePointy>Things/Humanlike/Bunnygirl/Heads/Face/Face_29</Female_AveragePointy>
+            <Female_AverageWide>Things/Humanlike/Bunnygirl/Heads/Face/Face_30</Female_AverageWide>
+            <Female_NarrowNormal>Things/Humanlike/Bunnygirl/Heads/Face/Face_31</Female_NarrowNormal>
+            <Female_NarrowPointy>Things/Humanlike/Bunnygirl/Heads/Face/Face_29</Female_NarrowPointy>
+            <Female_NarrowWide>Things/Humanlike/Bunnygirl/Heads/Face/Face_30</Female_NarrowWide>
+            <Male_HeavyJawNormal MayRequire="Ludeon.RimWorld.Biotech">Things/Humanlike/Bunnygirl/Heads/Face/Face_30</Male_HeavyJawNormal>
+            <Female_HeavyJawNormal MayRequire="Ludeon.RimWorld.Biotech">Things/Humanlike/Bunnygirl/Heads/Face/Face_30</Female_HeavyJawNormal>
+            <Ghoul_Normal MayRequire="Ludeon.RimWorld.Anomaly">Things/Humanlike/Bunnygirl/Heads/Face/Face_28</Ghoul_Normal>
+          </headtypeGraphics>
+        </head>
+        <body>
+          <path>Things/Humanlike/Bunnygirl/Bodies/Naked_Female</path>
+          <extendedGraphics>
+            <BodyType For="Female">
+              <path>Things/Humanlike/Bunnygirl/Bodies/Naked_Female</path>
+            </BodyType>
+            <BodyType For="Male">
+              <path>Things/Humanlike/Bunnygirl/Bodies/Naked_Female</path>
+            </BodyType>
+            <BodyType For="Thin">
+              <path>Things/Humanlike/Bunnygirl/Bodies/Naked_Thin</path>
+            </BodyType>
+            <BodyType For="Fat">
+              <path>Things/Humanlike/Bunnygirl/Bodies/Naked_Female</path>
+            </BodyType>
+            <BodyType For="Hulk">
+              <path>Things/Humanlike/Bunnygirl/Bodies/Naked_Female</path>
+            </BodyType>
+          </extendedGraphics>
+        </body>
+      </graphicPaths>
+      <styleSettings>
+        <li>
+          <key>BeardDef</key>
+          <value>
+            <hasStyle>false</hasStyle>
+          </value>
+        </li>
+        <li>
+          <key>HairDef</key>
+          <value>
+            <hasStyle>true</hasStyle>
+            <!-- styleTagsOverride (not styleTags) is what HAR uses to pick race hair independent of ideoligion style -->
+            <styleTagsOverride>
+              <li>BunnygirlHair</li>
+            </styleTagsOverride>
+          </value>
+        </li>
+      </styleSettings>
+      <!-- Bunny apparel only has Female/Thin/Fat/Hulk worn textures and is cut for bunnygirls:
+           restrict it to this race so other (e.g. male human) pawns never try to wear it. -->
+      <raceRestriction>
+        <apparelList>
+          <li>BG_Apparel_NobleBunnyEars</li>
+          <li>BG_Apparel_RoyalBunnyEars</li>
+          <li>BG_Apparel_QueenBunnyEars</li>
+          <li>BG_Apparel_HighQueenBunnyEars</li>
+          <li>BG_Apparel_RoyalSuit</li>
+          <li>BG_Apparel_RoyalDress</li>
+          <li>BG_Apparel_JiraiSuit</li>
+          <li>BG_Apparel_JiraiDress</li>
+          <li>BG_Apparel_JiraiMaidDress</li>
+          <li>BG_Apparel_NeoGalaDress</li>
+          <li>BG_Apparel_MedGalaDress</li>
+          <li>BG_Apparel_RoyalGalaDress</li>
+          <li>BG_Apparel_WaGalaDress</li>
+          <li>BG_Apparel_QueenGalaDress</li>
+          <li>BG_Apparel_AngelicGalaDress</li>
+          <li>BG_Apparel_HighQueenGalaDress</li>
+          <li>BG_Apparel_NeoSheerCardigan</li>
+          <li>BG_Apparel_MedLaceOvercoat</li>
+          <li>BG_Apparel_RoyalSheerBolero</li>
+          <li>BG_Apparel_WaSheerHaori</li>
+          <li>BG_Apparel_QueenSheerDuster</li>
+          <li>BG_Apparel_AngelicSheerCape</li>
+          <li>BG_Apparel_HighQueenLaceMantle</li>
+          <li>BG_Apparel_SisterHabit</li>
+          <li>BG_Apparel_SisterVeil</li>
+          <li>BG_Apparel_QueenSisterHabit</li>
+          <li>BG_Apparel_HighQueenSisterHabit</li>
+          <li>BG_Apparel_QueenSisterVeil</li>
+          <li>BG_Apparel_HighQueenSisterVeil</li>
+          <li>BG_Apparel_RoyalStockings</li>
+          <li>BG_Apparel_RoyalBulletproofBodysuit</li>
+          <li>BG_Apparel_RoyalSecurityHat</li>
+          <li>BG_Apparel_MedCorsetSuit</li>
+          <li>BG_Apparel_MedNobleDress</li>
+          <li>BG_Apparel_MedMaidDress</li>
+          <li>BG_Apparel_RoyalMaidDress</li>
+          <li>BG_Apparel_QueenMaidDress</li>
+          <li>BG_Apparel_HighQueenMaidDress</li>
+          <li>BG_Apparel_MedSilkStockings</li>
+          <li>BG_Apparel_MedOrnamentalHat</li>
+          <li>BG_Apparel_NeoLeatherSuit</li>
+          <li>BG_Apparel_NeoLeatherDress</li>
+          <li>BG_Apparel_NeoClothStockings</li>
+          <li>BG_Apparel_Bikini</li>
+          <li>BG_Apparel_Underwear</li>
+          <li>BG_Apparel_Bodystocking</li>
+          <li>BG_Apparel_QueenSwimwear</li>
+          <li>BG_Apparel_QueenInnerwear</li>
+          <li>BG_Apparel_NeoEarHood</li>
+          <li>BG_Apparel_QueenBunnySuit</li>
+          <li>BG_Apparel_QueenHostDress</li>
+          <li>BG_Apparel_QueenStockings</li>
+          <li>BG_Apparel_QueenBodysuit</li>
+          <li>BG_Apparel_QueenTiara</li>
+          <li>BG_Apparel_AngelicSuit</li>
+          <li>BG_Apparel_AngelicDress</li>
+          <li>BG_Apparel_AngelicMaidDress</li>
+          <li>BG_Apparel_AngelicStockings</li>
+          <li>BG_Apparel_AngelicHalo</li>
+          <li>BG_Apparel_AngelicBunnyEars</li>
+          <li>BG_Apparel_HighQueenPhaseSuit</li>
+          <li>BG_Apparel_HighQueenCommandDress</li>
+          <li>BG_Apparel_HighQueenPhaseStockings</li>
+          <li>BG_Apparel_HighQueenSingularityBreastplate</li>
+          <li>BG_Apparel_HighQueenDress</li>
+          <li>BG_Apparel_HighQueenLeotard</li>
+          <li>BG_Apparel_HighQueenCrown</li>
+          <li>BG_Apparel_WaKimonoSuit</li>
+          <li>BG_Apparel_WaFurisodeDress</li>
+          <li>BG_Apparel_WaTabiStockings</li>
+          <li>BG_Apparel_WaKanzashi</li>
+          <li>BG_Apparel_RoyalMechEarset</li>
+          <li>BG_Apparel_QueenMechEarset</li>
+          <li>BG_Apparel_HighQueenMechScouter</li>
+          <li>BG_Apparel_HighQueenMechlordLeotard</li>
+        </apparelList>
+      </raceRestriction>
+    </alienRace>
+
+  </AlienRace.ThingDef_AlienRace>
+
+</Defs>

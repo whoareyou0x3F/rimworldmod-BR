@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_ChipExchanger.label>チップ両替機</BG_Building_ChipExchanger.label>
+  <BG_Building_ChipExchanger.description>格子の付いたカジノの出納窓口。白・赤・緑チップをシルバーで額面どおりに購入し、チップをシルバーに換金できる。換金時は額面の70%をハウスが手数料として受け取る。少額のチップに崩す手数料は無料。高額のチップに換える際は、取引1回につきユニオン両替許可証を1枚消費する。</BG_Building_ChipExchanger.description>
+
+</LanguageData>

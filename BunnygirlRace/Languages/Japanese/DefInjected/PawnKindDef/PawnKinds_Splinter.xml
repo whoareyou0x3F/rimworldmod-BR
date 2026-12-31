@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Pawn_RogueDealer.label>ならず者ディーラー</BG_Pawn_RogueDealer.label>
+  <BG_Pawn_LoanEnforcer.label>借金取り</BG_Pawn_LoanEnforcer.label>
+  <BG_Pawn_GangGuard.label>ギャングの警備</BG_Pawn_GangGuard.label>
+  <BG_Pawn_Moonshiner.label>ハウスの密造酒屋</BG_Pawn_Moonshiner.label>
+  <BG_Pawn_SplinterBoss.label>スプリンターのボス</BG_Pawn_SplinterBoss.label>
+  <BG_Pawn_SplinterFence.label>スプリンターの故買屋</BG_Pawn_SplinterFence.label>
+
+</LanguageData>

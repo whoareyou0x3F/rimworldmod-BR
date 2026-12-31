@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_MechAS_MechMaid.label>수리 의뢰: 바니 메이드 메크</BG_Recipe_MechAS_MechMaid.label>
+  <BG_Recipe_MechAS_MechMaid.description>파손된 아군 바니 메이드 메크를 카지노 유니온 정비창으로 보냅니다. 교체 부품은 하우스 보증으로 무상 처리되며, 서비스 수수료로 초록 칩 2개만 지불하면 하루 뒤 수리된 기체가 교환소 근처로 돌아옵니다.</BG_Recipe_MechAS_MechMaid.description>
+  <BG_Recipe_MechAS_MechMaid.jobString>바니 메이드 메크 수리를 의뢰하는 중.</BG_Recipe_MechAS_MechMaid.jobString>
+
+  <BG_Recipe_MechAS_MechHeadMaid.label>수리 의뢰: 바니 헤드 메이드 메크</BG_Recipe_MechAS_MechHeadMaid.label>
+  <BG_Recipe_MechAS_MechHeadMaid.description>파손된 아군 바니 헤드 메이드 메크를 카지노 유니온 정비창으로 보냅니다. 교체 부품은 하우스 보증으로 무상 처리되며, 서비스 수수료로 검은 칩 2개만 지불하면 하루 뒤 수리된 기체가 교환소 근처로 돌아옵니다.</BG_Recipe_MechAS_MechHeadMaid.description>
+  <BG_Recipe_MechAS_MechHeadMaid.jobString>바니 헤드 메이드 메크 수리를 의뢰하는 중.</BG_Recipe_MechAS_MechHeadMaid.jobString>
+
+  <BG_Recipe_MechAS_MechSecret.label>수리 의뢰: 바니 시크릿 메크</BG_Recipe_MechAS_MechSecret.label>
+  <BG_Recipe_MechAS_MechSecret.description>파손된 아군 바니 시크릿 메크를 카지노 유니온 정비창으로 보냅니다. 교체 부품은 하우스 보증으로 무상 처리되며, 서비스 수수료로 검은 칩 2개만 지불하면 하루 뒤 수리된 기체가 교환소 근처로 돌아옵니다.</BG_Recipe_MechAS_MechSecret.description>
+  <BG_Recipe_MechAS_MechSecret.jobString>바니 시크릿 메크 수리를 의뢰하는 중.</BG_Recipe_MechAS_MechSecret.jobString>
+
+  <BG_Recipe_MechAS_MechAce.label>수리 의뢰: 바니 에이스 메크</BG_Recipe_MechAS_MechAce.label>
+  <BG_Recipe_MechAS_MechAce.description>파손된 아군 바니 에이스 메크를 카지노 유니온 정비창으로 보냅니다. 교체 부품은 하우스 보증으로 무상 처리되며, 서비스 수수료로 초록 칩 2개만 지불하면 하루 뒤 수리된 기체가 교환소 근처로 돌아옵니다.</BG_Recipe_MechAS_MechAce.description>
+  <BG_Recipe_MechAS_MechAce.jobString>바니 에이스 메크 수리를 의뢰하는 중.</BG_Recipe_MechAS_MechAce.jobString>
+
+  <BG_Recipe_MechAS_MechBreacher.label>수리 의뢰: 바니 브리처 메크</BG_Recipe_MechAS_MechBreacher.label>
+  <BG_Recipe_MechAS_MechBreacher.description>파손된 아군 바니 브리처 메크를 카지노 유니온 정비창으로 보냅니다. 교체 부품은 하우스 보증으로 무상 처리되며, 서비스 수수료로 초록 칩 2개만 지불하면 하루 뒤 수리된 기체가 교환소 근처로 돌아옵니다.</BG_Recipe_MechAS_MechBreacher.description>
+  <BG_Recipe_MechAS_MechBreacher.jobString>바니 브리처 메크 수리를 의뢰하는 중.</BG_Recipe_MechAS_MechBreacher.jobString>
+
+  <BG_Recipe_MechAS_MechSuppressor.label>수리 의뢰: 바니 서프레서 메크</BG_Recipe_MechAS_MechSuppressor.label>
+  <BG_Recipe_MechAS_MechSuppressor.description>파손된 아군 바니 서프레서 메크를 카지노 유니온 정비창으로 보냅니다. 교체 부품은 하우스 보증으로 무상 처리되며, 서비스 수수료로 검은 칩 2개만 지불하면 하루 뒤 수리된 기체가 교환소 근처로 돌아옵니다.</BG_Recipe_MechAS_MechSuppressor.description>
+  <BG_Recipe_MechAS_MechSuppressor.jobString>바니 서프레서 메크 수리를 의뢰하는 중.</BG_Recipe_MechAS_MechSuppressor.jobString>
+
+  <BG_Recipe_MechAS_MechOverwatch.label>수리 의뢰: 바니 오버워치 메크</BG_Recipe_MechAS_MechOverwatch.label>
+  <BG_Recipe_MechAS_MechOverwatch.description>파손된 아군 바니 오버워치 메크를 카지노 유니온 정비창으로 보냅니다. 교체 부품은 하우스 보증으로 무상 처리되며, 서비스 수수료로 검은 칩 2개만 지불하면 하루 뒤 수리된 기체가 교환소 근처로 돌아옵니다.</BG_Recipe_MechAS_MechOverwatch.description>
+  <BG_Recipe_MechAS_MechOverwatch.jobString>바니 오버워치 메크 수리를 의뢰하는 중.</BG_Recipe_MechAS_MechOverwatch.jobString>
+
+  <BG_Recipe_MechAS_MechQueensBlade.label>수리 의뢰: 퀸즈 블레이드 메크</BG_Recipe_MechAS_MechQueensBlade.label>
+  <BG_Recipe_MechAS_MechQueensBlade.description>파손된 아군 퀸즈 블레이드 메크를 카지노 유니온 정비창으로 보냅니다. 교체 부품은 하우스 보증으로 무상 처리되며, 서비스 수수료로 황금 칩 2개만 지불하면 하루 뒤 수리된 기체가 교환소 근처로 돌아옵니다.</BG_Recipe_MechAS_MechQueensBlade.description>
+  <BG_Recipe_MechAS_MechQueensBlade.jobString>퀸즈 블레이드 메크 수리를 의뢰하는 중.</BG_Recipe_MechAS_MechQueensBlade.jobString>
+
+  <BG_Recipe_MechAS_MechSecretAgent.label>수리 의뢰: 바니 시크릿 에이전트 메크</BG_Recipe_MechAS_MechSecretAgent.label>
+  <BG_Recipe_MechAS_MechSecretAgent.description>파손된 아군 바니 시크릿 에이전트 메크를 카지노 유니온 정비창으로 보냅니다. 교체 부품은 하우스 보증으로 무상 처리되며, 서비스 수수료로 검은 칩 2개만 지불하면 하루 뒤 수리된 기체가 교환소 근처로 돌아옵니다.</BG_Recipe_MechAS_MechSecretAgent.description>
+  <BG_Recipe_MechAS_MechSecretAgent.jobString>바니 시크릿 에이전트 메크 수리를 의뢰하는 중.</BG_Recipe_MechAS_MechSecretAgent.jobString>
+
+</LanguageData>

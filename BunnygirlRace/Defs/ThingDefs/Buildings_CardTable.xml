@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== 카드 테이블 (Card Table) — Medieval gambling table: card games for every chip tier ===== -->
+  <!-- Requires: BG_Research_CardTable (which requires BG_Research_NobleRoulette). Bets are rolled by BunnygirlRace.GambleExtension; the gambler's Social skill shifts the odds. -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_CardTable</defName>
+    <label>card table</label>
+    <description>A green-felt table for playing against the house. A hand can lose, return the stake or pay double. Higher Social skill improves the odds. Accepts every researched chip denomination.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/CardTable</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3.51,2.38)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <blockWind>true</blockWind>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>8000</WorkToBuild>
+      <Mass>80</Mass>
+      <Flammability>0.5</Flammability>
+      <Beauty>10</Beauty>
+    </statBases>
+    <size>(3,2)</size>
+    <costList>
+      <WoodLog>120</WoodLog>
+      <Steel>40</Steel>
+      <Cloth>30</Cloth>
+    </costList>
+    <building>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <joyKind>BG_Gambling</joyKind>
+      <heatPerTickWhileWorking>0.03</heatPerTickWhileWorking>
+    </building>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <recipes>
+      <li>BG_Recipe_BetCardsWhite</li>
+      <li>BG_Recipe_BetCardsRed</li>
+      <li>BG_Recipe_BetCardsGreen</li>
+      <li>BG_Recipe_BetCardsBlack</li>
+      <li>BG_Recipe_BetCardsGold</li>
+    </recipes>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <hasInteractionCell>true</hasInteractionCell>
+    <researchPrerequisites>
+      <li>BG_Research_CardTable</li>
+    </researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+    <uiOrder>2110</uiOrder>
+  </ThingDef>
+
+</Defs>

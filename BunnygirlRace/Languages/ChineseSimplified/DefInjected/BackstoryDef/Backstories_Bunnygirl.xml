@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Childhood_CasinoHeir.title>赌场继承人</BG_Childhood_CasinoHeir.title>
+  <BG_Childhood_CasinoHeir.titleShort>继承人</BG_Childhood_CasinoHeir.titleShort>
+  <BG_Childhood_CasinoHeir.description>[PAWN_nameDef]在赌场联盟的内院长大，从小学习礼仪与交涉，也学会了身处困境时仍保持和气。</BG_Childhood_CasinoHeir.description>
+  <BG_Childhood_WarrenChild.title>地底兔窝的孩子</BG_Childhood_WarrenChild.title>
+  <BG_Childhood_WarrenChild.titleShort>兔窝孩童</BG_Childhood_WarrenChild.titleShort>
+  <BG_Childhood_WarrenChild.description>[PAWN_nameDef]在赌场下方狭窄的员工通道里长大，把通风管当游乐场。听到头顶有警卫经过，就一动不动地等他们走远。</BG_Childhood_WarrenChild.description>
+  <BG_Childhood_DealerApprentice.title>荷官学徒</BG_Childhood_DealerApprentice.title>
+  <BG_Childhood_DealerApprentice.titleShort>学徒</BG_Childhood_DealerApprentice.titleShort>
+  <BG_Childhood_DealerApprentice.description>[PAWN_nameDef]刚能握住一副牌，就拜了个老千做师父。童年都用来练假洗牌、算概率、看脸色，这些本事至今仍用得上。</BG_Childhood_DealerApprentice.description>
+  <BG_Childhood_StrayBunny.title>流浪兔</BG_Childhood_StrayBunny.title>
+  <BG_Childhood_StrayBunny.titleShort>流浪儿</BG_Childhood_StrayBunny.titleShort>
+  <BG_Childhood_StrayBunny.description>帮派袭击让[PAWN_nameDef]成了孤儿，后来被远离联盟的边境居民收养。争抢饭食是常事，行李也总少得能一个人带走。</BG_Childhood_StrayBunny.description>
+  <BG_Childhood_PerformerProdigy.title>天才童星</BG_Childhood_PerformerProdigy.title>
+  <BG_Childhood_PerformerProdigy.titleShort>神童</BG_Childhood_PerformerProdigy.titleShort>
+  <BG_Childhood_PerformerProdigy.description>[PAWN_nameDef]还没学会打准拍子，就已经登上了联盟演艺部门的舞台。习惯了掌声，也学会了讨各种观众欢心。只是散场后空荡荡的剧院，至今仍让人难受。</BG_Childhood_PerformerProdigy.description>
+  <BG_Childhood_SecurityBrat.title>安保大院的孩子</BG_Childhood_SecurityBrat.title>
+  <BG_Childhood_SecurityBrat.titleShort>卫队子弟</BG_Childhood_SecurityBrat.titleShort>
+  <BG_Childhood_SecurityBrat.description>[PAWN_nameDef]在赌场警卫营房长大。母亲是个管教严厉的老队长，还没教识字，就先教会了拆手枪和巡查外围。</BG_Childhood_SecurityBrat.description>
+  <BG_Adulthood_CasinoSurvivor.title>赌场幸存者</BG_Adulthood_CasinoSurvivor.title>
+  <BG_Adulthood_CasinoSurvivor.titleShort>幸存者</BG_Adulthood_CasinoSurvivor.titleShort>
+  <BG_Adulthood_CasinoSurvivor.description>[PAWN_nameDef]从联盟崩溃中逃出来时，除了多年的赌场经验，几乎一无所有。高额赌厅教会了接待客人、核对账目，以及出事时仍照常工作的本领。</BG_Adulthood_CasinoSurvivor.description>
+  <BG_Adulthood_FloorDealer.title>赌场荷官</BG_Adulthood_FloorDealer.title>
+  <BG_Adulthood_FloorDealer.titleShort>荷官</BG_Adulthood_FloorDealer.titleShort>
+  <BG_Adulthood_FloorDealer.description>[PAWN_nameDef]多年发牌，看惯了赌客紧张时的小动作。渐渐能判断生人输得起多少钱，自己的心思却始终藏在熟练的笑容后面。</BG_Adulthood_FloorDealer.description>
+  <BG_Adulthood_SecurityVeteran.title>资深赌场保安</BG_Adulthood_SecurityVeteran.title>
+  <BG_Adulthood_SecurityVeteran.titleShort>老保安</BG_Adulthood_SecurityVeteran.titleShort>
+  <BG_Adulthood_SecurityVeteran.description>[PAWN_nameDef]花了十多年赶走醉客、阻止金库劫案，清楚输红眼的赌徒能做出什么事。制服下面还留着那时的伤疤。</BG_Adulthood_SecurityVeteran.description>
+  <BG_Adulthood_ShowgirlStar.title>当红歌舞女郎</BG_Adulthood_ShowgirlStar.title>
+  <BG_Adulthood_ShowgirlStar.titleShort>歌舞女郎</BG_Adulthood_ShowgirlStar.titleShort>
+  <BG_Adulthood_ShowgirlStar.description>[PAWN_nameDef]曾是赌场歌舞秀的头牌，名字能把星区各处的富客引来，合约却没留下多少自由。联盟瓦解后，边境上哪里肯付钱，就到哪里唱歌。</BG_Adulthood_ShowgirlStar.description>
+  <BG_Adulthood_BackAlleyRunner.title>暗巷跑腿</BG_Adulthood_BackAlleyRunner.title>
+  <BG_Adulthood_BackAlleyRunner.titleShort>跑腿</BG_Adulthood_BackAlleyRunner.titleShort>
+  <BG_Adulthood_BackAlleyRunner.description>[PAWN_nameDef]往返于赌场和边境地下社会，运送封口袋、账外筹码与走私货。交货出了岔子，靠的是跑得快、话说得圆，才活到今天。</BG_Adulthood_BackAlleyRunner.description>
+  <BG_Adulthood_PitBossVeteran.title>资深赌厅主管</BG_Adulthood_PitBossVeteran.title>
+  <BG_Adulthood_PitBossVeteran.titleShort>赌厅主管</BG_Adulthood_PitBossVeteran.titleShort>
+  <BG_Adulthood_PitBossVeteran.description>[PAWN_nameDef]曾管着一整片赌区，教荷官做事，也查算牌的人。多数争执在警卫赶来前就已平息，很少需要提高嗓门。</BG_Adulthood_PitBossVeteran.description>
+  <BG_Adulthood_ExiledEnforcer.title>流亡打手</BG_Adulthood_ExiledEnforcer.title>
+  <BG_Adulthood_ExiledEnforcer.titleShort>打手</BG_Adulthood_ExiledEnforcer.titleShort>
+  <BG_Adulthood_ExiledEnforcer.description>[PAWN_nameDef]曾替斯普林特兔帮收债，直到某桩差事让人再也干不下去。离帮后烧掉了身上的帮派烙印，近身搏斗的习惯却没那么容易抹去。</BG_Adulthood_ExiledEnforcer.description>
+  <BG_Adulthood_CarrotFarmer.title>胡萝卜农</BG_Adulthood_CarrotFarmer.title>
+  <BG_Adulthood_CarrotFarmer.titleShort>农民</BG_Adulthood_CarrotFarmer.titleShort>
+  <BG_Adulthood_CarrotFarmer.description>[PAWN_nameDef]离开赌场，在边境安静地种胡萝卜。后来斯普林特劫匪烧了棚屋，只好重新上路。</BG_Adulthood_CarrotFarmer.description>
+  <BG_Adulthood_CasinoMedic.title>赌场医护</BG_Adulthood_CasinoMedic.title>
+  <BG_Adulthood_CasinoMedic.titleShort>医护</BG_Adulthood_CasinoMedic.titleShort>
+  <BG_Adulthood_CasinoMedic.description>[PAWN_nameDef]在联盟赌场的医务室照看纵饮过度的VIP和负伤警卫，学会赶在换班前处理完伤势，也学会不把病人的事说出去。</BG_Adulthood_CasinoMedic.description>
+  <BG_Adulthood_ChipArtisan.title>筹码工匠</BG_Adulthood_ChipArtisan.title>
+  <BG_Adulthood_ChipArtisan.titleShort>工匠</BG_Adulthood_ChipArtisan.titleShort>
+  <BG_Adulthood_ChipArtisan.description>[PAWN_nameDef]曾在联盟戒备森严的工坊里雕刻筹码、制作灵质线礼服，做的都是容不得误差的细活。如今还随身带着一卷天鹅绒包裹的珠宝工具。</BG_Adulthood_ChipArtisan.description>
+
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- the movement slider in the mod settings (BunnyMotion.cs) -->
+  <BG_Settings_Motion>바니걸 움직임: {0}</BG_Settings_Motion>
+  <BG_Settings_MotionOff>꺼짐</BG_Settings_MotionOff>
+  <BG_Settings_MotionTip>가까이에서 보면 바니걸이 숨을 쉬고, 귀를 쫑긋거리며 머리카락이 살랑거립니다. 슬라이더로 움직임의 세기를 조절하거나(60% 약함, 100% 보통, 180% 강함) 0%로 끌 수 있습니다.</BG_Settings_MotionTip>
+</LanguageData>

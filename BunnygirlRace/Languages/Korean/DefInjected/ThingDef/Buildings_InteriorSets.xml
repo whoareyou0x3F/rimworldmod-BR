@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BG_Building_WaAndonLamp.label>안돈 등</BG_Building_WaAndonLamp.label>
+  <BG_Building_WaAndonLamp.description>격자 틀에 화지를 바른 등. 빛이 비치는 자리에 작은 토끼 문장이 있다. 켜 둔 채 잠들 수 있을 만큼 빛이 부드럽다.</BG_Building_WaAndonLamp.description>
+  <BG_Building_WaBonsaiStand.label>분재 받침대</BG_Building_WaBonsaiStand.label>
+  <BG_Building_WaBonsaiStand.description>이곳의 누구보다 오래 살았지만 여전히 작게 가꿔진 소나무. 짙은 옻칠 받침 위에 놓여 있다. 그 옆에서는 손님들도 목소리를 낮춘다.</BG_Building_WaBonsaiStand.description>
+  <BG_Building_WaShojiScreen.label>장지 칸막이</BG_Building_WaShojiScreen.label>
+  <BG_Building_WaShojiScreen.description>밝은 나무와 화지로 만든 세워 두는 칸막이. 방을 막지 않으면서 나누고, 그 뒤에 선 사람을 실루엣으로 바꿔 준다.</BG_Building_WaShojiScreen.description>
+  <BG_Building_WaByobuScreen.label>금박 병풍</BG_Building_WaByobuScreen.label>
+  <BG_Building_WaByobuScreen.description>보름달과 억새, 뛰어오르는 토끼 두 마리를 그린 네 폭 금박 병풍. 와풍 호텔에서 가장 좋은 방은 이 병풍이 있는 방이다.</BG_Building_WaByobuScreen.description>
+  <BG_Building_WaLowTable.label>좌식 탁자</BG_Building_WaLowTable.label>
+  <BG_Building_WaLowTable.description>결이 고운 밝은 나무로 만든 낮은 탁자. 차와 카드, 늦은 저녁 식사에 어울린다. 의자를 탁자 쪽으로 놓으면 여기서 식사한다.</BG_Building_WaLowTable.description>
+  <BG_Building_MedCandelabra.label>철제 촛대</BG_Building_MedCandelabra.label>
+  <BG_Building_MedCandelabra.description>밀랍 초 다섯 자루를 꽂은 단철 촛대. 기둥에 토끼 머리가 새겨져 있다. 초는 매일 아침 새것으로 바뀌는데, 자기가 했다는 사람은 없다.</BG_Building_MedCandelabra.description>
+  <BG_Building_MedBanner.label>문장 깃발</BG_Building_MedBanner.label>
+  <BG_Building_MedBanner.description>초록과 크림색의 제비꼬리 깃발. 황금 토끼가 앞발을 들고 서 있다. 어느 호텔에나 역사가 있지만, 이곳은 그것을 수놓아 두었다.</BG_Building_MedBanner.description>
+  <BG_Building_MedArmorStatue.label>토끼 기사 갑옷</BG_Building_MedArmorStatue.label>
+  <BG_Building_MedArmorStatue.description>참나무 받침 위에서 보초를 서는 반짝이는 판금 갑옷. 투구에는 높이 솟은 강철 귀가 달려 있다. 야간 직원이 뭐라 하든, 움직인 적은 한 번도 없다.</BG_Building_MedArmorStatue.description>
+  <BG_Building_MedTapestry.label>토끼 태피스트리</BG_Building_MedTapestry.label>
+  <BG_Building_MedTapestry.description>깎아 만든 참나무 틀에 건 직물. 짙은 붉은 바탕의 금빛 꽃 사이에 흰 토끼가 앉아 있다. 직조공 한 명이 겨울 대부분을 들여 짰다.</BG_Building_MedTapestry.description>
+  <BG_Building_MedCanopyBed.label>사주식 침대</BG_Building_MedCanopyBed.label>
+  <BG_Building_MedCanopyBed.description>조각한 참나무 침대. 기둥에는 붉은 벨벳을 묶어 두었고, 금테 누비이불이 깔려 있으며 기둥마다 토끼가 있다. 두 사람이 잘 수 있고, 둘 다 돋보이게 한다.</BG_Building_MedCanopyBed.description>
+  <BG_Building_WaFutonBed.label>2인용 요이불</BG_Building_WaFutonBed.label>
+  <BG_Building_WaFutonBed.description>낮은 주홍빛 평상 위에 깐 도톰한 2인용 요이불. 흰 학과 문장 속 토끼 한 마리가 수놓인 쪽빛 이불이 덮여 있다. 학은 장수를, 토끼는 승산을 뜻한다. 두 사람이 잘 수 있다.</BG_Building_WaFutonBed.description>
+  <BG_Building_WaTansu.label>탄스 서랍장</BG_Building_WaTansu.label>
+  <BG_Building_WaTansu.description>따뜻한 색감의 느티나무에 검은 쇠 장식과 자물쇠마다 토끼 문양을 단 낮은 서랍장. 서랍 하나는 늘 뻑뻑하게 걸리는데, 공교롭게도 언제나 칩을 넣어 둔 칸이다. 주변 침대의 편안함을 높여 준다. 옷장과는 효과가 중첩되지 않는다.</BG_Building_WaTansu.description>
+  <BG_Building_MedChest.label>참나무 궤짝</BG_Building_MedChest.label>
+  <BG_Building_MedChest.description>큼직한 자물쇠 둘레에 토끼 발자국을 새긴 철테 참나무 궤짝. 열쇠를 가진 사람은 아무도 없고, 추측만 저마다 한 보따리다. 침대 머리맡에 두면 편안함을 높여 준다. 협탁과는 효과가 중첩되지 않는다.</BG_Building_MedChest.description>
+  <BG_Building_MedBanquetTable.label>연회용 식탁</BG_Building_MedBanquetTable.label>
+  <BG_Building_MedBanquetTable.description>짙은 참나무로 만든 긴 연회용 식탁. 양쪽 끝에 토끼가 한 마리씩 조각되어 있는데, 하나는 하우스 주인 몫이고 다른 하나는 밥값을 내는 사람 몫이다. 의자를 탁자 쪽으로 놓으면 여기서 식사한다.</BG_Building_MedBanquetTable.description>
+</LanguageData>

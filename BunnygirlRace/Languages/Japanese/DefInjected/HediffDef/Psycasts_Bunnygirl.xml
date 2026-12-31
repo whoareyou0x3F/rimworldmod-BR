@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Psy_Winked.label>ウィンクされた</BG_Psy_Winked.label>
+  <BG_Psy_Winked.description>バニーガールの親しげなウィンクの余韻で、気分と自信が高まっている。</BG_Psy_Winked.description>
+  <BG_Psy_KataStance.label>ガン＝カタの構え</BG_Psy_KataStance.label>
+  <BG_Psy_KataStance.description>サイキックで刻まれた動きにより、照準時間が約3分の1短くなり、射撃精度が高まっている。</BG_Psy_KataStance.description>
+  <BG_Psy_PainkillerKiss.label>鎮痛のキス</BG_Psy_PainkillerKiss.label>
+  <BG_Psy_PainkillerKiss.description>サイキックによる安心感で、痛みが和らぎ、疲労がたまりにくくなっている。</BG_Psy_PainkillerKiss.description>
+  <BG_Psy_Encore.label>アンコール</BG_Psy_Encore.label>
+  <BG_Psy_Encore.description>喝采を浴びたステージの痺れるような余韻に包まれた状態。高揚した気分が心を支え、多少のストレスでは揺らがない。</BG_Psy_Encore.description>
+  <BG_Psy_BulletReading.label>弾道読み</BG_Psy_BulletReading.label>
+  <BG_Psy_BulletReading.description>攻撃が届く直前にその軌道を察知し、身をかわす余裕が生まれている。</BG_Psy_BulletReading.description>
+  <BG_Psy_CenterStage.label>センターステージ</BG_Psy_CenterStage.label>
+  <BG_Psy_CenterStage.description>サイキックによる高揚感で移動と戦闘能力が高まり、痛みが抑えられている。</BG_Psy_CenterStage.description>
+
+</LanguageData>

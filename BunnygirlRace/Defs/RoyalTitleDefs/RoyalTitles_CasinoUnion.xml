@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Casino Union titles, run by Royalty's title system (the faction's royalTitleTags BG_UnionTitle).
+       Honor is the Union's royal favor: quest rewards from the Union and the Union tribute collector (gold, chips).
+       Each title is granted the moment the honor is there (no bestowing ceremony) and opens Union permits. -->
+
+  <RoyalTitleDef Abstract="True" Name="BG_UnionTitleBase">
+    <tags>
+      <li>BG_UnionTitle</li>
+    </tags>
+    <awardThought>GainedTitle</awardThought>
+    <lostThought>LostTitle</lostThought>
+    <awardWorkerClass>RoyalTitleAwardWorker_Instant</awardWorkerClass>
+    <allowDignifiedMeditationFocus>False</allowDignifiedMeditationFocus>
+    <changeHeirQuestPoints>1000</changeHeirQuestPoints>
+  </RoyalTitleDef>
+
+  <!-- casino throne room: an assigned throne in a floored room with no beds or production -->
+  <RoyalTitleDef Abstract="True" Name="BG_UnionTitleThrone" ParentName="BG_UnionTitleBase">
+    <canBeInherited>True</canBeInherited>
+    <throneRoomRequirements>
+      <li Class="RoomRequirement_HasAssignedThroneAnyOf">
+        <things>
+          <li>Throne</li>
+          <li>GrandThrone</li>
+        </things>
+      </li>
+      <li Class="RoomRequirement_TerrainWithTags">
+        <labelKey>RoomRequirementAllFloored</labelKey>
+        <tags>
+          <li>Floor</li>
+          <li>FineFloor</li>
+        </tags>
+      </li>
+      <li Class="RoomRequirement_ForbiddenBuildings">
+        <labelKey>RoomRequirementNoProductionFacilities</labelKey>
+        <buildingTags><li>Production</li></buildingTags>
+      </li>
+      <li Class="RoomRequirement_ForbiddenBuildings">
+        <labelKey>RoomRequirementNoBeds</labelKey>
+        <buildingTags><li>Bed</li></buildingTags>
+      </li>
+    </throneRoomRequirements>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_UnionTitleBase">
+    <defName>BG_Title_CocktailGirl</defName>
+    <label>cocktail girl</label>
+    <description>The entry rank of the Bunnygirl Casino Union. A cocktail girl weaves through the gaming floor with a silver tray in hand, trusted to keep glasses full and patrons smiling.</description>
+    <seniority>0</seniority>
+    <favorCost>1</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_UnionTitleBase">
+    <defName>BG_Title_FloorBunny</defName>
+    <label>floor bunny</label>
+    <description>A seasoned presence on the casino carpet who knows how to work a crowd and keep high spirits flowing. Floor bunnies can requisition fresh party supplies straight from Union stores.</description>
+    <seniority>100</seniority>
+    <favorCost>6</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_UnionTitleBase">
+    <defName>BG_Title_CardDealer</defName>
+    <label>card dealer</label>
+    <description>A cool-headed professional whose steady hands run the House's tables without a tell. Card dealers hold enough standing to summon the Union's private chip caravans on demand.</description>
+    <seniority>200</seniority>
+    <favorCost>6</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_UnionTitleBase">
+    <defName>BG_Title_Ace</defName>
+    <label>lord ace</label>
+    <labelFemale>lady ace</labelFemale>
+    <description>A star of the green felt whose name draws regulars to the tables. Aces expect private quarters befitting their stature, carry clearance to trade for Wa and Queen regalia, and may borrow Union maids.</description>
+    <seniority>300</seniority>
+    <favorCost>8</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <minExpectation>Moderate</minExpectation>
+    <canBeInherited>True</canBeInherited>
+    <bedroomRequirements>
+      <li Class="RoomRequirement_Area">
+        <area>12</area>
+      </li>
+      <li Class="RoomRequirement_TerrainWithTags">
+        <labelKey>RoomRequirementAllFloored</labelKey>
+        <tags>
+          <li>Floor</li>
+          <li>FineFloor</li>
+        </tags>
+      </li>
+      <li Class="RoomRequirement_ThingAnyOf">
+        <things>
+          <li>DoubleBed</li>
+          <li>RoyalBed</li>
+        </things>
+      </li>
+    </bedroomRequirements>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_UnionTitleBase">
+    <defName>BG_Title_FloorManager</defName>
+    <label>floor manager</label>
+    <description>The watchful authority overseeing an entire gaming floor—dealers, bunnies, and security alike. At a floor manager's word, the Union dispatches armed guards to settle trouble.</description>
+    <seniority>400</seniority>
+    <favorCost>10</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <minExpectation>High</minExpectation>
+    <canBeInherited>True</canBeInherited>
+    <bedroomRequirements>
+      <li Class="RoomRequirement_Area">
+        <area>16</area>
+      </li>
+      <li Class="RoomRequirement_TerrainWithTags">
+        <labelKey>RoomRequirementAllFloored</labelKey>
+        <tags>
+          <li>Floor</li>
+          <li>FineFloor</li>
+        </tags>
+      </li>
+      <li Class="RoomRequirement_ThingAnyOf">
+        <things>
+          <li>DoubleBed</li>
+          <li>RoyalBed</li>
+        </things>
+      </li>
+      <li Class="RoomRequirement_ForbiddenBuildings">
+        <labelKey>RoomRequirementNoProductionFacilities</labelKey>
+        <buildingTags><li>Production</li></buildingTags>
+      </li>
+    </bedroomRequirements>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_UnionTitleBase">
+    <defName>BG_Title_HighRollerHostess</defName>
+    <label>high roller hostess</label>
+    <description>An elite host entrusted with the whales who wager fortunes on a single turn of a card. She holds clearance to trade for the Angelic collection and can draw directly upon the Union treasury.</description>
+    <seniority>500</seniority>
+    <favorCost>14</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <minExpectation>High</minExpectation>
+    <canBeInherited>True</canBeInherited>
+    <bedroomRequirements>
+      <li Class="RoomRequirement_Area">
+        <area>20</area>
+      </li>
+      <li Class="RoomRequirement_TerrainWithTags">
+        <labelKey>RoomRequirementAllFloored</labelKey>
+        <tags>
+          <li>Floor</li>
+          <li>FineFloor</li>
+        </tags>
+      </li>
+      <li Class="RoomRequirement_ThingAnyOf">
+        <things>
+          <li>DoubleBed</li>
+          <li>RoyalBed</li>
+        </things>
+      </li>
+      <li Class="RoomRequirement_ForbiddenBuildings">
+        <labelKey>RoomRequirementNoProductionFacilities</labelKey>
+        <buildingTags><li>Production</li></buildingTags>
+      </li>
+    </bedroomRequirements>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_UnionTitleThrone">
+    <defName>BG_Title_ConciergeRoyale</defName>
+    <label>concierge royale</label>
+    <description>The grand arbiter of a Union house's hospitality, presiding over guests from a formal throne. The Union's finest cellar reserves and luxury banquets are hers to command.</description>
+    <seniority>600</seniority>
+    <favorCost>20</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <minExpectation>SkyHigh</minExpectation>
+    <bedroomRequirements>
+      <li Class="RoomRequirement_Area">
+        <area>24</area>
+      </li>
+      <li Class="RoomRequirement_TerrainWithTags">
+        <labelKey>RoomRequirementAllFloored</labelKey>
+        <tags>
+          <li>Floor</li>
+          <li>FineFloor</li>
+        </tags>
+      </li>
+      <li Class="RoomRequirement_ThingAnyOf">
+        <things>
+          <li>DoubleBed</li>
+          <li>RoyalBed</li>
+        </things>
+      </li>
+      <li Class="RoomRequirement_ForbiddenBuildings">
+        <labelKey>RoomRequirementNoProductionFacilities</labelKey>
+        <buildingTags><li>Production</li></buildingTags>
+      </li>
+    </bedroomRequirements>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_UnionTitleThrone">
+    <defName>BG_Title_QueenOfSpades</defName>
+    <label>king of spades</label>
+    <labelFemale>queen of spades</labelFemale>
+    <description>One of the Union's four sovereign card queens, answering only to the House itself. A queen of spades holds trade rights to Empress regalia and commands squads of veteran pit bosses.</description>
+    <seniority>700</seniority>
+    <favorCost>25</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <minExpectation>Noble</minExpectation>
+    <bedroomRequirements>
+      <li Class="RoomRequirement_Area">
+        <area>30</area>
+      </li>
+      <li Class="RoomRequirement_TerrainWithTags">
+        <labelKey>RoomRequirementAllFloored</labelKey>
+        <tags>
+          <li>Floor</li>
+          <li>FineFloor</li>
+        </tags>
+      </li>
+      <li Class="RoomRequirement_ThingAnyOf">
+        <things>
+          <li>RoyalBed</li>
+        </things>
+      </li>
+      <li Class="RoomRequirement_ForbiddenBuildings">
+        <labelKey>RoomRequirementNoProductionFacilities</labelKey>
+        <buildingTags><li>Production</li></buildingTags>
+      </li>
+    </bedroomRequirements>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_UnionTitleThrone">
+    <defName>BG_Title_HouseMatriarch</defName>
+    <label>house patriarch</label>
+    <labelFemale>house matriarch</labelFemale>
+    <description>The sovereign proprietor of an entire Union house—its gaming halls, grand hotels, and staff. A house matriarch can summon whole crews of Union porters to labor at her estate.</description>
+    <seniority>800</seniority>
+    <favorCost>30</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <minExpectation>Noble</minExpectation>
+    <bedroomRequirements>
+      <li Class="RoomRequirement_Area">
+        <area>36</area>
+      </li>
+      <li Class="RoomRequirement_TerrainWithTags">
+        <labelKey>RoomRequirementAllFloored</labelKey>
+        <tags>
+          <li>Floor</li>
+          <li>FineFloor</li>
+        </tags>
+      </li>
+      <li Class="RoomRequirement_ThingAnyOf">
+        <things>
+          <li>RoyalBed</li>
+        </things>
+      </li>
+      <li Class="RoomRequirement_ForbiddenBuildings">
+        <labelKey>RoomRequirementNoProductionFacilities</labelKey>
+        <buildingTags><li>Production</li></buildingTags>
+      </li>
+    </bedroomRequirements>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="BG_UnionTitleThrone">
+    <defName>BG_Title_HeadBunny</defName>
+    <label>head bunny</label>
+    <description>The highest rank the Union bestows, second only to the House Queen herself. A head bunny dines at the House's high table and walks under the protection of the House Queen's personal guard.</description>
+    <seniority>900</seniority>
+    <favorCost>40</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <minExpectation>Royal</minExpectation>
+    <bedroomRequirements>
+      <li Class="RoomRequirement_Area">
+        <area>40</area>
+      </li>
+      <li Class="RoomRequirement_TerrainWithTags">
+        <labelKey>RoomRequirementAllFloored</labelKey>
+        <tags>
+          <li>Floor</li>
+          <li>FineFloor</li>
+        </tags>
+      </li>
+      <li Class="RoomRequirement_ThingAnyOf">
+        <things>
+          <li>RoyalBed</li>
+        </things>
+      </li>
+      <li Class="RoomRequirement_ForbiddenBuildings">
+        <labelKey>RoomRequirementNoProductionFacilities</labelKey>
+        <buildingTags><li>Production</li></buildingTags>
+      </li>
+    </bedroomRequirements>
+  </RoyalTitleDef>
+
+  <!-- ============================= Union permits ============================= -->
+  <!-- Picked with the permit points the titles award (the Permits tab of the colonist's royalty card), called from the
+       titled colonist's "Call royal aid" button. Free once the cooldown is over, or for honor before. -->
+
+  <RoyalTitlePermitDef Name="BG_UnionDropBase" Abstract="True">
+    <workerClass>RoyalTitlePermitWorker_DropResources</workerClass>
+    <faction>BG_Faction_CasinoUnion</faction>
+    <permitPointCost>1</permitPointCost>
+    <usableOnWorldMap>true</usableOnWorldMap>
+    <royalAid>
+      <targetingRange>39.9</targetingRange>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="BG_UnionDropBase">
+    <defName>BG_Permit_PartySupplies</defName>
+    <label>party supplies</label>
+    <description>Requisition an orbital drop of 20 blow carrots and 60 fresh carrots from Union stores.</description>
+    <minTitle>BG_Title_FloorBunny</minTitle>
+    <uiPosition>(0,0)</uiPosition>
+    <cooldownDays>30</cooldownDays>
+    <royalAid>
+      <itemsToDrop>
+        <BG_Item_BlowCarrot>20</BG_Item_BlowCarrot>
+        <BG_Item_Carrot>60</BG_Item_Carrot>
+      </itemsToDrop>
+      <favorCost>2</favorCost>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef>
+    <defName>BG_Permit_ChipTrader</defName>
+    <label>call chip trader</label>
+    <description>Summon a licensed Casino Union chip trader caravan. It arrives within a day, waiving the usual call fee and traveling under safe-conduct with no risk of highwaymen.</description>
+    <workerClass>BunnygirlRace.RoyalTitlePermitWorker_BG_CallChipTrader</workerClass>
+    <minTitle>BG_Title_CardDealer</minTitle>
+    <faction>BG_Faction_CasinoUnion</faction>
+    <permitPointCost>1</permitPointCost>
+    <uiPosition>(0,1)</uiPosition>
+    <cooldownDays>20</cooldownDays>
+    <royalAid>
+      <favorCost>2</favorCost>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef>
+    <defName>BG_Permit_UnionMaids</defName>
+    <label>call Union maids</label>
+    <description>Borrow 3 Union maids to assist your colony for 3 days. They perform general domestic and hauling labor under your direct command, though the Union expects them returned unharmed.</description>
+    <workerClass>RoyalTitlePermitWorker_CallLaborers</workerClass>
+    <minTitle>BG_Title_Ace</minTitle>
+    <faction>BG_Faction_CasinoUnion</faction>
+    <permitPointCost>1</permitPointCost>
+    <uiPosition>(0,2)</uiPosition>
+    <cooldownDays>40</cooldownDays>
+    <royalAid>
+      <favorCost>3</favorCost>
+      <pawnKindDef>BG_Pawn_Maid_Medieval</pawnKindDef>
+      <pawnCount>3</pawnCount>
+      <aidDurationDays>3</aidDurationDays>
+      <targetingRange>44.9</targetingRange>
+      <targetingRequireLOS>false</targetingRequireLOS>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef>
+    <defName>BG_Permit_UnionGuards</defName>
+    <label>call Union guards</label>
+    <description>Call in a 4-member Casino Union security detail to reinforce your defenses in battle.</description>
+    <workerClass>RoyalTitlePermitWorker_CallAid</workerClass>
+    <minTitle>BG_Title_FloorManager</minTitle>
+    <faction>BG_Faction_CasinoUnion</faction>
+    <permitPointCost>1</permitPointCost>
+    <uiPosition>(0,3)</uiPosition>
+    <cooldownDays>40</cooldownDays>
+    <royalAid>
+      <favorCost>4</favorCost>
+      <pawnKindDef>BG_Pawn_Guard_Industrial</pawnKindDef>
+      <pawnCount>4</pawnCount>
+      <targetingRange>39.9</targetingRange>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <!-- Union treasury: three tiers of chip drops, each needing the one before; each also brings an exchange permit (one of
+       the permit's few sources). Chip counts by value (2026-10-19 chip prices): about what the old 10 chips were worth. -->
+  <RoyalTitlePermitDef ParentName="BG_UnionDropBase">
+    <defName>BG_Permit_TreasuryRed</defName>
+    <label>treasury drop: red chips</label>
+    <description>Draw 3 red chips and a Union exchange permit from the Union treasury via drop pod.</description>
+    <minTitle>BG_Title_Ace</minTitle>
+    <uiPosition>(0,4)</uiPosition>
+    <cooldownDays>40</cooldownDays>
+    <royalAid>
+      <itemsToDrop>
+        <BG_Item_ChipRed>3</BG_Item_ChipRed>
+        <BG_Item_ExchangePermit>1</BG_Item_ExchangePermit>
+      </itemsToDrop>
+      <favorCost>3</favorCost>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="BG_UnionDropBase">
+    <defName>BG_Permit_TreasuryGreen</defName>
+    <label>treasury drop: green chips</label>
+    <description>Draw 3 green chips and a Union exchange permit from the Union treasury via drop pod.</description>
+    <minTitle>BG_Title_HighRollerHostess</minTitle>
+    <prerequisite>BG_Permit_TreasuryRed</prerequisite>
+    <uiPosition>(1,4)</uiPosition>
+    <cooldownDays>45</cooldownDays>
+    <royalAid>
+      <itemsToDrop>
+        <BG_Item_ChipGreen>3</BG_Item_ChipGreen>
+        <BG_Item_ExchangePermit>1</BG_Item_ExchangePermit>
+      </itemsToDrop>
+      <favorCost>4</favorCost>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="BG_UnionDropBase">
+    <defName>BG_Permit_TreasuryBlack</defName>
+    <label>treasury drop: black chips</label>
+    <description>Draw 2 black chips and a Union exchange permit from the Union treasury via drop pod.</description>
+    <minTitle>BG_Title_QueenOfSpades</minTitle>
+    <prerequisite>BG_Permit_TreasuryGreen</prerequisite>
+    <uiPosition>(2,4)</uiPosition>
+    <cooldownDays>50</cooldownDays>
+    <royalAid>
+      <itemsToDrop>
+        <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+        <BG_Item_ExchangePermit>1</BG_Item_ExchangePermit>
+      </itemsToDrop>
+      <favorCost>6</favorCost>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="BG_UnionDropBase">
+    <defName>BG_Permit_LuxuryService</defName>
+    <label>luxury service</label>
+    <description>Order a VIP catering drop of 6 luxury carrot cocktails, 3 bottles of high roller reserve, and 2 high-roller party platters.</description>
+    <minTitle>BG_Title_ConciergeRoyale</minTitle>
+    <prerequisite>BG_Permit_PartySupplies</prerequisite>
+    <uiPosition>(1,0)</uiPosition>
+    <cooldownDays>30</cooldownDays>
+    <royalAid>
+      <itemsToDrop>
+        <BG_Item_LuxuryCarrotCocktail>6</BG_Item_LuxuryCarrotCocktail>
+        <BG_Item_HighRollerReserve>3</BG_Item_HighRollerReserve>
+        <BG_Item_BlowCarrotPlatter>2</BG_Item_BlowCarrotPlatter>
+      </itemsToDrop>
+      <favorCost>4</favorCost>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef>
+    <defName>BG_Permit_PitBossSquad</defName>
+    <label>call pit boss squad</label>
+    <description>Deploy a 4-member squad of veteran Casino Union pit bosses to enforce order on the battlefield.</description>
+    <workerClass>RoyalTitlePermitWorker_CallAid</workerClass>
+    <minTitle>BG_Title_QueenOfSpades</minTitle>
+    <faction>BG_Faction_CasinoUnion</faction>
+    <permitPointCost>1</permitPointCost>
+    <prerequisite>BG_Permit_UnionGuards</prerequisite>
+    <uiPosition>(1,3)</uiPosition>
+    <cooldownDays>50</cooldownDays>
+    <royalAid>
+      <favorCost>6</favorCost>
+      <pawnKindDef>BG_Pawn_PitBoss_Spacer</pawnKindDef>
+      <pawnCount>4</pawnCount>
+      <targetingRange>39.9</targetingRange>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef>
+    <defName>BG_Permit_UnionPorters</defName>
+    <label>call Union porter crew</label>
+    <description>Summon a crew of 6 Union porters to labor at your colony for 5 days. They handle general labor under your direct control, and you are answerable for their safety.</description>
+    <workerClass>RoyalTitlePermitWorker_CallLaborers</workerClass>
+    <minTitle>BG_Title_HouseMatriarch</minTitle>
+    <faction>BG_Faction_CasinoUnion</faction>
+    <permitPointCost>1</permitPointCost>
+    <prerequisite>BG_Permit_UnionMaids</prerequisite>
+    <uiPosition>(1,2)</uiPosition>
+    <cooldownDays>60</cooldownDays>
+    <royalAid>
+      <favorCost>6</favorCost>
+      <pawnKindDef>BG_Pawn_Porter_Industrial</pawnKindDef>
+      <pawnCount>6</pawnCount>
+      <aidDurationDays>5</aidDurationDays>
+      <targetingRange>44.9</targetingRange>
+      <targetingRequireLOS>false</targetingRequireLOS>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef>
+    <defName>BG_Permit_HouseGuard</defName>
+    <label>call the House guard</label>
+    <description>The House Queen dispatches her own velvet-gloved iron fist: 6 elite pit bosses dropped straight into battle.</description>
+    <workerClass>RoyalTitlePermitWorker_CallAid</workerClass>
+    <minTitle>BG_Title_HeadBunny</minTitle>
+    <faction>BG_Faction_CasinoUnion</faction>
+    <permitPointCost>1</permitPointCost>
+    <prerequisite>BG_Permit_PitBossSquad</prerequisite>
+    <uiPosition>(2,3)</uiPosition>
+    <cooldownDays>60</cooldownDays>
+    <royalAid>
+      <favorCost>8</favorCost>
+      <pawnKindDef>BG_Pawn_PitBoss_Spacer</pawnKindDef>
+      <pawnCount>6</pawnCount>
+      <targetingRange>39.9</targetingRange>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+</Defs>

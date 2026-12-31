@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_SisterHabit.label>兔女郎修女服</BG_Apparel_SisterHabit.label>
+  <BG_Apparel_SisterHabit.description>白色修女服，配宽蕾丝领、黑色颈带、系带束腰和层叠裙，前面缀着小小的心形饰物。防护很弱，但能稳定情绪、帮助传教，可作为传道者的职务服装。</BG_Apparel_SisterHabit.description>
+  <BG_Apparel_SisterVeil.label>兔女郎修女头纱</BG_Apparel_SisterVeil.label>
+  <BG_Apparel_SisterVeil.description>垂肩的白色蕾丝头纱，带黑缎蝴蝶结与褶边发箍，留有露出兔耳的开口。传道者搭配修女服佩戴。</BG_Apparel_SisterVeil.description>
+  <BG_Apparel_QueenSisterHabit.label>女王级兔女郎修女服</BG_Apparel_QueenSisterHabit.label>
+  <BG_Apparel_QueenSisterHabit.description>联盟礼拜堂使用的白色修女服。蕾丝领口镶着水晶珠，缎面束腰旁垂着念珠，层叠的蕾丝裙一直落到地面。穿着后能安定心绪、增强传教说服力，也可作为传道者的职务服装。</BG_Apparel_QueenSisterHabit.description>
+  <BG_Apparel_HighQueenSisterHabit.label>女皇级兔女郎修女服</BG_Apparel_HighQueenSisterHabit.label>
+  <BG_Apparel_HighQueenSisterHabit.description>为女皇礼拜堂缝制的修女服。白丝与蕾丝镶着细金边，领口缀有小巧的日芒纹章，长裙层层垂落。赌场的权威为穿着者的布道增添分量，可作为传道者的职务服装。</BG_Apparel_HighQueenSisterHabit.description>
+  <BG_Apparel_QueenSisterVeil.label>女王级兔女郎修女头纱</BG_Apparel_QueenSisterVeil.label>
+  <BG_Apparel_QueenSisterVeil.description>垂至肩头的白色蕾丝头纱，发带上镶着细小水晶，并留有兔耳开口。传道者搭配女王级修女服佩戴。</BG_Apparel_QueenSisterVeil.description>
+  <BG_Apparel_HighQueenSisterVeil.label>女皇级兔女郎修女头纱</BG_Apparel_HighQueenSisterVeil.label>
+  <BG_Apparel_HighQueenSisterVeil.description>镶有细金边的白色丝绸蕾丝长头纱，额前饰着小巧的日芒，并留有兔耳开口。传道者搭配女皇级修女服佩戴。</BG_Apparel_HighQueenSisterVeil.description>
+
+</LanguageData>

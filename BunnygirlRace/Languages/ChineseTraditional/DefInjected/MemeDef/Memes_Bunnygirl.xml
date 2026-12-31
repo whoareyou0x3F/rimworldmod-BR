@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Meme_House.label>莊家</BG_Meme_House.label>
+  <BG_Meme_House.description>幸運是有生命的，而賭場正是她的聖殿。幸運女神向敢於入局者微笑，莊家永遠是贏家。賭博即是祈禱，首席荷官在牌桌上解讀她的旨意。</BG_Meme_House.description>
+  <BG_Meme_House.worshipRoomLabel>賭場大廳</BG_Meme_House.worshipRoomLabel>
+  <BG_Meme_House.fixedDeityNameTypes.0.name>幸運女神</BG_Meme_House.fixedDeityNameTypes.0.name>
+  <BG_Meme_House.fixedDeityNameTypes.0.type>財運女神</BG_Meme_House.fixedDeityNameTypes.0.type>
+  <BG_Meme_House.fixedDeityNameTypes.1.name>福爾圖娜</BG_Meme_House.fixedDeityNameTypes.1.name>
+  <BG_Meme_House.fixedDeityNameTypes.1.type>機運女神</BG_Meme_House.fixedDeityNameTypes.1.type>
+  <BG_Meme_House.fixedDeityNameTypes.2.name>黃金野兔</BG_Meme_House.fixedDeityNameTypes.2.name>
+  <BG_Meme_House.fixedDeityNameTypes.2.type>連勝之靈</BG_Meme_House.fixedDeityNameTypes.2.type>
+  <BG_Meme_House.fixedDeityNameTypes.3.name>機緣夫人</BG_Meme_House.fixedDeityNameTypes.3.name>
+  <BG_Meme_House.fixedDeityNameTypes.3.type>輪盤主母</BG_Meme_House.fixedDeityNameTypes.3.type>
+  <BG_Meme_House.fixedDeityNameTypes.4.name>幸運七</BG_Meme_House.fixedDeityNameTypes.4.name>
+  <BG_Meme_House.fixedDeityNameTypes.4.type>頭獎庇護者</BG_Meme_House.fixedDeityNameTypes.4.type>
+  <BG_Meme_House.fixedDeityNameTypes.5.name>銀月玉兔</BG_Meme_House.fixedDeityNameTypes.5.name>
+  <BG_Meme_House.fixedDeityNameTypes.5.type>夜桌守護者</BG_Meme_House.fixedDeityNameTypes.5.type>
+  <BG_Meme_House.fixedDeityNameTypes.6.name>紅桃皇后</BG_Meme_House.fixedDeityNameTypes.6.name>
+  <BG_Meme_House.fixedDeityNameTypes.6.type>魅力女神</BG_Meme_House.fixedDeityNameTypes.6.type>
+  <BG_Meme_House.fixedDeityNameTypes.7.name>永恆荷官</BG_Meme_House.fixedDeityNameTypes.7.name>
+  <BG_Meme_House.fixedDeityNameTypes.7.type>莊家守望者</BG_Meme_House.fixedDeityNameTypes.7.type>
+  <BG_Meme_House.symbolPacks.0.ideoName>莊家之信</BG_Meme_House.symbolPacks.0.ideoName>
+  <BG_Meme_House.symbolPacks.0.theme>幸運</BG_Meme_House.symbolPacks.0.theme>
+  <BG_Meme_House.symbolPacks.0.adjective>幸運的</BG_Meme_House.symbolPacks.0.adjective>
+  <BG_Meme_House.symbolPacks.0.member>牌客</BG_Meme_House.symbolPacks.0.member>
+  <BG_Meme_House.symbolPacks.1.ideoName>幸運女神教會</BG_Meme_House.symbolPacks.1.ideoName>
+  <BG_Meme_House.symbolPacks.1.theme>好運</BG_Meme_House.symbolPacks.1.theme>
+  <BG_Meme_House.symbolPacks.1.adjective>鴻運的</BG_Meme_House.symbolPacks.1.adjective>
+  <BG_Meme_House.symbolPacks.1.member>賭徒</BG_Meme_House.symbolPacks.1.member>
+  <BG_Meme_House.generalRules.rulesStrings>
+    <li>memeHyphenPrefix-&gt;幸運</li>
+    <li>memeHyphenPrefix-&gt;財運</li>
+    <li>memeCreed-&gt;賭場</li>
+    <li>memeAdjective-&gt;幸運的</li>
+    <li>memeAdjective-&gt;黃金的</li>
+    <li>memeConcept-&gt;幸運</li>
+    <li>memeConcept-&gt;賭場</li>
+    <li>memeConcept-&gt;輪盤</li>
+    <li>memeLeaderNoun(p=4)-&gt;荷官</li>
+    <li>memeLeaderNoun-&gt;司籌</li>
+    <li>memeLeaderAdjective(p=4)-&gt;首席</li>
+    <li>memeLeaderAdjective-&gt;黃金</li>
+    <li>memeMoralist(p=4)-&gt;修女</li>
+    <li>memeMoralist-&gt;告解師</li>
+  </BG_Meme_House.generalRules.rulesStrings>
+  <BG_Meme_Club.label>俱樂部</BG_Meme_Club.label>
+  <BG_Meme_Club.description>悉心款待他人便是虔誠。陪侍的魅力是命運的饋贈，每一位滿懷笑意離開的客人都會將好運帶回世間。俱樂部永不打烊，客人也絕不容傷害。</BG_Meme_Club.description>
+  <BG_Meme_Club.generalRules.rulesStrings>
+    <li>memeCreed-&gt;俱樂部</li>
+    <li>memeAdjective-&gt;迷人的</li>
+    <li>memeAdjective-&gt;優雅的</li>
+    <li>memeConcept-&gt;款待</li>
+    <li>memeConcept-&gt;俱樂部</li>
+    <li>memeConcept-&gt;香檳</li>
+    <li>memeHyphenPrefix-&gt;會所</li>
+    <li>memeLeaderNoun-&gt;東家</li>
+    <li>memeMoralist-&gt;修女</li>
+  </BG_Meme_Club.generalRules.rulesStrings>
+
+</LanguageData>

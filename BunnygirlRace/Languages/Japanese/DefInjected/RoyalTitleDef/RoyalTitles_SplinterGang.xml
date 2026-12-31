@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_SplinterTitle_StreetBunny.label>ストリートバニー</BG_SplinterTitle_StreetBunny.label>
+  <BG_SplinterTitle_Runner.label>ランナー</BG_SplinterTitle_Runner.label>
+  <BG_SplinterTitle_CardShark.label>イカサマ師</BG_SplinterTitle_CardShark.label>
+  <BG_SplinterTitle_Enforcer.label>取り立て屋</BG_SplinterTitle_Enforcer.label>
+  <BG_SplinterTitle_Lieutenant.label>幹部</BG_SplinterTitle_Lieutenant.label>
+  <BG_SplinterTitle_Underboss.label>若頭</BG_SplinterTitle_Underboss.label>
+  <BG_SplinterTitle_GangBoss.label>ギャングボス</BG_SplinterTitle_GangBoss.label>
+  <BG_SplinterTitle_StreetBunny.description>ギャングの庇護下にあるバニーです。伝言や縄張りの見張りを任せられ、口も堅い存在です。</BG_SplinterTitle_StreetBunny.description>
+  <BG_SplinterTitle_Runner.description>ギャングの拠点を結ぶ運び屋です。チップ、借用書、警告を携えて辺境を走ります。</BG_SplinterTitle_Runner.description>
+  <BG_SplinterTitle_CardShark.description>ギャングの奥の賭場で働くイカサマ師です。客から金を巻き上げ、店の取り分も気づかれずに抜いています。</BG_SplinterTitle_CardShark.description>
+  <BG_SplinterTitle_Enforcer.description>返済が滞った相手のもとへ送られるバニーです。二度訪ねることはめったにありません。</BG_SplinterTitle_Enforcer.description>
+  <BG_SplinterTitle_Lieutenant.description>自分の一団を率いる信頼の厚い幹部です。ボスへ直接報告する立場にあります。</BG_SplinterTitle_Lieutenant.description>
+  <BG_SplinterTitle_Underboss.description>ボスを補佐する二番手です。各組をまとめ、上納金を取り仕切ります。</BG_SplinterTitle_Underboss.description>
+  <BG_SplinterTitle_GangBoss.description>スプリンター・バニー・ギャングの首領です。配下の組織、隠れ家、闇チップ取引を統べます。</BG_SplinterTitle_GangBoss.description>
+
+</LanguageData>

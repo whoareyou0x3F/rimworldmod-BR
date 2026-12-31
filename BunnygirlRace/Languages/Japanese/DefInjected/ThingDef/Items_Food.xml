@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Item_CarrotCake.label>キャロットケーキ</BG_Item_CarrotCake.label>
+  <BG_Item_CarrotCake.description>香辛料を加えたしっとりしたニンジンケーキに、厚くアイシングを塗ったもの。カジノの菓子厨房ではおなじみで、長い勤務の後には特に嬉しい。</BG_Item_CarrotCake.description>
+  <BG_Item_CarrotStew.label>ニンジンシチュー</BG_Item_CarrotStew.label>
+  <BG_Item_CarrotStew.description>ニンジンを香草と煮込んだ料理。カジノの従業員食堂でよく出る、腹持ちのいい普段の食事。</BG_Item_CarrotStew.description>
+  <BG_Item_CasinoSnack.label>カジノスナック</BG_Item_CasinoSnack.label>
+  <BG_Item_CasinoSnack.description>テーブル脇に出すニンジンスティックと小さなつまみ。チョコレートのように楽しみのために食べる。栄養は材料の生ニンジン3本分しかなく、食事の代わりにはならない。</BG_Item_CasinoSnack.description>
+  <BG_Item_CarrotLiquor.label>ニンジン酒</BG_Item_CarrotLiquor.label>
+  <BG_Item_CarrotLiquor.description>発酵したニンジンから蒸留した透明な酒。安く作れて喉越しも穏やかで、非番の従業員が集まる酒場でよく飲まれる。</BG_Item_CarrotLiquor.description>
+  <BG_Item_BunnyPunch.label>バニーパンチ</BG_Item_BunnyPunch.label>
+  <BG_Item_BunnyPunch.description>味から想像するよりアルコールの強い、甘いフルーツパンチ。中級カジノのバーで人気があり、自信をつけて会話をしやすくする。</BG_Item_BunnyPunch.description>
+  <BG_Item_CarrotCocktail.label>キャロットカクテル</BG_Item_CarrotCocktail.label>
+  <BG_Item_CarrotCocktail.description>熟成したニンジンの蒸留酒に柑橘のビターズを加えたハウスカクテル。ユニオンのカジノで広く出される。</BG_Item_CarrotCocktail.description>
+  <BG_Item_LuxuryCarrotCocktail.label>高級キャロットカクテル</BG_Item_LuxuryCarrotCocktail.label>
+  <BG_Item_LuxuryCarrotCocktail.description>希少なニンジンエッセンスと香草を使ったVIP向けカクテル。気分を大きく高め、サイフォーカスの回復を助ける。</BG_Item_LuxuryCarrotCocktail.description>
+  <BG_Item_HighRollerReserve.label>ハイローラーリザーブ</BG_Item_HighRollerReserve.label>
+  <BG_Item_HighRollerReserve.description>焦がしたニンジン材の樽で熟成し、ユニオンの最上客向けに調合した年代物。気分とサイフォーカスを大きく高めるが、体への負担も重い。</BG_Item_HighRollerReserve.description>
+  <BG_Item_DealerSpecial.label>ディーラーズスペシャル</BG_Item_DealerSpecial.label>
+  <BG_Item_DealerSpecial.description>長い勤務を終えたディーラーに出す、刺激の少ない寝酒。ろれつを乱さず、神経を鎮めて会話を助ける。</BG_Item_DealerSpecial.description>
+  <BG_Item_HouseMoonshine.label>ハウスの密造酒</BG_Item_HouseMoonshine.label>
+  <BG_Item_HouseMoonshine.description>スプリンターの一味が裏路地の蒸留器で作る密造酒。安くて刺激が強い。激しい多幸感と引き換えに運動能力や判断力を損ない、依存の危険も高い。</BG_Item_HouseMoonshine.description>
+  <BG_Item_RoastedCarrots.label>ローストキャロット</BG_Item_RoastedCarrots.label>
+  <BG_Item_RoastedCarrots.description>糖分がカラメルになるまで焼いたニンジン5本。生と栄養は変わらないが、ずっとおいしい。</BG_Item_RoastedCarrots.description>
+
+</LanguageData>

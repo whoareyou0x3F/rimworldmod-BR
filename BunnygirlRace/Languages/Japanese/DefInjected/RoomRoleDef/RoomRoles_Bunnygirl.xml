@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Role_GuestRoom.label>客室</BG_Role_GuestRoom.label>
+  <BG_Role_VipSuite.label>VIPスイート</BG_Role_VipSuite.label>
+  <BG_Role_NobleSuite.label>貴族スイート</BG_Role_NobleSuite.label>
+  <BG_Role_HighRollerSuite.label>ハイローラースイート</BG_Role_HighRollerSuite.label>
+  <BG_Role_Casino.label>カジノ</BG_Role_Casino.label>
+  <BG_Role_HotelLobby.label>ホテルのロビー</BG_Role_HotelLobby.label>
+
+</LanguageData>

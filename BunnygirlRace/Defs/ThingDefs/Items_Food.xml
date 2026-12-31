@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== FOOD ITEMS ===== -->
+
+  <ThingDef ParentName="MealBase">
+    <defName>BG_Item_CarrotCake</defName>
+    <label>carrot cake</label>
+    <description>A moist spiced carrot cake with a thick layer of icing. A familiar treat from casino pastry kitchens, especially welcome after a long shift.</description>
+    <graphicData>
+      <texPath>Things/Item/Food/CarrotCake</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>25</MarketValue>
+      <Mass>0.5</Mass>
+      <Nutrition>0.9</Nutrition>
+    </statBases>
+    <ingestible>
+      <foodType>Meal</foodType>
+      <preferability>MealFine</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <tasteThought>BG_Thought_CarrotMeal</tasteThought>
+      <optimalityOffsetHumanlikes>12</optimalityOffsetHumanlikes>
+    </ingestible>
+  <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>4</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="MealBase">
+    <defName>BG_Item_CarrotStew</defName>
+    <label>carrot stew</label>
+    <description>Carrots simmered with savory herbs. A filling, ordinary meal often served in casino staff kitchens.</description>
+    <graphicData>
+      <texPath>Things/Item/Food/CarrotStew</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>12</MarketValue>
+      <Mass>0.5</Mass>
+      <Nutrition>0.9</Nutrition>
+    </statBases>
+    <ingestible>
+      <foodType>Meal</foodType>
+      <preferability>MealSimple</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <tasteThought>BG_Thought_CarrotMeal</tasteThought>
+      <optimalityOffsetHumanlikes>6</optimalityOffsetHumanlikes>
+    </ingestible>
+  <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>4</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="MealBase">
+    <defName>BG_Item_CasinoSnack</defName>
+    <label>casino snack</label>
+    <description>Carrot sticks and small savory bites served beside the tables. Eaten for recreation, like chocolate. It has only the nutrition of its three raw carrots and is no substitute for a meal.</description>
+    <graphicData>
+      <texPath>Things/Item/Food/CasinoSnack</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>40</MaxHitPoints>
+      <MarketValue>8</MarketValue>
+      <Mass>0.2</Mass>
+      <Nutrition>0.135</Nutrition>   <!-- exactly its three carrots -->
+    </statBases>
+    <ingestible>
+      <foodType>Processed</foodType>
+      <preferability>DesperateOnly</preferability>   <!-- eaten for fun, not as a meal (like chocolate) -->
+      <joy>0.15</joy>
+      <joyKind>Gluttonous</joyKind>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+    </ingestible>
+  <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>10</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- The cheap carrot dish: five carrots cooked, with exactly their nutrition (5 x 0.045). Cooked, so safe. -->
+  <ThingDef ParentName="MealBase">
+    <defName>BG_Item_RoastedCarrots</defName>
+    <label>roasted carrots</label>
+    <description>Five carrots roasted until the sugars caramelize. A simple dish with the same nutrition as the raw roots, but a much better flavor.</description>
+    <graphicData>
+      <texPath>Things/Item/Food/RoastedCarrots</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>10</MarketValue>
+      <Mass>0.3</Mass>
+      <Nutrition>0.225</Nutrition>
+    </statBases>
+    <ingestible>
+      <foodType>Meal</foodType>
+      <preferability>MealSimple</preferability>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <tasteThought>BG_Thought_CarrotMeal</tasteThought>
+      <optimalityOffsetHumanlikes>2</optimalityOffsetHumanlikes>
+    </ingestible>
+  <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>4</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- ===== ALCOHOLIC DRINKS ===== -->
+
+  <ThingDef ParentName="DrugBase">
+    <defName>BG_Item_CarrotLiquor</defName>
+    <label>carrot liquor</label>
+    <description>A clear spirit distilled from fermented carrots. Cheap to make and mild on the throat, it is a common drink in off-duty staff taverns.</description>
+    <graphicData>
+      <texPath>Things/Item/Drug/CarrotLiquor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>25</stackLimit>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>8</MarketValue>
+      <Mass>0.5</Mass>
+    </statBases>
+    <ingestible>
+      <foodType>Fluid</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Social</drugCategory>
+      <ingestSound>Ingest_Beer</ingestSound>
+      <ingestHoldUsesTable>false</ingestHoldUsesTable>
+      <joy>0.45</joy>
+      <joyKind>Chemical</joyKind>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>AlcoholHigh</hediffDef>
+          <severity>0.20</severity>
+          <toleranceChemical>Alcohol</toleranceChemical>
+        </li>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>AlcoholTolerance</hediffDef>
+          <severity>0.016</severity>
+          <toleranceChemical>Alcohol</toleranceChemical>
+          <divideByBodySize>true</divideByBodySize>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Alcohol</chemical>
+        <addictiveness>0</addictiveness>
+        <existingAddictionSeverityOffset>0.04</existingAddictionSeverityOffset>
+        <needLevelOffset>0.35</needLevelOffset>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DrugBase">
+    <defName>BG_Item_BunnyPunch</defName>
+    <label>bunny punch</label>
+    <description>A sweet fruit punch with more alcohol than its taste suggests. Popular at mid-range casino bars, it improves confidence and makes conversation easier.</description>
+    <graphicData>
+      <texPath>Things/Item/Drug/BunnyPunch</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>25</stackLimit>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>9</MarketValue>
+      <Mass>0.5</Mass>
+    </statBases>
+    <ingestible>
+      <foodType>Fluid</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Social</drugCategory>
+      <ingestSound>Ingest_Beer</ingestSound>
+      <ingestHoldUsesTable>false</ingestHoldUsesTable>
+      <joy>0.6</joy>
+      <joyKind>Chemical</joyKind>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>AlcoholHigh</hediffDef>
+          <severity>0.25</severity>
+          <toleranceChemical>Alcohol</toleranceChemical>
+        </li>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>AlcoholTolerance</hediffDef>
+          <severity>0.016</severity>
+          <toleranceChemical>Alcohol</toleranceChemical>
+          <divideByBodySize>true</divideByBodySize>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Alcohol</chemical>
+        <addictiveness>0</addictiveness>
+        <existingAddictionSeverityOffset>0.06</existingAddictionSeverityOffset>
+        <needLevelOffset>0.45</needLevelOffset>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DrugBase">
+    <defName>BG_Item_CarrotCocktail</defName>
+    <label>carrot cocktail</label>
+    <description>A house cocktail of aged carrot spirits and citrus bitters. Widely served on Union casino floors.</description>
+    <graphicData>
+      <texPath>Things/Item/Drug/CarrotCocktail</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>25</stackLimit>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>11</MarketValue>
+      <Mass>0.5</Mass>
+    </statBases>
+    <ingestible>
+      <foodType>Fluid</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Social</drugCategory>
+      <ingestSound>Ingest_Beer</ingestSound>
+      <ingestHoldUsesTable>false</ingestHoldUsesTable>
+      <joy>0.65</joy>
+      <joyKind>Chemical</joyKind>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>AlcoholHigh</hediffDef>
+          <severity>0.25</severity>
+          <toleranceChemical>Alcohol</toleranceChemical>
+        </li>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>AlcoholTolerance</hediffDef>
+          <severity>0.016</severity>
+          <toleranceChemical>Alcohol</toleranceChemical>
+          <divideByBodySize>true</divideByBodySize>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Alcohol</chemical>
+        <addictiveness>0</addictiveness>
+        <existingAddictionSeverityOffset>0.06</existingAddictionSeverityOffset>
+        <needLevelOffset>0.5</needLevelOffset>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DrugBase">
+    <defName>BG_Item_LuxuryCarrotCocktail</defName>
+    <label>luxury carrot cocktail</label>
+    <description>A VIP cocktail made with rare carrot essence and aromatic herbs. It strongly improves mood and helps the drinker regain psyfocus.</description>
+    <graphicData>
+      <texPath>Things/Item/Drug/LuxuryCarrotCocktail</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>25</stackLimit>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>55</MarketValue>
+      <Mass>0.5</Mass>
+    </statBases>
+    <ingestible>
+      <foodType>Fluid</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Social</drugCategory>
+      <ingestSound>Ingest_Beer</ingestSound>
+      <ingestHoldUsesTable>false</ingestHoldUsesTable>
+      <joy>0.75</joy>
+      <joyKind>Chemical</joyKind>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>AlcoholHigh</hediffDef>
+          <severity>0.30</severity>
+          <toleranceChemical>Alcohol</toleranceChemical>
+        </li>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>AlcoholTolerance</hediffDef>
+          <severity>0.020</severity>
+          <toleranceChemical>Alcohol</toleranceChemical>
+          <divideByBodySize>true</divideByBodySize>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Alcohol</chemical>
+        <addictiveness>0.02</addictiveness>
+        <minToleranceToAddict>0.10</minToleranceToAddict>
+        <existingAddictionSeverityOffset>0.10</existingAddictionSeverityOffset>
+        <needLevelOffset>0.6</needLevelOffset>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DrugBase">
+    <defName>BG_Item_HighRollerReserve</defName>
+    <label>high roller reserve</label>
+    <description>A vintage spirit aged in charred carrot-wood casks and blended for the Union's wealthiest guests. It greatly improves mood and psyfocus, though the strong dose is hard on the body.</description>
+    <graphicData>
+      <texPath>Things/Item/Drug/HighRollerReserve</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>175</MarketValue>
+      <Mass>0.5</Mass>
+    </statBases>
+    <ingestible>
+      <foodType>Fluid</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Social</drugCategory>
+      <ingestSound>Ingest_Beer</ingestSound>
+      <ingestHoldUsesTable>false</ingestHoldUsesTable>
+      <joy>0.85</joy>
+      <joyKind>Chemical</joyKind>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>AlcoholHigh</hediffDef>
+          <severity>0.35</severity>
+          <toleranceChemical>Alcohol</toleranceChemical>
+        </li>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>AlcoholTolerance</hediffDef>
+          <severity>0.025</severity>
+          <toleranceChemical>Alcohol</toleranceChemical>
+          <divideByBodySize>true</divideByBodySize>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Alcohol</chemical>
+        <addictiveness>0.04</addictiveness>
+        <minToleranceToAddict>0.15</minToleranceToAddict>
+        <existingAddictionSeverityOffset>0.15</existingAddictionSeverityOffset>
+        <needLevelOffset>0.7</needLevelOffset>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DrugBase">
+    <defName>BG_Item_DealerSpecial</defName>
+    <label>dealer's special</label>
+    <description>A mild nightcap traditionally served to dealers after a long shift. It calms the nerves and helps conversation without making speech slurred.</description>
+    <graphicData>
+      <texPath>Things/Item/Drug/DealerSpecial</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>25</stackLimit>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>18</MarketValue>
+      <Mass>0.5</Mass>
+    </statBases>
+    <ingestible>
+      <foodType>Fluid</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Social</drugCategory>
+      <ingestSound>Ingest_Beer</ingestSound>
+      <ingestHoldUsesTable>false</ingestHoldUsesTable>
+      <joy>0.65</joy>
+      <joyKind>Chemical</joyKind>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>AlcoholHigh</hediffDef>
+          <severity>0.25</severity>
+          <toleranceChemical>Alcohol</toleranceChemical>
+        </li>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>AlcoholTolerance</hediffDef>
+          <severity>0.016</severity>
+          <toleranceChemical>Alcohol</toleranceChemical>
+          <divideByBodySize>true</divideByBodySize>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Alcohol</chemical>
+        <addictiveness>0.01</addictiveness>
+        <minToleranceToAddict>0.10</minToleranceToAddict>
+        <existingAddictionSeverityOffset>0.07</existingAddictionSeverityOffset>
+        <needLevelOffset>0.5</needLevelOffset>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DrugBase">
+    <defName>BG_Item_HouseMoonshine</defName>
+    <label>house moonshine</label>
+    <description>Unlicensed spirits made in the Splinter gangs' back-alley stills. Cheap and harsh, they produce intense euphoria, impair coordination and judgment, and carry a high risk of addiction.</description>
+    <graphicData>
+      <texPath>Things/Item/Drug/HouseMoonshine</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>25</stackLimit>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>5.5</MarketValue>
+      <Mass>0.5</Mass>
+    </statBases>
+    <ingestible>
+      <foodType>Fluid</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <drugCategory>Social</drugCategory>
+      <ingestSound>Ingest_Beer</ingestSound>
+      <ingestHoldUsesTable>false</ingestHoldUsesTable>
+      <joy>0.7</joy>
+      <joyKind>Chemical</joyKind>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>AlcoholHigh</hediffDef>
+          <severity>0.35</severity>
+          <toleranceChemical>Alcohol</toleranceChemical>
+        </li>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>AlcoholTolerance</hediffDef>
+          <severity>0.025</severity>
+          <toleranceChemical>Alcohol</toleranceChemical>
+          <divideByBodySize>true</divideByBodySize>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Alcohol</chemical>
+        <addictiveness>0.06</addictiveness>
+        <minToleranceToAddict>0.10</minToleranceToAddict>
+        <existingAddictionSeverityOffset>0.18</existingAddictionSeverityOffset>
+        <needLevelOffset>0.65</needLevelOffset>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

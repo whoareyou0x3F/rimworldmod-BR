@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_MedCarrotPike.label>노블 바니 당근 장창</BG_Weapon_MedCarrotPike.label>
+  <BG_Weapon_MedCarrotPike.description>연금술로 유리처럼 단단하게 결정화한 당근 창날을 물린 긴 물푸레나무 장창이다. 반투명한 주황빛 창끝이 날카롭게 벼려져 있어, 노블 바니 가문의 위병들이 돌진하는 짐승이나 습격자를 벨벳 로프 밖에서 멀찌감치 저지할 수 있게 해 준다.</BG_Weapon_MedCarrotPike.description>
+
+  <BG_Weapon_MedCarrotGreatsword.label>노블 바니 당근 대검</BG_Weapon_MedCarrotGreatsword.label>
+  <BG_Weapon_MedCarrotGreatsword.description>호박색으로 맑게 응결된 통당근 크리스털을 깎아 금빛 코등이에 물린 양손 대검이다. 극적인 큰 궤적을 그리며 사슬 갑옷과 뼈를 단숨에 두 동강 낼 만큼 묵직하며, 휘두를 때마다 스테인드글라스처럼 찬란하게 빛난다.</BG_Weapon_MedCarrotGreatsword.description>
+
+  <BG_Weapon_MedCarrotWhip.label>노블 바니 당근 채찍</BG_Weapon_MedCarrotWhip.label>
+  <BG_Weapon_MedCarrotWhip.description>수지로 경화 처리한 당근 섬유를 촘촘히 땋아 만든 채찍으로, 휘두르면 권총 총성 같은 파열음이 터져 나온다. 구시대의 피트 보스들은 난투극을 제압하고 행패 부리는 채무자들에게 플로어의 주인이 누구인지 일깨워 주기 위해 허리춤에 이 채찍을 감고 다녔다.</BG_Weapon_MedCarrotWhip.description>
+
+  <BG_Weapon_MedPlayingCard.label>노블 바니 플레잉 카드</BG_Weapon_MedPlayingCard.label>
+  <BG_Weapon_MedPlayingCard.description>빳빳하게 굳힌 양피지에 원석 엘텍스 가루를 입히고 가장자리를 금박으로 마감한 카드다. 초심자가 쥐어도 카드가 표적을 향해 미세하게 끌리는 감각이 전해지며, 정신을 맑게 가다듬어 손끝의 투척을 정확히 인도한다.</BG_Weapon_MedPlayingCard.description>
+
+
+  <BG_Weapon_MedCeremonialRapier.label>노블 바니 의장 레이피어</BG_Weapon_MedCeremonialRapier.label>
+  <BG_Weapon_MedCeremonialRapier.description>둥글게 말린 토끼 귀 모양의 세공 바스켓 힐트를 갖춘 날씬한 궁정 레이피어다. 노블 바니 치안관들이 직위의 상징으로 패용하지만, 바늘처럼 예리한 강철 칼끝은 단순한 의장 행렬이 아니라 실제 결투를 위해 벼려졌다.</BG_Weapon_MedCeremonialRapier.description>
+
+  <BG_Weapon_MedCarrotPike.tools.shaft.label>대</BG_Weapon_MedCarrotPike.tools.shaft.label>
+  <BG_Weapon_MedCarrotPike.tools.tip.label>끝</BG_Weapon_MedCarrotPike.tools.tip.label>
+  <BG_Weapon_MedCarrotGreatsword.tools.blade.label>칼날</BG_Weapon_MedCarrotGreatsword.tools.blade.label>
+  <BG_Weapon_MedCarrotGreatsword.tools.tip.label>끝</BG_Weapon_MedCarrotGreatsword.tools.tip.label>
+  <BG_Weapon_MedCarrotWhip.tools.lash.label>채찍줄</BG_Weapon_MedCarrotWhip.tools.lash.label>
+  <BG_Weapon_MedCarrotWhip.tools.handle.label>자루</BG_Weapon_MedCarrotWhip.tools.handle.label>
+  <BG_Weapon_MedPlayingCard.tools.edge.label>날</BG_Weapon_MedPlayingCard.tools.edge.label>
+  <BG_Weapon_MedCeremonialRapier.tools.blade.label>칼날</BG_Weapon_MedCeremonialRapier.tools.blade.label>
+  <BG_Weapon_MedCeremonialRapier.tools.tip.label>끝</BG_Weapon_MedCeremonialRapier.tools.tip.label>
+  <BG_Weapon_MedPlayingCard.verbs.Verb_Shoot.label>노블 바니 플레잉 카드</BG_Weapon_MedPlayingCard.verbs.Verb_Shoot.label>
+
+  <BG_Projectile_Card.label>플레잉 카드</BG_Projectile_Card.label>
+  <BG_Projectile_CardRoyal.label>로얄 플레잉 카드</BG_Projectile_CardRoyal.label>
+  <BG_Projectile_CardQueen.label>퀸 플레잉 카드</BG_Projectile_CardQueen.label>
+  <BG_Projectile_CardHighQueen.label>엠프레스 플레잉 카드</BG_Projectile_CardHighQueen.label>
+</LanguageData>

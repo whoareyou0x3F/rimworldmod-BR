@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BG_Recipe_MintWhite.label>흰 칩 5개 주조</BG_Recipe_MintWhite.label>
+  <BG_Recipe_MintWhite.description>강철 소재를 프레스로 찍어 흰 카지노 칩 5개를 만듭니다.</BG_Recipe_MintWhite.description>
+  <BG_Recipe_MintWhite.jobString>흰 칩 주조 중.</BG_Recipe_MintWhite.jobString>
+  <BG_Recipe_MintRed.label>빨간 칩 5개 주조</BG_Recipe_MintRed.label>
+  <BG_Recipe_MintRed.description>정밀 부품을 상감한 강철 소재를 프레스로 찍어 빨간 카지노 칩 5개를 만듭니다.</BG_Recipe_MintRed.description>
+  <BG_Recipe_MintRed.jobString>빨간 칩 주조 중.</BG_Recipe_MintRed.jobString>
+  <BG_Recipe_MintGreen.label>초록 칩 5개 주조</BG_Recipe_MintGreen.label>
+  <BG_Recipe_MintGreen.description>보안용 부품을 상감한 플라스틸 소재를 프레스로 찍어 초록 카지노 칩 5개를 만듭니다.</BG_Recipe_MintGreen.description>
+  <BG_Recipe_MintGreen.jobString>초록 칩 주조 중.</BG_Recipe_MintGreen.jobString>
+  <BG_Recipe_MintWhiteSingle.label>흰 칩 1개 주조</BG_Recipe_MintWhiteSingle.label>
+  <BG_Recipe_MintWhiteSingle.description>강철 소재를 프레스로 찍어 흰 카지노 칩 1개를 만듭니다.</BG_Recipe_MintWhiteSingle.description>
+  <BG_Recipe_MintWhiteSingle.jobString>흰 칩 주조 중.</BG_Recipe_MintWhiteSingle.jobString>
+  <BG_Recipe_MintRedSingle.label>빨간 칩 1개 주조</BG_Recipe_MintRedSingle.label>
+  <BG_Recipe_MintRedSingle.description>정밀 부품을 상감한 강철 소재를 프레스로 찍어 빨간 카지노 칩 1개를 만듭니다.</BG_Recipe_MintRedSingle.description>
+  <BG_Recipe_MintRedSingle.jobString>빨간 칩 주조 중.</BG_Recipe_MintRedSingle.jobString>
+  <BG_Recipe_MintGreenSingle.label>초록 칩 1개 주조</BG_Recipe_MintGreenSingle.label>
+  <BG_Recipe_MintGreenSingle.description>보안용 부품을 상감한 플라스틸 소재를 프레스로 찍어 초록 카지노 칩 1개를 만듭니다.</BG_Recipe_MintGreenSingle.description>
+  <BG_Recipe_MintGreenSingle.jobString>초록 칩 주조 중.</BG_Recipe_MintGreenSingle.jobString>
+</LanguageData>

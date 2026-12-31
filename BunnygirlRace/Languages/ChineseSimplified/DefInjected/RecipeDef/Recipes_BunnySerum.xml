@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_BunnySerum.label>制作兔女郎血清</BG_Recipe_BunnySerum.label>
+  <BG_Recipe_BunnySerum.description>将嗨萝卜生物碱与金筹码中的灵质丝线悬浮于中性胺中，合成一剂兔女郎血清。</BG_Recipe_BunnySerum.description>
+  <BG_Recipe_BunnySerum.jobString>正在制作兔女郎血清。</BG_Recipe_BunnySerum.jobString>
+  <BG_Recipe_AdministerBunnySerum.label>注射兔女郎血清</BG_Recipe_AdministerBunnySerum.label>
+  <BG_Recipe_AdministerBunnySerum.description>注射一剂兔女郎血清，永久将患者改写为兔女郎异种人。</BG_Recipe_AdministerBunnySerum.description>
+  <BG_Recipe_AdministerBunnySerum.jobString>正在注射兔女郎血清。</BG_Recipe_AdministerBunnySerum.jobString>
+
+</LanguageData>

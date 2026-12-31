@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Settings_Motion>バニーガールの動き: {0}</BG_Settings_Motion>
+  <BG_Settings_MotionOff>オフ</BG_Settings_MotionOff>
+  <BG_Settings_MotionTip>近くで見ると、バニーガールが呼吸し、耳をぴくっと動かし、髪が揺れます。スライダーで動きの強さを調整でき（60%で弱め、100%で標準、180%で強め）、0%にすると停止します。</BG_Settings_MotionTip>
+
+</LanguageData>

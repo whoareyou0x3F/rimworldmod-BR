@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_FullSetNeo.label>バニー・フルセット</BG_Recipe_FullSetNeo.label>
+  <BG_Recipe_FullSetNeo.description>バニー衣装を一式注文します。注文の完了時に部位ごとに1点ずつランダムに選ばれ、すべて持ち込んだ布地で作られます。料金は白チップ5枚です。\n\n- 頭: ウサ耳カチューシャ\n- 脚: バニー布ストッキング／バニーシアーパンスト\n- インナー: バニーの下着／バニービキニ\n- 衣装: バニーレザースーツ／バニーレザードレス／バニーガラドレス\n- 上着: バニーシースルーカーディガン</BG_Recipe_FullSetNeo.description>
+  <BG_Recipe_FullSetNeo.jobString>バニー・フルセットを注文している。</BG_Recipe_FullSetNeo.jobString>
+  <BG_Recipe_FullSetNoble.label>ノーブルバニー・フルセット</BG_Recipe_FullSetNoble.label>
+  <BG_Recipe_FullSetNoble.description>バニー衣装を一式注文します。注文の完了時に部位ごとに1点ずつランダムに選ばれ、すべて持ち込んだ布地で作られます。料金は赤チップ5枚です。\n\n- 頭: ノーブルバニーイヤー／ノーブルバニーの飾り帽子\n- 脚: ノーブルバニーシルクストッキング／ノーブルバニーシームパンスト\n- インナー: バニーの下着／バニービキニ\n- 衣装: ノーブルバニーコルセットスーツ／ノーブルバニーメイドドレス\n- 上着: ノーブルレースオーバーコート</BG_Recipe_FullSetNoble.description>
+  <BG_Recipe_FullSetNoble.jobString>ノーブルバニー・フルセットを注文している。</BG_Recipe_FullSetNoble.jobString>
+  <BG_Recipe_FullSetNobleEltex.label>ノーブルバニーエルテックス・フルセット</BG_Recipe_FullSetNobleEltex.label>
+  <BG_Recipe_FullSetNobleEltex.description>バニー衣装を一式注文します。注文の完了時に部位ごとに1点ずつランダムに選ばれ、すべて持ち込んだ布地で作られます。料金は赤チップ5枚です。\n\n- 頭: ノーブルバニーイヤー／ノーブルバニーの飾り帽子\n- 脚: ノーブルバニーシルクストッキング／ノーブルバニーシームパンスト\n- インナー: バニーの下着／バニービキニ\n- 衣装: ノーブルバニードレス／ノーブルバニーガラドレス\n- 上着: ノーブルレースオーバーコート</BG_Recipe_FullSetNobleEltex.description>
+  <BG_Recipe_FullSetNobleEltex.jobString>ノーブルバニーエルテックス・フルセットを注文している。</BG_Recipe_FullSetNobleEltex.jobString>
+  <BG_Recipe_FullSetRoyal.label>ロイヤルバニー・フルセット</BG_Recipe_FullSetRoyal.label>
+  <BG_Recipe_FullSetRoyal.description>バニー衣装を一式注文します。注文の完了時に部位ごとに1点ずつランダムに選ばれ、すべて持ち込んだ布地で作られます。料金は緑チップ5枚です。\n\n- 頭: ロイヤルバニーイヤー／ロイヤルバニー警備帽\n- 脚: ロイヤルバニーストッキング／ロイヤルバニーパンスト\n- インナー: バニーの下着／バニービキニ／バニーボディストッキング／バニーガーターベルト\n- 衣装: ロイヤルバニースーツ／ロイヤルバニーメイドドレス／ロイヤルバニー防弾ボディスーツ\n- 上着: ロイヤルシースルーボレロ</BG_Recipe_FullSetRoyal.description>
+  <BG_Recipe_FullSetRoyal.jobString>ロイヤルバニー・フルセットを注文している。</BG_Recipe_FullSetRoyal.jobString>
+  <BG_Recipe_FullSetRoyalEltex.label>ロイヤルバニーエルテックス・フルセット</BG_Recipe_FullSetRoyalEltex.label>
+  <BG_Recipe_FullSetRoyalEltex.description>バニー衣装を一式注文します。注文の完了時に部位ごとに1点ずつランダムに選ばれ、すべて持ち込んだ布地で作られます。料金は緑チップ5枚です。\n\n- 頭: ロイヤルバニーイヤー／ロイヤルバニー警備帽\n- 脚: ロイヤルバニーストッキング／ロイヤルバニーパンスト\n- インナー: バニーの下着／バニービキニ／バニーボディストッキング／バニーガーターベルト\n- 衣装: ロイヤルバニードレス／ロイヤルバニーガラドレス\n- 上着: ロイヤルシースルーボレロ</BG_Recipe_FullSetRoyalEltex.description>
+  <BG_Recipe_FullSetRoyalEltex.jobString>ロイヤルバニーエルテックス・フルセットを注文している。</BG_Recipe_FullSetRoyalEltex.jobString>
+  <BG_Recipe_FullSetWa.label>和風バニー・フルセット</BG_Recipe_FullSetWa.label>
+  <BG_Recipe_FullSetWa.description>バニー衣装を一式注文します。注文の完了時に部位ごとに1点ずつランダムに選ばれ、すべて持ち込んだ布地で作られます。料金は緑チップ5枚です。\n\n- 頭: かんざし\n- 脚: 足袋ストッキング／足袋パンスト\n- インナー: バニーの下着／バニービキニ\n- 衣装: 和風バニー着物レオタード／振袖バニードレス／和風バニーガラドレス\n- 上着: 和風シースルー羽織</BG_Recipe_FullSetWa.description>
+  <BG_Recipe_FullSetWa.jobString>和風バニー・フルセットを注文している。</BG_Recipe_FullSetWa.jobString>
+  <BG_Recipe_FullSetQueen.label>クイーンバニー・フルセット</BG_Recipe_FullSetQueen.label>
+  <BG_Recipe_FullSetQueen.description>バニー衣装を一式注文します。注文の完了時に部位ごとに1点ずつランダムに選ばれ、すべて持ち込んだ布地で作られます。料金は黒チップ5枚です。\n\n- 頭: クイーンバニーイヤー\n- 脚: クイーンバニーストッキング／クイーンバニーパンスト\n- インナー: クイーンのシルクインナー／クイーンのリゾート水着\n- 衣装: クイーンバニースーツ／クイーンバニーメイドドレス／クイーンバニーボディスーツ\n- 上着: クイーンシースルーダスター</BG_Recipe_FullSetQueen.description>
+  <BG_Recipe_FullSetQueen.jobString>クイーンバニー・フルセットを注文している。</BG_Recipe_FullSetQueen.jobString>
+  <BG_Recipe_FullSetQueenEltex.label>クイーンバニーエルテックス・フルセット</BG_Recipe_FullSetQueenEltex.label>
+  <BG_Recipe_FullSetQueenEltex.description>バニー衣装を一式注文します。注文の完了時に部位ごとに1点ずつランダムに選ばれ、すべて持ち込んだ布地で作られます。料金は黒チップ5枚です。\n\n- 頭: クイーンバニーティアラ\n- 脚: クイーンバニーストッキング／クイーンバニーパンスト\n- インナー: クイーンのシルクインナー／クイーンのリゾート水着\n- 衣装: クイーンバニーホストドレス／クイーンバニーガラドレス\n- 上着: クイーンシースルーダスター</BG_Recipe_FullSetQueenEltex.description>
+  <BG_Recipe_FullSetQueenEltex.jobString>クイーンバニーエルテックス・フルセットを注文している。</BG_Recipe_FullSetQueenEltex.jobString>
+  <BG_Recipe_FullSetAngelic.label>エンジェリックバニー・フルセット</BG_Recipe_FullSetAngelic.label>
+  <BG_Recipe_FullSetAngelic.description>バニー衣装を一式注文します。注文の完了時に部位ごとに1点ずつランダムに選ばれ、すべて持ち込んだ布地で作られます。料金は黒チップ5枚です。\n\n- 頭: エンジェリックバニーイヤー\n- 脚: エンジェリックバニーストッキング／エンジェリックバニーパンスト\n- インナー: クイーンのシルクインナー／クイーンのリゾート水着\n- 衣装: エンジェリックバニースーツ／エンジェリックバニーメイドドレス\n- 上着: エンジェリックシースルーケープ</BG_Recipe_FullSetAngelic.description>
+  <BG_Recipe_FullSetAngelic.jobString>エンジェリックバニー・フルセットを注文している。</BG_Recipe_FullSetAngelic.jobString>
+  <BG_Recipe_FullSetAngelicEltex.label>エンジェリックバニーエルテックス・フルセット</BG_Recipe_FullSetAngelicEltex.label>
+  <BG_Recipe_FullSetAngelicEltex.description>バニー衣装を一式注文します。注文の完了時に部位ごとに1点ずつランダムに選ばれ、すべて持ち込んだ布地で作られます。料金は黒チップ5枚です。\n\n- 頭: エンジェリックバニーヘイロー\n- 脚: エンジェリックバニーストッキング／エンジェリックバニーパンスト\n- インナー: クイーンのシルクインナー／クイーンのリゾート水着\n- 衣装: エンジェリックバニードレス／エンジェリックバニーガラドレス\n- 上着: エンジェリックシースルーケープ</BG_Recipe_FullSetAngelicEltex.description>
+  <BG_Recipe_FullSetAngelicEltex.jobString>エンジェリックバニーエルテックス・フルセットを注文している。</BG_Recipe_FullSetAngelicEltex.jobString>
+  <BG_Recipe_FullSetHighQueen.label>エンプレスバニー・フルセット</BG_Recipe_FullSetHighQueen.label>
+  <BG_Recipe_FullSetHighQueen.description>バニー衣装を一式注文します。注文の完了時に部位ごとに1点ずつランダムに選ばれ、すべて持ち込んだ布地で作られます。料金は金チップ5枚です。\n\n- 頭: エンプレスバニーイヤー\n- 脚: エンプレスバニーフェイズストッキング／エンプレスバニーフェイズパンスト\n- インナー: クイーンのシルクインナー／クイーンのリゾート水着\n- 衣装: エンプレスバニーレオタード／エンプレスバニーメイドドレス／エンプレスバニーフェイズスーツ／エンプレスバニー特異点胸当て\n- 上着: エンプレスレースマント</BG_Recipe_FullSetHighQueen.description>
+  <BG_Recipe_FullSetHighQueen.jobString>エンプレスバニー・フルセットを注文している。</BG_Recipe_FullSetHighQueen.jobString>
+  <BG_Recipe_FullSetHighQueenEltex.label>エンプレスバニーエルテックス・フルセット</BG_Recipe_FullSetHighQueenEltex.label>
+  <BG_Recipe_FullSetHighQueenEltex.description>バニー衣装を一式注文します。注文の完了時に部位ごとに1点ずつランダムに選ばれ、すべて持ち込んだ布地で作られます。料金は金チップ5枚です。\n\n- 頭: エンプレスバニークラウン／エンプレスバニーイヤー\n- 脚: エンプレスバニーフェイズストッキング／エンプレスバニーフェイズパンスト\n- インナー: クイーンのシルクインナー／クイーンのリゾート水着\n- 衣装: エンプレスバニー指揮ドレス／エンプレスバニードレス／エンプレスバニーガラドレス\n- 上着: エンプレスレースマント</BG_Recipe_FullSetHighQueenEltex.description>
+  <BG_Recipe_FullSetHighQueenEltex.jobString>エンプレスバニーエルテックス・フルセットを注文している。</BG_Recipe_FullSetHighQueenEltex.jobString>
+  <BG_Recipe_FullSetSanta.label>サンタガール・フルセット</BG_Recipe_FullSetSanta.label>
+  <BG_Recipe_FullSetSanta.description>サンタガール衣装を一式注文します。注文の完了時に部位ごとに1点ずつランダムに選ばれ、すべて持ち込んだ布地で作られます。料金は緑チップ5枚です。\n\n- 頭: サンタ帽\n- 脚: サンタガールストッキング\n- インナー: バニーの下着／バニービキニ\n- 衣装: サンタガールドレス／サンタガールツーピース\n- 上着: サンタガールケープ</BG_Recipe_FullSetSanta.description>
+  <BG_Recipe_FullSetSanta.jobString>サンタガール・フルセットを注文している。</BG_Recipe_FullSetSanta.jobString>
+
+</LanguageData>

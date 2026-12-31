@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== 칩 교환소 (Chip Exchanger) — the only place chips are made, at a fixed rate ===== -->
+  <!-- Requires: BG_Research_Roulette (neolithic). Each tier's exchange and cash-out recipes are gated
+       by that tier's chip research (see Recipes_ChipExchange.xml). Unpowered. -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_ChipExchanger</defName>
+    <label>chip exchanger</label>
+    <description>A barred casino cashier's window. Buy white, red and green chips with silver at face value, or cash out chips for silver; the House keeps 70% of their face value as its fee. Changing chips into smaller denominations is free; each exchange into a higher denomination consumes a Union exchange permit.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/ChipExchanger</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.59,1.61)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <blockWind>true</blockWind>
+    <fillPercent>0.5</fillPercent>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsProduction</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>3000</WorkToBuild>
+      <Mass>60</Mass>
+      <Flammability>0.5</Flammability>
+      <Beauty>4</Beauty>
+    </statBases>
+    <size>(2,1)</size>
+    <costList>
+      <WoodLog>80</WoodLog>
+      <Silver>200</Silver>
+    </costList>
+    <building>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+    </building>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <recipes>
+      <li>BG_Recipe_ExchangeWhite</li>
+      <li>BG_Recipe_ExchangeRed</li>
+      <li>BG_Recipe_ExchangeGreen</li>
+      <li>BG_Recipe_CashOutWhite</li>
+      <li>BG_Recipe_CashOutRed</li>
+      <li>BG_Recipe_CashOutGreen</li>
+      <li>BG_Recipe_CashOutBlack</li>
+      <li>BG_Recipe_CashOutGold</li>
+      <li>BG_Recipe_BreakRedToWhite</li>
+      <li>BG_Recipe_BreakGreenToRed</li>
+      <li>BG_Recipe_BreakBlackToGreen</li>
+      <li>BG_Recipe_BreakGoldToBlack</li>
+      <li>BG_Recipe_UpgradeWhiteToRed</li>
+      <li>BG_Recipe_UpgradeRedToGreen</li>
+      <li>BG_Recipe_UpgradeGreenToBlack</li>
+      <li>BG_Recipe_UpgradeBlackToGold</li>
+    </recipes>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <hasInteractionCell>true</hasInteractionCell>
+    <researchPrerequisites>
+      <li>BG_Research_Roulette</li>
+    </researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+    <uiOrder>2099</uiOrder>
+  </ThingDef>
+
+</Defs>

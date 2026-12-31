@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Pawn_RogueDealer.label>불량 딜러</BG_Pawn_RogueDealer.label>
+  <BG_Pawn_LoanEnforcer.label>대부 집행인</BG_Pawn_LoanEnforcer.label>
+  <BG_Pawn_GangGuard.label>갱단 경비</BG_Pawn_GangGuard.label>
+  <BG_Pawn_Moonshiner.label>하우스 밀주꾼</BG_Pawn_Moonshiner.label>
+  <BG_Pawn_SplinterBoss.label>스플린터 두목</BG_Pawn_SplinterBoss.label>
+
+  <BG_Pawn_SplinterFence.label>스플린터 장물아비</BG_Pawn_SplinterFence.label>
+</LanguageData>

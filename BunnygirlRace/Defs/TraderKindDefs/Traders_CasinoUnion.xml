@@ -1,0 +1,1437 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <TraderKindDef>
+    <defName>BG_Trader_CasinoCaravan</defName>
+    <label>Casino Union caravan</label>
+    <orbital>false</orbital>
+    <requestable>true</requestable>
+    <commonality>1.0</commonality>
+    <stockGenerators>
+      <!-- Union exchange permits: the cage's change-up orders take one each (trade is one of their few sources) -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_ExchangePermit</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <!-- empress techprints now and then (the chip trader carries them more often, for chips) -->
+      <li Class="StockGenerator_Techprints" MayRequire="Ludeon.RimWorld.Royalty">
+        <countChances>
+          <li>
+            <count>1</count>
+            <chance>0.35</chance>
+          </li>
+        </countChances>
+      </li>
+
+      <!-- Silver — always carry a lot -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Silver</thingDef>
+        <countRange>300~700</countRange>
+        <price>Normal</price>
+      </li>
+
+      <!-- Gold -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Gold</thingDef>
+        <countRange>20~60</countRange>
+        <price>Normal</price>
+      </li>
+
+      <!-- No casino chips for sale: chips only come from gambling, the chip exchanger and the chip mint.
+           (They still buy chips, through the buy-only categories below.) -->
+
+      <!-- Carrots -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_Carrot</thingDef>
+        <countRange>50~200</countRange>
+        <price>Cheap</price>
+      </li>
+
+      <!-- Food and drinks -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_CarrotLiquor</thingDef>
+        <countRange>5~20</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_BunnyPunch</thingDef>
+        <countRange>3~12</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_CarrotCocktail</thingDef>
+        <countRange>3~10</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_LuxuryCarrotCocktail</thingDef>
+        <countRange>1~5</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_DealerSpecial</thingDef>
+        <countRange>2~8</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_CarrotCake</thingDef>
+        <countRange>3~8</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_CarrotStew</thingDef>
+        <countRange>5~15</countRange>
+        <price>Normal</price>
+      </li>
+
+      <!-- Weapons — range of tiers -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Weapon_MedPlayingCard</thingDef>
+        <countRange>0~2</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Weapon_RoyalPistol</thingDef>
+        <countRange>0~2</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Weapon_RoyalSMG</thingDef>
+        <countRange>0~2</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Weapon_RoyalAssaultRifle</thingDef>
+        <countRange>0~2</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Weapon_RoyalPlayingCard</thingDef>
+        <countRange>0~2</countRange>
+        <price>Normal</price>
+      </li>
+
+      <!-- Apparel — noble and royal tier -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Apparel_MedCorsetSuit</thingDef>
+        <countRange>0~2</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Apparel_MedMaidDress</thingDef>
+        <countRange>0~2</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Apparel_RoyalSuit</thingDef>
+        <countRange>0~2</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Apparel_MedSilkStockings</thingDef>
+        <countRange>0~3</countRange>
+        <price>Normal</price>
+      </li>
+
+      <!-- More bunny goods, different every visit: each list below stocks one random piece of it -->
+      <!-- noble and royal bunny wear -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_MedNobleDress</li>
+          <li>BG_Apparel_MedOrnamentalHat</li>
+          <li>BG_Apparel_MedGalaDress</li>
+          <li>BG_Apparel_MedLaceOvercoat</li>
+          <li>BG_Apparel_NobleBunnyEars</li>
+          <li>BG_Apparel_RoyalDress</li>
+          <li>BG_Apparel_RoyalStockings</li>
+          <li>BG_Apparel_RoyalMaidDress</li>
+          <li>BG_Apparel_RoyalSecurityHat</li>
+          <li>BG_Apparel_RoyalBunnyEars</li>
+          <li>BG_Apparel_RoyalGalaDress</li>
+          <li>BG_Apparel_RoyalSheerBolero</li>
+          <li>BG_Apparel_RoyalBulletproofBodysuit</li>
+          <li>BG_Apparel_Bodystocking</li>
+          <li>BG_Apparel_SisterHabit</li>
+          <li>BG_Apparel_SisterVeil</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_MedNobleDress</li>
+          <li>BG_Apparel_MedOrnamentalHat</li>
+          <li>BG_Apparel_MedGalaDress</li>
+          <li>BG_Apparel_MedLaceOvercoat</li>
+          <li>BG_Apparel_NobleBunnyEars</li>
+          <li>BG_Apparel_RoyalDress</li>
+          <li>BG_Apparel_RoyalStockings</li>
+          <li>BG_Apparel_RoyalMaidDress</li>
+          <li>BG_Apparel_RoyalSecurityHat</li>
+          <li>BG_Apparel_RoyalBunnyEars</li>
+          <li>BG_Apparel_RoyalGalaDress</li>
+          <li>BG_Apparel_RoyalSheerBolero</li>
+          <li>BG_Apparel_RoyalBulletproofBodysuit</li>
+          <li>BG_Apparel_Bodystocking</li>
+          <li>BG_Apparel_SisterHabit</li>
+          <li>BG_Apparel_SisterVeil</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_MedNobleDress</li>
+          <li>BG_Apparel_MedOrnamentalHat</li>
+          <li>BG_Apparel_MedGalaDress</li>
+          <li>BG_Apparel_MedLaceOvercoat</li>
+          <li>BG_Apparel_NobleBunnyEars</li>
+          <li>BG_Apparel_RoyalDress</li>
+          <li>BG_Apparel_RoyalStockings</li>
+          <li>BG_Apparel_RoyalMaidDress</li>
+          <li>BG_Apparel_RoyalSecurityHat</li>
+          <li>BG_Apparel_RoyalBunnyEars</li>
+          <li>BG_Apparel_RoyalGalaDress</li>
+          <li>BG_Apparel_RoyalSheerBolero</li>
+          <li>BG_Apparel_RoyalBulletproofBodysuit</li>
+          <li>BG_Apparel_Bodystocking</li>
+          <li>BG_Apparel_SisterHabit</li>
+          <li>BG_Apparel_SisterVeil</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <!-- small things: swimwear, underwear, party ears, stockings -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_Bikini</li>
+          <li>BG_Apparel_Underwear</li>
+          <li>BG_Apparel_FakeBunnyEars</li>
+          <li>BG_Apparel_NeoClothStockings</li>
+          <li>BG_Apparel_NeoEarHood</li>
+        </thingDefs>
+        <countRange>1~2</countRange>
+      </li>
+      <!-- noble and royal blades and guns -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Weapon_MedCeremonialRapier</li>
+          <li>BG_Weapon_MedCarrotPike</li>
+          <li>BG_Weapon_MedCarrotGreatsword</li>
+          <li>BG_Weapon_MedCarrotWhip</li>
+          <li>BG_Weapon_MedShuriken</li>
+          <li>BG_Weapon_MedCombatKnife</li>
+          <li>BG_Weapon_RoyalShuriken</li>
+          <li>BG_Weapon_RoyalCombatKnife</li>
+          <li>BG_Weapon_RoyalBaton</li>
+          <li>BG_Weapon_RoyalSniperRifle</li>
+          <li>BG_Weapon_RoyalMinigun</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Weapon_MedCeremonialRapier</li>
+          <li>BG_Weapon_MedCarrotPike</li>
+          <li>BG_Weapon_MedCarrotGreatsword</li>
+          <li>BG_Weapon_MedCarrotWhip</li>
+          <li>BG_Weapon_MedShuriken</li>
+          <li>BG_Weapon_MedCombatKnife</li>
+          <li>BG_Weapon_RoyalShuriken</li>
+          <li>BG_Weapon_RoyalCombatKnife</li>
+          <li>BG_Weapon_RoyalBaton</li>
+          <li>BG_Weapon_RoyalSniperRifle</li>
+          <li>BG_Weapon_RoyalMinigun</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <!-- cheap roulette hacking modules -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Item_HackModuleNeo</li>
+          <li>BG_Item_HackModuleNoble</li>
+        </thingDefs>
+        <countRange>1~2</countRange>
+      </li>
+      <!-- casino decor, ready to place (minified) -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Building_BunnyLantern</li>
+          <li>BG_Building_CasinoFlowerStand</li>
+          <li>BG_Building_ChampagneTower</li>
+          <li>BG_Building_GoldenBunnyStatue</li>
+        </thingDefs>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_CasinoSnack</thingDef>
+        <countRange>5~15</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_RoastedCarrots</thingDef>
+        <countRange>5~15</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_HighRollerReserve</thingDef>
+        <countRange>0~2</countRange>
+      </li>
+
+      <!-- Union luxury goods (high-tier bunny gear): buying them needs a Union title on the negotiator
+           (UnionLuxury.cs: Wa and Queen - concierge, Angelic - hotelier, Empress - grand hotelier) -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_WaFurisodeDress</li>
+          <li>BG_Apparel_WaKanzashi</li>
+          <li>BG_Apparel_WaKimonoSuit</li>
+          <li>BG_Apparel_WaTabiStockings</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_QueenBodysuit</li>
+          <li>BG_Apparel_QueenBunnyEars</li>
+          <li>BG_Apparel_QueenBunnySuit</li>
+          <li>BG_Apparel_QueenHostDress</li>
+          <li>BG_Apparel_QueenInnerwear</li>
+          <li>BG_Apparel_QueenMaidDress</li>
+          <li>BG_Apparel_QueenStockings</li>
+          <li>BG_Apparel_QueenSwimwear</li>
+          <li>BG_Apparel_QueenTiara</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_QueenBodysuit</li>
+          <li>BG_Apparel_QueenBunnyEars</li>
+          <li>BG_Apparel_QueenBunnySuit</li>
+          <li>BG_Apparel_QueenHostDress</li>
+          <li>BG_Apparel_QueenInnerwear</li>
+          <li>BG_Apparel_QueenMaidDress</li>
+          <li>BG_Apparel_QueenStockings</li>
+          <li>BG_Apparel_QueenSwimwear</li>
+          <li>BG_Apparel_QueenTiara</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Weapon_QueenChargeRifle</li>
+          <li>BG_Weapon_QueenChargeSMG</li>
+          <li>BG_Weapon_QueenCombatKnife</li>
+          <li>BG_Weapon_QueenEnergyBaton</li>
+          <li>BG_Weapon_QueenLaserPistol</li>
+          <li>BG_Weapon_QueenPlayingCard</li>
+          <li>BG_Weapon_QueenRailSniper</li>
+          <li>BG_Weapon_QueenShuriken</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_AngelicBunnyEars</li>
+          <li>BG_Apparel_AngelicDress</li>
+          <li>BG_Apparel_AngelicHalo</li>
+          <li>BG_Apparel_AngelicMaidDress</li>
+          <li>BG_Apparel_AngelicStockings</li>
+          <li>BG_Apparel_AngelicSuit</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_HighQueenBunnyEars</li>
+          <li>BG_Apparel_HighQueenCommandDress</li>
+          <li>BG_Apparel_HighQueenCrown</li>
+          <li>BG_Apparel_HighQueenDress</li>
+          <li>BG_Apparel_HighQueenLeotard</li>
+          <li>BG_Apparel_HighQueenMaidDress</li>
+          <li>BG_Apparel_HighQueenPhaseStockings</li>
+          <li>BG_Apparel_HighQueenPhaseSuit</li>
+          <li>BG_Apparel_HighQueenSingularityBreastplate</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_JiraiSuit</li>
+          <li>BG_Apparel_JiraiDress</li>
+          <li>BG_Apparel_JiraiMaidDress</li>
+        </thingDefs>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Weapon_HighQueenCombatKnife</li>
+          <li>BG_Weapon_HighQueenDisintegratorRifle</li>
+          <li>BG_Weapon_HighQueenHeavyLance</li>
+          <li>BG_Weapon_HighQueenPhaseWhip</li>
+          <li>BG_Weapon_HighQueenPlasmaPistol</li>
+          <li>BG_Weapon_HighQueenPlayingCard</li>
+          <li>BG_Weapon_HighQueenPulseCarbine</li>
+          <li>BG_Weapon_HighQueenShuriken</li>
+        </thingDefs>
+        <countRange>0~1</countRange>
+      </li>
+
+      <!-- Vanilla resources they trade -->
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>Steel</thingDef>
+        <countRange>100~400</countRange>
+      </li>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>Plasteel</thingDef>
+        <countRange>10~50</countRange>
+      </li>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>ComponentIndustrial</thingDef>
+        <countRange>10~30</countRange>
+      </li>
+
+      <!-- Buy-only: ordinary goods of every kind (no stock is generated, so they don't sell these; the categories
+           just let them buy them, like any outlander trader) -->
+      <li Class="StockGenerator_Category">
+        <categoryDef>Foods</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Manufactured</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>ResourcesRaw</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Textiles</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Medicine</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Drugs</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Items</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>BodyParts</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Weapons</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Apparel</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+
+    </stockGenerators>
+  </TraderKindDef>
+
+  <!-- Casino Union settlement: what their towns on the world map trade (caravans visiting them). It used to be the
+       caravan's stock, whose 300~700 silver let a town buy only a few items; a town now carries a vanilla-town-sized
+       purse (2500~5000 silver, 120~300 gold), the caravan's goods in larger amounts, and common vanilla goods. -->
+  <TraderKindDef>
+    <defName>BG_Trader_UnionSettlement</defName>
+    <label>Casino Union settlement</label>
+    <stockGenerators>
+      <!-- Union exchange permits: the cage's change-up orders take one each (trade is one of their few sources) -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_ExchangePermit</thingDef>
+        <countRange>2~4</countRange>
+      </li>
+      <!-- empress techprints now and then (the chip trader carries them more often, for chips) -->
+      <li Class="StockGenerator_Techprints" MayRequire="Ludeon.RimWorld.Royalty">
+        <countChances>
+          <li>
+            <count>1</count>
+            <chance>0.6</chance>
+          </li>
+        </countChances>
+      </li>
+
+      <!-- Silver: a casino town's purse, more than a vanilla outlander town (800~3000), so it can buy a caravan's load -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Silver</thingDef>
+        <countRange>2500~5000</countRange>
+        <price>Normal</price>
+      </li>
+
+      <!-- Gold -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Gold</thingDef>
+        <countRange>120~300</countRange>
+        <price>Normal</price>
+      </li>
+
+      <!-- No casino chips for sale: chips only come from gambling, the chip exchanger and the chip mint.
+           (They still buy chips, through the buy-only categories below.) -->
+
+      <!-- Carrots -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_Carrot</thingDef>
+        <countRange>200~500</countRange>
+        <price>Cheap</price>
+      </li>
+
+      <!-- Food and drinks -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_CarrotLiquor</thingDef>
+        <countRange>15~40</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_BunnyPunch</thingDef>
+        <countRange>8~25</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_CarrotCocktail</thingDef>
+        <countRange>8~20</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_LuxuryCarrotCocktail</thingDef>
+        <countRange>3~10</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_DealerSpecial</thingDef>
+        <countRange>6~15</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_CarrotCake</thingDef>
+        <countRange>8~20</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_CarrotStew</thingDef>
+        <countRange>15~40</countRange>
+        <price>Normal</price>
+      </li>
+
+      <!-- Weapons — range of tiers -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Weapon_MedPlayingCard</thingDef>
+        <countRange>1~3</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Weapon_RoyalPistol</thingDef>
+        <countRange>1~3</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Weapon_RoyalSMG</thingDef>
+        <countRange>1~3</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Weapon_RoyalAssaultRifle</thingDef>
+        <countRange>1~3</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Weapon_RoyalPlayingCard</thingDef>
+        <countRange>1~3</countRange>
+        <price>Normal</price>
+      </li>
+
+      <!-- Apparel — noble and royal tier -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Apparel_MedCorsetSuit</thingDef>
+        <countRange>1~3</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Apparel_MedMaidDress</thingDef>
+        <countRange>1~3</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Apparel_RoyalSuit</thingDef>
+        <countRange>1~3</countRange>
+        <price>Normal</price>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Apparel_MedSilkStockings</thingDef>
+        <countRange>1~4</countRange>
+        <price>Normal</price>
+      </li>
+
+      <!-- More bunny goods, different every visit: each list below stocks one random piece of it -->
+      <!-- noble and royal bunny wear -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_MedNobleDress</li>
+          <li>BG_Apparel_MedOrnamentalHat</li>
+          <li>BG_Apparel_MedGalaDress</li>
+          <li>BG_Apparel_MedLaceOvercoat</li>
+          <li>BG_Apparel_NobleBunnyEars</li>
+          <li>BG_Apparel_RoyalDress</li>
+          <li>BG_Apparel_RoyalStockings</li>
+          <li>BG_Apparel_RoyalMaidDress</li>
+          <li>BG_Apparel_RoyalSecurityHat</li>
+          <li>BG_Apparel_RoyalBunnyEars</li>
+          <li>BG_Apparel_RoyalGalaDress</li>
+          <li>BG_Apparel_RoyalSheerBolero</li>
+          <li>BG_Apparel_RoyalBulletproofBodysuit</li>
+          <li>BG_Apparel_Bodystocking</li>
+          <li>BG_Apparel_SisterHabit</li>
+          <li>BG_Apparel_SisterVeil</li>
+        </thingDefs>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_MedNobleDress</li>
+          <li>BG_Apparel_MedOrnamentalHat</li>
+          <li>BG_Apparel_MedGalaDress</li>
+          <li>BG_Apparel_MedLaceOvercoat</li>
+          <li>BG_Apparel_NobleBunnyEars</li>
+          <li>BG_Apparel_RoyalDress</li>
+          <li>BG_Apparel_RoyalStockings</li>
+          <li>BG_Apparel_RoyalMaidDress</li>
+          <li>BG_Apparel_RoyalSecurityHat</li>
+          <li>BG_Apparel_RoyalBunnyEars</li>
+          <li>BG_Apparel_RoyalGalaDress</li>
+          <li>BG_Apparel_RoyalSheerBolero</li>
+          <li>BG_Apparel_RoyalBulletproofBodysuit</li>
+          <li>BG_Apparel_Bodystocking</li>
+          <li>BG_Apparel_SisterHabit</li>
+          <li>BG_Apparel_SisterVeil</li>
+        </thingDefs>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_MedNobleDress</li>
+          <li>BG_Apparel_MedOrnamentalHat</li>
+          <li>BG_Apparel_MedGalaDress</li>
+          <li>BG_Apparel_MedLaceOvercoat</li>
+          <li>BG_Apparel_NobleBunnyEars</li>
+          <li>BG_Apparel_RoyalDress</li>
+          <li>BG_Apparel_RoyalStockings</li>
+          <li>BG_Apparel_RoyalMaidDress</li>
+          <li>BG_Apparel_RoyalSecurityHat</li>
+          <li>BG_Apparel_RoyalBunnyEars</li>
+          <li>BG_Apparel_RoyalGalaDress</li>
+          <li>BG_Apparel_RoyalSheerBolero</li>
+          <li>BG_Apparel_RoyalBulletproofBodysuit</li>
+          <li>BG_Apparel_Bodystocking</li>
+          <li>BG_Apparel_SisterHabit</li>
+          <li>BG_Apparel_SisterVeil</li>
+        </thingDefs>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_MedNobleDress</li>
+          <li>BG_Apparel_MedOrnamentalHat</li>
+          <li>BG_Apparel_MedGalaDress</li>
+          <li>BG_Apparel_MedLaceOvercoat</li>
+          <li>BG_Apparel_NobleBunnyEars</li>
+          <li>BG_Apparel_RoyalDress</li>
+          <li>BG_Apparel_RoyalStockings</li>
+          <li>BG_Apparel_RoyalMaidDress</li>
+          <li>BG_Apparel_RoyalSecurityHat</li>
+          <li>BG_Apparel_RoyalBunnyEars</li>
+          <li>BG_Apparel_RoyalGalaDress</li>
+          <li>BG_Apparel_RoyalSheerBolero</li>
+          <li>BG_Apparel_RoyalBulletproofBodysuit</li>
+          <li>BG_Apparel_Bodystocking</li>
+          <li>BG_Apparel_SisterHabit</li>
+          <li>BG_Apparel_SisterVeil</li>
+        </thingDefs>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_MedNobleDress</li>
+          <li>BG_Apparel_MedOrnamentalHat</li>
+          <li>BG_Apparel_MedGalaDress</li>
+          <li>BG_Apparel_MedLaceOvercoat</li>
+          <li>BG_Apparel_NobleBunnyEars</li>
+          <li>BG_Apparel_RoyalDress</li>
+          <li>BG_Apparel_RoyalStockings</li>
+          <li>BG_Apparel_RoyalMaidDress</li>
+          <li>BG_Apparel_RoyalSecurityHat</li>
+          <li>BG_Apparel_RoyalBunnyEars</li>
+          <li>BG_Apparel_RoyalGalaDress</li>
+          <li>BG_Apparel_RoyalSheerBolero</li>
+          <li>BG_Apparel_RoyalBulletproofBodysuit</li>
+          <li>BG_Apparel_Bodystocking</li>
+          <li>BG_Apparel_SisterHabit</li>
+          <li>BG_Apparel_SisterVeil</li>
+        </thingDefs>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_MedNobleDress</li>
+          <li>BG_Apparel_MedOrnamentalHat</li>
+          <li>BG_Apparel_MedGalaDress</li>
+          <li>BG_Apparel_MedLaceOvercoat</li>
+          <li>BG_Apparel_NobleBunnyEars</li>
+          <li>BG_Apparel_RoyalDress</li>
+          <li>BG_Apparel_RoyalStockings</li>
+          <li>BG_Apparel_RoyalMaidDress</li>
+          <li>BG_Apparel_RoyalSecurityHat</li>
+          <li>BG_Apparel_RoyalBunnyEars</li>
+          <li>BG_Apparel_RoyalGalaDress</li>
+          <li>BG_Apparel_RoyalSheerBolero</li>
+          <li>BG_Apparel_RoyalBulletproofBodysuit</li>
+          <li>BG_Apparel_Bodystocking</li>
+          <li>BG_Apparel_SisterHabit</li>
+          <li>BG_Apparel_SisterVeil</li>
+        </thingDefs>
+        <countRange>1~2</countRange>
+      </li>
+      <!-- small things: swimwear, underwear, party ears, stockings -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_Bikini</li>
+          <li>BG_Apparel_Underwear</li>
+          <li>BG_Apparel_FakeBunnyEars</li>
+          <li>BG_Apparel_NeoClothStockings</li>
+          <li>BG_Apparel_NeoEarHood</li>
+        </thingDefs>
+        <countRange>2~4</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_Bikini</li>
+          <li>BG_Apparel_Underwear</li>
+          <li>BG_Apparel_FakeBunnyEars</li>
+          <li>BG_Apparel_NeoClothStockings</li>
+          <li>BG_Apparel_NeoEarHood</li>
+        </thingDefs>
+        <countRange>2~4</countRange>
+      </li>
+      <!-- noble and royal blades and guns -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Weapon_MedCeremonialRapier</li>
+          <li>BG_Weapon_MedCarrotPike</li>
+          <li>BG_Weapon_MedCarrotGreatsword</li>
+          <li>BG_Weapon_MedCarrotWhip</li>
+          <li>BG_Weapon_MedShuriken</li>
+          <li>BG_Weapon_MedCombatKnife</li>
+          <li>BG_Weapon_RoyalShuriken</li>
+          <li>BG_Weapon_RoyalCombatKnife</li>
+          <li>BG_Weapon_RoyalBaton</li>
+          <li>BG_Weapon_RoyalSniperRifle</li>
+          <li>BG_Weapon_RoyalMinigun</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Weapon_MedCeremonialRapier</li>
+          <li>BG_Weapon_MedCarrotPike</li>
+          <li>BG_Weapon_MedCarrotGreatsword</li>
+          <li>BG_Weapon_MedCarrotWhip</li>
+          <li>BG_Weapon_MedShuriken</li>
+          <li>BG_Weapon_MedCombatKnife</li>
+          <li>BG_Weapon_RoyalShuriken</li>
+          <li>BG_Weapon_RoyalCombatKnife</li>
+          <li>BG_Weapon_RoyalBaton</li>
+          <li>BG_Weapon_RoyalSniperRifle</li>
+          <li>BG_Weapon_RoyalMinigun</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Weapon_MedCeremonialRapier</li>
+          <li>BG_Weapon_MedCarrotPike</li>
+          <li>BG_Weapon_MedCarrotGreatsword</li>
+          <li>BG_Weapon_MedCarrotWhip</li>
+          <li>BG_Weapon_MedShuriken</li>
+          <li>BG_Weapon_MedCombatKnife</li>
+          <li>BG_Weapon_RoyalShuriken</li>
+          <li>BG_Weapon_RoyalCombatKnife</li>
+          <li>BG_Weapon_RoyalBaton</li>
+          <li>BG_Weapon_RoyalSniperRifle</li>
+          <li>BG_Weapon_RoyalMinigun</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Weapon_MedCeremonialRapier</li>
+          <li>BG_Weapon_MedCarrotPike</li>
+          <li>BG_Weapon_MedCarrotGreatsword</li>
+          <li>BG_Weapon_MedCarrotWhip</li>
+          <li>BG_Weapon_MedShuriken</li>
+          <li>BG_Weapon_MedCombatKnife</li>
+          <li>BG_Weapon_RoyalShuriken</li>
+          <li>BG_Weapon_RoyalCombatKnife</li>
+          <li>BG_Weapon_RoyalBaton</li>
+          <li>BG_Weapon_RoyalSniperRifle</li>
+          <li>BG_Weapon_RoyalMinigun</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <!-- cheap roulette hacking modules -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Item_HackModuleNeo</li>
+          <li>BG_Item_HackModuleNoble</li>
+        </thingDefs>
+        <countRange>2~4</countRange>
+      </li>
+      <!-- casino decor, ready to place (minified) -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Building_BunnyLantern</li>
+          <li>BG_Building_CasinoFlowerStand</li>
+          <li>BG_Building_ChampagneTower</li>
+          <li>BG_Building_GoldenBunnyStatue</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Building_BunnyLantern</li>
+          <li>BG_Building_CasinoFlowerStand</li>
+          <li>BG_Building_ChampagneTower</li>
+          <li>BG_Building_GoldenBunnyStatue</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_CasinoSnack</thingDef>
+        <countRange>15~40</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_RoastedCarrots</thingDef>
+        <countRange>15~40</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_HighRollerReserve</thingDef>
+        <countRange>2~5</countRange>
+      </li>
+
+      <!-- Union luxury goods (high-tier bunny gear): buying them needs a Union title on the negotiator
+           (UnionLuxury.cs: Wa and Queen - concierge, Angelic - hotelier, Empress - grand hotelier) -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_WaFurisodeDress</li>
+          <li>BG_Apparel_WaKanzashi</li>
+          <li>BG_Apparel_WaKimonoSuit</li>
+          <li>BG_Apparel_WaTabiStockings</li>
+        </thingDefs>
+        <countRange>2~3</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_QueenBodysuit</li>
+          <li>BG_Apparel_QueenBunnyEars</li>
+          <li>BG_Apparel_QueenBunnySuit</li>
+          <li>BG_Apparel_QueenHostDress</li>
+          <li>BG_Apparel_QueenInnerwear</li>
+          <li>BG_Apparel_QueenMaidDress</li>
+          <li>BG_Apparel_QueenStockings</li>
+          <li>BG_Apparel_QueenSwimwear</li>
+          <li>BG_Apparel_QueenTiara</li>
+        </thingDefs>
+        <countRange>2~3</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_QueenBodysuit</li>
+          <li>BG_Apparel_QueenBunnyEars</li>
+          <li>BG_Apparel_QueenBunnySuit</li>
+          <li>BG_Apparel_QueenHostDress</li>
+          <li>BG_Apparel_QueenInnerwear</li>
+          <li>BG_Apparel_QueenMaidDress</li>
+          <li>BG_Apparel_QueenStockings</li>
+          <li>BG_Apparel_QueenSwimwear</li>
+          <li>BG_Apparel_QueenTiara</li>
+        </thingDefs>
+        <countRange>2~3</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Weapon_QueenChargeRifle</li>
+          <li>BG_Weapon_QueenChargeSMG</li>
+          <li>BG_Weapon_QueenCombatKnife</li>
+          <li>BG_Weapon_QueenEnergyBaton</li>
+          <li>BG_Weapon_QueenLaserPistol</li>
+          <li>BG_Weapon_QueenPlayingCard</li>
+          <li>BG_Weapon_QueenRailSniper</li>
+          <li>BG_Weapon_QueenShuriken</li>
+        </thingDefs>
+        <countRange>2~3</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_AngelicBunnyEars</li>
+          <li>BG_Apparel_AngelicDress</li>
+          <li>BG_Apparel_AngelicHalo</li>
+          <li>BG_Apparel_AngelicMaidDress</li>
+          <li>BG_Apparel_AngelicStockings</li>
+          <li>BG_Apparel_AngelicSuit</li>
+        </thingDefs>
+        <countRange>2~3</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_HighQueenBunnyEars</li>
+          <li>BG_Apparel_HighQueenCommandDress</li>
+          <li>BG_Apparel_HighQueenCrown</li>
+          <li>BG_Apparel_HighQueenDress</li>
+          <li>BG_Apparel_HighQueenLeotard</li>
+          <li>BG_Apparel_HighQueenMaidDress</li>
+          <li>BG_Apparel_HighQueenPhaseStockings</li>
+          <li>BG_Apparel_HighQueenPhaseSuit</li>
+          <li>BG_Apparel_HighQueenSingularityBreastplate</li>
+        </thingDefs>
+        <countRange>2~3</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_JiraiSuit</li>
+          <li>BG_Apparel_JiraiDress</li>
+          <li>BG_Apparel_JiraiMaidDress</li>
+        </thingDefs>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Weapon_HighQueenCombatKnife</li>
+          <li>BG_Weapon_HighQueenDisintegratorRifle</li>
+          <li>BG_Weapon_HighQueenHeavyLance</li>
+          <li>BG_Weapon_HighQueenPhaseWhip</li>
+          <li>BG_Weapon_HighQueenPlasmaPistol</li>
+          <li>BG_Weapon_HighQueenPlayingCard</li>
+          <li>BG_Weapon_HighQueenPulseCarbine</li>
+          <li>BG_Weapon_HighQueenShuriken</li>
+        </thingDefs>
+        <countRange>0~1</countRange>
+      </li>
+
+      <!-- Vanilla goods a town keeps in stock (and buys) -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Steel</thingDef>
+        <countRange>400~800</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Plasteel</thingDef>
+        <countRange>80~200</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>ComponentIndustrial</thingDef>
+        <countRange>20~60</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>ComponentSpacer</thingDef>
+        <countRange>1~5</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Cloth</thingDef>
+        <countRange>200~400</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>MedicineIndustrial</thingDef>
+        <countRange>20~50</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Neutroamine</thingDef>
+        <countRange>50~150</countRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Drugs</categoryDef>
+        <thingDefCountRange>2~4</thingDefCountRange>
+        <totalPriceRange>600~1200</totalPriceRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>FoodMeals</categoryDef>
+        <thingDefCountRange>1~2</thingDefCountRange>
+        <countRange>12~40</countRange>
+      </li>
+
+      <!-- Buy-only: ordinary goods of every kind (no stock is generated, so they don't sell these; the categories
+           just let them buy them, like any outlander trader) -->
+      <li Class="StockGenerator_Category">
+        <categoryDef>Foods</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Manufactured</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>ResourcesRaw</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Textiles</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Medicine</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Drugs</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Items</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>BodyParts</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Weapons</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Apparel</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>BuildingsArt</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>BuildingsFurniture</categoryDef>
+        <thingDefCountRange>0~0</thingDefCountRange>
+      </li>
+
+    </stockGenerators>
+  </TraderKindDef>
+
+  <!-- Chip trader: a Casino Union caravan that sells rare goods for casino chips only (ChipTrader.cs).
+       Carries no silver or gold, refuses silver, takes nothing but chips (at face value)
+       and sells its own chips at +25% (StockGenerator_Chips); keeps the change. Comes now and then on its own, or is called through the comms console for
+       1500 silver - though 15% of calls are overheard and chip robbers drop in by transport pod instead. Chips handed over in gift mode
+       raise Casino Union goodwill 1.5x faster than other gifts. -->
+  <TraderKindDef>
+    <defName>BG_Trader_ChipTrader</defName>
+    <label>chip trader</label>
+    <orbital>false</orbital>
+    <requestable>false</requestable>
+    <commonality>0.5</commonality>
+    <stockGenerators>
+      <!-- its own chips for sale, every colour, at 25% over face value (StockGenerator_Chips, ChipTrader.cs) -->
+      <li Class="BunnygirlRace.StockGenerator_Chips">
+        <chips>
+          <BG_Item_ChipWhite>20~40</BG_Item_ChipWhite>
+          <BG_Item_ChipRed>10~20</BG_Item_ChipRed>
+          <BG_Item_ChipGreen>5~10</BG_Item_ChipGreen>
+          <BG_Item_ChipBlack>2~5</BG_Item_ChipBlack>
+          <BG_Item_ChipGold>0~2</BG_Item_ChipGold>
+        </chips>
+      </li>
+      <!-- Union exchange permits: the cage's change-up orders take one each (trade is one of their few sources) -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_ExchangePermit</thingDef>
+        <countRange>2~4</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>MedicineUltratech</thingDef>
+        <countRange>4~10</countRange>
+      </li>
+      <li Class="StockGenerator_Tag">
+        <tradeTag>ExoticMisc</tradeTag>
+        <thingDefCountRange>2~3</thingDefCountRange>
+        <countRange>1~2</countRange>
+        <excludedThingDefs>
+          <li>MedicineUltratech</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">Apparel_DisruptorFlarePack</li>
+        </excludedThingDefs>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>ArchotechEye</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>ArchotechArm</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>ArchotechLeg</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_Tag" MayRequire="Ludeon.RimWorld.Royalty">
+        <tradeTag>PsylinkNeuroformer</tradeTag>
+        <thingDefCountRange>1~1</thingDefCountRange>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_Techprints" MayRequire="Ludeon.RimWorld.Royalty">
+        <countChances>
+          <li>
+            <count>1</count>
+            <chance>0.7</chance>
+          </li>
+          <li>
+            <count>2</count>
+            <chance>0.3</chance>
+          </li>
+        </countChances>
+      </li>
+      <li Class="StockGenerator_SingleDef" MayRequire="Ludeon.RimWorld.Biotech">
+        <thingDef>ArchiteCapsule</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <!-- bunnygirl psytrainers: sold only by the two chip traders (BunnyPsytrainers.cs) -->
+      <li Class="StockGenerator_Tag" MayRequire="Ludeon.RimWorld.Royalty">
+        <tradeTag>BG_BunnyPsytrainer</tradeTag>
+        <thingDefCountRange>1~3</thingDefCountRange>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_HackModuleQueen</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_HackModuleHighQueen</thingDef>
+        <countRange>0~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Weapon_HighQueenPlasmaPistol</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <!-- Bunnygirl rarities, for chips only (a chip deal is no Union luxury sale, so no title is needed;
+           the jirai-kei gear stays a House Matriarch's privilege): one random piece of each list -->
+      <!-- gala dresses -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_RoyalGalaDress</li>
+          <li>BG_Apparel_QueenGalaDress</li>
+          <li>BG_Apparel_WaGalaDress</li>
+          <li>BG_Apparel_AngelicGalaDress</li>
+          <li>BG_Apparel_HighQueenGalaDress</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <!-- sheer coats -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_QueenSheerDuster</li>
+          <li>BG_Apparel_WaSheerHaori</li>
+          <li>BG_Apparel_AngelicSheerCape</li>
+          <li>BG_Apparel_HighQueenLaceMantle</li>
+        </thingDefs>
+        <countRange>0~1</countRange>
+      </li>
+      <!-- ears, tiaras and crowns -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_QueenBunnyEars</li>
+          <li>BG_Apparel_QueenTiara</li>
+          <li>BG_Apparel_AngelicBunnyEars</li>
+          <li>BG_Apparel_AngelicHalo</li>
+          <li>BG_Apparel_HighQueenBunnyEars</li>
+          <li>BG_Apparel_HighQueenCrown</li>
+          <li>BG_Apparel_WaKanzashi</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <!-- queen and empress bunny suits -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_QueenBunnySuit</li>
+          <li>BG_Apparel_QueenBodysuit</li>
+          <li>BG_Apparel_QueenSwimwear</li>
+          <li>BG_Apparel_QueenInnerwear</li>
+          <li>BG_Apparel_QueenSisterHabit</li>
+          <li>BG_Apparel_HighQueenLeotard</li>
+          <li>BG_Apparel_HighQueenPhaseSuit</li>
+          <li>BG_Apparel_HighQueenSisterHabit</li>
+        </thingDefs>
+        <countRange>0~1</countRange>
+      </li>
+      <!-- mechanitor bunny gear -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_RoyalMechEarset</li>
+          <li>BG_Apparel_QueenMechEarset</li>
+          <li>BG_Apparel_HighQueenMechScouter</li>
+          <li>BG_Apparel_HighQueenMechlordLeotard</li>
+        </thingDefs>
+        <countRange>0~1</countRange>
+      </li>
+      <!-- queen and empress weapons -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Weapon_QueenLaserPistol</li>
+          <li>BG_Weapon_QueenChargeSMG</li>
+          <li>BG_Weapon_QueenChargeRifle</li>
+          <li>BG_Weapon_QueenRailSniper</li>
+          <li>BG_Weapon_QueenEnergyBaton</li>
+          <li>BG_Weapon_QueenShuriken</li>
+          <li>BG_Weapon_HighQueenPulseCarbine</li>
+          <li>BG_Weapon_HighQueenPhaseWhip</li>
+          <li>BG_Weapon_HighQueenShuriken</li>
+          <li>BG_Weapon_HighQueenCombatKnife</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <!-- grand casino decor, ready to place (minified) -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Building_ChampagneTower</li>
+          <li>BG_Building_GoldenBunnyStatue</li>
+        </thingDefs>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_HackModuleRoyal</thingDef>
+        <countRange>1~3</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_HighRollerReserve</thingDef>
+        <countRange>3~8</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_LuxuryCarrotCocktail</thingDef>
+        <countRange>4~10</countRange>
+      </li>
+
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>BG_Item_ChipWhite</thingDef>
+      </li>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>BG_Item_ChipRed</thingDef>
+      </li>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>BG_Item_ChipGreen</thingDef>
+      </li>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>BG_Item_ChipBlack</thingDef>
+      </li>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>BG_Item_ChipGold</thingDef>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+
+  <!-- Union tribute collector: buys gold and casino chips for Union honor (Royalty's favor currency, each item's
+       RoyalFavorValue). Comes with Union caravans now and then, or is called from the Casino Union on the comms
+       console (UnionTitles.cs). Its own category so the Empire's tribute collector incident never picks it. -->
+  <TraderKindDef>
+    <defName>BG_Trader_UnionTributeCollector</defName>
+    <label>Union tribute collector</label>
+    <requestable>False</requestable>
+    <commonality>0.4</commonality>
+    <category>BG_UnionTribute</category>
+    <tradeCurrency>Favor</tradeCurrency>
+    <faction>BG_Faction_CasinoUnion</faction>
+    <hideThingsNotWillingToTrade>True</hideThingsNotWillingToTrade>
+    <stockGenerators>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>Gold</thingDef>
+      </li>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>BG_Item_ChipWhite</thingDef>
+      </li>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>BG_Item_ChipRed</thingDef>
+      </li>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>BG_Item_ChipGreen</thingDef>
+      </li>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>BG_Item_ChipBlack</thingDef>
+      </li>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>BG_Item_ChipGold</thingDef>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+
+  <!-- Splinter black-market chip trader: the Splinter Bunny Gang's caravans and dens, once the gang isn't hostile.
+       Trades like the Union chip trader (ChipTrader.cs: casino chips only, keeps the change): bunnygirl psytrainers,
+       drugs, moonshine, street weapons and hot bunny wear. -->
+  <TraderKindDef>
+    <defName>BG_Trader_SplinterChipTrader</defName>
+    <label>black-market chip trader</label>
+    <orbital>false</orbital>
+    <requestable>false</requestable>
+    <commonality>1.0</commonality>
+    <faction>BG_Faction_SplinterGang</faction>
+    <stockGenerators>
+      <!-- its own chips for sale, every colour, at 25% over face value (StockGenerator_Chips, ChipTrader.cs) -->
+      <li Class="BunnygirlRace.StockGenerator_Chips">
+        <chips>
+          <BG_Item_ChipWhite>10~25</BG_Item_ChipWhite>
+          <BG_Item_ChipRed>5~12</BG_Item_ChipRed>
+          <BG_Item_ChipGreen>3~6</BG_Item_ChipGreen>
+          <BG_Item_ChipBlack>1~3</BG_Item_ChipBlack>
+          <BG_Item_ChipGold>0~1</BG_Item_ChipGold>
+        </chips>
+      </li>
+      <!-- Union exchange permits: the cage's change-up orders take one each (trade is one of their few sources) -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_ExchangePermit</thingDef>
+        <countRange>1~3</countRange>
+      </li>
+      <!-- bunnygirl psytrainers: sold only by the two chip traders (BunnyPsytrainers.cs) -->
+      <li Class="StockGenerator_Tag" MayRequire="Ludeon.RimWorld.Royalty">
+        <tradeTag>BG_BunnyPsytrainer</tradeTag>
+        <thingDefCountRange>2~4</thingDefCountRange>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Yayo</thingDef>
+        <countRange>10~30</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_BlowCarrot</thingDef>
+        <countRange>5~15</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>MedicineIndustrial</thingDef>
+        <countRange>5~12</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>ComponentIndustrial</thingDef>
+        <countRange>5~15</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Weapon_RoyalPistol</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Weapon_RoyalSMG</thingDef>
+        <countRange>0~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Weapon_QueenChargeSMG</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_HackModuleRoyal</thingDef>
+        <countRange>0~2</countRange>
+      </li>
+      <!-- the gang's own goods: party drugs and moonshine, street blades and hot bunny wear -->
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_BlueCigarette</thingDef>
+        <countRange>5~15</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_GlazedBlowCarrot</thingDef>
+        <countRange>3~8</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BG_Item_HouseMoonshine</thingDef>
+        <countRange>10~25</countRange>
+      </li>
+      <!-- cheap roulette hacking modules -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Item_HackModuleNeo</li>
+          <li>BG_Item_HackModuleNoble</li>
+        </thingDefs>
+        <countRange>1~3</countRange>
+      </li>
+      <!-- street weapons -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Weapon_NeoShuriken</li>
+          <li>BG_Weapon_NeoCombatKnife</li>
+          <li>BG_Weapon_NeoCarrotDagger</li>
+          <li>BG_Weapon_MedShuriken</li>
+          <li>BG_Weapon_MedCombatKnife</li>
+          <li>BG_Weapon_RoyalShuriken</li>
+          <li>BG_Weapon_RoyalCombatKnife</li>
+          <li>BG_Weapon_RoyalBaton</li>
+        </thingDefs>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Weapon_NeoShuriken</li>
+          <li>BG_Weapon_NeoCombatKnife</li>
+          <li>BG_Weapon_NeoCarrotDagger</li>
+          <li>BG_Weapon_MedShuriken</li>
+          <li>BG_Weapon_MedCombatKnife</li>
+          <li>BG_Weapon_RoyalShuriken</li>
+          <li>BG_Weapon_RoyalCombatKnife</li>
+          <li>BG_Weapon_RoyalBaton</li>
+        </thingDefs>
+        <countRange>1~2</countRange>
+      </li>
+      <!-- hot bunny wear -->
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_RoyalSuit</li>
+          <li>BG_Apparel_RoyalDress</li>
+          <li>BG_Apparel_RoyalStockings</li>
+          <li>BG_Apparel_RoyalMaidDress</li>
+          <li>BG_Apparel_RoyalBunnyEars</li>
+          <li>BG_Apparel_Bodystocking</li>
+          <li>BG_Apparel_NeoLeatherSuit</li>
+          <li>BG_Apparel_NeoLeatherDress</li>
+          <li>BG_Apparel_NeoSheerCardigan</li>
+          <li>BG_Apparel_FakeBunnyEars</li>
+          <li>BG_Apparel_Bikini</li>
+          <li>BG_Apparel_Underwear</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_RoyalSuit</li>
+          <li>BG_Apparel_RoyalDress</li>
+          <li>BG_Apparel_RoyalStockings</li>
+          <li>BG_Apparel_RoyalMaidDress</li>
+          <li>BG_Apparel_RoyalBunnyEars</li>
+          <li>BG_Apparel_Bodystocking</li>
+          <li>BG_Apparel_NeoLeatherSuit</li>
+          <li>BG_Apparel_NeoLeatherDress</li>
+          <li>BG_Apparel_NeoSheerCardigan</li>
+          <li>BG_Apparel_FakeBunnyEars</li>
+          <li>BG_Apparel_Bikini</li>
+          <li>BG_Apparel_Underwear</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>BG_Apparel_RoyalSuit</li>
+          <li>BG_Apparel_RoyalDress</li>
+          <li>BG_Apparel_RoyalStockings</li>
+          <li>BG_Apparel_RoyalMaidDress</li>
+          <li>BG_Apparel_RoyalBunnyEars</li>
+          <li>BG_Apparel_Bodystocking</li>
+          <li>BG_Apparel_NeoLeatherSuit</li>
+          <li>BG_Apparel_NeoLeatherDress</li>
+          <li>BG_Apparel_NeoSheerCardigan</li>
+          <li>BG_Apparel_FakeBunnyEars</li>
+          <li>BG_Apparel_Bikini</li>
+          <li>BG_Apparel_Underwear</li>
+        </thingDefs>
+        <countRange>1~1</countRange>
+      </li>
+
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>BG_Item_ChipWhite</thingDef>
+      </li>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>BG_Item_ChipRed</thingDef>
+      </li>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>BG_Item_ChipGreen</thingDef>
+      </li>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>BG_Item_ChipBlack</thingDef>
+      </li>
+      <li Class="StockGenerator_BuySingleDef">
+        <thingDef>BG_Item_ChipGold</thingDef>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+
+</Defs>

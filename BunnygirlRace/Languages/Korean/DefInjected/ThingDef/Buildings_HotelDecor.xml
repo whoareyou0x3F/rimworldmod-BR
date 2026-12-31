@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BG_Building_BunnyLantern.label>바니 랜턴</BG_Building_BunnyLantern.label>
+  <BG_Building_BunnyLantern.description>갓 위에 토끼 귀 실루엣을 얹은 놋쇠 스탠드 랜턴. 호텔 복도를 은은하고 따뜻하게 밝혀 주며, 2성급 이상의 숙소로 인정받기 위한 기본 조명이다.</BG_Building_BunnyLantern.description>
+  <BG_Building_CasinoFlowerStand.label>카지노 꽃 장식대</BG_Building_CasinoFlowerStand.label>
+  <BG_Building_CasinoFlowerStand.description>카지노의 상징색에 맞춘 생화를 풍성하게 꽂아 올린 화환 스탠드. 3성급 이상의 호텔 로비에 품격을 더해 주는 필수 장식이다.</BG_Building_CasinoFlowerStand.description>
+  <BG_Building_ChampagneTower.label>샴페인 타워</BG_Building_ChampagneTower.label>
+  <BG_Building_ChampagneTower.description>차갑게 식힌 샴페인이 끝없이 흘러넘치는 크리스털 잔의 피라미드. 4성급 이상의 카지노 리조트 파티를 상징하는 화려한 주역이다.</BG_Building_ChampagneTower.description>
+  <BG_Building_GoldenBunnyStatue.label>황금 바니 조각상</BG_Building_GoldenBunnyStatue.label>
+  <BG_Building_GoldenBunnyStatue.description>왕관을 쓴 바니걸을 실물 크기로 주조해 낸 눈부신 황금 조각상. 부와 사치의 결정체로, 5성급 그랜드 호텔을 자처하는 하우스라면 반드시 홀에 모셔 두는 상징물이다.</BG_Building_GoldenBunnyStatue.description>
+  <BG_Building_GloryOfTheGrandCasino.label>그랜드 카지노의 영광</BG_Building_GloryOfTheGrandCasino.label>
+  <BG_Building_GloryOfTheGrandCasino.description>한때 그랜드 카지노의 돔 위에 서 있던 거대한 황금 조각상. 왕관을 쓴 바니걸이 쏟아지는 황금 칩 위로 두 팔을 들고 있다. 유니온은 궁전을 되찾은 하우스에 이 조각상을 수여한다. 정착민들에게는 모두가 함께 이룬 일을 기억하게 하는 자랑거리다.</BG_Building_GloryOfTheGrandCasino.description>
+</LanguageData>

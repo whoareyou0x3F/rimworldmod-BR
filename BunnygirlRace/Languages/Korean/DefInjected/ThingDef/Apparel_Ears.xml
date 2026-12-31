@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_FakeBunnyEars.label>가짜 바니 귀</BG_Apparel_FakeBunnyEars.label>
+  <BG_Apparel_FakeBunnyEars.description>늘어진 토끼 귀를 단 값싼 플라스틱 머리띠. 누구나 쓸 수 있지만 방호력은 없다. 카지노 관광객이 즐겨 쓰고, 진짜 바니걸들도 귀엽게 여긴다.</BG_Apparel_FakeBunnyEars.description>
+
+  <BG_Apparel_NobleBunnyEars.label>노블 바니 귀</BG_Apparel_NobleBunnyEars.label>
+  <BG_Apparel_RoyalBunnyEars.label>로얄 바니 귀</BG_Apparel_RoyalBunnyEars.label>
+  <BG_Apparel_QueenBunnyEars.label>퀸 바니 귀</BG_Apparel_QueenBunnyEars.label>
+  <BG_Apparel_HighQueenBunnyEars.label>엠프레스 바니 귀</BG_Apparel_HighQueenBunnyEars.label>
+
+  <BG_Apparel_NobleBunnyEars.description>테두리에 정교한 자수를 놓은 새틴 바니 귀 머리띠. 노블 카지노 하우스의 전통을 보여주는 기본 장신구다.</BG_Apparel_NobleBunnyEars.description>
+  <BG_Apparel_RoyalBunnyEars.description>미니어처 카지노 칩 장식을 단 고광택 바니 귀 머리띠. 메인 카지노 플로어의 정갈한 제복을 완성하는 마지막 한 조각이다.</BG_Apparel_RoyalBunnyEars.description>
+  <BG_Apparel_QueenBunnyEars.description>라운지 조명을 받아 반짝이는 크리스털 라인스톤을 일렬로 세팅한 새틴 바니 귀 머리띠. 가볍고 화려하면서도 VIP 플로어의 돌발 상황에 대비한 최소한의 방호력을 갖췄다.</BG_Apparel_QueenBunnyEars.description>
+  <BG_Apparel_HighQueenBunnyEars.description>정교한 필리그리 금속 세공과 다면 보석으로 꾸민 바니 귀 머리띠. 안감의 엘텍스 실이 고요한 정신 공명을 일으키며, 착용자가 엠프레스의 직속 측근임을 드러낸다.</BG_Apparel_HighQueenBunnyEars.description>
+
+</LanguageData>

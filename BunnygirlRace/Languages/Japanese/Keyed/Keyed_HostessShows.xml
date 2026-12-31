@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Settings_Shows>ホステスの芸</BG_Settings_Shows>
+  <BG_Settings_ShowsTip>ホステスと客のやり取りを実際の動きで見せます。グラスを滑らせる、乾杯、カードマジック、シャンパンタワーなど。オフにすると、以前のように静かに過ごすだけになります。</BG_Settings_ShowsTip>
+  <BG_Show_TipText>チップ シルバー+{0}</BG_Show_TipText>
+  <BG_Show_DrinkSlide_Hostess>{0}へグラスを滑らせている。</BG_Show_DrinkSlide_Hostess>
+  <BG_Show_DrinkSlide_Guest>{0}が滑らせたグラスを待っている。</BG_Show_DrinkSlide_Guest>
+  <BG_Show_Toast_Hostess>{0}と乾杯している。</BG_Show_Toast_Hostess>
+  <BG_Show_Toast_Guest>{0}と乾杯している。</BG_Show_Toast_Guest>
+  <BG_Show_SayAah_Hostess>{0}にキャロットケーキを食べさせている。</BG_Show_SayAah_Hostess>
+  <BG_Show_SayAah_Guest>{0}にキャロットケーキを食べさせてもらっている。</BG_Show_SayAah_Guest>
+  <BG_Show_MoeSpell_Hostess>{0}の飲み物においしくなる魔法をかけている。</BG_Show_MoeSpell_Hostess>
+  <BG_Show_MoeSpell_Guest>{0}が飲み物に魔法をかけるのを見ている。</BG_Show_MoeSpell_Guest>
+  <BG_Show_CardTrick_Hostess>{0}にカードマジックを見せている。</BG_Show_CardTrick_Hostess>
+  <BG_Show_CardTrick_Guest>{0}のカードマジックをじっと見ている。</BG_Show_CardTrick_Guest>
+  <BG_Show_LuckyChip_Hostess>{0}に幸運のチップの手品を見せている。</BG_Show_LuckyChip_Hostess>
+  <BG_Show_LuckyChip_Guest>{0}の手のチップを目で追っている。</BG_Show_LuckyChip_Guest>
+  <BG_Show_ChampagneTower_Hostess>{0}のためにシャンパンタワーを積んでいる。</BG_Show_ChampagneTower_Hostess>
+  <BG_Show_ChampagneTower_Guest>{0}がシャンパンタワーを積むのを見ている。</BG_Show_ChampagneTower_Guest>
+  <BG_Show_BunnyDance_Hostess>{0}のために踊っている。</BG_Show_BunnyDance_Hostess>
+  <BG_Show_BunnyDance_Guest>{0}の踊りを見ている。</BG_Show_BunnyDance_Guest>
+  <BG_Show_Tip_Hostess>{0}からチップを受け取っている。</BG_Show_Tip_Hostess>
+  <BG_Show_Tip_Guest>{0}にチップを渡している。</BG_Show_Tip_Guest>
+  <BG_Show_Proposal_Hostess>{0}のプロポーズをやさしく断っている。</BG_Show_Proposal_Hostess>
+  <BG_Show_Proposal_Guest>ニンジンの花束を手に{0}へプロポーズしている。</BG_Show_Proposal_Guest>
+
+</LanguageData>

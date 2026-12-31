@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_MedCorsetSuit.label>노블 바니 코르셋 수트</BG_Apparel_MedCorsetSuit.label>
+  <BG_Apparel_MedCorsetSuit.description>보닝 라인이 드러나는 코르셋 레오타드에 레이스 네크라인과 턱시도 칼라를 더했다. 고풍스러운 노블 카지노 하우스를 대표하는 정장 제복이다.</BG_Apparel_MedCorsetSuit.description>
+
+  <BG_Apparel_MedNobleDress.label>노블 바니 드레스</BG_Apparel_MedNobleDress.label>
+  <BG_Apparel_MedNobleDress.description>자수 패널과 겹겹의 레이스 스커트를 더한 코르셋 보디스 형태의 귀족풍 볼가운 레오타드. 자수 사이에 엮인 엘텍스 실이 은은한 정신 공명을 일으켜, 카지노 하우스의 고위 인사들이 즐겨 찾는다.</BG_Apparel_MedNobleDress.description>
+
+  <BG_Apparel_MedMaidDress.label>노블 바니 메이드 드레스</BG_Apparel_MedMaidDress.label>
+  <BG_Apparel_MedMaidDress.description>오프숄더 퍼프 소매와 러플 밑단, 프릴 앞치마를 갖추고 복슬복슬한 꼬리가 나오도록 뒤트임을 낸 클래식 메이드 드레스. 노블 카지노의 시중 및 홀 서비스를 담당하는 직원들이 입는다.</BG_Apparel_MedMaidDress.description>
+
+  <BG_Apparel_MedSilkStockings.label>노블 바니 실크 스타킹</BG_Apparel_MedSilkStockings.label>
+  <BG_Apparel_MedSilkStockings.description>상단 밴드에 세밀한 자수를 놓은 고급 실크 오버니 스타킹. 노블 카지노 하우스에서 신분을 나타내는 은은한 표식이다.</BG_Apparel_MedSilkStockings.description>
+
+  <BG_Apparel_MedOrnamentalHat.label>노블 바니 장식 모자</BG_Apparel_MedOrnamentalHat.label>
+  <BG_Apparel_MedOrnamentalHat.description>짧은 베일과 브로치, 깃털로 장식한 아담한 귀족풍 모자. 바니 귀를 눌리지 않고 양 귀 사이에 사뿐히 얹히도록 디자인되었다.</BG_Apparel_MedOrnamentalHat.description>
+
+  <BG_Apparel_MedGalaDress.label>노블 바니 갈라 드레스</BG_Apparel_MedGalaDress.label>
+  <BG_Apparel_MedGalaDress.description>레이스와 자수로 꾸민 코르셋 보디스에, 한쪽은 발목까지 흐르고 다른 쪽은 허벅지 위까지 트인 비대칭 스커트를 매치한 귀족풍 이브닝 갈라 드레스. 전투용으로는 적합하지 않으나 외교와 거래에서 기품 있는 존재감을 발휘하며, 사상 지도자의 역할 의상으로 입을 수 있다.</BG_Apparel_MedGalaDress.description>
+
+  <BG_Apparel_MedLaceOvercoat.label>노블 레이스 오버코트</BG_Apparel_MedLaceOvercoat.label>
+  <BG_Apparel_MedLaceOvercoat.description>수놓은 레이스 자락이 발목까지 길게 늘어지는 앞트임 시스루 오버코트. 노블 바니 의상이 고스란히 비칠 만큼 섬세하지만 야외의 한기와 햇볕을 막아 주며, 살롱을 이끄는 노련한 호스티스의 우아함을 더해 준다.</BG_Apparel_MedLaceOvercoat.description>
+
+</LanguageData>

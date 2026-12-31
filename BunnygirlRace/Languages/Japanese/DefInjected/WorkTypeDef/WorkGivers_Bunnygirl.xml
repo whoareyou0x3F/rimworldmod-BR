@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Gambling.labelShort>ギャンブル</BG_Gambling.labelShort>
+  <BG_Gambling.pawnLabel>ギャンブラー</BG_Gambling.pawnLabel>
+  <BG_Gambling.gerundLabel>ギャンブル</BG_Gambling.gerundLabel>
+  <BG_Gambling.description>ルーレットやカードテーブルでコロニーのカジノチップを賭け、利益を狙います。高い社交スキルがあれば、カードゲームでハウスに対して優位に立てます。</BG_Gambling.description>
+  <BG_Gambling.verb>ギャンブル</BG_Gambling.verb>
+
+</LanguageData>

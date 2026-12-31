@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Horse racing meet: the Casino Union holds races at a nearby tile for a few days.
+       Caravans that visit bet casino chips on the races (Source/BunnygirlRaceMod/HorseRacing.cs). -->
+  <QuestScriptDef>
+    <defName>BG_Quest_HorseRacing</defName>
+    <rootSelectionWeight>0.5</rootSelectionWeight>
+    <rootMinPoints>0</rootMinPoints>
+    <autoAccept>true</autoAccept>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->The [cup]</li>
+        <li>questName->[faction_name] [cup]</li>
+        <li>cup->Golden Carrot Cup</li>
+        <li>cup->Rimward Derby</li>
+        <li>cup->High Roller Stakes</li>
+        <li>cup->Bunny Handicap</li>
+        <li>cup->Jackpot Sprint</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription-&gt;[faction_name] has raised the pennants for a turf meet not far from [map_definite], and our house has a standing invitation.\n\nSend a caravan loaded with casino chips to the betting windows. Eight runners line the gate each race with posted odds, and the bookmakers take action up to 50,000 silver in chips per heat. Back the right long shot and you can walk away with forty times your stake; chase a cold streak and the caravan comes home with empty saddlebags. A sharp handler with an eye for animals will read the paddock form far better.\n\nThe card runs eight races before the bugle sounds and the track packs up.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <root Class="QuestNode_Sequence">
+      <nodes>
+        <li Class="QuestNode_Set">
+          <name>siteDistRange</name>
+          <value>3~10</value>
+        </li>
+
+        <li Class="QuestNode_GetMap" />
+
+        <li Class="BunnygirlRace.QuestNode_BG_GetCasinoUnion">
+          <storeAs>faction</storeAs>
+        </li>
+
+        <li Class="QuestNode_QuestUnique">
+          <tag>BG_HorseRacing</tag>
+        </li>
+
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>tile</storeAs>
+          <selectLandmarkChance>0</selectLandmarkChance>
+        </li>
+
+        <li Class="QuestNode_GenerateWorldObject">
+          <def>BG_HorseTrack</def>
+          <tile>$tile</tile>
+          <faction>$faction</faction>
+          <storeAs>track</storeAs>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$track</worldObjects>
+          <tile>$tile</tile>
+        </li>
+
+        <li Class="QuestNode_WorldObjectTimeout">
+          <worldObject>$track</worldObject>
+          <isQuestTimeout>true</isQuestTimeout>
+          <delayTicks>$(randInt(6,10)*60000)</delayTicks>
+          <node Class="QuestNode_Sequence">
+            <nodes>
+              <li Class="QuestNode_Letter">
+                <label TKey="LetterLabelMeetOver">Races over: [resolvedQuestName]</label>
+                <text TKey="LetterTextMeetOver">The final bugle has sounded for the [resolvedQuestName], and the bookmakers have packed up the rails.</text>
+              </li>
+              <li Class="QuestNode_End" />
+            </nodes>
+          </node>
+        </li>
+
+        <li Class="QuestNode_End">
+          <inSignal>track.Resolved</inSignal>
+          <outcome>Success</outcome>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+</Defs>

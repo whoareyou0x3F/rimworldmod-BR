@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Pawn_RogueDealer.label>叛逃荷官</BG_Pawn_RogueDealer.label>
+  <BG_Pawn_LoanEnforcer.label>讨债打手</BG_Pawn_LoanEnforcer.label>
+  <BG_Pawn_GangGuard.label>帮派保安</BG_Pawn_GangGuard.label>
+  <BG_Pawn_Moonshiner.label>赌场私酿师</BG_Pawn_Moonshiner.label>
+  <BG_Pawn_SplinterBoss.label>斯普林特兔帮帮主</BG_Pawn_SplinterBoss.label>
+  <BG_Pawn_SplinterFence.label>斯普林特销赃人</BG_Pawn_SplinterFence.label>
+
+</LanguageData>

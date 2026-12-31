@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Every bunnygirl apparel item (Patches/BG_ApparelCategory.xml), so it shows up in storage and bill filters. -->
+  <ThingCategoryDef>
+    <defName>BG_ApparelBunnygirl</defName>
+    <label>bunnygirl apparel</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+
+</Defs>

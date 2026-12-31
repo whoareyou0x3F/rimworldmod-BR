@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_ChipExchanger.label>籌碼兌換機</BG_Building_ChipExchanger.label>
+  <BG_Building_ChipExchanger.description>設有鐵欄的賭場兌換窗口。可用白銀按面值購買白、紅、綠籌碼，也可將籌碼兌回白銀，莊家收取面值70%的手續費。兌換成較小面額不收手續費；每次兌換成較大面額，都需消耗一張聯盟兌換許可證。</BG_Building_ChipExchanger.description>
+
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_JiraiSuit.label>지뢰계 바니 수트</BG_Apparel_JiraiSuit.label>
+  <BG_Apparel_JiraiSuit.description>분홍색 프릴 뷔스티에와 레이스 초커, 검은 하이웨이스트 하의로 이루어진 지뢰계 바니 의상. 초경조직급 안감이 엠프레스 전투 레오타드만큼 몸을 보호하고 불안한 마음도 달래 준다. 일반 시장에는 나오지 않으며 특별 보상이나 유니온의 비공개 거래로만 얻을 수 있다.</BG_Apparel_JiraiSuit.description>
+
+  <BG_Apparel_JiraiDress.label>지뢰계 바니 드레스</BG_Apparel_JiraiDress.label>
+  <BG_Apparel_JiraiDress.description>리본과 하트 장식이 달린 분홍 오프숄더 블라우스에 검은 하이웨이스트 치마를 맞춘 옷. 초경조직급 방호력과 사교적 존재감은 엠프레스 드레스에 뒤지지 않는다. 기분을 북돋고 멘헤라에게 특히 안정감을 준다. 희귀 보상과 유니온의 비공개 거래로만 얻을 수 있다.</BG_Apparel_JiraiDress.description>
+
+  <BG_Apparel_JiraiMaidDress.label>지뢰계 바니 메이드 드레스</BG_Apparel_JiraiMaidDress.label>
+  <BG_Apparel_JiraiMaidDress.description>분홍 프릴 상의와 하트 주머니가 달린 레이스 앞치마, 단정한 검은 치마를 맞춘 지뢰계 메이드복. 방호력과 가사 작업 효율은 초경조직 엠프레스 메이드 드레스에 맞먹는다. 기분을 좋게 하고 멘헤라에게 안정감을 준다. 희귀 보상과 유니온의 비공개 거래로만 얻을 수 있다.</BG_Apparel_JiraiMaidDress.description>
+
+</LanguageData>

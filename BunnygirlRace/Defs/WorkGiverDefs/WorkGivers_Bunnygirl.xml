@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Without these, colonists never take bills at the mod's work tables. -->
+
+  <!-- Gambling is its own work type, so the player chooses who plays with the colony's chips. -->
+  <WorkTypeDef>
+    <defName>BG_Gambling</defName>
+    <labelShort>gamble</labelShort>
+    <pawnLabel>gambler</pawnLabel>
+    <gerundLabel>gambling</gerundLabel>
+    <description>Wager the colony's casino chips at roulette wheels and card tables to turn a profit. A sharp Social skill gives card players an edge over the house.</description>
+    <verb>Gamble</verb>
+    <naturalPriority>250</naturalPriority>
+    <relevantSkills>
+      <li>Social</li>
+    </relevantSkills>
+    <alwaysStartActive>false</alwaysStartActive>
+  </WorkTypeDef>
+
+  <!-- Roulettes and card table: chip bets. -->
+  <WorkGiverDef>
+    <defName>BG_DoBillsGamble</defName>
+    <label>gamble at casino tables</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>BG_Gambling</workType>
+    <priorityInType>50</priorityInType>
+    <fixedBillGiverDefs>
+      <li>BG_Building_Roulette</li>
+      <li>BG_Building_NobleRoulette</li>
+      <li>BG_Building_RoyalRoulette</li>
+      <li>BG_Building_QueenRoulette</li>
+      <li>BG_Building_CardTable</li>
+    </fixedBillGiverDefs>
+    <verb>gamble at</verb>
+    <gerund>gambling at</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+
+  <!-- Gamblers fit a hacking module into a roulette whose charges are running out (Hacking.cs). -->
+  <WorkGiverDef>
+    <defName>BG_InstallHackModule</defName>
+    <label>fit hacking modules</label>
+    <giverClass>BunnygirlRace.WorkGiver_InstallHackModule</giverClass>
+    <workType>BG_Gambling</workType>
+    <priorityInType>60</priorityInType>
+    <verb>fit a hacking module into</verb>
+    <gerund>fitting a hacking module into</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+
+  <!-- The same job under Basic, so non-gamblers fit modules too. -->
+  <WorkGiverDef>
+    <defName>BG_InstallHackModuleBasic</defName>
+    <label>fit hacking modules</label>
+    <giverClass>BunnygirlRace.WorkGiver_InstallHackModule</giverClass>
+    <workType>BasicWorker</workType>
+    <priorityInType>60</priorityInType>
+    <verb>fit a hacking module into</verb>
+    <gerund>fitting a hacking module into</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+
+  <JobDef>
+    <defName>BG_Job_InstallHackModule</defName>
+    <driverClass>BunnygirlRace.JobDriver_InstallHackModule</driverClass>
+    <reportString>fitting a hacking module into TargetA.</reportString>
+  </JobDef>
+
+  <!-- Chip exchanger: buying and cashing out chips. -->
+  <WorkGiverDef>
+    <defName>BG_DoBillsChipExchange</defName>
+    <label>exchange casino chips</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Crafting</workType>
+    <priorityInType>60</priorityInType>
+    <fixedBillGiverDefs>
+      <li>BG_Building_ChipExchanger</li>
+    </fixedBillGiverDefs>
+    <verb>exchange chips at</verb>
+    <gerund>exchanging chips at</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+
+  <!-- The chip mint's bills (Recipes_ChipMint.xml): a crafting job like the smithy's. -->
+  <WorkGiverDef>
+    <defName>BG_DoBillsChipMint</defName>
+    <label>mint casino chips</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Crafting</workType>
+    <priorityInType>59</priorityInType>
+    <fixedBillGiverDefs>
+      <li>BG_Building_ChipMint</li>
+    </fixedBillGiverDefs>
+    <verb>mint chips at</verb>
+    <gerund>minting chips at</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+
+  <!-- Prize counters: every bunny weapon and outfit, ordered. Hauling - placing an order is carrying the materials over. -->
+  <WorkGiverDef>
+    <defName>BG_DoBillsPrizeCounter</defName>
+    <label>place orders at the prize counter</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Hauling</workType>
+    <priorityInType>20</priorityInType>
+    <fixedBillGiverDefs>
+      <li>BG_Building_PrizeCounter</li>
+    </fixedBillGiverDefs>
+    <verb>place an order at</verb>
+    <gerund>placing an order at</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+
+</Defs>

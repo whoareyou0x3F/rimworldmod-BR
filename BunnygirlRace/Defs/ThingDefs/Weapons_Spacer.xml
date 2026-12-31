@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== SPACER: queen 바니 WEAPONS ===== -->
+  <!-- Ranged: BG_Research_QueenFirearms. Melee: BG_Research_QueenMelee. -->
+  <!-- All crafted at the prize counter with black chips. -->
+
+  <ThingDef ParentName="BaseGun">
+    <defName>BG_Weapon_QueenLaserPistol</defName>
+    <label>queen bunny laser pistol</label>
+    <description>A pearl-cased laser sidearm curved to fit neatly inside an evening clutch or thigh garter. Favored by VIP floor operatives, it fires a silent, pinpoint beam that cauterizes the wound before the target even hits the carpet.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/QueenLaserPistol</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Revolver</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.82</AccuracyTouch>
+      <AccuracyShort>0.77</AccuracyShort>
+      <AccuracyMedium>0.58</AccuracyMedium>
+      <AccuracyLong>0.42</AccuracyLong>
+      <WorkToMake>30000</WorkToMake>
+      <Mass>0.7</Mass>
+      <MarketValue>1900</MarketValue>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Plasteel>50</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_QueenFirearms</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BG_QueenRanged</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_ChargeRifle</defaultProjectile>
+        <warmupTime>0.3</warmupTime>
+        <range>28</range>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>grip</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>9</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseGun">
+    <defName>BG_Weapon_QueenChargeSMG</defName>
+    <label>queen bunny charge SMG</label>
+    <description>A compact pulse-charged submachine gun carried by the House Queen's close-protection details. Short enough to swing inside a limousine or private elevator, its rapid salvo of volatile charge bolts chews through personal shields and flak plate.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/QueenChargeSMG</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.42</AccuracyMedium>
+      <AccuracyLong>0.25</AccuracyLong>
+      <WorkToMake>38000</WorkToMake>
+      <Mass>2.8</Mass>
+      <MarketValue>1900</MarketValue>
+      <RangedWeapon_Cooldown>1.4</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Plasteel>50</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_QueenFirearms</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BG_QueenRanged</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>BG_Bullet_QueenChargeSMG</defaultProjectile>
+        <warmupTime>0.7</warmupTime>
+        <range>25</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>9</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseGun">
+    <defName>BG_Weapon_QueenChargeRifle</defName>
+    <label>queen bunny charge rifle</label>
+    <description>Cased in white polymer and gold trim, this charge-pack service rifle is the standard arm of the Casino Union's elite vault guards. Well-balanced and forgiving in sustained firefights, it punches hard at any engagement distance.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/QueenChargeRifle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.58</AccuracyTouch>
+      <AccuracyShort>0.68</AccuracyShort>
+      <AccuracyMedium>0.60</AccuracyMedium>
+      <AccuracyLong>0.50</AccuracyLong>
+      <WorkToMake>44000</WorkToMake>
+      <Mass>3.8</Mass>
+      <MarketValue>2100</MarketValue>
+      <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Plasteel>50</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_QueenFirearms</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BG_QueenRanged</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_ChargeRifle</defaultProjectile>
+        <warmupTime>1</warmupTime>
+        <range>31</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>9</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseGun">
+    <defName>BG_Weapon_QueenRailSniper</defName>
+    <label>queen bunny rail sniper</label>
+    <description>A magnetic-accelerator sniper rifle built for the Casino Union's rooftop overwatch. Its capacitor whine is barely audible before a hypervelocity slug punches through barricades and armor to end a standoff in a single heartbeat.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/QueenRailSniper</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.50</AccuracyTouch>
+      <AccuracyShort>0.72</AccuracyShort>
+      <AccuracyMedium>0.90</AccuracyMedium>
+      <AccuracyLong>0.92</AccuracyLong>
+      <WorkToMake>52000</WorkToMake>
+      <Mass>6.0</Mass>
+      <MarketValue>2300</MarketValue>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Plasteel>50</Plasteel>
+      <ComponentSpacer>4</ComponentSpacer>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_QueenFirearms</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BG_QueenRanged</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>BG_Bullet_QueenRail</defaultProjectile>
+        <warmupTime>3</warmupTime>
+        <range>49</range>
+        <soundCast>Shot_BoltActionRifle</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>9</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <!-- Melee: BG_Research_QueenMelee -->
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_QueenEnergyBaton</defName>
+    <label>queen bunny energy baton</label>
+    <description>A gold-collared shock baton whose capacitive tip crackles with blue-white arcs. Penthouse security uses it to drop belligerent VIPs onto the plush rug in a single tap—mostly intact, provided their hearts can take the voltage.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/QueenEnergyBaton</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <smeltable>false</smeltable>
+    <statBases>
+      <WorkToMake>25000</WorkToMake>
+      <Mass>1.0</Mass>
+      <MarketValue>1600</MarketValue>
+    </statBases>
+    <costList>
+      <Plasteel>20</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_QueenMelee</researchPrerequisite>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>14</power>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+      <li>
+        <label>tip</label>
+        <capacities><li>Blunt</li><li>Stab</li></capacities>
+        <power>18</power>
+        <cooldownTime>1.6</cooldownTime>
+        <chanceFactor>1.5</chanceFactor>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_QueenMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <!-- Eltex playing card — spacer tier, prize counter -->
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>BG_Weapon_QueenPlayingCard</defName>
+    <label>queen bunny playing card</label>
+    <description>Monomolecular polymer cards laminated around a core of eltex crystal. They shimmer with a faint violet aura in the dealer's fingers and whistle through the air fast enough to punch neat slots through light armor. The house always wins.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/QueenPlayingCard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Revolver</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.80</AccuracyTouch>
+      <AccuracyShort>0.72</AccuracyShort>
+      <AccuracyMedium>0.50</AccuracyMedium>
+      <AccuracyLong>0.33</AccuracyLong>
+      <WorkToMake>35000</WorkToMake>
+      <Mass>0.2</Mass>
+      <MarketValue>1400</MarketValue>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Plasteel>18</Plasteel>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_QueenEltex</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BG_QueenRanged</li>
+      <li>BG_QueenCard</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>BG_Projectile_CardQueen</defaultProjectile>
+        <warmupTime>0.4</warmupTime>
+        <range>28</range>
+        <soundCast>Interact_BeatFire</soundCast>
+        <muzzleFlashScale>3</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>edge</label>
+        <capacities><li>Cut</li></capacities>
+        <power>9</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <!-- queen charge SMG: a lighter charge shot than the charge rifle's -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>BG_Bullet_QueenChargeSMG</defName>
+    <label>charge shot</label>
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <armorPenetrationBase>0.35</armorPenetrationBase>
+      <speed>70</speed>
+    </projectile>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <!-- queen rail sniper: a heavier, faster slug than the vanilla sniper rifle's -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>BG_Bullet_QueenRail</defName>
+    <label>rail slug</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>34</damageAmountBase>
+      <armorPenetrationBase>0.5</armorPenetrationBase>
+      <speed>120</speed>
+    </projectile>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+</Defs>

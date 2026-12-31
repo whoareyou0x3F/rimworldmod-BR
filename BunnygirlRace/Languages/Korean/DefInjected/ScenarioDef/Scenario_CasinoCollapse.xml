@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Scenario_CasinoCollapse.label>하우스 룰</BG_Scenario_CasinoCollapse.label>
+  <BG_Scenario_CasinoCollapse.description>수십 년간 변방계에서 가장 화려한 네온사인을 밝혔던 바니걸 카지노 유니온이 하룻밤 사이에 무너져 내렸습니다. 금고는 바닥났고, 제국은 순식간에 공중분해되었습니다. 바니걸 생존자 세 명은 직원용 비밀 통로를 통해 목숨만 겨우 건져 탈출했습니다.\n\n이제 그들은 빼돌린 은 한 자루와 잔해 속에서 건져 올린 룰렛 휠 하나, 그리고 단 하나의 철칙을 품고 미지의 변방계에 내려앉습니다. '하우스는 언제나 이긴다.'\n\n잿더미 위에서 새로운 카지노 제국을 세우십시오.</BG_Scenario_CasinoCollapse.description>
+
+  <BG_Scenario_CasinoCollapse.scenario.name>하우스 룰</BG_Scenario_CasinoCollapse.scenario.name>
+  <BG_Scenario_CasinoCollapse.scenario.summary>바니걸 생존자 세 명이 무너진 카지노 제국을 바닥부터 다시 일으켜 세웁니다. 산업 시대 시작.</BG_Scenario_CasinoCollapse.scenario.summary>
+  <BG_Scenario_CasinoCollapse.scenario.description>수십 년간 변방계에서 가장 화려한 네온사인을 밝혔던 바니걸 카지노 유니온이 하룻밤 사이에 무너져 내렸습니다. 금고는 바닥났고, 제국은 순식간에 공중분해되었습니다. 바니걸 생존자 세 명은 직원용 비밀 통로를 통해 목숨만 겨우 건져 탈출했습니다.\n\n이제 그들은 빼돌린 은 한 자루와 잔해 속에서 건져 올린 룰렛 휠 하나, 그리고 단 하나의 철칙을 품고 미지의 변방계에 내려앉습니다. '하우스는 언제나 이긴다.'\n\n잿더미 위에서 새로운 카지노 제국을 세우십시오.</BG_Scenario_CasinoCollapse.scenario.description>
+  <BG_Scenario_CasinoCollapse.scenario.parts.GameStartDialog.text>공지는 룰렛 바퀴가 채 멈추기도 전에 떨어졌습니다.\n\n아무런 예고도 없이, 변방계에서 가장 화려한 엔터테인먼트 신디케이트였던 바니걸 카지노 기업이 전면 파산을 선언했습니다. 보안 인가는 말소되었고, 게임이 한창이던 계좌는 그 자리에서 동결되었으며, 모든 그랜드 카지노의 샹들리에가 일제히 꺼졌습니다.\n\n채권자들의 용병대가 로비를 들이치기 전에 탈출 포드에 올라탄 것은 여러분 셋뿐입니다. 이곳에서 옛 직함 따위는 아무 소용이 없습니다. 믿을 것은 배짱과 운, 그리고 입고 있는 바니복뿐입니다.\n\n여러분은 룰렛 휠 하나와 묵직한 은 자루, 그리고 반드시 갚아야 할 원한을 안고 땅에 내려앉았습니다.\n\n하우스는 언제나 이깁니다. 이제 새 하우스의 문을 열 시간입니다.</BG_Scenario_CasinoCollapse.scenario.parts.GameStartDialog.text>
+
+</LanguageData>

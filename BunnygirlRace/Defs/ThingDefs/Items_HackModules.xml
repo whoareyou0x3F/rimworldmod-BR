@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== HACKING MODULES — fitted into roulettes to rig the odds (Hacking.cs) ===== -->
+  <!-- tier 0..4. A module fits a roulette of its tier or lower (roulette 0, noble 1, royal 2, queen 3) and rigs 20 spins;
+       gold chip bets on the queen roulette need tier 4. Goods that cost chips sell for less than the exchanger pays for the
+       chips (SellPriceFactor), so they are no way round its fee; tools/balance/patcher.py checks this. Made at the prize counter after the roulette hacking research. -->
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>BG_Item_HackModuleNeo</defName>
+    <label>rigged ball kit</label>
+    <description>A palm-sized cheat kit consisting of a lead-weighted ivory ball and thin brass shims for the wheel's frets. Slipped into a basic roulette table, it biases the next 20 spins in the gambler's favor—though the trick is far too crude to fool a noble-tier or newer mechanism.</description>
+    <graphicData>
+      <texPath>Things/Item/HackModule/HackModuleNeo</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <techLevel>Neolithic</techLevel>
+    <stackLimit>10</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>90</MarketValue>
+      <SellPriceFactor>0.4</SellPriceFactor>
+      <Mass>0.4</Mass>
+      <Flammability>0.4</Flammability>
+      <MaxHitPoints>60</MaxHitPoints>
+      <WorkToMake>1200</WorkToMake>
+    </statBases>
+    <costList>
+      <WoodLog>10</WoodLog>
+      <BG_Item_ChipWhite>2</BG_Item_ChipWhite>
+    </costList>
+    <recipeMaker>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+      <researchPrerequisites>
+        <li>BG_Research_RouletteHacking</li>
+        <li>BG_Research_Roulette</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <modExtensions>
+      <li Class="BunnygirlRace.HackModuleExtension">
+        <tier>0</tier>
+        <charges>20</charges>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>BG_Item_HackModuleNoble</defName>
+    <label>noble loaded-wheel kit</label>
+    <description>A set of concealed induction magnets and a counterweighted rim tailored for gilded noble wheels. Quietly tilts the odds across the next 20 spins on a noble or basic roulette table.</description>
+    <graphicData>
+      <texPath>Things/Item/HackModule/HackModuleNoble</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <techLevel>Medieval</techLevel>
+    <stackLimit>10</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>200</MarketValue>
+      <SellPriceFactor>0.4</SellPriceFactor>
+      <Mass>0.4</Mass>
+      <Flammability>0.4</Flammability>
+      <MaxHitPoints>60</MaxHitPoints>
+      <WorkToMake>2500</WorkToMake>
+    </statBases>
+    <costList>
+      <Steel>20</Steel>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <recipeMaker>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+      <researchPrerequisites>
+        <li>BG_Research_RouletteHacking</li>
+        <li>BG_Research_NobleRoulette</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <modExtensions>
+      <li Class="BunnygirlRace.HackModuleExtension">
+        <tier>1</tier>
+        <charges>20</charges>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>BG_Item_HackModuleRoyal</defName>
+    <label>royal hacking module</label>
+    <description>An inline bypass board that splices directly into a royal roulette's motor controller, micro-adjusting rotor RPM to drop the ball into high-payout pockets. Rigs 20 spins on any royal-tier or older roulette.</description>
+    <graphicData>
+      <texPath>Things/Item/HackModule/HackModuleRoyal</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <stackLimit>10</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>350</MarketValue>
+      <SellPriceFactor>0.4</SellPriceFactor>
+      <Mass>0.4</Mass>
+      <Flammability>0.4</Flammability>
+      <MaxHitPoints>60</MaxHitPoints>
+      <WorkToMake>4000</WorkToMake>
+    </statBases>
+    <costList>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <Steel>15</Steel>
+      <BG_Item_ChipGreen>1</BG_Item_ChipGreen>
+    </costList>
+    <recipeMaker>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+      <researchPrerequisites>
+        <li>BG_Research_RouletteHacking</li>
+        <li>BG_Research_RoyalRoulette</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <modExtensions>
+      <li Class="BunnygirlRace.HackModuleExtension">
+        <tier>2</tier>
+        <charges>20</charges>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>BG_Item_HackModuleQueen</defName>
+    <label>queen hacking module</label>
+    <description>A plasteel intrusion module that disables the queen roulette's tamper sensors and calculates the ball's path in real time. Manipulates 20 black-chip spins on queen or lower-tier roulettes. Gold-chip wagers use quantum encryption and require an Empress module.</description>
+    <graphicData>
+      <texPath>Things/Item/HackModule/HackModuleQueen</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <techLevel>Spacer</techLevel>
+    <stackLimit>10</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>790</MarketValue>
+      <SellPriceFactor>0.4</SellPriceFactor>
+      <Mass>0.4</Mass>
+      <Flammability>0.4</Flammability>
+      <MaxHitPoints>60</MaxHitPoints>
+      <WorkToMake>6000</WorkToMake>
+    </statBases>
+    <costList>
+      <ComponentSpacer>1</ComponentSpacer>
+      <Plasteel>10</Plasteel>
+      <BG_Item_ChipBlack>1</BG_Item_ChipBlack>
+    </costList>
+    <recipeMaker>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+      <researchPrerequisites>
+        <li>BG_Research_RouletteHacking</li>
+        <li>BG_Research_QueenRoulette</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <modExtensions>
+      <li Class="BunnygirlRace.HackModuleExtension">
+        <tier>3</tier>
+        <charges>20</charges>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>BG_Item_HackModuleHighQueen</defName>
+    <label>empress quantum hacking module</label>
+    <description>A quantum-entangled probability controller that alters the roulette wheel's behavior before the ball leaves the track. It can bias 20 spins, including gold-chip wagers, on any roulette table.</description>
+    <graphicData>
+      <texPath>Things/Item/HackModule/HackModuleHighQueen</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <techLevel>Ultra</techLevel>
+    <stackLimit>10</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>2200</MarketValue>
+      <SellPriceFactor>0.4</SellPriceFactor>
+      <Mass>0.4</Mass>
+      <Flammability>0.4</Flammability>
+      <MaxHitPoints>60</MaxHitPoints>
+      <WorkToMake>9000</WorkToMake>
+    </statBases>
+    <costList>
+      <ComponentSpacer>2</ComponentSpacer>
+      <Plasteel>10</Plasteel>
+      <BG_Item_ChipBlack>1</BG_Item_ChipBlack>
+      <BG_Item_ChipGold>1</BG_Item_ChipGold>
+    </costList>
+    <recipeMaker>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+      <researchPrerequisites>
+        <li>BG_Research_RouletteHacking</li>
+        <li>BG_Research_UltraChip</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <modExtensions>
+      <li Class="BunnygirlRace.HackModuleExtension">
+        <tier>4</tier>
+        <charges>20</charges>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

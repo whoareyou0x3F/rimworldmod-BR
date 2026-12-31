@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Quest_HorseRacing.questNameRules.rulesStrings>
+    <li>questName-&gt;[cup]</li>
+    <li>questName-&gt;[faction_name] [cup]</li>
+    <li>cup-&gt;ゴールデンキャロットカップ</li>
+    <li>cup-&gt;リムワードダービー</li>
+    <li>cup-&gt;ハイローラーステークス</li>
+    <li>cup-&gt;バニーハンデキャップ</li>
+    <li>cup-&gt;ジャックポットスプリント</li>
+  </BG_Quest_HorseRacing.questNameRules.rulesStrings>
+  <BG_Quest_HorseRacing.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[faction_name]が[map_definite]の近くで競馬開催の旗を揚げ、私たちのハウスに招待状を送ってきました。\n\nカジノチップを積んだキャラバンを投票窓口へ送り出しましょう。各レースにはオッズが掲示された8頭が出走し、1レースにつきシルバー50,000相当までのチップを張ることができます。見事に大穴を当てれば賭け金の40倍が転がり込みますが、ツキに見放された午後には鞍袋を空にして帰ることになるかもしれません。動物の扱いに長けた者が同行すれば、パドックでの馬の仕上がりをずっと的確に読み取れるでしょう。\n\n開催は全8レースで、すべての出走が終わるか期限が過ぎれば競馬場は幕を閉じます。</li>
+  </BG_Quest_HorseRacing.questDescriptionRules.rulesStrings>
+  <BG_Quest_HorseRacing.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>レース終了: [resolvedQuestName]</BG_Quest_HorseRacing.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+  <BG_Quest_HorseRacing.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>[resolvedQuestName]の最終レースを告げるラッパが鳴り響き、胴元たちはコースを引き払いました。</BG_Quest_HorseRacing.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

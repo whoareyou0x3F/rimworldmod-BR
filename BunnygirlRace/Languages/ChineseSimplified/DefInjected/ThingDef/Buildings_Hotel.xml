@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_HotelDesk.label>酒店前台</BG_Building_HotelDesk.label>
+  <BG_Building_HotelDesk.description>配有住客账簿、钥匙架和黄铜铃的前台。保持营业时，友好派系的旅人会前来入住空余客用床。\n\n客人不参与殖民地劳动，而是食用你储存的食物，享受赌场与陪侍设施，并在退房时将费用存入附近钱箱。客房越精致越能吸引阔绰宾客，满意的客人会提升酒店声誉与派系好感。可通过前台的命令开启或暂停营业。</BG_Building_HotelDesk.description>
+  <BG_Building_GuestBed.label>客用床</BG_Building_GuestBed.label>
+  <BG_Building_GuestBed.description>供付费酒店住客使用的床，殖民者不会占用。每张床增加一个接待名额。布置在高档私人卧室中可提高房价、吸引富裕客人。VIP优先入住最好的空套房。</BG_Building_GuestBed.description>
+  <BG_Building_GuestShelter.label>住客避难标记</BG_Building_GuestShelter.label>
+  <BG_Building_GuestShelter.description>将房间指定为酒店避难室的发光标志。前台下达疏散命令后，住客会进入并留到警报解除。宜安装在远离战斗的坚固封闭房间内。没有避难室时，客人会退回自己的卧室。</BG_Building_GuestShelter.description>
+
+</LanguageData>

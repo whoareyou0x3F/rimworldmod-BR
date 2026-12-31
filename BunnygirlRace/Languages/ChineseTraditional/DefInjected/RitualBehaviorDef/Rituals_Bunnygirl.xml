@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_RitualBehavior_GrandGamble.roles.0.label>首席荷官</BG_RitualBehavior_GrandGamble.roles.0.label>
+  <BG_RitualBehavior_GrandGamble.spectatorsLabel>賭客</BG_RitualBehavior_GrandGamble.spectatorsLabel>
+  <BG_RitualBehavior_GrandGamble.spectatorGerund>參與</BG_RitualBehavior_GrandGamble.spectatorGerund>
+  <BG_RitualBehavior_GrandGamble.stages.0.failTriggers.0.desc>賭桌不見了。</BG_RitualBehavior_GrandGamble.stages.0.failTriggers.0.desc>
+  <BG_RitualBehavior_GrandGamble.stages.0.postAction.text>{0}：停止下注！輪盤轉起來了。</BG_RitualBehavior_GrandGamble.stages.0.postAction.text>
+  <BG_RitualBehavior_GrandGamble.stages.1.failTriggers.0.desc>賭桌不見了。</BG_RitualBehavior_GrandGamble.stages.1.failTriggers.0.desc>
+  <BG_RitualBehavior_GrandGamble.stages.2.failTriggers.0.desc>賭桌不見了。</BG_RitualBehavior_GrandGamble.stages.2.failTriggers.0.desc>
+
+</LanguageData>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_NamerFactionCasino.rulePack.rulesStrings>
+    <li>r_name(p=3)->[prefix] [house]</li>
+    <li>r_name->[card]의 집</li>
+
+    <li>prefix->벨벳</li>
+    <li>prefix->황금 귀</li>
+    <li>prefix->행운의 토끼</li>
+    <li>prefix->로열 플러시</li>
+    <li>prefix->은빛 꼬리</li>
+    <li>prefix->잭팟</li>
+    <li>prefix->하이롤러</li>
+    <li>prefix->달빛</li>
+    <li>prefix->진홍 칩</li>
+    <li>prefix->블랙 칩</li>
+    <li>prefix->골드 칩</li>
+    <li>prefix->바니 홉</li>
+    <li>prefix->한밤의 당근</li>
+    <li>prefix->새틴 리본</li>
+
+    <li>house->카지노 유니온</li>
+    <li>house->바니 하우스</li>
+    <li>house->카지노</li>
+    <li>house->카드 클럽</li>
+    <li>house->토끼 산장</li>
+    <li>house->칩 신디케이트</li>
+    <li>house->호스티스 클럽</li>
+    <li>house->게이밍 하우스</li>
+    <li>house->바니 유니온</li>
+    <li>house->토끼 신디케이트</li>
+    <li>house->벨벳 로프 협회</li>
+    <li>house->쇼걸 길드</li>
+    <li>house->룰렛 리그</li>
+    <li>house->딜러 서클</li>
+
+    <li>card->하트 에이스</li>
+    <li>card->럭키 세븐</li>
+    <li>card->황금 토끼</li>
+    <li>card->마지막 칩</li>
+    <li>card->돌아가는 룰렛</li>
+    <li>card->스페이드 퀸</li>
+    <li>card->로열 플러시</li>
+    <li>card->더블 다운</li>
+    <li>card->풀하우스</li>
+    <li>card->와일드 카드</li>
+    <li>card->속임수 주사위</li>
+    <li>card->푸른 당근</li>
+  </BG_NamerFactionCasino.rulePack.rulesStrings>
+
+  <BG_NamerSettlementCasino.rulePack.rulesStrings>
+    <li>r_name(p=3)-&gt;[prefix] [venue]</li>
+    <li>r_name-&gt;[place]의 [venue]</li>
+    <li>prefix-&gt;벨벳</li>
+    <li>prefix-&gt;황금 귀</li>
+    <li>prefix-&gt;행운의 토끼</li>
+    <li>prefix-&gt;로열 플러시</li>
+    <li>prefix-&gt;은빛 꼬리</li>
+    <li>prefix-&gt;잭팟</li>
+    <li>prefix-&gt;하이롤러</li>
+    <li>prefix-&gt;달빛</li>
+    <li>prefix-&gt;진홍 칩</li>
+    <li>prefix-&gt;바니 홉</li>
+    <li>prefix-&gt;푸른 당근</li>
+    <li>prefix-&gt;새틴 리본</li>
+    <li>prefix-&gt;블랙 칩</li>
+    <li>prefix-&gt;골드 칩</li>
+    <li>venue-&gt;카지노</li>
+    <li>venue-&gt;라운지</li>
+    <li>venue-&gt;호텔</li>
+    <li>venue-&gt;카드룸</li>
+    <li>venue-&gt;룰렛 홀</li>
+    <li>venue-&gt;토끼굴</li>
+    <li>venue-&gt;당근 바</li>
+    <li>venue-&gt;굴</li>
+    <li>venue-&gt;쇼룸</li>
+    <li>venue-&gt;그랜드 홀</li>
+    <li>venue-&gt;카바레</li>
+    <li>venue-&gt;서퍼 클럽</li>
+    <li>venue-&gt;칩 금고</li>
+    <li>venue-&gt;당근 정원</li>
+    <li>place-&gt;행운의 언덕</li>
+    <li>place-&gt;달빛 개울</li>
+    <li>place-&gt;당근 들판</li>
+    <li>place-&gt;일곱 소나무</li>
+    <li>place-&gt;잭팟 능선</li>
+    <li>place-&gt;벨벳 골짜기</li>
+    <li>place-&gt;에이스 계곡</li>
+    <li>place-&gt;토끼 샘</li>
+    <li>place-&gt;은빛 모래언덕</li>
+    <li>place-&gt;네온 곶</li>
+    <li>place-&gt;별빛 만</li>
+    <li>place-&gt;클로버 고원</li>
+  </BG_NamerSettlementCasino.rulePack.rulesStrings>
+
+</LanguageData>

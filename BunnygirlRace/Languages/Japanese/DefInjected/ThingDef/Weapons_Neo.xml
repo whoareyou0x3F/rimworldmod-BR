@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_NeoCarrotClub.label>バニーニンジン棍棒</BG_Weapon_NeoCarrotClub.label>
+  <BG_Weapon_NeoCarrotClub.description>巨大に育ったニンジンの根を松脂に漬け込み、鉄木のような音が鳴るまで焼き固めた棍棒。無骨で先端が重く、最初のカジノが建つずっと昔から下層の巣穴地区の喧嘩で数えきれないほどの頭蓋を割ってきた。</BG_Weapon_NeoCarrotClub.description>
+  <BG_Weapon_NeoCarrotSword.label>バニーニンジン剣</BG_Weapon_NeoCarrotSword.label>
+  <BG_Weapon_NeoCarrotSword.description>鉱物塩に漬けて火打石のように硬く半透明になるまで熟成させた長いニンジンを、両刃の剣に研ぎ上げた武器。手に馴染むほど軽く、陽に透かすと温かなオレンジ色に輝き、巣穴の斥候たちが誇りとして腰に佩びる。</BG_Weapon_NeoCarrotSword.description>
+  <BG_Weapon_NeoCarrotDagger.label>バニーニンジン短剣</BG_Weapon_NeoCarrotDagger.label>
+  <BG_Weapon_NeoCarrotDagger.description>結晶化した小さなニンジンの欠片の茎（なかご）に、生皮を巻いて仕立てた掌サイズの短剣。簡単な身体検査ならすり抜けられるほど小さく軽いため、身軽に動く裏路地の運び屋や飛脚たちに重宝されている。</BG_Weapon_NeoCarrotDagger.description>
+  <BG_Weapon_NeoCarrotSpear.label>バニーニンジン槍</BG_Weapon_NeoCarrotSpear.label>
+  <BG_Weapon_NeoCarrotSpear.description>鉱物化したニンジン結晶を鋭く削り、丈夫な木の柄に括りつけた槍。安価に作れるうえに切っ先が鋭く、巣穴の入り口を守る防衛隊が猛獣や略奪者を食い止めるために槍襖を作るのに使われてきた。</BG_Weapon_NeoCarrotSpear.description>
+  <BG_Weapon_NeoCarrotClub.tools.handle.label>柄</BG_Weapon_NeoCarrotClub.tools.handle.label>
+  <BG_Weapon_NeoCarrotClub.tools.tip.label>先端</BG_Weapon_NeoCarrotClub.tools.tip.label>
+  <BG_Weapon_NeoCarrotSword.tools.blade.label>刃</BG_Weapon_NeoCarrotSword.tools.blade.label>
+  <BG_Weapon_NeoCarrotSword.tools.tip.label>切っ先</BG_Weapon_NeoCarrotSword.tools.tip.label>
+  <BG_Weapon_NeoCarrotDagger.tools.blade.label>刃</BG_Weapon_NeoCarrotDagger.tools.blade.label>
+  <BG_Weapon_NeoCarrotDagger.tools.tip.label>切っ先</BG_Weapon_NeoCarrotDagger.tools.tip.label>
+  <BG_Weapon_NeoCarrotSpear.tools.shaft.label>柄</BG_Weapon_NeoCarrotSpear.tools.shaft.label>
+  <BG_Weapon_NeoCarrotSpear.tools.tip.label>穂先</BG_Weapon_NeoCarrotSpear.tools.tip.label>
+
+</LanguageData>

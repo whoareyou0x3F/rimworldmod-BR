@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <BG_Role_GuestRoom.label>객실</BG_Role_GuestRoom.label>
+  <BG_Role_VipSuite.label>VIP 스위트룸</BG_Role_VipSuite.label>
+  <BG_Role_NobleSuite.label>귀족 스위트룸</BG_Role_NobleSuite.label>
+  <BG_Role_HighRollerSuite.label>하이롤러 스위트룸</BG_Role_HighRollerSuite.label>
+  <BG_Role_Casino.label>카지노</BG_Role_Casino.label>
+  <BG_Role_HotelLobby.label>호텔 로비</BG_Role_HotelLobby.label>
+</LanguageData>

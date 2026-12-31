@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- The player faction of the House Rules scenario.
+       - basicMemberKind is the bunnygirl colonist, and no other race mod lists this faction for its starting
+         colonists, so HAR's starting-race button and Randomize only ever offer bunnygirls (with the vanilla
+         PlayerColony, every installed alien race showed up there).
+       - No apparelStuffFilter: PlayerColony only allows synthread for generated clothes, which silently dropped the
+         bunny leather suit from starting colonists. -->
+  <FactionDef ParentName="PlayerFactionBase">
+    <defName>BG_PlayerFaction_CasinoSurvivors</defName>
+    <label>Casino Survivors</label>
+    <description>Surviving bunnygirls from a fallen Casino Union house, staking their last chips to rebuild from the ashes.</description>
+    <isPlayer>true</isPlayer>
+    <basicMemberKind>BG_Pawn_Colonist</basicMemberKind>
+    <pawnSingular>bunnygirl</pawnSingular>
+    <pawnsPlural>bunnygirls</pawnsPlural>
+    <techLevel>Industrial</techLevel>
+    <!-- the Faith of the House (Defs/IdeoDefs): these factions always follow it, and its memes are theirs alone -->
+    <requiredMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">BG_Meme_House</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">BG_Meme_Club</li>
+    </requiredMemes>
+    <structureMemeWeights Inherit="False">
+      <BG_Meme_House MayRequire="Ludeon.RimWorld.Ideology">1</BG_Meme_House>
+    </structureMemeWeights>
+    <factionNameMaker>BG_NamerFactionCasino</factionNameMaker>
+    <settlementNameMaker>BG_NamerSettlementCasino</settlementNameMaker>
+    <allowedCultures><li>Astropolitan</li></allowedCultures>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>BG_BunnygirlStart</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <factionIconPath>World/WorldObjects/Expanding/Town</factionIconPath>
+    <startingResearchTags>
+      <li>ClassicStart</li>
+    </startingResearchTags>
+    <startingTechprintsResearchTags>
+      <li>ClassicStart</li>
+      <li>ClassicStartTechprints</li>
+    </startingTechprintsResearchTags>
+  </FactionDef>
+
+</Defs>

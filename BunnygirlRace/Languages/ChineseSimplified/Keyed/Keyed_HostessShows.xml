@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Settings_Shows>陪侍表演</BG_Settings_Shows>
+  <BG_Settings_ShowsTip>陪侍与客人的互动会真正演出来：滑送酒杯、碰杯、纸牌魔术、香槟塔。关闭后只保留普通的陪伴。</BG_Settings_ShowsTip>
+  <BG_Show_TipText>小费 +{0}白银</BG_Show_TipText>
+  <BG_Show_DrinkSlide_Hostess>正把酒杯滑给{0}。</BG_Show_DrinkSlide_Hostess>
+  <BG_Show_DrinkSlide_Guest>正等着{0}滑来的酒杯。</BG_Show_DrinkSlide_Guest>
+  <BG_Show_Toast_Hostess>正与{0}碰杯。</BG_Show_Toast_Hostess>
+  <BG_Show_Toast_Guest>正与{0}碰杯。</BG_Show_Toast_Guest>
+  <BG_Show_SayAah_Hostess>正喂{0}吃胡萝卜蛋糕。</BG_Show_SayAah_Hostess>
+  <BG_Show_SayAah_Guest>正吃着{0}喂来的胡萝卜蛋糕。</BG_Show_SayAah_Guest>
+  <BG_Show_MoeSpell_Hostess>正对{0}的饮料施展美味魔法。</BG_Show_MoeSpell_Hostess>
+  <BG_Show_MoeSpell_Guest>正看着{0}对饮料施法。</BG_Show_MoeSpell_Guest>
+  <BG_Show_CardTrick_Hostess>正给{0}表演纸牌魔术。</BG_Show_CardTrick_Hostess>
+  <BG_Show_CardTrick_Guest>正紧盯着{0}的纸牌魔术。</BG_Show_CardTrick_Guest>
+  <BG_Show_LuckyChip_Hostess>正给{0}表演幸运筹码戏法。</BG_Show_LuckyChip_Hostess>
+  <BG_Show_LuckyChip_Guest>正盯着{0}手里的筹码。</BG_Show_LuckyChip_Guest>
+  <BG_Show_ChampagneTower_Hostess>正为{0}搭香槟塔。</BG_Show_ChampagneTower_Hostess>
+  <BG_Show_ChampagneTower_Guest>正看着{0}搭香槟塔。</BG_Show_ChampagneTower_Guest>
+  <BG_Show_BunnyDance_Hostess>正为{0}跳舞。</BG_Show_BunnyDance_Hostess>
+  <BG_Show_BunnyDance_Guest>正看{0}跳舞。</BG_Show_BunnyDance_Guest>
+  <BG_Show_Tip_Hostess>正收下{0}给的小费。</BG_Show_Tip_Hostess>
+  <BG_Show_Tip_Guest>正给{0}小费。</BG_Show_Tip_Guest>
+  <BG_Show_Proposal_Hostess>正婉拒{0}的求婚。</BG_Show_Proposal_Hostess>
+  <BG_Show_Proposal_Guest>正捧着一束胡萝卜向{0}求婚。</BG_Show_Proposal_Guest>
+
+</LanguageData>

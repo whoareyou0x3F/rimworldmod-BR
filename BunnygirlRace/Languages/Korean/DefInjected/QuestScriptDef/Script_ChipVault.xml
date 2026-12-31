@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <BG_Quest_ChipVault.questNameRules.rulesStrings>
+    <li>questName-&gt;[gang]의 [vault]</li>
+    <li>questName-&gt;[vault] 털이</li>
+    <li>vault-&gt;칩 금고</li>
+    <li>vault-&gt;칩 창고</li>
+    <li>vault-&gt;계수실</li>
+    <li>vault-&gt;뒷방</li>
+    <li>gang-&gt;스플린터 바니</li>
+    <li>gang-&gt;갱단</li>
+    <li>gang-&gt;타짜들</li>
+  </BG_Quest_ChipVault.questNameRules.rulesStrings>
+  <BG_Quest_ChipVault.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;갱단의 비화 통신을 감청했습니다. [chipVaultFaction](이)가 [map_definite]에서 멀지 않은 삼엄한 전초기지 안에 [chipVaultValue] 상당의 카지노 칩 더미를 숨겨 두고 있습니다. 확인된 보관 목록은 다음과 같습니다:\n\n[chipVaultContents]\n\n칩은 기지 한복판에 잠겨 있으며, 무장한 바니들이 총을 들고 지키고 있을 것입니다. 문을 부수고 들어가 칩을 챙겨 돌아오기만 하면 판돈은 전부 우리 몫입니다.</li>
+  </BG_Quest_ChipVault.questDescriptionRules.rulesStrings>
+
+  <BG_Quest_ChipVault.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>임무 만료: [resolvedQuestName]</BG_Quest_ChipVault.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+  <BG_Quest_ChipVault.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>갱단이 계수대를 접고 칩 더미를 다른 은신처로 빼돌렸습니다. 임무 [resolvedQuestName](이)가 만료되었습니다.</BG_Quest_ChipVault.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

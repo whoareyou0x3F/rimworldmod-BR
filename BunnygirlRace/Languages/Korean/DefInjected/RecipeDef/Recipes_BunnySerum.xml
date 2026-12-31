@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_BunnySerum.label>바니 혈청 만들기</BG_Recipe_BunnySerum.label>
+  <BG_Recipe_BunnySerum.description>블로우 당근 알칼로이드와 황금 칩 엘텍스 섬유를 뉴트로아민에 배합해 바니 혈청 1회분을 합성합니다.</BG_Recipe_BunnySerum.description>
+  <BG_Recipe_BunnySerum.jobString>바니 혈청 만드는 중.</BG_Recipe_BunnySerum.jobString>
+  <BG_Recipe_AdministerBunnySerum.label>바니 혈청 투여</BG_Recipe_AdministerBunnySerum.label>
+  <BG_Recipe_AdministerBunnySerum.description>환자에게 바니 혈청을 투여해 인종형을 영구적으로 바니걸로 재구성합니다.</BG_Recipe_AdministerBunnySerum.description>
+  <BG_Recipe_AdministerBunnySerum.jobString>바니 혈청 투여 중.</BG_Recipe_AdministerBunnySerum.jobString>
+</LanguageData>

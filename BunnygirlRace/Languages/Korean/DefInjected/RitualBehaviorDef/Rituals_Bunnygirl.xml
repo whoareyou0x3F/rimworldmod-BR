@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_RitualBehavior_GrandGamble.roles.0.label>하이 딜러</BG_RitualBehavior_GrandGamble.roles.0.label>
+  <BG_RitualBehavior_GrandGamble.spectatorsLabel>플레이어</BG_RitualBehavior_GrandGamble.spectatorsLabel>
+  <BG_RitualBehavior_GrandGamble.spectatorGerund>참가</BG_RitualBehavior_GrandGamble.spectatorGerund>
+  <BG_RitualBehavior_GrandGamble.stages.0.failTriggers.0.desc>테이블이 사라졌습니다.</BG_RitualBehavior_GrandGamble.stages.0.failTriggers.0.desc>
+  <BG_RitualBehavior_GrandGamble.stages.0.postAction.text>{0}: 베팅 마감! 룰렛이 돌아갑니다.</BG_RitualBehavior_GrandGamble.stages.0.postAction.text>
+  <BG_RitualBehavior_GrandGamble.stages.1.failTriggers.0.desc>테이블이 사라졌습니다.</BG_RitualBehavior_GrandGamble.stages.1.failTriggers.0.desc>
+  <BG_RitualBehavior_GrandGamble.stages.2.failTriggers.0.desc>테이블이 사라졌습니다.</BG_RitualBehavior_GrandGamble.stages.2.failTriggers.0.desc>
+
+</LanguageData>

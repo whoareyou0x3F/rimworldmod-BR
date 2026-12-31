@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_ChipRobbery.label>칩 강도</BG_ChipRobbery.label>
+  <BG_ChipRobbery.letterLabel>칩 강도단</BG_ChipRobbery.letterLabel>
+  <BG_ChipRobbery.letterText>칩 브로커에게 보낸 무전을 누군가 도청하고 있었습니다. 교역 상단 대신 무장한 강도단이 수송 포드를 타고 당신의 카지노 칩 보관소 코앞으로 강하하고 있습니다.\n\n들고 뛸 수 있는 칩은 모조리 쓸어 담아 변경 밖으로 줄행랑을 칠 작정입니다. 금고를 사수하세요!</BG_ChipRobbery.letterText>
+
+</LanguageData>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Thought_BunnyAffinity.label>同族相伴</BG_Thought_BunnyAffinity.label>
+  <BG_Thought_BunnyAffinity.stages.0.label>同族相伴</BG_Thought_BunnyAffinity.stages.0.label>
+  <BG_Thought_BunnyAffinity.stages.0.description>這裡還有別的兔女郎。聽見熟悉的腳步和笑聲，這地方也像家了。</BG_Thought_BunnyAffinity.stages.0.description>
+  <BG_Thought_BunnyFood.label>吃了兔女郎的食物</BG_Thought_BunnyFood.label>
+  <BG_Thought_BunnyFood.stages.0.label>吃了兔女郎的食物</BG_Thought_BunnyFood.stages.0.label>
+  <BG_Thought_BunnyFood.stages.0.description>胡蘿蔔、胡蘿蔔，還是胡蘿蔔。兔女郎們大概很喜歡，可我更想吃頓像樣的飯。</BG_Thought_BunnyFood.stages.0.description>
+  <BG_Thought_CarrotMeal.label>吃了胡蘿蔔料理</BG_Thought_CarrotMeal.label>
+  <BG_Thought_CarrotMeal.stages.0.label>吃了胡蘿蔔料理</BG_Thought_CarrotMeal.stages.0.label>
+  <BG_Thought_CarrotMeal.stages.0.description>胡蘿蔔做得真好。又甜又熱，火候也正合適。</BG_Thought_CarrotMeal.stages.0.description>
+  <BG_Thought_CasinoEnvironment.label>熟悉的賭場</BG_Thought_CasinoEnvironment.label>
+  <BG_Thought_CasinoEnvironment.stages.0.label>熟悉的賭場</BG_Thought_CasinoEnvironment.stages.0.label>
+  <BG_Thought_CasinoEnvironment.stages.0.description>籌碼碰響，紙牌洗動，旁邊的輪盤轉著。都是熟悉的聲音，在這裡能放鬆下來。</BG_Thought_CasinoEnvironment.stages.0.description>
+  <BG_Thought_SawQueen.label>見到了女王</BG_Thought_SawQueen.label>
+  <BG_Thought_SawQueen.stages.0.label>見到了女王</BG_Thought_SawQueen.stages.0.label>
+  <BG_Thought_SawQueen.stages.0.description>今天賭場的一位女王經過，大家都自然地給她讓路。希望有天我也能這麼從容。</BG_Thought_SawQueen.stages.0.description>
+  <BG_Thought_HarshClimate.label>嚴酷氣候</BG_Thought_HarshClimate.label>
+  <BG_Thought_HarshClimate.stages.0.label>嚴酷氣候</BG_Thought_HarshClimate.stages.0.label>
+  <BG_Thought_HarshClimate.stages.0.description>在外面，耳朵實在受罪。這身體本來就是為室內生活造的。</BG_Thought_HarshClimate.stages.0.description>
+  <BG_OpinionOf_Bunnygirl.label>兔女郎同胞</BG_OpinionOf_Bunnygirl.label>
+  <BG_OpinionOf_Bunnygirl.stages.0.label>兔女郎同胞</BG_OpinionOf_Bunnygirl.stages.0.label>
+  <BG_OpinionOf_Bunnygirl.stages.0.description>一樣的長兔耳，一樣的賭場老行話，一樣看賠率的眼光。我們彼此根本不用多解釋。</BG_OpinionOf_Bunnygirl.stages.0.description>
+  <BG_Thought_GambleWin.stages.0.label>賭桌獲勝</BG_Thought_GambleWin.stages.0.label>
+  <BG_Thought_GambleWin.stages.0.description>贏了好一摞籌碼。看著荷官把它們推過來，心裡真舒坦。</BG_Thought_GambleWin.stages.0.description>
+  <BG_Thought_GambleJackpot.stages.0.label>中了頭獎</BG_Thought_GambleJackpot.stages.0.label>
+  <BG_Thought_GambleJackpot.stages.0.description>我中了頭獎！籌碼把托盤都堆滿了，所有人都轉頭看過來。到現在還不太敢信。</BG_Thought_GambleJackpot.stages.0.description>
+  <BG_Thought_GambleLoss.stages.0.label>賭桌失利</BG_Thought_GambleLoss.stages.0.label>
+  <BG_Thought_GambleLoss.stages.0.description>籌碼輸了。總忍不住想，早一點收手就好了。</BG_Thought_GambleLoss.stages.0.description>
+  <BG_Thought_Menhera.stages.0.label>愛的人就在身邊</BG_Thought_Menhera.stages.0.label>
+  <BG_Thought_Menhera.stages.0.description>就在這裡，我看得見。只要不走，我就沒事。</BG_Thought_Menhera.stages.0.description>
+  <BG_Thought_Menhera.stages.1.label>沒有人需要我</BG_Thought_Menhera.stages.1.label>
+  <BG_Thought_Menhera.stages.1.description>沒人來看我。也許他們根本不想讓我待在這裡。我怎麼也停不下這個念頭。</BG_Thought_Menhera.stages.1.description>
+  <BG_Thought_MenheraListened.stages.0.label>有人聽我說話</BG_Thought_MenheraListened.stages.0.label>
+  <BG_Thought_MenheraListened.stages.0.description>她讓我把話說完了。我一直怕惹人煩，可她沒有走。</BG_Thought_MenheraListened.stages.0.description>
+  <BG_OpinionOf_FakeEars.stages.0.label>和我們一樣戴兔耳</BG_OpinionOf_FakeEars.stages.0.label>
+  <BG_Thought_FakeEarsCute.stages.0.label>可愛的兔耳</BG_Thought_FakeEarsCute.stages.0.label>
+  <BG_Thought_FakeEarsCute.stages.0.description>戴著耳朵照了照窗子。挺適合我的。</BG_Thought_FakeEarsCute.stages.0.description>
+  <BG_Thought_CarrotLoverAte.stages.0.label>胡蘿蔔！</BG_Thought_CarrotLoverAte.stages.0.label>
+  <BG_Thought_CarrotLoverAte.stages.0.description>新鮮胡蘿蔔，又甜又脆。就想吃這個。</BG_Thought_CarrotLoverAte.stages.0.description>
+  <BG_Thought_CarrotCraving.stages.0.label>想吃胡蘿蔔</BG_Thought_CarrotCraving.stages.0.label>
+  <BG_Thought_CarrotCraving.stages.0.description>好幾天沒吃胡蘿蔔了。吃別的總覺得不滿足。</BG_Thought_CarrotCraving.stages.0.description>
+  <BG_Thought_RaceFortuneLost.stages.0.label>賽馬輸掉巨款</BG_Thought_RaceFortuneLost.stages.0.label>
+  <BG_Thought_RaceFortuneLost.stages.0.description>那場賽馬輸了太多錢。眼看著押的馬落後，卻什麼也做不了。</BG_Thought_RaceFortuneLost.stages.0.description>
+  <BG_Thought_CarrotCraving.stages.1.label>極度渴求胡蘿蔔</BG_Thought_CarrotCraving.stages.1.label>
+  <BG_Thought_CarrotCraving.stages.1.description>我得吃根胡蘿蔔。一天沒吃，下巴就一直抽動。打過血清以後，實在比以前嚴重多了。</BG_Thought_CarrotCraving.stages.1.description>
+  <BG_Thought_GloryOfTheGrandCasino.stages.0.label>大賭場的榮光</BG_Thought_GloryOfTheGrandCasino.stages.0.label>
+  <BG_Thought_GloryOfTheGrandCasino.stages.0.description>我們奪回了宮殿。那尊雕像現在是我們的，邊緣世界的人都知道。</BG_Thought_GloryOfTheGrandCasino.stages.0.description>
+
+</LanguageData>

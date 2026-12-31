@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_QueenLaserPistol.label>퀸 바니 레이저 피스톨</BG_Weapon_QueenLaserPistol.label>
+  <BG_Weapon_QueenLaserPistol.description>이브닝 클러치 백이나 허벅지 가터벨트에 쏙 들어가도록 유려하게 깎은 진주빛 외장의 레이저 권총이다. VIP 플로어 요원들이 애용하며, 소리 없이 한 점을 꿰뚫는 광선을 쏘아 표적이 카펫에 쓰러지기도 전에 상처를 지져 버린다.</BG_Weapon_QueenLaserPistol.description>
+
+  <BG_Weapon_QueenChargeSMG.label>퀸 바니 차지 SMG</BG_Weapon_QueenChargeSMG.label>
+  <BG_Weapon_QueenChargeSMG.description>하우스 퀸의 근접 경호대가 휴대하는 소형 펄스 차지 기관단총이다. 리무진이나 전용 엘리베이터 안에서도 걸리지 않고 휘두를 수 있을 만큼 짧으며, 불안정한 고출력 차지탄을 빠르게 연사해 개인 보호막과 방탄복을 단숨에 찢어 놓는다.</BG_Weapon_QueenChargeSMG.description>
+
+  <BG_Weapon_QueenChargeRifle.label>퀸 바니 차지 라이플</BG_Weapon_QueenChargeRifle.label>
+  <BG_Weapon_QueenChargeRifle.description>흰색 폴리머 외장에 금빛 테두리를 두른 이 차지 팩 소총은 카지노 유니온 정예 금고 경비대의 제식 화기다. 무게중심이 잘 잡혀 있고 장시간 교전에서도 안정적이라, 어떤 교전 거리에서든 묵직한 타격력을 발휘한다.</BG_Weapon_QueenChargeRifle.description>
+
+  <BG_Weapon_QueenRailSniper.label>퀸 바니 레일 스나이퍼</BG_Weapon_QueenRailSniper.label>
+  <BG_Weapon_QueenRailSniper.description>카지노 유니온의 옥상 감시조를 위해 설계된 전자기 가속 저격소총이다. 축전지가 나직하게 우는 소리가 채 가시기도 전에 초고속 탄자가 바리케이드와 장갑을 관통하여, 대치 상황을 단 한 호흡에 끝내 버린다.</BG_Weapon_QueenRailSniper.description>
+
+  <BG_Weapon_QueenEnergyBaton.label>퀸 바니 에너지 바톤</BG_Weapon_QueenEnergyBaton.label>
+  <BG_Weapon_QueenEnergyBaton.description>금빛 테를 두른 전기 충격봉으로, 축전식 끝부분에서 청백색 스파크가 파지직거린다. 펜트하우스 경호원들이 행패 부리는 VIP를 단 한 번의 터치로 푹신한 양탄자 위에 눕힐 때 사용하는데, 심장이 전압을 버텨 주기만 한다면 대개는 목숨에 지장이 없다.</BG_Weapon_QueenEnergyBaton.description>
+
+  <BG_Weapon_QueenPlayingCard.label>퀸 바니 플레잉 카드</BG_Weapon_QueenPlayingCard.label>
+  <BG_Weapon_QueenPlayingCard.description>엘텍스 크리스털 코어를 단분자 폴리머로 감싸 압착한 플레잉 카드다. 딜러의 손끝에서 은은한 보랏빛 오라를 머금고 반짝이며, 바람을 가르며 날아가 경장갑에 깔끔한 일자 구멍을 뚫어 놓는다. 하우스는 언제나 승리하는 법이다.</BG_Weapon_QueenPlayingCard.description>
+
+  <BG_Weapon_QueenLaserPistol.tools.grip.label>손잡이</BG_Weapon_QueenLaserPistol.tools.grip.label>
+  <BG_Weapon_QueenChargeSMG.tools.stock.label>개머리판</BG_Weapon_QueenChargeSMG.tools.stock.label>
+  <BG_Weapon_QueenChargeRifle.tools.stock.label>개머리판</BG_Weapon_QueenChargeRifle.tools.stock.label>
+  <BG_Weapon_QueenRailSniper.tools.stock.label>개머리판</BG_Weapon_QueenRailSniper.tools.stock.label>
+  <BG_Weapon_QueenEnergyBaton.tools.handle.label>자루</BG_Weapon_QueenEnergyBaton.tools.handle.label>
+  <BG_Weapon_QueenEnergyBaton.tools.tip.label>끝</BG_Weapon_QueenEnergyBaton.tools.tip.label>
+  <BG_Weapon_QueenPlayingCard.tools.edge.label>날</BG_Weapon_QueenPlayingCard.tools.edge.label>
+  <BG_Weapon_QueenLaserPistol.verbs.Verb_Shoot.label>퀸 바니 레이저 피스톨</BG_Weapon_QueenLaserPistol.verbs.Verb_Shoot.label>
+  <BG_Weapon_QueenChargeSMG.verbs.Verb_Shoot.label>퀸 바니 차지 SMG</BG_Weapon_QueenChargeSMG.verbs.Verb_Shoot.label>
+  <BG_Weapon_QueenChargeRifle.verbs.Verb_Shoot.label>퀸 바니 차지 라이플</BG_Weapon_QueenChargeRifle.verbs.Verb_Shoot.label>
+  <BG_Weapon_QueenRailSniper.verbs.Verb_Shoot.label>퀸 바니 레일 스나이퍼</BG_Weapon_QueenRailSniper.verbs.Verb_Shoot.label>
+  <BG_Weapon_QueenPlayingCard.verbs.Verb_Shoot.label>퀸 바니 플레잉 카드</BG_Weapon_QueenPlayingCard.verbs.Verb_Shoot.label>
+
+  <BG_Bullet_QueenChargeSMG.label>차지탄</BG_Bullet_QueenChargeSMG.label>
+  <BG_Bullet_QueenRail.label>레일 슬러그</BG_Bullet_QueenRail.label>
+
+</LanguageData>

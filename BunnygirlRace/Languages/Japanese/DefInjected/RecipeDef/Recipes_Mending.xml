@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_Mend_White.label>バニー衣装の修繕（白チップ等級）</BG_Recipe_Mend_White.label>
+  <BG_Recipe_Mend_White.description>白チップ等級のすり減ったバニー衣装をユニオンの仕立て屋に送ります。料金は白チップ1枚。1日後、景品交換所の横に届きます。修繕の結果によって、耐久値の回復量と品質が変わります。穢れた衣装は職人修繕でのみ受け付けます。</BG_Recipe_Mend_White.description>
+  <BG_Recipe_Mend_White.jobString>バニー衣装を修繕に出している。</BG_Recipe_Mend_White.jobString>
+  <BG_Recipe_Mend_Red.label>バニー衣装の修繕（赤チップ等級）</BG_Recipe_Mend_Red.label>
+  <BG_Recipe_Mend_Red.description>赤チップ等級のすり減ったバニー衣装をユニオンの仕立て屋に送ります。料金は赤チップ1枚。1日後、景品交換所の横に届きます。修繕の結果によって、耐久値の回復量と品質が変わります。穢れた衣装は職人修繕でのみ受け付けます。</BG_Recipe_Mend_Red.description>
+  <BG_Recipe_Mend_Red.jobString>バニー衣装を修繕に出している。</BG_Recipe_Mend_Red.jobString>
+  <BG_Recipe_Mend_Green.label>バニー衣装の修繕（緑チップ等級）</BG_Recipe_Mend_Green.label>
+  <BG_Recipe_Mend_Green.description>緑チップ等級のすり減ったバニー衣装をユニオンの仕立て屋に送ります。料金は緑チップ1枚。1日後、景品交換所の横に届きます。修繕の結果によって、耐久値の回復量と品質が変わります。穢れた衣装は職人修繕でのみ受け付けます。</BG_Recipe_Mend_Green.description>
+  <BG_Recipe_Mend_Green.jobString>バニー衣装を修繕に出している。</BG_Recipe_Mend_Green.jobString>
+  <BG_Recipe_Mend_Black.label>バニー衣装の修繕（黒チップ等級）</BG_Recipe_Mend_Black.label>
+  <BG_Recipe_Mend_Black.description>黒チップ等級のすり減ったバニー衣装をユニオンの仕立て屋に送ります。料金は黒チップ1枚。1日後、景品交換所の横に届きます。修繕の結果によって、耐久値の回復量と品質が変わります。穢れた衣装は職人修繕でのみ受け付けます。</BG_Recipe_Mend_Black.description>
+  <BG_Recipe_Mend_Black.jobString>バニー衣装を修繕に出している。</BG_Recipe_Mend_Black.jobString>
+  <BG_Recipe_Mend_Gold.label>バニー衣装の修繕（金チップ等級）</BG_Recipe_Mend_Gold.label>
+  <BG_Recipe_Mend_Gold.description>金チップ等級のすり減ったバニー衣装をユニオンの仕立て屋に送ります。料金は金チップ1枚。1日後、景品交換所の横に届きます。修繕の結果によって、耐久値の回復量と品質が変わります。穢れた衣装は職人修繕でのみ受け付けます。</BG_Recipe_Mend_Gold.description>
+  <BG_Recipe_Mend_Gold.jobString>バニー衣装を修繕に出している。</BG_Recipe_Mend_Gold.jobString>
+  <BG_Recipe_ArtisanMend_White.label>バニー衣装の職人修繕（白チップ等級）</BG_Recipe_ArtisanMend_White.label>
+  <BG_Recipe_ArtisanMend_White.description>白チップ等級のすり減った衣装や穢れた衣装を、ユニオンの仕立て職人に送ります。料金は白チップ2枚。1日後、穢れが落ちた状態で景品交換所の横に届きます。通常の修繕より失敗が少なく大成功が多く、失敗しても品質は下がりません。</BG_Recipe_ArtisanMend_White.description>
+  <BG_Recipe_ArtisanMend_White.jobString>バニー衣装を職人修繕に出している。</BG_Recipe_ArtisanMend_White.jobString>
+  <BG_Recipe_ArtisanMend_Red.label>バニー衣装の職人修繕（赤チップ等級）</BG_Recipe_ArtisanMend_Red.label>
+  <BG_Recipe_ArtisanMend_Red.description>赤チップ等級のすり減った衣装や穢れた衣装を、ユニオンの仕立て職人に送ります。料金は赤チップ2枚。1日後、穢れが落ちた状態で景品交換所の横に届きます。通常の修繕より失敗が少なく大成功が多く、失敗しても品質は下がりません。</BG_Recipe_ArtisanMend_Red.description>
+  <BG_Recipe_ArtisanMend_Red.jobString>バニー衣装を職人修繕に出している。</BG_Recipe_ArtisanMend_Red.jobString>
+  <BG_Recipe_ArtisanMend_Green.label>バニー衣装の職人修繕（緑チップ等級）</BG_Recipe_ArtisanMend_Green.label>
+  <BG_Recipe_ArtisanMend_Green.description>緑チップ等級のすり減った衣装や穢れた衣装を、ユニオンの仕立て職人に送ります。料金は緑チップ2枚。1日後、穢れが落ちた状態で景品交換所の横に届きます。通常の修繕より失敗が少なく大成功が多く、失敗しても品質は下がりません。</BG_Recipe_ArtisanMend_Green.description>
+  <BG_Recipe_ArtisanMend_Green.jobString>バニー衣装を職人修繕に出している。</BG_Recipe_ArtisanMend_Green.jobString>
+  <BG_Recipe_ArtisanMend_Black.label>バニー衣装の職人修繕（黒チップ等級）</BG_Recipe_ArtisanMend_Black.label>
+  <BG_Recipe_ArtisanMend_Black.description>黒チップ等級のすり減った衣装や穢れた衣装を、ユニオンの仕立て職人に送ります。料金は黒チップ2枚。1日後、穢れが落ちた状態で景品交換所の横に届きます。通常の修繕より失敗が少なく大成功が多く、失敗しても品質は下がりません。</BG_Recipe_ArtisanMend_Black.description>
+  <BG_Recipe_ArtisanMend_Black.jobString>バニー衣装を職人修繕に出している。</BG_Recipe_ArtisanMend_Black.jobString>
+  <BG_Recipe_ArtisanMend_Gold.label>バニー衣装の職人修繕（金チップ等級）</BG_Recipe_ArtisanMend_Gold.label>
+  <BG_Recipe_ArtisanMend_Gold.description>金チップ等級のすり減った衣装や穢れた衣装を、ユニオンの仕立て職人に送ります。料金は金チップ2枚。1日後、穢れが落ちた状態で景品交換所の横に届きます。通常の修繕より失敗が少なく大成功が多く、失敗しても品質は下がりません。</BG_Recipe_ArtisanMend_Gold.description>
+  <BG_Recipe_ArtisanMend_Gold.jobString>バニー衣装を職人修繕に出している。</BG_Recipe_ArtisanMend_Gold.jobString>
+
+</LanguageData>

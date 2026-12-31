@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Race_MechAce.label>바니 에이스 메크</BG_Race_MechAce.label>
+  <BG_Race_MechAce.description>긴 금발 트윈테일과 흑금색 레오타드 차림의 경량 경비 안드로이드. 2연발 권총으로 일상 순찰과 소란스러운 손님을 상대한다. 배양과 유지 비용이 낮지만 오래 총격을 받으면 버티기 어렵다.</BG_Race_MechAce.description>
+  <BG_Race_MechAce.tools.left_fist.label>왼쪽 주먹</BG_Race_MechAce.tools.left_fist.label>
+  <BG_Race_MechAce.tools.left_fist.labelNoLocation>주먹</BG_Race_MechAce.tools.left_fist.labelNoLocation>
+  <BG_Race_MechAce.tools.right_fist.label>오른쪽 주먹</BG_Race_MechAce.tools.right_fist.label>
+  <BG_Race_MechAce.tools.right_fist.labelNoLocation>주먹</BG_Race_MechAce.tools.right_fist.labelNoLocation>
+  <BG_Race_MechAce.tools.head.label>머리</BG_Race_MechAce.tools.head.label>
+
+  <BG_Race_MechBreacher.label>바니 브리처 메크</BG_Race_MechBreacher.label>
+  <BG_Race_MechBreacher.description>은빛 포니테일과 진홍색 레오타드 위에 짧은 전술 조끼를 걸친 근접 경비 안드로이드. 중형 펌프 산탄총은 문간과 좁은 방에서 강하지만 원거리에는 적합하지 않다.</BG_Race_MechBreacher.description>
+  <BG_Race_MechBreacher.tools.left_fist.label>왼쪽 주먹</BG_Race_MechBreacher.tools.left_fist.label>
+  <BG_Race_MechBreacher.tools.left_fist.labelNoLocation>주먹</BG_Race_MechBreacher.tools.left_fist.labelNoLocation>
+  <BG_Race_MechBreacher.tools.right_fist.label>오른쪽 주먹</BG_Race_MechBreacher.tools.right_fist.label>
+  <BG_Race_MechBreacher.tools.right_fist.labelNoLocation>주먹</BG_Race_MechBreacher.tools.right_fist.labelNoLocation>
+  <BG_Race_MechBreacher.tools.head.label>머리</BG_Race_MechBreacher.tools.head.label>
+
+  <BG_Race_MechSuppressor.label>바니 서프레서 메크</BG_Race_MechSuppressor.label>
+  <BG_Race_MechSuppressor.description>보라색 머리에 두꺼운 장갑을 두른 중형 경비 안드로이드. 등의 탄약 팩에서 급탄하는 기관총으로, 다른 기체가 전진하는 동안 지속 사격을 가한다. 이동과 반응은 느리다.</BG_Race_MechSuppressor.description>
+  <BG_Race_MechSuppressor.tools.left_fist.label>왼쪽 주먹</BG_Race_MechSuppressor.tools.left_fist.label>
+  <BG_Race_MechSuppressor.tools.left_fist.labelNoLocation>주먹</BG_Race_MechSuppressor.tools.left_fist.labelNoLocation>
+  <BG_Race_MechSuppressor.tools.right_fist.label>오른쪽 주먹</BG_Race_MechSuppressor.tools.right_fist.label>
+  <BG_Race_MechSuppressor.tools.right_fist.labelNoLocation>주먹</BG_Race_MechSuppressor.tools.right_fist.labelNoLocation>
+  <BG_Race_MechSuppressor.tools.head.label>머리</BG_Race_MechSuppressor.tools.head.label>
+
+  <BG_Race_MechOverwatch.label>바니 오버워치 메크</BG_Race_MechOverwatch.label>
+  <BG_Race_MechOverwatch.description>긴 은색 생머리에 푸른 조준 렌즈를 단 사수 안드로이드. 장총열 소총으로 카지노 진입로를 감시한다. 원거리에 강하지만 위치를 바꾸는 데 시간이 걸리고, 몰리면 취약하다.</BG_Race_MechOverwatch.description>
+  <BG_Race_MechOverwatch.tools.left_fist.label>왼쪽 주먹</BG_Race_MechOverwatch.tools.left_fist.label>
+  <BG_Race_MechOverwatch.tools.left_fist.labelNoLocation>주먹</BG_Race_MechOverwatch.tools.left_fist.labelNoLocation>
+  <BG_Race_MechOverwatch.tools.right_fist.label>오른쪽 주먹</BG_Race_MechOverwatch.tools.right_fist.label>
+  <BG_Race_MechOverwatch.tools.right_fist.labelNoLocation>주먹</BG_Race_MechOverwatch.tools.right_fist.labelNoLocation>
+  <BG_Race_MechOverwatch.tools.head.label>머리</BG_Race_MechOverwatch.tools.head.label>
+
+  <BG_Race_MechQueensBlade.label>퀸즈 블레이드 메크</BG_Race_MechQueensBlade.label>
+  <BG_Race_MechQueensBlade.description>검은 머리와 가면, 진홍색 단분자검을 갖춘 전투 안드로이드. 빠르게 거리를 좁혀 중장갑을 베어 낸다. 강화된 차체 덕분에 가벼운 경비 기체라면 멈출 공격도 견딘다.</BG_Race_MechQueensBlade.description>
+  <BG_Race_MechQueensBlade.tools.left_fist.label>왼쪽 주먹</BG_Race_MechQueensBlade.tools.left_fist.label>
+  <BG_Race_MechQueensBlade.tools.left_fist.labelNoLocation>주먹</BG_Race_MechQueensBlade.tools.left_fist.labelNoLocation>
+  <BG_Race_MechQueensBlade.tools.right_fist.label>오른쪽 주먹</BG_Race_MechQueensBlade.tools.right_fist.label>
+  <BG_Race_MechQueensBlade.tools.right_fist.labelNoLocation>주먹</BG_Race_MechQueensBlade.tools.right_fist.labelNoLocation>
+  <BG_Race_MechQueensBlade.tools.head.label>머리</BG_Race_MechQueensBlade.tools.head.label>
+
+  <BG_MechGun_Ace.label>에이스 트윈 권총</BG_MechGun_Ace.label>
+  <BG_MechGun_Ace.description>바니 에이스 메크의 순찰 장비에 통합된 거울처럼 빛나는 크롬 권총이다. 방아쇠를 당길 때마다 경쾌한 2점사를 뿜어낸다.</BG_MechGun_Ace.description>
+  <BG_MechGun_Ace.tools.barrel.label>총열</BG_MechGun_Ace.tools.barrel.label>
+
+  <BG_MechGun_Breacher.label>브리처 산탄총</BG_MechGun_Breacher.label>
+  <BG_MechGun_Breacher.description>바니 브리처 메크가 휴대하는 대구경 펌프 산탄총이다. 문 앞에서는 살상 지대를 만들어 내지만, 탄퍼짐이 넓어 넓은 방 건너편까지는 위력이 닿지 않는다.</BG_MechGun_Breacher.description>
+  <BG_MechGun_Breacher.tools.barrel.label>총열</BG_MechGun_Breacher.tools.barrel.label>
+
+  <BG_MechGun_Suppressor.label>서프레서 기관총</BG_MechGun_Suppressor.label>
+  <BG_MechGun_Suppressor.description>바니 서프레서 메크의 등 뒤 탄약 팩에 직접 연결된 벨트 급탄식 기관총이다. 명중률은 낮지만 복도 전체에 납탄을 쏟아부어 적들이 고개조차 들지 못하게 만든다.</BG_MechGun_Suppressor.description>
+  <BG_MechGun_Suppressor.tools.barrel.label>총열</BG_MechGun_Suppressor.tools.barrel.label>
+
+  <BG_MechGun_Overwatch.label>오버워치 소총</BG_MechGun_Overwatch.label>
+  <BG_MechGun_Overwatch.description>바니 오버워치 메크가 휴대하는 장총신 지정사수 소총이다. 조준하는 데는 시간이 걸리지만, 카지노 홀 반대편 끝에 있는 표적도 단 한 발로 쓰러뜨린다.</BG_MechGun_Overwatch.description>
+  <BG_MechGun_Overwatch.tools.barrel.label>총열</BG_MechGun_Overwatch.tools.barrel.label>
+
+  <BG_MechBlade_QueensBlade.label>퀸즈 단분자검</BG_MechBlade_QueensBlade.label>
+  <BG_MechBlade_QueensBlade.description>붉게 빛나는 단분자 날을 지닌 세검으로, 퀸즈 블레이드 메크의 고속 서보 모터에 맞춰 정밀하게 균형이 잡혀 있다. 플라스틸 장갑판도 비단처럼 가볍게 베어 넘긴다.</BG_MechBlade_QueensBlade.description>
+  <BG_MechBlade_QueensBlade.tools.handle.label>손잡이</BG_MechBlade_QueensBlade.tools.handle.label>
+  <BG_MechBlade_QueensBlade.tools.point.label>칼끝</BG_MechBlade_QueensBlade.tools.point.label>
+  <BG_MechBlade_QueensBlade.tools.edge.label>칼날</BG_MechBlade_QueensBlade.tools.edge.label>
+
+  <BG_Race_MechSecretAgent.label>바니 시크릿 에이전트 메크</BG_Race_MechSecretAgent.label>
+  <BG_Race_MechSecretAgent.description>시크릿 접객 메크를 전투용으로 개조한 기체. 와인색 머리와 검은 레이스, 반투명 이브닝 숄은 그대로지만 접객 도구 대신 이어피스와 허벅지 홀스터를 달았다. 소음 권총으로 철갑탄을 두 발씩 쏘고 빠르게 이탈한다.</BG_Race_MechSecretAgent.description>
+  <BG_Race_MechSecretAgent.tools.left_fist.label>왼쪽 주먹</BG_Race_MechSecretAgent.tools.left_fist.label>
+  <BG_Race_MechSecretAgent.tools.left_fist.labelNoLocation>주먹</BG_Race_MechSecretAgent.tools.left_fist.labelNoLocation>
+  <BG_Race_MechSecretAgent.tools.right_fist.label>오른쪽 주먹</BG_Race_MechSecretAgent.tools.right_fist.label>
+  <BG_Race_MechSecretAgent.tools.right_fist.labelNoLocation>주먹</BG_Race_MechSecretAgent.tools.right_fist.labelNoLocation>
+  <BG_Race_MechSecretAgent.tools.head.label>머리</BG_Race_MechSecretAgent.tools.head.label>
+
+  <BG_MechGun_SecretAgent.label>에이전트 권총</BG_MechGun_SecretAgent.label>
+  <BG_MechGun_SecretAgent.description>시크릿 에이전트 메크의 드레이프 아래에 숨겨진 세련된 소음 권총이다. 총성은 속삭임처럼 낮지만, 중장갑을 꿰뚫는 철갑탄 두 발을 정확히 꽂아 넣는다.</BG_MechGun_SecretAgent.description>
+  <BG_MechGun_SecretAgent.tools.barrel.label>총열</BG_MechGun_SecretAgent.tools.barrel.label>
+  <BG_MechBullet_AgentPistol.label>에이전트 탄</BG_MechBullet_AgentPistol.label>
+
+</LanguageData>

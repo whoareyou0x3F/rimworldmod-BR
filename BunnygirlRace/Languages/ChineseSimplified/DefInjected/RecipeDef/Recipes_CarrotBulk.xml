@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_RoastedCarrotsBulk.label>制作烤胡萝卜x4</BG_Recipe_RoastedCarrotsBulk.label>
+  <BG_Recipe_RoastedCarrotsBulk.description>高温烘烤整根胡萝卜，使天然糖分焦糖化，一次制作四盘简餐。</BG_Recipe_RoastedCarrotsBulk.description>
+  <BG_Recipe_RoastedCarrotsBulk.jobString>正在烤胡萝卜。</BG_Recipe_RoastedCarrotsBulk.jobString>
+  <BG_Recipe_CarrotStewBulk.label>制作胡萝卜炖汤x4</BG_Recipe_CarrotStewBulk.label>
+  <BG_Recipe_CarrotStewBulk.description>将切好的胡萝卜放入浓郁鲜美的高汤中炖软，一次制作四碗。</BG_Recipe_CarrotStewBulk.description>
+  <BG_Recipe_CarrotStewBulk.jobString>正在烹煮胡萝卜炖汤。</BG_Recipe_CarrotStewBulk.jobString>
+  <BG_Recipe_CarrotCakeBulk.label>制作胡萝卜蛋糕x4</BG_Recipe_CarrotCakeBulk.label>
+  <BG_Recipe_CarrotCakeBulk.description>一次烘烤四份湿润的香料胡萝卜蛋糕，再淋上光亮的糖霜。</BG_Recipe_CarrotCakeBulk.description>
+  <BG_Recipe_CarrotCakeBulk.jobString>正在烘烤胡萝卜蛋糕。</BG_Recipe_CarrotCakeBulk.jobString>
+  <BG_Recipe_CasinoSnackBulk.label>制作赌场小食拼盘x4</BG_Recipe_CasinoSnackBulk.label>
+  <BG_Recipe_CasinoSnackBulk.description>将胡萝卜切成爽脆蔬菜棒和咸味小点，供赌局间隙享用。这是消遣小食，不能代替正餐。一次制作四盘。</BG_Recipe_CasinoSnackBulk.description>
+  <BG_Recipe_CasinoSnackBulk.jobString>正在准备赌场小食。</BG_Recipe_CasinoSnackBulk.jobString>
+  <BG_Recipe_GlazedBlowCarrotBulk.label>制作糖渍嗨萝卜x4</BG_Recipe_GlazedBlowCarrotBulk.label>
+  <BG_Recipe_GlazedBlowCarrotBulk.description>将嗨萝卜与甘甜的普通胡萝卜放入浓糖汁中慢炖，一次制作四份。加热会分解生物碱，使料理不再致瘾。</BG_Recipe_GlazedBlowCarrotBulk.description>
+  <BG_Recipe_GlazedBlowCarrotBulk.jobString>正在制作糖渍嗨萝卜。</BG_Recipe_GlazedBlowCarrotBulk.jobString>
+  <BG_Recipe_BlowCarrotCanapeBulk.label>制作嗨萝卜小点x4</BG_Recipe_BlowCarrotCanapeBulk.label>
+  <BG_Recipe_BlowCarrotCanapeBulk.description>一次摆好四盘一口大小的小点，顶端点缀糖渍嗨萝卜薄片。</BG_Recipe_BlowCarrotCanapeBulk.description>
+  <BG_Recipe_BlowCarrotCanapeBulk.jobString>正在制作嗨萝卜小点。</BG_Recipe_BlowCarrotCanapeBulk.jobString>
+  <BG_Recipe_BlowCarrotPlatterBulk.label>制作豪客派对拼盘x4</BG_Recipe_BlowCarrotPlatterBulk.label>
+  <BG_Recipe_BlowCarrotPlatterBulk.description>一次制作四盘赌场招牌拼盘，盛满嗨萝卜小挞、蜜饯根茎和法式小蛋糕。</BG_Recipe_BlowCarrotPlatterBulk.description>
+  <BG_Recipe_BlowCarrotPlatterBulk.jobString>正在制作豪客派对拼盘。</BG_Recipe_BlowCarrotPlatterBulk.jobString>
+
+</LanguageData>

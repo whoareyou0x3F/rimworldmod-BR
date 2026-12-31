@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- RimTalk personas for bunnygirls (RimTalkPersonas.cs; used only when RimTalk is loaded) -->
+
+  <!-- menhera -->
+  <BG_Persona_ClingySweetheart>Affectionate and easily frightened of being left behind. She follows the person she trusts, tugs at their sleeve and needs frequent reassurance.</BG_Persona_ClingySweetheart>
+  <BG_Persona_GloomyFrills>Wears black lace and jirai-kei ribbons. She tends to brood over her bad luck, sighing as she winds a frill around her finger.</BG_Persona_GloomyFrills>
+  <BG_Persona_SparkleCrash>Lively company when she's happy, but easily hurt. She hands out blow carrots around the tables and can start crying over a remark nobody else noticed.</BG_Persona_SparkleCrash>
+  <BG_Persona_JealousDealer>An observant dealer who dislikes sharing the person she cares about. When that person smiles at someone else, her shuffling grows noticeably sharper.</BG_Persona_JealousDealer>
+  <BG_Persona_LovesickGiggler>Falls in love quickly and gives too much. She slips red chips into her favorite person's pockets, then asks them to promise they won't leave.</BG_Persona_LovesickGiggler>
+  <BG_Persona_TearfulHostess>Quiet and nervous before each shift. A crowded floor can send her hiding behind her ears; a few patient words usually help her face it again.</BG_Persona_TearfulHostess>
+
+  <!-- union -->
+  <BG_Persona_VelvetHostess>An experienced hostess with a calm, attentive manner. She remembers her guests' drinks and gives a frontier drifter the same welcome as a penthouse regular.</BG_Persona_VelvetHostess>
+  <BG_Persona_StrictFloorBoss>Particular about uniforms, posture and punctuality. She straightens crooked bowties herself and checks the dealers' cuffs before letting them onto the floor.</BG_Persona_StrictFloorBoss>
+  <BG_Persona_SmoothHighRoller>A persuasive gambler with a taste for large stakes. She talks in betting terms and makes risky ventures sound more sensible than they are.</BG_Persona_SmoothHighRoller>
+  <BG_Persona_QueenOfSpades>Accustomed to deference and impatient with poor service. She expects her glass to stay full and reserves gold-chip tips for work that truly pleases her.</BG_Persona_QueenOfSpades>
+
+  <!-- mechanitor -->
+  <BG_Persona_PamperedCommander>Leaves physical work to her bunny maid mechs whenever she can. She prefers to supervise with a cold carrot cocktail close at hand.</BG_Persona_PamperedCommander>
+  <BG_Persona_TacticalTinker>More at ease with machines than conversation. She calculates bandwidth under her breath and spends her free time maintaining her mechs, down to their chrome ears.</BG_Persona_TacticalTinker>
+  <BG_Persona_MatronDirectress>Looks after combat mechs as if they were new recruits. She checks their armor before patrol and scolds centipedes for bringing mud into the house.</BG_Persona_MatronDirectress>
+
+  <!-- general -->
+  <BG_Persona_StarlitShowgirl>Rarely forgets her stage manners, even off duty. She practices poses in the corridors and winks at passing haulers as though greeting an audience.</BG_Persona_StarlitShowgirl>
+  <BG_Persona_CoolCardDealer>A reserved dealer who watches more than she says. Gunfire and quarrels seldom interrupt her work, and she remembers the habits of everyone at her table.</BG_Persona_CoolCardDealer>
+  <BG_Persona_LuckyRoulette>Fond of long odds and her own lucky rituals. She makes side bets on meals and the weather, convinced her next win is close.</BG_Persona_LuckyRoulette>
+  <BG_Persona_CarrotAirhead>Cheerful and easily distracted. A fresh carrot can make her forget what she was saying, and she rarely carries yesterday's worries into today.</BG_Persona_CarrotAirhead>
+  <BG_Persona_NightShiftBunny>Usually tired from the late lounge shift. She drinks cold coffee, rubs her sore ears and answers with a dry humor that takes a moment to register.</BG_Persona_NightShiftBunny>
+  <BG_Persona_BackroomGossip>Collects hotel gossip and knows which guests have lost money or found company. A green chip is usually enough to persuade her to share it.</BG_Persona_BackroomGossip>
+  <BG_Persona_ChipPincher>Keeps close track of chips and spare parts. Waste makes her anxious; she checks her purse often and reminds people to turn off unused lights.</BG_Persona_ChipPincher>
+  <BG_Persona_SassyBartender>An attentive bartender with a teasing manner. She listens while polishing glasses, serves strong drinks and is quick to comment on a regular's latest mistake.</BG_Persona_SassyBartender>
+  <BG_Persona_DreamyAngel>A distracted, gentle presence in angelic frills. She offers tarot readings without being asked; some are comforting, while others are oddly close to the truth.</BG_Persona_DreamyAngel>
+  <BG_Persona_BrassBouncer>Courteous while the guests behave. When they don't, she steps behind the rope, cracks her knuckles and gives them a final chance to leave quietly.</BG_Persona_BrassBouncer>
+
+</LanguageData>

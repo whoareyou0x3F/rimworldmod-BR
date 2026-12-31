@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== ROULETTE BUILDINGS — gambling tables: each bill bets a stack of chips, outcome rolled by BunnygirlRace.GambleExtension ===== -->
+  <!-- Each roulette has a hacking slot (CompHackSlot, machineTier 0-3): a fitting hacking module rigs 20 spins. -->
+
+  <!-- TIER 1: 룰렛 (Roulette) — Neolithic, white chip bets -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_Roulette</defName>
+    <label>roulette</label>
+    <description>A wooden roulette wheel for white-chip wagers. Winning spins pay twice, three times or seven times the stake; most pay nothing. The gambler's skills do not affect the result.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/Roulette</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+      <drawSize>(2.34,2.34)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <blockWind>true</blockWind>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>3000</WorkToBuild>
+      <Mass>60</Mass>
+      <Flammability>0.5</Flammability>
+      <Beauty>4</Beauty>
+    </statBases>
+    <size>(2,2)</size>
+    <costList>
+      <WoodLog>100</WoodLog>
+      <Silver>300</Silver>
+    </costList>
+    <building>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <joyKind>BG_Gambling</joyKind>
+      <heatPerTickWhileWorking>0.03</heatPerTickWhileWorking>
+    </building>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="BunnygirlRace.CompProperties_HackSlot">
+        <machineTier>0</machineTier>
+      </li>
+    </comps>
+    <recipes>
+      <li>BG_Recipe_BetRouletteWhite</li>
+    </recipes>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <hasInteractionCell>true</hasInteractionCell>
+    <researchPrerequisites>
+      <li>BG_Research_Roulette</li>
+    </researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+    <uiOrder>2100</uiOrder>
+  </ThingDef>
+
+  <!-- TIER 2: 귀족 룰렛 (Noble Roulette) — Medieval, red chip bets -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_NobleRoulette</defName>
+    <label>noble roulette</label>
+    <description>A gilded roulette wheel for red-chip wagers. Winning spins pay twice, three times or eight times the stake. The rest go to the house.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/NobleRoulette</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+      <drawSize>(2.34,2.34)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <blockWind>true</blockWind>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>280</MaxHitPoints>
+      <WorkToBuild>6000</WorkToBuild>
+      <Mass>80</Mass>
+      <Flammability>0.4</Flammability>
+      <Beauty>8</Beauty>
+    </statBases>
+    <size>(2,2)</size>
+    <costList>
+      <WoodLog>80</WoodLog>
+      <Steel>60</Steel>
+      <Gold>10</Gold>
+    </costList>
+    <building>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <joyKind>BG_Gambling</joyKind>
+      <heatPerTickWhileWorking>0.03</heatPerTickWhileWorking>
+    </building>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="BunnygirlRace.CompProperties_HackSlot">
+        <machineTier>1</machineTier>
+      </li>
+    </comps>
+    <recipes>
+      <li>BG_Recipe_BetRouletteRed</li>
+    </recipes>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <hasInteractionCell>true</hasInteractionCell>
+    <researchPrerequisites>
+      <li>BG_Research_NobleRoulette</li>
+    </researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+    <uiOrder>2101</uiOrder>
+  </ThingDef>
+
+  <!-- TIER 3: 왕실 룰렛 (Royal Roulette) — Industrial, green chip bets -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_RoyalRoulette</defName>
+    <label>royal roulette</label>
+    <description>An electrically driven precision wheel calibrated for green-chip play. The house edge is tighter and winning spins come less often than on older tables, but the payouts climb higher when the ball drops into the right pocket. Requires power.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/RoyalRoulette</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+      <drawSize>(2.34,2.34)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <blockWind>true</blockWind>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>350</MaxHitPoints>
+      <WorkToBuild>10000</WorkToBuild>
+      <Mass>120</Mass>
+      <Flammability>0.3</Flammability>
+      <Beauty>12</Beauty>
+    </statBases>
+    <size>(2,2)</size>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Gold>20</Gold>
+    </costList>
+    <building>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <joyKind>BG_Gambling</joyKind>
+      <heatPerTickWhileWorking>0.04</heatPerTickWhileWorking>
+    </building>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>200</basePowerConsumption>
+      </li>
+      <li Class="BunnygirlRace.CompProperties_HackSlot">
+        <machineTier>2</machineTier>
+      </li>
+    </comps>
+    <recipes>
+      <li>BG_Recipe_BetRouletteGreen</li>
+    </recipes>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <hasInteractionCell>true</hasInteractionCell>
+    <researchPrerequisites>
+      <li>BG_Research_RoyalRoulette</li>
+    </researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+    <uiOrder>2102</uiOrder>
+  </ThingDef>
+
+  <!-- TIER 4: 여왕 룰렛 (Queen Roulette) — Spacer, black chip bets and (after Ultra Chip research) gold chip bets -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_QueenRoulette</defName>
+    <label>queen roulette</label>
+    <description>A powered holographic roulette for black-chip wagers. Gold chips are also accepted once researched. Wins are uncommon, but the largest gold-chip payout is ten times the stake.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/QueenRoulette</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+      <drawSize>(2.34,2.34)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <blockWind>true</blockWind>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <WorkToBuild>18000</WorkToBuild>
+      <Mass>180</Mass>
+      <Flammability>0.2</Flammability>
+      <Beauty>20</Beauty>
+    </statBases>
+    <size>(2,2)</size>
+    <costList>
+      <Plasteel>80</Plasteel>
+      <ComponentSpacer>4</ComponentSpacer>
+      <Gold>40</Gold>
+    </costList>
+    <building>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <joyKind>BG_Gambling</joyKind>
+      <heatPerTickWhileWorking>0.05</heatPerTickWhileWorking>
+    </building>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>400</basePowerConsumption>
+      </li>
+      <li Class="BunnygirlRace.CompProperties_HackSlot">
+        <machineTier>3</machineTier>
+      </li>
+    </comps>
+    <recipes>
+      <li>BG_Recipe_BetRouletteBlack</li>
+      <li>BG_Recipe_BetRouletteGold</li>
+    </recipes>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <hasInteractionCell>true</hasInteractionCell>
+    <researchPrerequisites>
+      <li>BG_Research_QueenRoulette</li>
+    </researchPrerequisites>
+    <designationCategory>Production</designationCategory>
+    <uiOrder>2103</uiOrder>
+  </ThingDef>
+
+</Defs>

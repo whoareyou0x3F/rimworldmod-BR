@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Hotel room blueprints (HotelBlueprint.cs) in the Joy build tab, beside the hotel desk: one per guest room type. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/DesignationCategoryDef[defName="Joy"]/specialDesignatorClasses</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/DesignationCategoryDef[defName="Joy"]/specialDesignatorClasses</xpath>
+      <value>
+        <li>BunnygirlRace.Designator_HotelRoom_Guest</li>
+        <li>BunnygirlRace.Designator_HotelRoom_Vip</li>
+        <li>BunnygirlRace.Designator_HotelRoom_Noble</li>
+        <li>BunnygirlRace.Designator_HotelRoom_HighRoller</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/DesignationCategoryDef[defName="Joy"]</xpath>
+      <value>
+        <specialDesignatorClasses>
+          <li>BunnygirlRace.Designator_HotelRoom_Guest</li>
+          <li>BunnygirlRace.Designator_HotelRoom_Vip</li>
+          <li>BunnygirlRace.Designator_HotelRoom_Noble</li>
+          <li>BunnygirlRace.Designator_HotelRoom_HighRoller</li>
+        </specialDesignatorClasses>
+      </value>
+    </nomatch>
+  </Operation>
+
+</Patch>

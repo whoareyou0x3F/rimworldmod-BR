@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_NamerRitualGrandGamble.rulePack.rulesStrings>
+    <li>r_ritualName(p=3)-&gt;グランドギャンブル</li>
+    <li>r_ritualName-&gt;[keyDeity]のグランドギャンブル</li>
+    <li>r_ritualName-&gt;[keyDeity]の大勝負の夜</li>
+    <li>r_ritualName-&gt;[memeAdjective]ルーレットの夜</li>
+    <li>r_ritualName-&gt;[memeAdjective]大勝負</li>
+    <li>r_ritualName-&gt;ダブル・オア・ナッシング</li>
+  </BG_NamerRitualGrandGamble.rulePack.rulesStrings>
+
+</LanguageData>

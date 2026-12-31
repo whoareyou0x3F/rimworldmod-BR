@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_ChipRobbery.label>チップ強盗</BG_ChipRobbery.label>
+  <BG_ChipRobbery.letterLabel>チップ強盗団</BG_ChipRobbery.letterLabel>
+  <BG_ChipRobbery.letterText>チップブローカーへの通信が誰かに傍受されていました。交易キャラバンの代わりに、武装した強盗団が輸送ポッドであなたのカジノチップ保管庫のすぐ目の前に降下してきます。\n\n奴らは抱えられるだけのチップを袋に詰め込み、そのまま境界の外へずらかろうとしています。金庫を死守してください！</BG_ChipRobbery.letterText>
+
+</LanguageData>

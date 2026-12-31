@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Meme_House.label>ハウス</BG_Meme_House.label>
+  <BG_Meme_House.description>幸運は生きた存在であり、カジノは彼女の神殿だ。レディ・ラックは勝負に挑む者に微笑み、ハウスは必ず勝つ。ギャンブルは祈りであり、ハイディーラーがテーブルで彼女の意志を読み解く。</BG_Meme_House.description>
+  <BG_Meme_House.worshipRoomLabel>カジノホール</BG_Meme_House.worshipRoomLabel>
+  <BG_Meme_House.fixedDeityNameTypes.0.name>レディ・ラック</BG_Meme_House.fixedDeityNameTypes.0.name>
+  <BG_Meme_House.fixedDeityNameTypes.0.type>幸運の女神</BG_Meme_House.fixedDeityNameTypes.0.type>
+  <BG_Meme_House.fixedDeityNameTypes.1.name>フォルトゥナ</BG_Meme_House.fixedDeityNameTypes.1.name>
+  <BG_Meme_House.fixedDeityNameTypes.1.type>偶然の女神</BG_Meme_House.fixedDeityNameTypes.1.type>
+  <BG_Meme_House.fixedDeityNameTypes.2.name>黄金の野兎</BG_Meme_House.fixedDeityNameTypes.2.name>
+  <BG_Meme_House.fixedDeityNameTypes.2.type>連勝の精霊</BG_Meme_House.fixedDeityNameTypes.2.type>
+  <BG_Meme_House.fixedDeityNameTypes.3.name>マダム・チャンス</BG_Meme_House.fixedDeityNameTypes.3.name>
+  <BG_Meme_House.fixedDeityNameTypes.3.type>ルーレットの女主人</BG_Meme_House.fixedDeityNameTypes.3.type>
+  <BG_Meme_House.fixedDeityNameTypes.4.name>ラッキーセブン</BG_Meme_House.fixedDeityNameTypes.4.name>
+  <BG_Meme_House.fixedDeityNameTypes.4.type>ジャックポットの守護者</BG_Meme_House.fixedDeityNameTypes.4.type>
+  <BG_Meme_House.fixedDeityNameTypes.5.name>銀月の兎</BG_Meme_House.fixedDeityNameTypes.5.name>
+  <BG_Meme_House.fixedDeityNameTypes.5.type>夜のテーブルの守護者</BG_Meme_House.fixedDeityNameTypes.5.type>
+  <BG_Meme_House.fixedDeityNameTypes.6.name>ハートのクイーン</BG_Meme_House.fixedDeityNameTypes.6.name>
+  <BG_Meme_House.fixedDeityNameTypes.6.type>魅力の女神</BG_Meme_House.fixedDeityNameTypes.6.type>
+  <BG_Meme_House.fixedDeityNameTypes.7.name>永遠のディーラー</BG_Meme_House.fixedDeityNameTypes.7.name>
+  <BG_Meme_House.fixedDeityNameTypes.7.type>ハウスの守り手</BG_Meme_House.fixedDeityNameTypes.7.type>
+  <BG_Meme_House.symbolPacks.0.ideoName>ハウスの信仰</BG_Meme_House.symbolPacks.0.ideoName>
+  <BG_Meme_House.symbolPacks.0.theme>幸運</BG_Meme_House.symbolPacks.0.theme>
+  <BG_Meme_House.symbolPacks.0.adjective>幸運の</BG_Meme_House.symbolPacks.0.adjective>
+  <BG_Meme_House.symbolPacks.0.member>プレイヤー</BG_Meme_House.symbolPacks.0.member>
+  <BG_Meme_House.symbolPacks.1.ideoName>レディ・ラック教会</BG_Meme_House.symbolPacks.1.ideoName>
+  <BG_Meme_House.symbolPacks.1.theme>運</BG_Meme_House.symbolPacks.1.theme>
+  <BG_Meme_House.symbolPacks.1.adjective>強運の</BG_Meme_House.symbolPacks.1.adjective>
+  <BG_Meme_House.symbolPacks.1.member>ギャンブラー</BG_Meme_House.symbolPacks.1.member>
+  <BG_Meme_House.generalRules.rulesStrings>
+    <li>memeHyphenPrefix-&gt;幸運</li>
+    <li>memeHyphenPrefix-&gt;フォーチュン</li>
+    <li>memeCreed-&gt;ハウス</li>
+    <li>memeAdjective-&gt;幸運な</li>
+    <li>memeAdjective-&gt;黄金の</li>
+    <li>memeConcept-&gt;幸運</li>
+    <li>memeConcept-&gt;ハウス</li>
+    <li>memeConcept-&gt;ルーレット</li>
+    <li>memeLeaderNoun(p=4)-&gt;ディーラー</li>
+    <li>memeLeaderNoun-&gt;クルピエ</li>
+    <li>memeLeaderAdjective(p=4)-&gt;ハイ</li>
+    <li>memeLeaderAdjective-&gt;黄金の</li>
+    <li>memeMoralist(p=4)-&gt;シスター</li>
+    <li>memeMoralist-&gt;聴罪司祭</li>
+  </BG_Meme_House.generalRules.rulesStrings>
+  <BG_Meme_Club.label>クラブ</BG_Meme_Club.label>
+  <BG_Meme_Club.description>人を手厚くもてなすことこそが帰依だ。ホステスの魅力は幸運の贈り物であり、笑顔で帰る客はみな世界へ幸運を運び出す。クラブの灯は決して消えず、客が傷つけられることも決してない。</BG_Meme_Club.description>
+  <BG_Meme_Club.generalRules.rulesStrings>
+    <li>memeCreed-&gt;クラブ</li>
+    <li>memeAdjective-&gt;魅惑の</li>
+    <li>memeAdjective-&gt;優雅な</li>
+    <li>memeConcept-&gt;おもてなし</li>
+    <li>memeConcept-&gt;クラブ</li>
+    <li>memeConcept-&gt;シャンパン</li>
+    <li>memeHyphenPrefix-&gt;クラブ</li>
+    <li>memeLeaderNoun-&gt;ホスト</li>
+    <li>memeMoralist-&gt;シスター</li>
+  </BG_Meme_Club.generalRules.rulesStrings>
+
+</LanguageData>

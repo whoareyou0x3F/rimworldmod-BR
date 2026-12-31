@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Gambling.labelShort>賭博</BG_Gambling.labelShort>
+  <BG_Gambling.pawnLabel>賭徒</BG_Gambling.pawnLabel>
+  <BG_Gambling.gerundLabel>賭博</BG_Gambling.gerundLabel>
+  <BG_Gambling.description>用殖民地的賭場籌碼在輪盤與牌桌下注，爭取獲利。較高的社交技能能讓牌手更有把握戰勝莊家。</BG_Gambling.description>
+  <BG_Gambling.verb>賭博</BG_Gambling.verb>
+
+</LanguageData>

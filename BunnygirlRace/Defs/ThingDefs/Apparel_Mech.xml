@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Bunny mech gear (Biotech): mech bandwidth for bunny mechanitors without giving up the bunny look. Ordered one by
+       one at the prize counter (not in the full sets), each needing its bunny tier research and the matching vanilla
+       mechtech: mech-link bunny ears (the ears' own slot: royal +3, queen +6, empress scouter +9) and the high
+       queen mechlord leotard (+12); the belt slot is left to vanilla's bandwidth pack. Placeholder art: the tier's
+       ears / leotard. -->
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_RoyalMechEarset</defName>
+    <label>royal mech-link bunny earset</label>
+    <description>A glossy bunny-ear headband fitted with a slim mech-band receiver over one ear, adding 3 mech bandwidth without covering the ears.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/RoyalBunnyEars/RoyalBunnyEars</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>8000</WorkToMake>
+      <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>640</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.4</Mass>
+      <ArmorRating_Blunt>0.08</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.18</ArmorRating_Sharp>
+      <Insulation_Cold>2</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.25</PawnBeauty>
+      <MechBandwidth>3</MechBandwidth>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisites>
+        <li>BG_Research_RoyalApparel</li>
+        <li>BasicMechtech</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/RoyalBunnyEars/RoyalBunnyEars</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>BG_BunnyEars</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyEars</li>
+        <li>BG_MechGear</li>
+      </tags>
+      <drawData>
+        <defaultData>
+          <layer>95</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>55</layer>
+        </dataNorth>
+      </drawData>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_QueenMechEarset</defName>
+    <label>queen mech-link bunny earset</label>
+    <description>Crystal-set queen bunny ears with a mech-band receiver and boom microphone built into the band, adding 6 mech bandwidth while leaving the ears free.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/QueenBunnyEars/QueenBunnyEars</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1.5</Beauty>
+      <WorkToMake>8000</WorkToMake>
+      <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>1350</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.4</Mass>
+      <ArmorRating_Blunt>0.13</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.28</ArmorRating_Sharp>
+      <Insulation_Cold>2</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.25</PawnBeauty>
+      <MechBandwidth>6</MechBandwidth>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisites>
+        <li>BG_Research_QueenApparel</li>
+        <li>StandardMechtech</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/QueenBunnyEars/QueenBunnyEars</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>BG_BunnyEars</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyEars</li>
+        <li>BG_MechGear</li>
+      </tags>
+      <drawData>
+        <defaultData>
+          <layer>95</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>55</layer>
+        </dataNorth>
+      </drawData>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_HighQueenMechScouter</defName>
+    <label>empress mech-link scouter ears</label>
+    <description>Brushed-metal empress bunny ears traced with illuminated circuits. A side scouter projects commanded mech telemetry onto a translucent eyepiece and adds 9 mech bandwidth.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/HighQueenBunnyEars/HighQueenBunnyEars</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>8000</WorkToMake>
+      <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>3200</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.4</Mass>
+      <ArmorRating_Blunt>0.17</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.32</ArmorRating_Sharp>
+      <Insulation_Cold>2</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+      <MechBandwidth>9</MechBandwidth>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <Plasteel>30</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+      <PowerfocusChip>1</PowerfocusChip>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisites>
+        <li>BG_Research_HighQueenApparel</li>
+        <li>HighMechtech</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/HighQueenBunnyEars/HighQueenBunnyEars</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>BG_BunnyEars</li>
+      </renderSkipFlags>
+      <tags>
+        <li>BunnyEars</li>
+        <li>BG_MechGear</li>
+      </tags>
+      <drawData>
+        <defaultData>
+          <layer>95</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>55</layer>
+        </dataNorth>
+      </drawData>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_HighQueenMechlordLeotard</defName>
+    <label>empress mechlord leotard</label>
+    <description>An empress leotard adapted for mech command, pairing segmented armor over a phase-threaded lining with illuminated circuits wired into a chest emitter. Adds 12 mech bandwidth and fits neatly beneath a bunny coat.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/HighQueenLeotard/HighQueenLeotard</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>60000</WorkToMake>
+      <MaxHitPoints>300</MaxHitPoints>
+      <MarketValue>5200</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.8</Mass>
+      <ArmorRating_Blunt>0.39</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.27</ArmorRating_Heat>
+      <Insulation_Cold>3</Insulation_Cold>
+      <Insulation_Heat>5</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>1</PawnBeauty>
+      <MechBandwidth>12</MechBandwidth>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <costList>
+      <Plasteel>60</Plasteel>
+      <ComponentSpacer>6</ComponentSpacer>
+      <NanostructuringChip>1</NanostructuringChip>
+      <PowerfocusChip>1</PowerfocusChip>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisites>
+        <li>BG_Research_HighQueenApparel</li>
+        <li>UltraMechtech</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/HighQueenLeotard/HighQueenLeotard</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BG_MechGear</li>
+      </tags>
+    </apparel>
+    <!-- shares the empress leotard's art, mesh window and all: worn, it is drawn blended, dyed, with the trim in its own colours
+         (TranslucentApparel.cs; the worn masks are written for that shader by tools/sprite_forge/dye_masks.py, SEE_THROUGH) -->
+    <modExtensions>
+      <li Class="BunnygirlRace.TranslucentApparel">
+        <tinted>true</tinted>
+        <trims>true</trims>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

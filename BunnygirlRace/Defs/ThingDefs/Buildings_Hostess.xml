@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== HOSTESS STATIONS — a hostess works behind the counter, a customer sits at the front (Hostess.cs) ===== -->
+  <!-- HostessStationExtension: tier (0 café, 1 bar, 2 hostess table), minimum Social to work it, the customer's fee
+       from pocket money, and a recreation multiplier. Service quality = hostess Social + 4 x tier. -->
+
+  <ThingDef Name="BG_HostessStationBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>Building</thingClass>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <castEdgeShadows>true</castEdgeShadows>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <designationCategory>Joy</designationCategory>
+    <building>
+      <joyKind>BG_HostessService</joyKind>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <statBases>
+      <Mass>20</Mass>
+    </statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="BG_HostessStationBase">
+    <defName>BG_Building_MaidCafeTable</defName>
+    <label>maid café table</label>
+    <description>A two-person table set with lace, tea and carrot cake. A hostess serves the guest and keeps them company over dessert. No minimum Social skill is required.</description>
+    <graphicData>
+      <texPath>Things/Building/Joy/MaidCafeTable</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.25,1.53)</drawSize>
+      <!-- a little lower, so that the hostess stands behind it and not on it -->
+    </graphicData>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>2500</WorkToBuild>
+      <Mass>25</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>6</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>50</WoodLog>
+      <Cloth>20</Cloth>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_Hospitality</li>
+    </researchPrerequisites>
+    <modExtensions>
+      <li Class="BunnygirlRace.HostessStationExtension">
+        <tier>0</tier>
+        <minSocial>0</minSocial>
+        <fee>3</fee>
+        <joyFactor>1.0</joyFactor>
+      </li>
+    </modExtensions>
+    <uiOrder>2200</uiOrder>
+  </ThingDef>
+
+  <ThingDef ParentName="BG_HostessStationBase">
+    <defName>BG_Building_Bar</defName>
+    <label>bunny bar</label>
+    <description>A counter stocked with carrot spirits and cocktail shakers. A hostess needs Social 6 or higher to serve here, mixing drinks and keeping guests company through the evening.</description>
+    <graphicData>
+      <texPath>Things/Building/Joy/BunnyBar</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3.5,1.61)</drawSize>
+      <!-- a little lower, so that the hostess stands behind it and not on it -->
+    </graphicData>
+    <size>(3,1)</size>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToBuild>6000</WorkToBuild>
+      <Mass>60</Mass>
+      <Flammability>0.8</Flammability>
+      <Beauty>10</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>90</WoodLog>
+      <Steel>30</Steel>
+      <Gold>5</Gold>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_Hospitality</li>
+      <li>BG_Research_BunnyAlcohol</li>
+    </researchPrerequisites>
+    <modExtensions>
+      <li Class="BunnygirlRace.HostessStationExtension">
+        <tier>1</tier>
+        <minSocial>6</minSocial>
+        <fee>5</fee>
+        <joyFactor>1.2</joyFactor>
+      </li>
+    </modExtensions>
+    <uiOrder>2201</uiOrder>
+  </ThingDef>
+
+  <ThingDef ParentName="BG_HostessStationBase">
+    <defName>BG_Building_HostessTable</defName>
+    <label>VIP hostess table</label>
+    <description>A private velvet booth with champagne in an ice bucket. A hostess with Social 10 or higher gives one guest her full attention. The service costs more than other venues and leaves a stronger impression.</description>
+    <graphicData>
+      <texPath>Things/Building/Joy/HostessTable</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.26,1.62)</drawSize>
+      <!-- a little lower, so that the hostess stands behind it and not on it -->
+    </graphicData>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>9000</WorkToBuild>
+      <Mass>50</Mass>
+      <Flammability>0.8</Flammability>
+      <Beauty>18</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>60</WoodLog>
+      <Cloth>40</Cloth>
+      <Gold>20</Gold>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_VIPLounge</li>
+    </researchPrerequisites>
+    <modExtensions>
+      <li Class="BunnygirlRace.HostessStationExtension">
+        <tier>2</tier>
+        <minSocial>10</minSocial>
+        <fee>10</fee>
+        <joyFactor>1.45</joyFactor>
+      </li>
+    </modExtensions>
+    <uiOrder>2202</uiOrder>
+  </ThingDef>
+
+</Defs>

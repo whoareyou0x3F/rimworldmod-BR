@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Race_Bunnygirl.label>바니걸</BG_Race_Bunnygirl.label>
+  <BG_Race_Bunnygirl.description>발걸음이 가볍고 타고난 매력을 지닌 바니걸은 감정 표현이 풍부한 토끼 귀와 솜뭉치처럼 폭신한 꼬리로 한눈에 알아볼 수 있다. 붕괴한 번화계 카지노 신디케이트의 직원과 엔터테이너들의 후예인 이들은 네온 불빛과 거액의 판돈, 시끌벅적한 연회를 향한 애정을 품고 변방으로 흘러들었다. 다만 실내 무대에 맞춰 개량된 신체 탓에 매서운 추위나 폭염에는 약하다.</BG_Race_Bunnygirl.description>
+
+  <BG_Race_Bunnygirl.tools.left_fist.label>왼쪽 주먹</BG_Race_Bunnygirl.tools.left_fist.label>
+  <BG_Race_Bunnygirl.tools.left_fist.labelNoLocation>주먹</BG_Race_Bunnygirl.tools.left_fist.labelNoLocation>
+  <BG_Race_Bunnygirl.tools.right_fist.label>오른쪽 주먹</BG_Race_Bunnygirl.tools.right_fist.label>
+  <BG_Race_Bunnygirl.tools.right_fist.labelNoLocation>주먹</BG_Race_Bunnygirl.tools.right_fist.labelNoLocation>
+  <BG_Race_Bunnygirl.tools.teeth.label>이빨</BG_Race_Bunnygirl.tools.teeth.label>
+  <BG_Race_Bunnygirl.tools.head.label>머리</BG_Race_Bunnygirl.tools.head.label>
+
+</LanguageData>

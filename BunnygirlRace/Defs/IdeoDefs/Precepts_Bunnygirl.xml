@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- The Faith of the House: the bunnygirl precepts. The events are recorded by the mod's code (IdeoFaith.cs):
+       BG_Gambled after every game or bet a colonist plays, BG_WonBet when a bet pays out, BG_HostessServed when a
+       colonist hostess finishes serving a client, BG_GuestLeftHappy / BG_GuestDied for hotel guests (no doer: every
+       colonist hears of it), BG_AteCarrotFood / BG_AteNonCarrotMeal when anyone eats, BG_Bunnified when the bunny
+       serum is used on someone (doer: whoever gave it, or the user herself). -->
+
+  <!-- ==================================================================== events -->
+
+  <HistoryEventDef MayRequire="Ludeon.RimWorld.Ideology"><defName>BG_Gambled</defName><label>gambled</label></HistoryEventDef>
+  <HistoryEventDef MayRequire="Ludeon.RimWorld.Ideology"><defName>BG_WonBet</defName><label>won a bet</label></HistoryEventDef>
+  <HistoryEventDef MayRequire="Ludeon.RimWorld.Ideology"><defName>BG_HostessServed</defName><label>served as hostess</label></HistoryEventDef>
+  <HistoryEventDef MayRequire="Ludeon.RimWorld.Ideology"><defName>BG_GuestLeftHappy</defName><label>hotel guest left happy</label></HistoryEventDef>
+  <HistoryEventDef MayRequire="Ludeon.RimWorld.Ideology"><defName>BG_GuestDied</defName><label>hotel guest died</label></HistoryEventDef>
+  <HistoryEventDef MayRequire="Ludeon.RimWorld.Ideology"><defName>BG_AteCarrotFood</defName><label>ate carrot food</label></HistoryEventDef>
+  <HistoryEventDef MayRequire="Ludeon.RimWorld.Ideology"><defName>BG_AteNonCarrotMeal</defName><label>ate a meal without carrots</label></HistoryEventDef>
+  <HistoryEventDef MayRequire="Ludeon.RimWorld.Ideology"><defName>BG_Bunnified</defName><label>turned someone into a bunnygirl</label></HistoryEventDef>
+
+  <!-- ==================================================================== gambling -->
+
+  <IssueDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Gambling</defName>
+    <label>gambling</label>
+    <iconPath>Things/Item/Chip/ChipRed</iconPath>
+  </IssueDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Gambling_Abhorrent</defName>
+    <issue>BG_Gambling</issue>
+    <label>abhorrent</label>
+    <description>Gambling is a sickness. Wagering what we have on chance is a betrayal of honest work.</description>
+    <impact>Medium</impact>
+    <displayOrderInIssue>30</displayOrderInIssue>
+    <conflictingMemes><li>BG_Meme_House</li></conflictingMemes>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>BG_Gambled</eventDef>
+        <thought>BG_Thought_Gambled_Abhorrent</thought>
+      </li>
+      <li Class="PreceptComp_KnowsMemoryThought">
+        <eventDef>BG_Gambled</eventDef>
+        <thought>BG_Thought_Gambled_Know_Abhorrent</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Gambling_Disapproved</defName>
+    <issue>BG_Gambling</issue>
+    <label>disapproved</label>
+    <description>Gambling is a vice. A little is forgivable; a habit is not.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>20</displayOrderInIssue>
+    <conflictingMemes><li>BG_Meme_House</li></conflictingMemes>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>BG_Gambled</eventDef>
+        <thought>BG_Thought_Gambled_Disapproved</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Gambling_Respected</defName>
+    <issue>BG_Gambling</issue>
+    <label>respected</label>
+    <description>A game at the tables is a fine thing. Lady Luck watches those who play.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>10</displayOrderInIssue>
+    <associatedMemes><li>BG_Meme_House</li></associatedMemes>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>BG_Gambled</eventDef>
+        <thought>BG_Thought_Gambled_Respected</thought>
+      </li>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>BG_WonBet</eventDef>
+        <thought>BG_Thought_WonBet_Blessed</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Gambling_Sacred</defName>
+    <issue>BG_Gambling</issue>
+    <label>sacred</label>
+    <description>Gambling is prayer. Every spin of the wheel is a conversation with Lady Luck, and a house where no one plays has fallen silent before her.</description>
+    <impact>Medium</impact>
+    <displayOrderInIssue>0</displayOrderInIssue>
+    <associatedMemes><li>BG_Meme_House</li></associatedMemes>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>BG_Gambled</eventDef>
+        <thought>BG_Thought_Gambled_Sacred</thought>
+      </li>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>BG_WonBet</eventDef>
+        <thought>BG_Thought_WonBet_Blessed</thought>
+      </li>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>BG_Thought_NoOnePlays</thought>
+        <description>No colonist gambled in 5 days</description>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_Gambled_Abhorrent</defName>
+    <durationDays>3</durationDays>
+    <stackLimit>3</stackLimit>
+    <stages><li><label>gambled</label><description>I gambled. I gave in to chance like a common addict.</description><baseMoodEffect>-6</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_Gambled_Know_Abhorrent</defName>
+    <durationDays>2</durationDays>
+    <stackLimit>3</stackLimit>
+    <stages><li><label>someone gambled</label><description>Someone here has been gambling. It is a sickness.</description><baseMoodEffect>-2</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_Gambled_Disapproved</defName>
+    <durationDays>2</durationDays>
+    <stackLimit>3</stackLimit>
+    <stages><li><label>gambled</label><description>I shouldn't have played. It's a bad habit.</description><baseMoodEffect>-3</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_Gambled_Respected</defName>
+    <durationDays>1</durationDays>
+    <stackLimit>2</stackLimit>
+    <stages><li><label>played the tables</label><description>A good game. Lady Luck was watching.</description><baseMoodEffect>2</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_Gambled_Sacred</defName>
+    <durationDays>1</durationDays>
+    <stackLimit>2</stackLimit>
+    <stages><li><label>prayed at the tables</label><description>Every spin is a prayer. I spoke with Lady Luck today.</description><baseMoodEffect>4</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_WonBet_Blessed</defName>
+    <durationDays>2</durationDays>
+    <stackLimit>3</stackLimit>
+    <stages><li><label>blessed by Lady Luck</label><description>The wheel answered me. Fortune is on my side.</description><baseMoodEffect>4</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_NoOnePlays</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>BunnygirlRace.ThoughtWorker_Precept_NoOnePlays</workerClass>
+    <stages><li><label>the house is silent</label><description>No one has played at the tables for days. Lady Luck must think we have forgotten her.</description><baseMoodEffect>-4</baseMoodEffect></li></stages>
+  </ThoughtDef>
+
+  <!-- ==================================================================== hostess work -->
+
+  <IssueDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_HostessWork</defName>
+    <label>hostess work</label>
+    <iconPath>Things/Building/Joy/HostessTable_north</iconPath>
+  </IssueDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_HostessWork_Disrespected</defName>
+    <issue>BG_HostessWork</issue>
+    <label>disrespected</label>
+    <description>Selling smiles is beneath us. A hostess is a servant to strangers.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>20</displayOrderInIssue>
+    <conflictingMemes><li>BG_Meme_Club</li></conflictingMemes>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>BG_HostessServed</eventDef>
+        <thought>BG_Thought_HostessServed_Disrespected</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_HostessWork_Honorable</defName>
+    <issue>BG_HostessWork</issue>
+    <label>honorable</label>
+    <description>A hostess's charm is a gift. Serving a guest well is honest, honorable work.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>10</displayOrderInIssue>
+    <associatedMemes><li>BG_Meme_Club</li></associatedMemes>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>BG_HostessServed</eventDef>
+        <thought>BG_Thought_HostessServed_Honorable</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_HostessWork_Sacred</defName>
+    <issue>BG_HostessWork</issue>
+    <label>sacred</label>
+    <description>Serving others is devotion. Every client who leaves the club smiling carries a little luck back into the world - and a club with no hostess on the floor is a sin.</description>
+    <impact>Medium</impact>
+    <displayOrderInIssue>0</displayOrderInIssue>
+    <associatedMemes><li>BG_Meme_Club</li></associatedMemes>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>BG_HostessServed</eventDef>
+        <thought>BG_Thought_HostessServed_Sacred</thought>
+      </li>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>BG_Thought_ClubEmpty</thought>
+        <description>No hostess served in 4 days (with a hostess station in the colony)</description>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_HostessServed_Disrespected</defName>
+    <durationDays>1</durationDays>
+    <stackLimit>3</stackLimit>
+    <stages><li><label>sold my smile</label><description>I spent my time flattering strangers for their money. Demeaning.</description><baseMoodEffect>-3</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_HostessServed_Honorable</defName>
+    <durationDays>1</durationDays>
+    <stackLimit>3</stackLimit>
+    <stages><li><label>served with grace</label><description>My client left smiling. That's honest work done well.</description><baseMoodEffect>2</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_HostessServed_Sacred</defName>
+    <durationDays>1</durationDays>
+    <stackLimit>3</stackLimit>
+    <stages><li><label>served with devotion</label><description>I gave my client a perfect evening. That is how fortune is shared.</description><baseMoodEffect>3</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_ClubEmpty</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>BunnygirlRace.ThoughtWorker_Precept_ClubEmpty</workerClass>
+    <stages><li><label>the club stands empty</label><description>No hostess has worked the floor for days. The club is dark, and that's a shame on all of us.</description><baseMoodEffect>-4</baseMoodEffect></li></stages>
+  </ThoughtDef>
+
+  <!-- ==================================================================== hotel guests -->
+
+  <IssueDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Guests</defName>
+    <label>guests</label>
+    <iconPath>Things/Building/Joy/HotelDesk_north</iconPath>
+  </IssueDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Guests_Respected</defName>
+    <issue>BG_Guests</issue>
+    <label>respected</label>
+    <description>A guest under our roof is under our protection. A happy guest is good fortune; a dead one is a disgrace.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>10</displayOrderInIssue>
+    <associatedMemes><li>BG_Meme_Club</li></associatedMemes>
+    <comps>
+      <li Class="PreceptComp_KnowsMemoryThought">
+        <eventDef>BG_GuestLeftHappy</eventDef>
+        <thought>BG_Thought_GuestLeftHappy_Respected</thought>
+      </li>
+      <li Class="PreceptComp_KnowsMemoryThought">
+        <eventDef>BG_GuestDied</eventDef>
+        <thought>BG_Thought_GuestDied_Respected</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Guests_Sacred</defName>
+    <issue>BG_Guests</issue>
+    <label>sacred</label>
+    <description>A guest is sacred. Their joy is our blessing, and their death under our roof is the worst failure a house can know.</description>
+    <impact>Medium</impact>
+    <displayOrderInIssue>0</displayOrderInIssue>
+    <associatedMemes><li>BG_Meme_Club</li></associatedMemes>
+    <comps>
+      <li Class="PreceptComp_KnowsMemoryThought">
+        <eventDef>BG_GuestLeftHappy</eventDef>
+        <thought>BG_Thought_GuestLeftHappy_Sacred</thought>
+      </li>
+      <li Class="PreceptComp_KnowsMemoryThought">
+        <eventDef>BG_GuestDied</eventDef>
+        <thought>BG_Thought_GuestDied_Sacred</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_GuestLeftHappy_Respected</defName>
+    <durationDays>2</durationDays>
+    <stackLimit>3</stackLimit>
+    <stages><li><label>a guest left happy</label><description>One of our hotel guests left with a smile. That's how a good house runs.</description><baseMoodEffect>2</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_GuestLeftHappy_Sacred</defName>
+    <durationDays>2</durationDays>
+    <stackLimit>3</stackLimit>
+    <stages><li><label>a guest left blessed</label><description>A guest left our house happy. Their joy is our blessing.</description><baseMoodEffect>4</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_GuestDied_Respected</defName>
+    <durationDays>4</durationDays>
+    <stackLimit>3</stackLimit>
+    <stages><li><label>a guest died</label><description>A guest died under our roof. We failed to protect them.</description><baseMoodEffect>-4</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_GuestDied_Sacred</defName>
+    <durationDays>6</durationDays>
+    <stackLimit>3</stackLimit>
+    <stages><li><label>a guest died</label><description>A guest died under our roof. There is no greater shame for a house.</description><baseMoodEffect>-8</baseMoodEffect></li></stages>
+  </ThoughtDef>
+
+  <!-- ==================================================================== carrots -->
+
+  <IssueDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Carrots</defName>
+    <label>carrots</label>
+    <iconPath>Things/Item/Food/Carrot</iconPath>
+  </IssueDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Carrots_Preferred</defName>
+    <issue>BG_Carrots</issue>
+    <label>preferred</label>
+    <description>Carrots are a blessing. A meal with carrots in it is a better meal.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>10</displayOrderInIssue>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>BG_AteCarrotFood</eventDef>
+        <thought>BG_Thought_AteCarrot_Preferred</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Carrots_Required</defName>
+    <issue>BG_Carrots</issue>
+    <label>required</label>
+    <description>Carrots are holy food. A meal without them is unclean.</description>
+    <impact>Medium</impact>
+    <displayOrderInIssue>0</displayOrderInIssue>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>BG_AteCarrotFood</eventDef>
+        <thought>BG_Thought_AteCarrot_Required</thought>
+      </li>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>BG_AteNonCarrotMeal</eventDef>
+        <thought>BG_Thought_AteNonCarrotMeal</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_AteCarrot_Preferred</defName>
+    <durationDays>1</durationDays>
+    <stages><li><label>blessed carrots</label><description>Carrots in my meal. A small blessing.</description><baseMoodEffect>2</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_AteCarrot_Required</defName>
+    <durationDays>1</durationDays>
+    <stages><li><label>holy carrots</label><description>I ate as the faith asks: carrots, the holy food.</description><baseMoodEffect>3</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_AteNonCarrotMeal</defName>
+    <durationDays>1</durationDays>
+    <stackLimit>2</stackLimit>
+    <stages><li><label>meal without carrots</label><description>There were no carrots in that meal. It felt unclean.</description><baseMoodEffect>-3</baseMoodEffect></li></stages>
+  </ThoughtDef>
+
+  <!-- ==================================================================== bunny attire -->
+
+  <IssueDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_BunnyAttire</defName>
+    <label>bunny attire</label>
+    <iconPath>UI/Icons/Genes/BG_Gene_BunnyEars</iconPath>
+  </IssueDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_BunnyAttire_Desired</defName>
+    <issue>BG_BunnyAttire</issue>
+    <label>desired</label>
+    <description>A bunny suit is the vestment of the faith. Wearing one feels right.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>10</displayOrderInIssue>
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>BG_Thought_BunnyAttire_Desired</thought>
+        <description>Wearing a bunny outfit</description>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_BunnyAttire_Required</defName>
+    <issue>BG_BunnyAttire</issue>
+    <label>required</label>
+    <description>A believer is always dressed as a bunny. To go without is to forget who we are.</description>
+    <impact>Medium</impact>
+    <displayOrderInIssue>0</displayOrderInIssue>
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>BG_Thought_BunnyAttire_Required</thought>
+        <description>Wearing a bunny outfit, or not</description>
+        <tooltipShowMoodRange>true</tooltipShowMoodRange>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_BunnyAttire_Desired</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>BunnygirlRace.ThoughtWorker_Precept_BunnyAttire</workerClass>
+    <stages>
+      <li><label>dressed as a bunny</label><description>I'm wearing my bunny outfit. It feels right.</description><baseMoodEffect>2</baseMoodEffect></li>
+    </stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_BunnyAttire_Required</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>BunnygirlRace.ThoughtWorker_Precept_BunnyAttire</workerClass>
+    <stages>
+      <li><label>dressed as a bunny</label><description>I'm wearing my bunny outfit, as a believer should.</description><baseMoodEffect>2</baseMoodEffect></li>
+      <li><label>not dressed as a bunny</label><description>I'm not wearing a bunny outfit. I feel like I've forgotten who I am.</description><baseMoodEffect>-4</baseMoodEffect></li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- ==================================================================== bunnification -->
+
+  <IssueDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Bunnification</defName>
+    <label>bunnification</label>
+    <iconPath>UI/Icons/Xenotypes/BG_Xenotype_Bunnygirl</iconPath>
+  </IssueDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Bunnification_Abhorrent</defName>
+    <issue>BG_Bunnification</issue>
+    <label>abhorrent</label>
+    <description>Rewriting a person with the bunny serum - their body, their memories, their will - is an abomination.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>20</displayOrderInIssue>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>BG_Bunnified</eventDef>
+        <thought>BG_Thought_Bunnified_Abhorrent</thought>
+      </li>
+      <li Class="PreceptComp_KnowsMemoryThought">
+        <eventDef>BG_Bunnified</eventDef>
+        <thought>BG_Thought_Bunnified_Know_Abhorrent</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Bunnification_Honorable</defName>
+    <issue>BG_Bunnification</issue>
+    <label>honorable</label>
+    <description>Everyone deserves to become a bunny. Each new sister made with the serum is a gift to the world.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>0</displayOrderInIssue>
+    <comps>
+      <li Class="PreceptComp_SelfTookMemoryThought">
+        <eventDef>BG_Bunnified</eventDef>
+        <thought>BG_Thought_Bunnified_Honorable</thought>
+      </li>
+      <li Class="PreceptComp_KnowsMemoryThought">
+        <eventDef>BG_Bunnified</eventDef>
+        <thought>BG_Thought_Bunnified_Know_Honorable</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_Bunnified_Abhorrent</defName>
+    <durationDays>6</durationDays>
+    <stackLimit>3</stackLimit>
+    <stages><li><label>used the bunny serum</label><description>I rewrote a person with that serum. Their old self is gone because of me.</description><baseMoodEffect>-10</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_Bunnified_Know_Abhorrent</defName>
+    <durationDays>4</durationDays>
+    <stackLimit>3</stackLimit>
+    <stages><li><label>someone was bunnified</label><description>Someone here was rewritten with the bunny serum. It's an abomination.</description><baseMoodEffect>-4</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_Bunnified_Honorable</defName>
+    <durationDays>6</durationDays>
+    <stackLimit>3</stackLimit>
+    <stages><li><label>made a new sister</label><description>Another bunny joins the warren. I gave her that gift.</description><baseMoodEffect>6</baseMoodEffect></li></stages>
+  </ThoughtDef>
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>BG_Thought_Bunnified_Know_Honorable</defName>
+    <durationDays>4</durationDays>
+    <stackLimit>3</stackLimit>
+    <stages><li><label>a new sister</label><description>Another bunny joined the warren. Welcome, sister.</description><baseMoodEffect>3</baseMoodEffect></li></stages>
+  </ThoughtDef>
+
+</Defs>

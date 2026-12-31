@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Quest_ChipVault.questNameRules.rulesStrings>
+    <li>questName-&gt;[gang]的[vault]</li>
+    <li>questName-&gt;[gang]的[vault]</li>
+    <li>questName-&gt;[vault]劫案</li>
+    <li>vault-&gt;筹码金库</li>
+    <li>vault-&gt;筹码宝库</li>
+    <li>vault-&gt;清点室</li>
+    <li>vault-&gt;密室</li>
+    <li>gang-&gt;斯普林特兔帮</li>
+    <li>gang-&gt;帮派</li>
+    <li>gang-&gt;老千</li>
+  </BG_Quest_ChipVault.questNameRules.rulesStrings>
+  <BG_Quest_ChipVault.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;我们截获了帮派通讯：[chipVaultFaction]在[map_definite]附近一处戒备森严的清点营地中，藏着价值[chipVaultValue]的失窃赌场筹码。清单如下：\n\n[chipVaultContents]\n\n筹码锁在营地深处，由全副武装的斯普林特兔帮看守。踹开大门，把筹码带回家，这一池奖金就归我们了。</li>
+  </BG_Quest_ChipVault.questDescriptionRules.rulesStrings>
+  <BG_Quest_ChipVault.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>任务已过期：[resolvedQuestName]</BG_Quest_ChipVault.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+  <BG_Quest_ChipVault.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>帮派收起了清点桌，将筹码转移到新的藏身处。任务[resolvedQuestName]已过期。</BG_Quest_ChipVault.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

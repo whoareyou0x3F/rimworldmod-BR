@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Item_HackModuleNeo.label>룰렛 공 조작 키트</BG_Item_HackModuleNeo.label>
+  <BG_Item_HackModuleNeo.description>납으로 무게중심을 조작한 상아 공과 바퀴 칸막이 틈에 끼우는 얇은 놋쇠 쐐기로 구성된 사기 도박 키트. 기본 룰렛에 몰래 설치하면 다음 20번의 회전을 도박사에게 유리하게 조작하지만, 노블 등급 이상의 정교한 기계에는 통하지 않는다.</BG_Item_HackModuleNeo.description>
+
+  <BG_Item_HackModuleNoble.label>노블 룰렛 조작 키트</BG_Item_HackModuleNoble.label>
+  <BG_Item_HackModuleNoble.description>금박 입힌 노블 룰렛의 테두리에 맞춘 소형 은닉 자석과 무게추 세트. 노블 룰렛이나 기본 룰렛에 설치하면 다음 20번의 회전을 감쪽같이 조작한다.</BG_Item_HackModuleNoble.description>
+
+  <BG_Item_HackModuleRoyal.label>로얄 해킹 모듈</BG_Item_HackModuleRoyal.label>
+  <BG_Item_HackModuleRoyal.description>로얄 룰렛의 모터 제어 회로에 직접 기생하는 우회 기판. 회전 속도를 미세하게 조절해 공이 고배당 칸에 떨어지도록 유도하며, 로얄 등급 이하의 모든 룰렛에서 20번의 회전을 조작한다.</BG_Item_HackModuleRoyal.description>
+
+  <BG_Item_HackModuleQueen.label>퀸 해킹 모듈</BG_Item_HackModuleQueen.label>
+  <BG_Item_HackModuleQueen.description>퀸 룰렛의 조작 감지 센서를 무력화하고 공의 궤적을 실시간 계산하는 플라스틸 해킹 모듈. 퀸 이하 룰렛에서 검은 칩 베팅 20회를 조작한다. 황금 칩 베팅의 양자 암호화를 뚫으려면 엠프레스 모듈이 필요하다.</BG_Item_HackModuleQueen.description>
+
+  <BG_Item_HackModuleHighQueen.label>엠프레스 양자 해킹 모듈</BG_Item_HackModuleHighQueen.label>
+  <BG_Item_HackModuleHighQueen.description>공이 궤도를 벗어나기 전에 룰렛의 확률을 조작하는 양자 얽힘 제어기. 모든 룰렛에서 황금 칩 베팅을 포함한 20회의 회전을 유리하게 조작한다.</BG_Item_HackModuleHighQueen.description>
+
+</LanguageData>

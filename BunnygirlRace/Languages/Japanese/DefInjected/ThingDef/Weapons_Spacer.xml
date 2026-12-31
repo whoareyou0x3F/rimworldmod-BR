@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_QueenLaserPistol.label>クイーンバニーレーザーピストル</BG_Weapon_QueenLaserPistol.label>
+  <BG_Weapon_QueenLaserPistol.description>イブニングクラッチや太もものガーターにすっきり収まるよう、優美な曲線に仕立てられたパール外装のレーザーピストル。VIPフロアの工作員に愛用され、音もなく一点を貫くビームは、標的がカーペットに倒れ込む前に傷口を焼き塞ぐ。</BG_Weapon_QueenLaserPistol.description>
+  <BG_Weapon_QueenChargeSMG.label>クイーンバニーチャージSMG</BG_Weapon_QueenChargeSMG.label>
+  <BG_Weapon_QueenChargeSMG.description>ハウスクイーンの近接警護隊が携行する、小型のパルスチャージ短機関銃。リムジンや専用エレベーターの中でも取り回せるほど短く、不安定な高出力チャージ弾を高速連射して個人用シールドや防弾プレートを瞬時に打ち砕く。</BG_Weapon_QueenChargeSMG.description>
+  <BG_Weapon_QueenChargeRifle.label>クイーンバニーチャージライフル</BG_Weapon_QueenChargeRifle.label>
+  <BG_Weapon_QueenChargeRifle.description>白いポリマー外装に金の縁取りをあしらったこのチャージパック式ライフルは、カジノ・ユニオンの精鋭金庫警備隊の制式銃だ。バランスが良く長時間の銃撃戦でも扱いやすいため、あらゆる交戦距離で強烈な打撃を与える。</BG_Weapon_QueenChargeRifle.description>
+  <BG_Weapon_QueenRailSniper.label>クイーンバニーレールスナイパー</BG_Weapon_QueenRailSniper.label>
+  <BG_Weapon_QueenRailSniper.description>カジノ・ユニオンの屋上監視班向けに設計された電磁加速式の狙撃ライフル。コンデンサの低い唸りが消えるより早く、超高速のスラッグ弾がバリケードと装甲を撃ち抜き、睨み合いを一瞬で終わらせる。</BG_Weapon_QueenRailSniper.description>
+  <BG_Weapon_QueenEnergyBaton.label>クイーンバニーエネルギー警棒</BG_Weapon_QueenEnergyBaton.label>
+  <BG_Weapon_QueenEnergyBaton.description>金のカラーをあしらったスタン警棒で、蓄電式の先端から青白いアーク放電がパチパチと弾ける。ペントハウスの警備員が暴れるVIPをひと突きでふかふかの絨毯に沈めるのに使うが、心臓が電圧に耐えさえすれば、たいていは命に別状はない。</BG_Weapon_QueenEnergyBaton.description>
+  <BG_Weapon_QueenPlayingCard.label>クイーンバニープレイングカード</BG_Weapon_QueenPlayingCard.label>
+  <BG_Weapon_QueenPlayingCard.description>エルテックス結晶コアを単分子ポリマーでラミネートしたプレイングカード。ディーラーの指先で淡い紫のオーラを帯びてきらめき、風を切って飛べば軽装甲にきれいな風穴を開ける。ハウスは必ず勝つのだ。</BG_Weapon_QueenPlayingCard.description>
+  <BG_Weapon_QueenLaserPistol.tools.grip.label>グリップ</BG_Weapon_QueenLaserPistol.tools.grip.label>
+  <BG_Weapon_QueenChargeSMG.tools.stock.label>銃床</BG_Weapon_QueenChargeSMG.tools.stock.label>
+  <BG_Weapon_QueenChargeRifle.tools.stock.label>銃床</BG_Weapon_QueenChargeRifle.tools.stock.label>
+  <BG_Weapon_QueenRailSniper.tools.stock.label>銃床</BG_Weapon_QueenRailSniper.tools.stock.label>
+  <BG_Weapon_QueenEnergyBaton.tools.handle.label>柄</BG_Weapon_QueenEnergyBaton.tools.handle.label>
+  <BG_Weapon_QueenEnergyBaton.tools.tip.label>先端</BG_Weapon_QueenEnergyBaton.tools.tip.label>
+  <BG_Weapon_QueenPlayingCard.tools.edge.label>縁</BG_Weapon_QueenPlayingCard.tools.edge.label>
+  <BG_Weapon_QueenLaserPistol.verbs.Verb_Shoot.label>クイーンバニーレーザーピストル</BG_Weapon_QueenLaserPistol.verbs.Verb_Shoot.label>
+  <BG_Weapon_QueenChargeSMG.verbs.Verb_Shoot.label>クイーンバニーチャージSMG</BG_Weapon_QueenChargeSMG.verbs.Verb_Shoot.label>
+  <BG_Weapon_QueenChargeRifle.verbs.Verb_Shoot.label>クイーンバニーチャージライフル</BG_Weapon_QueenChargeRifle.verbs.Verb_Shoot.label>
+  <BG_Weapon_QueenRailSniper.verbs.Verb_Shoot.label>クイーンバニーレールスナイパー</BG_Weapon_QueenRailSniper.verbs.Verb_Shoot.label>
+  <BG_Weapon_QueenPlayingCard.verbs.Verb_Shoot.label>クイーンバニープレイングカード</BG_Weapon_QueenPlayingCard.verbs.Verb_Shoot.label>
+  <BG_Bullet_QueenChargeSMG.label>チャージショット</BG_Bullet_QueenChargeSMG.label>
+  <BG_Bullet_QueenRail.label>レールスラッグ</BG_Bullet_QueenRail.label>
+
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Speech_GrandGamble.label>開会の挨拶</BG_Speech_GrandGamble.label>
+  <BG_Speech_GrandGamble.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]は[praisetopic]について[praised]。</li>
+    <li>praisetopic-&gt;コロニーを選ぶレディ・ラックの素晴らしいセンス</li>
+    <li>praisetopic-&gt;ハウスの神聖な優位性</li>
+    <li>praisetopic-&gt;前にもう少しで成功しそうだった必勝法</li>
+    <li>praisetopic-&gt;[INITIATOR_pronoun]が夢で見た数字</li>
+    <li>praisetopic-&gt;当たりはいつも次の一回しである理由</li>
+    <li>praisetopic-&gt;帰らぬ身となった勇敢なチップたち</li>
+    <li>praisetopic-&gt;食費ではなく心で賭けることの尊さ</li>
+  </BG_Speech_GrandGamble.logRulesInitiator.rulesStrings>
+
+</LanguageData>

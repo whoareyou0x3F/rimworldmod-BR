@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== ON-SKIN WEAR: worn under the outfits (OnSkin, torso only, so the stockings - OnSkin, legs - still fit).
+       A plain pair for the Basic to Royal tiers, and a luxury counterpart pair from the Queen tier on. ===== -->
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_Bikini</defName>
+    <label>bunny bikini</label>
+    <description>A simple strapless bikini with contoured cups and low-profile straps at the hips. Designed to sit cleanly beneath any bunny outfit without showing a line—or to be worn on its own by the pool.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/Bikini/Bikini</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <statBases>
+      <Beauty>0</Beauty>
+      <WorkToMake>1200</WorkToMake>
+      <MaxHitPoints>40</MaxHitPoints>
+      <MarketValue>25</MarketValue>
+      <Mass>0.15</Mass>
+      <Insulation_Heat>2</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.10</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.10</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.20</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <costStuffCount>15</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Bikini/Bikini</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+      <recipeUsers Inherit="False">
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_Underwear</defName>
+    <label>bunny underwear</label>
+    <description>A strapless bra and matching briefs trimmed with scalloped lace, cut specifically to stay hidden beneath a high-cut bunny leotard.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/Underwear/Underwear</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <statBases>
+      <Beauty>0</Beauty>
+      <WorkToMake>1200</WorkToMake>
+      <MaxHitPoints>40</MaxHitPoints>
+      <MarketValue>25</MarketValue>
+      <Mass>0.15</Mass>
+      <Insulation_Cold>2</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.10</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.20</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <costStuffCount>15</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Underwear/Underwear</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+      <recipeUsers Inherit="False">
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <!-- Queen tier and up: the luxury counterparts -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_QueenSwimwear</defName>
+    <label>queen resort swimwear</label>
+    <description>Seamless, high-cut satin swimwear made for VIP rooftop pools. A concealed ballistic lining protects the wearer without adding much bulk.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/QueenSwimwear/QueenSwimwear</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>12000</WorkToMake>
+      <MaxHitPoints>140</MaxHitPoints>
+      <MarketValue>970</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.3</Mass>
+      <ArmorRating_Blunt>0.18</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.38</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.08</ArmorRating_Heat>
+      <Insulation_Heat>5</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.10</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.20</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <costStuffCount>15</costStuffCount>
+    <costList>
+      <BG_Item_ChipBlack>1</BG_Item_ChipBlack>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/QueenSwimwear/QueenSwimwear</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_QueenInnerwear</defName>
+    <label>queen silk innerwear</label>
+    <description>Luxury silk-satin lingerie edged in delicate lace, cut to vanish beneath the most revealing evening wear. A reinforced inner weave gives the wearer hidden protection without spoiling the silhouette.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/QueenInnerwear/QueenInnerwear</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>2</Beauty>
+      <WorkToMake>12000</WorkToMake>
+      <MaxHitPoints>140</MaxHitPoints>
+      <MarketValue>970</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.3</Mass>
+      <ArmorRating_Blunt>0.18</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.38</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.08</ArmorRating_Heat>
+      <Insulation_Cold>5</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.20</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <costStuffCount>15</costStuffCount>
+    <costList>
+      <BG_Item_ChipBlack>1</BG_Item_ChipBlack>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/QueenInnerwear/QueenInnerwear</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+  <!-- Bunny bodystocking: on-skin, covering torso, shoulders, arms and legs, so it replaces the bikini or underwear and the
+       stockings. A little armor (a shirt and pants are x0.20 of the material and nothing flat), at a small cost in speed. -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_Bodystocking</defName>
+    <label>bunny bodystocking</label>
+    <description>A close-fitting synthetic mesh garment covering the body from collar to ankle. It replaces separate underwear and stockings, adding protection across the body but slightly restricting movement.</description>
+    <techLevel>Industrial</techLevel>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/Bodystocking/Bodystocking</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <!-- one colour, exactly as painted: no base colour, dye or material tint -->
+    <colorGenerator Class="ColorGenerator_Single">
+      <color>(1, 1, 1, 1)</color>
+    </colorGenerator>
+    <statBases>
+      <Beauty>0</Beauty>
+      <WorkToMake>6000</WorkToMake>
+      <MaxHitPoints>120</MaxHitPoints>
+      <MarketValue>260</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.4</Mass>
+      <ArmorRating_Sharp>0.13</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.06</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.04</ArmorRating_Heat>
+      <Insulation_Cold>3</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.25</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.30</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>-0.10</MoveSpeed>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <costStuffCount>30</costStuffCount>
+    <costList>
+      <BG_Item_ChipGreen>1</BG_Item_ChipGreen>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/Bodystocking/Bodystocking</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>RoyalApparel</li>
+      </tags>
+    </apparel>
+    <modExtensions>
+      <!-- partly transparent texture: drawn with the transparent shader when worn (TranslucentApparel.cs) -->
+      <li Class="BunnygirlRace.TranslucentApparel" />
+    </modExtensions>
+  </ThingDef>
+
+  <!-- Bunny garter belt: a bra, briefs and garter belt in one on-skin piece on the torso. It takes the place of the underwear or
+       bikini, of the tier of the bodystocking, and leaves the legs free: its clips lie on the tops of all eight pairs of
+       thighhighs (Patches/BG_GarterBelt.xml draws legwear below it). Looks where the bodystocking has armor. -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_GarterBelt</defName>
+    <label>bunny garter belt</label>
+    <description>A matching set of balconette bra, briefs and satin garter belt, worn in place of underwear. The four straps end in clips shaped like tiny casino chips, which hold up any pair of thighhighs. Without thighhighs the clips hold nothing at all, and look very good doing it.</description>
+    <techLevel>Industrial</techLevel>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/GarterBelt/GarterBelt</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToMake>5000</WorkToMake>
+      <MaxHitPoints>80</MaxHitPoints>
+      <MarketValue>260</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>0.25</Mass>
+      <ArmorRating_Sharp>0.06</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.03</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.02</ArmorRating_Heat>
+      <Insulation_Cold>2</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.12</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.20</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.2</PawnBeauty>
+      <SocialImpact>0.03</SocialImpact>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <costStuffCount>15</costStuffCount>
+    <costList>
+      <BG_Item_ChipGreen>1</BG_Item_ChipGreen>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/GarterBelt/GarterBelt</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>RoyalApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+
+</Defs>

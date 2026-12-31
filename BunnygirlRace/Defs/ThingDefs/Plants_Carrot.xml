@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="PlantBase">
+    <defName>BG_Plant_Carrot</defName>
+    <label>carrot</label>
+    <description>A hardy, fast-growing root crop with crisp, bright orange flesh. Thriving in temperate soil, it serves bunnygirl settlements equally well in the soup pot, the cocktail shaker, and the weaponsmith's curing vats.</description>
+    <statBases>
+      <MaxHitPoints>85</MaxHitPoints>
+      <Nutrition>0.18</Nutrition>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/Carrot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <selectable>true</selectable>
+    <pathCost>14</pathCost>
+    <plant>
+      <growDays>6</growDays>
+      <sowMinSkill>0</sowMinSkill>
+      <fertilityMin>0.5</fertilityMin>
+      <fertilitySensitivity>0.5</fertilitySensitivity>
+      <growMinGlow>0.51</growMinGlow>
+      <growOptimalGlow>1.0</growOptimalGlow>
+      <wildClusterRadius>4</wildClusterRadius>
+      <wildClusterWeight>15</wildClusterWeight>
+      <harvestWork>200</harvestWork>
+      <harvestYield>10</harvestYield>
+      <harvestedThingDef>BG_Item_Carrot</harvestedThingDef>
+      <harvestTag>Standard</harvestTag>
+      <dieIfLeafless>true</dieIfLeafless>
+      <purpose>Food</purpose>
+      <humanFoodPlant>true</humanFoodPlant>
+      <sowTags>
+        <li>Ground</li>
+        <li>Hydroponic</li>
+      </sowTags>
+      <topWindExposure>0.1</topWindExposure>
+      <visualSizeRange>0.5~1.0</visualSizeRange>
+    </plant>
+    <ingestible />
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>0</glowRadius>
+        <glowColor>(0,0,0,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- Raw carrot harvested item -->
+  <ThingDef ParentName="PlantFoodRawBase">
+    <defName>BG_Item_Carrot</defName>
+    <label>carrot</label>
+    <description>A freshly pulled carrot, sweet and crisp enough to eat out of hand. Beyond the kitchen, bunnygirl artisans cure and crystallize the dense root into surprisingly lethal weaponry or distill it into house cocktails.</description>
+    <graphicData>
+      <texPath>Things/Item/Food/Carrot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>75</stackLimit>
+    <statBases>
+      <MaxHitPoints>30</MaxHitPoints>
+      <MarketValue>1.6</MarketValue>
+      <Mass>0.05</Mass>
+      <Nutrition>0.045</Nutrition>   <!-- a little under a potato (0.05) -->
+    </statBases>
+    <ingestible>
+      <foodType>VegetableOrFruit</foodType>
+      <preferability>RawBad</preferability>
+      <tasteThought>AteRawFood</tasteThought>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>RawVegetable_Eat</ingestSound>
+    </ingestible>
+  <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>30</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

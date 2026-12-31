@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_NeoCarrotClub.label>바니 당근 몽둥이</BG_Weapon_NeoCarrotClub.label>
+  <BG_Weapon_NeoCarrotClub.description>비대하게 자란 당근 뿌리를 송진에 절인 뒤 철목처럼 단단한 소리가 날 때까지 구워 낸 몽둥이다. 투박하고 앞쪽이 묵직하여, 첫 카지노가 세워지기 훨씬 전부터 하층 굴 지구의 싸움판에서 숱한 머리통을 깨뜨려 왔다.</BG_Weapon_NeoCarrotClub.description>
+
+  <BG_Weapon_NeoCarrotSword.label>바니 당근 검</BG_Weapon_NeoCarrotSword.label>
+  <BG_Weapon_NeoCarrotSword.description>광물 염수에 절여 부싯돌처럼 단단하고 반투명하게 굳힌 긴 당근을 양날 검으로 갈아낸 무기다. 손에 쥐면 가볍고 햇빛에 비추면 따뜻한 주황빛이 감돌아, 굴 지대 정찰병들이 자랑스럽게 차고 다닌다.</BG_Weapon_NeoCarrotSword.description>
+
+  <BG_Weapon_NeoCarrotDagger.label>바니 당근 단검</BG_Weapon_NeoCarrotDagger.label>
+  <BG_Weapon_NeoCarrotDagger.description>결정화된 작은 당근 조각의 슴베에 생가죽을 감아 만든 손바닥만 한 단검이다. 가벼운 몸수색쯤은 쉽게 넘길 수 있을 만큼 작고 가벼워, 짐을 최소화해야 하는 뒷골목 심부름꾼과 배달부들에게 인기가 많다.</BG_Weapon_NeoCarrotDagger.description>
+
+  <BG_Weapon_NeoCarrotSpear.label>바니 당근 창</BG_Weapon_NeoCarrotSpear.label>
+  <BG_Weapon_NeoCarrotSpear.description>광물화된 당근 크리스털을 뾰족하게 깎아 튼튼한 나무 자루에 동여맨 창이다. 만들기는 쉽지만 끝이 매섭도록 날카로워, 굴 입구를 지키는 수비대들이 맹수와 약탈자를 막아낼 때 줄지어 세워 두곤 한다.</BG_Weapon_NeoCarrotSpear.description>
+
+  <BG_Weapon_NeoCarrotClub.tools.handle.label>자루</BG_Weapon_NeoCarrotClub.tools.handle.label>
+  <BG_Weapon_NeoCarrotClub.tools.tip.label>끝</BG_Weapon_NeoCarrotClub.tools.tip.label>
+  <BG_Weapon_NeoCarrotSword.tools.blade.label>칼날</BG_Weapon_NeoCarrotSword.tools.blade.label>
+  <BG_Weapon_NeoCarrotSword.tools.tip.label>끝</BG_Weapon_NeoCarrotSword.tools.tip.label>
+  <BG_Weapon_NeoCarrotDagger.tools.blade.label>칼날</BG_Weapon_NeoCarrotDagger.tools.blade.label>
+  <BG_Weapon_NeoCarrotDagger.tools.tip.label>끝</BG_Weapon_NeoCarrotDagger.tools.tip.label>
+  <BG_Weapon_NeoCarrotSpear.tools.shaft.label>대</BG_Weapon_NeoCarrotSpear.tools.shaft.label>
+  <BG_Weapon_NeoCarrotSpear.tools.tip.label>끝</BG_Weapon_NeoCarrotSpear.tools.tip.label>
+
+</LanguageData>

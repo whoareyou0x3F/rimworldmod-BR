@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Building_Roulette.label>ルーレット</BG_Building_Roulette.label>
+  <BG_Building_Roulette.description>白チップを賭ける木製ルーレット。当たれば賭け金の2倍、3倍、7倍が戻るが、大半は外れる。賭ける者のスキルは結果に影響しない。</BG_Building_Roulette.description>
+  <BG_Building_NobleRoulette.label>ノーブルルーレット</BG_Building_NobleRoulette.label>
+  <BG_Building_NobleRoulette.description>赤チップを賭ける金箔のルーレット。当たれば賭け金の2倍、3倍、8倍が戻り、残りはハウスの取り分になる。</BG_Building_NobleRoulette.description>
+  <BG_Building_RoyalRoulette.label>ロイヤルルーレット</BG_Building_RoyalRoulette.label>
+  <BG_Building_RoyalRoulette.description>緑チップが飛び交う電動の精密ルーレット。旧式の台よりも当たり目は渋くなっているが、狙い通りに球が落ちたときの配当は一段と大きい。稼働には電力が必要。</BG_Building_RoyalRoulette.description>
+  <BG_Building_QueenRoulette.label>クイーンルーレット</BG_Building_QueenRoulette.label>
+  <BG_Building_QueenRoulette.description>黒チップを賭ける電動ホログラムルーレット。金チップを研究すれば、それも使える。当たりは少ないが、金チップの最高配当は賭け金の10倍。</BG_Building_QueenRoulette.description>
+
+</LanguageData>

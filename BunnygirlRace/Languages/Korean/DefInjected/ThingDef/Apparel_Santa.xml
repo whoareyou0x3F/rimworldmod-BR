@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_SantaDress.label>산타걸 드레스</BG_Apparel_SantaDress.label>
+  <BG_Apparel_SantaDress.description>목선과 밑단에 하얀 털을 두르고 진짜 카지노 칩으로 벨트를 장식한 짧은 벨벳 드레스. 유니온은 칩스마스 저녁 휴가를 준다고 해 놓고, 정작 이 옷을 입혀 근무표에 올려 둔다.</BG_Apparel_SantaDress.description>
+  <BG_Apparel_SantaTwoPiece.label>산타걸 투피스</BG_Apparel_SantaTwoPiece.label>
+  <BG_Apparel_SantaTwoPiece.description>선물 자루를 메는 아가씨를 위한 털 장식 벨벳 상의와 스커트. 유니온에서는 겨울용 복장이라고 부르지만, 드러난 배는 동의하지 않는다.</BG_Apparel_SantaTwoPiece.description>
+  <BG_Apparel_SantaStockings.label>산타걸 스타킹</BG_Apparel_SantaStockings.label>
+  <BG_Apparel_SantaStockings.description>털 장식 밴드가 달린 벨벳 스타킹. 전통에 따르면 벽난로에 걸어 두고 선물을 기다려야 하지만, 하우스는 직접 신고 팁을 기다리라고 권한다.</BG_Apparel_SantaStockings.description>
+  <BG_Apparel_SantaHat.label>산타 모자</BG_Apparel_SantaHat.label>
+  <BG_Apparel_SantaHat.description>하얀 방울이 달리고 챙에 카지노 칩을 꽂은 늘어진 모자. 두 토끼 귀 사이에도 쏙 들어가고, 쓰고 싶은 사람이라면 누구든 쓸 수 있다. 하우스는 누가 나쁜 아이인지 이미 다 알고 있다. 장부에 적혀 있으니까.</BG_Apparel_SantaHat.description>
+  <BG_Apparel_SantaCapelet.label>산타걸 케이프</BG_Apparel_SantaCapelet.label>
+  <BG_Apparel_SantaCapelet.description>4분기 추위 속에서 문앞 손님을 맞이할 때 걸치는 짧은 벨벳 케이프. 어깨를 따뜻하게 감싸 주면서도 미소가 어색해지지 않게 지켜 준다.</BG_Apparel_SantaCapelet.description>
+
+</LanguageData>

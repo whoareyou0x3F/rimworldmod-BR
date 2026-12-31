@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_CarrotStew.label>制作胡萝卜炖汤</BG_Recipe_CarrotStew.label>
+  <BG_Recipe_CarrotStew.description>将切好的胡萝卜放入浓郁鲜美的高汤中炖软。</BG_Recipe_CarrotStew.description>
+  <BG_Recipe_CarrotStew.jobString>正在烹煮胡萝卜炖汤。</BG_Recipe_CarrotStew.jobString>
+  <BG_Recipe_CarrotCake.label>制作胡萝卜蛋糕</BG_Recipe_CarrotCake.label>
+  <BG_Recipe_CarrotCake.description>将胡萝卜丝烤成湿润的香料海绵蛋糕，再淋上光亮的糖霜。</BG_Recipe_CarrotCake.description>
+  <BG_Recipe_CarrotCake.jobString>正在烘烤胡萝卜蛋糕。</BG_Recipe_CarrotCake.jobString>
+  <BG_Recipe_CasinoSnack.label>制作赌场小食拼盘</BG_Recipe_CasinoSnack.label>
+  <BG_Recipe_CasinoSnack.description>将三根胡萝卜切成爽脆蔬菜棒和咸味小点，供赌局间隙享用。这是消遣小食，不能代替正餐。</BG_Recipe_CasinoSnack.description>
+  <BG_Recipe_CasinoSnack.jobString>正在准备赌场小食。</BG_Recipe_CasinoSnack.jobString>
+  <BG_Recipe_CarrotLiquor.label>酿造胡萝卜酒</BG_Recipe_CarrotLiquor.label>
+  <BG_Recipe_CarrotLiquor.description>将发酵胡萝卜醪蒸馏成清澈、柔和的烈酒，余味略带甘甜。</BG_Recipe_CarrotLiquor.description>
+  <BG_Recipe_CarrotLiquor.jobString>正在酿造胡萝卜酒。</BG_Recipe_CarrotLiquor.jobString>
+  <BG_Recipe_BunnyPunch.label>调制兔兔潘趣酒</BG_Recipe_BunnyPunch.label>
+  <BG_Recipe_BunnyPunch.description>将胡萝卜烈酒与鲜亮的浓缩果汁混合，调成热闹派对上的潘趣酒。</BG_Recipe_BunnyPunch.description>
+  <BG_Recipe_BunnyPunch.jobString>正在调制兔兔潘趣酒。</BG_Recipe_BunnyPunch.jobString>
+  <BG_Recipe_CarrotCocktail.label>调制胡萝卜鸡尾酒</BG_Recipe_CarrotCocktail.label>
+  <BG_Recipe_CarrotCocktail.description>将胡萝卜酒、冰块、苦精和柑橘皮一起摇匀，调成赌场各处供应的招牌鸡尾酒。</BG_Recipe_CarrotCocktail.description>
+  <BG_Recipe_CarrotCocktail.jobString>正在调制胡萝卜鸡尾酒。</BG_Recipe_CarrotCocktail.jobString>
+  <BG_Recipe_DealerSpecial.label>调制荷官特饮</BG_Recipe_DealerSpecial.label>
+  <BG_Recipe_DealerSpecial.description>调制一杯浓烈提神的鸡尾酒，按传统在最后一桌打烊后供荷官享用。</BG_Recipe_DealerSpecial.description>
+  <BG_Recipe_DealerSpecial.jobString>正在调制荷官特饮。</BG_Recipe_DealerSpecial.jobString>
+  <BG_Recipe_LuxuryCarrotCocktail.label>调制奢华胡萝卜鸡尾酒</BG_Recipe_LuxuryCarrotCocktail.label>
+  <BG_Recipe_LuxuryCarrotCocktail.description>将陈年胡萝卜烈酒、珍稀植物精华与金箔分层调制，供高额赌厅享用。</BG_Recipe_LuxuryCarrotCocktail.description>
+  <BG_Recipe_LuxuryCarrotCocktail.jobString>正在调制奢华鸡尾酒。</BG_Recipe_LuxuryCarrotCocktail.jobString>
+  <BG_Recipe_HighRollerReserve.label>蒸馏豪客珍藏酒</BG_Recipe_HighRollerReserve.label>
+  <BG_Recipe_HighRollerReserve.description>二次蒸馏出浓烈而柔滑的珍藏烈酒，锁入酒柜，专供赌场出手最阔绰的客人。</BG_Recipe_HighRollerReserve.description>
+  <BG_Recipe_HighRollerReserve.jobString>正在蒸馏豪客珍藏酒。</BG_Recipe_HighRollerReserve.jobString>
+  <BG_Recipe_HouseMoonshine.label>酿造赌场私酿酒</BG_Recipe_HouseMoonshine.label>
+  <BG_Recipe_HouseMoonshine.description>在后屋把碰伤的胡萝卜碎料与糖混成酒醪，倒进没洗过的蒸馏器。至于锅里还加了什么，最好别问。</BG_Recipe_HouseMoonshine.description>
+  <BG_Recipe_HouseMoonshine.jobString>正在酿造私酿酒。</BG_Recipe_HouseMoonshine.jobString>
+  <BG_Recipe_RoastedCarrots.label>制作烤胡萝卜</BG_Recipe_RoastedCarrots.label>
+  <BG_Recipe_RoastedCarrots.description>用高温烘烤五根整胡萝卜，使天然糖分焦糖化，做成一道简单快捷的饭菜。</BG_Recipe_RoastedCarrots.description>
+  <BG_Recipe_RoastedCarrots.jobString>正在烤胡萝卜。</BG_Recipe_RoastedCarrots.jobString>
+
+</LanguageData>

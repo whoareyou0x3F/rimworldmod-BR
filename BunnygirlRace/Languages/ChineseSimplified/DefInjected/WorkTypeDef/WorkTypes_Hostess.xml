@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Hostess.labelShort>陪侍</BG_Hostess.labelShort>
+  <BG_Hostess.pawnLabel>陪侍</BG_Hostess.pawnLabel>
+  <BG_Hostess.gerundLabel>接待</BG_Hostess.gerundLabel>
+  <BG_Hostess.description>在女仆咖啡桌、兔女郎酒吧或VIP陪侍酒廊工作，为寻求陪伴的人倒酒、解闷。越高档的场所，对社交能力要求越高。</BG_Hostess.description>
+  <BG_Hostess.verb>接待</BG_Hostess.verb>
+
+</LanguageData>

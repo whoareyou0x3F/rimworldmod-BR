@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== HOTEL DECOR: one piece per star from 2 up; the star requirements ask for them (HotelStars.cs).
+       A higher piece counts for the lower stars too. ===== -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_BunnyLantern</defName>
+    <label>bunny lantern</label>
+    <description>A standing brass lantern crowned with a silhouette of bunny ears, casting a warm amber glow down hotel corridors. Any establishment aiming for a two-star rating or higher is expected to light its halls with them.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Joy/BunnyLantern</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.06,1.06)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.3</fillPercent>
+    <rotatable>false</rotatable>
+    <designationCategory>Joy</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsArt</li>
+    </thingCategories>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>2500</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.5</Flammability>
+      <Beauty>8</Beauty>
+    </statBases>
+    <costList>
+      <Steel>20</Steel>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_HotelInteriors</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(255,220,170,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_CasinoFlowerStand</defName>
+    <label>casino flower stand</label>
+    <description>A tall pedestal arrangement of fresh blooms dyed in signature casino hues. A fixture of any hotel lobby aspiring to three stars and above.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Joy/CasinoFlowerStand</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.06,1.06)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.3</fillPercent>
+    <rotatable>false</rotatable>
+    <designationCategory>Joy</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsArt</li>
+    </thingCategories>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>2500</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.5</Flammability>
+      <Beauty>20</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>20</WoodLog>
+      <BG_Item_ChipGreen>2</BG_Item_ChipGreen>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_CasinoFlorals</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_ChampagneTower</defName>
+    <label>champagne tower</label>
+    <description>A sparkling pyramid of crystal coupes kept perpetually brimming with chilled bubbly. The unmistakable centerpiece of a four-star casino resort.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Joy/ChampagneTower</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.06,1.08)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.3</fillPercent>
+    <rotatable>false</rotatable>
+    <designationCategory>Joy</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsArt</li>
+    </thingCategories>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>2500</WorkToBuild>
+      <Mass>10</Mass>
+      <Flammability>0.5</Flammability>
+      <Beauty>35</Beauty>
+    </statBases>
+    <costList>
+      <Steel>20</Steel>
+      <BG_Item_ChipBlack>2</BG_Item_ChipBlack>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_ChampagneService</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(255,220,170,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_GoldenBunnyStatue</defName>
+    <label>golden bunny statue</label>
+    <description>A life-sized statue of a crowned bunnygirl cast in gleaming gold. The ultimate statement of opulence—no casino hotel can claim five-star status without one standing in its grand hall.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Joy/GoldenBunnyStatue</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.06,2.86)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.3</fillPercent>
+    <rotatable>false</rotatable>
+    <designationCategory>Joy</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsArt</li>
+    </thingCategories>
+    <statBases>
+      <SellPriceFactor>0.35</SellPriceFactor>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>2500</WorkToBuild>
+      <Mass>40</Mass>
+      <Flammability>0.5</Flammability>
+      <Beauty>90</Beauty>
+    </statBases>
+    <costList>
+      <Gold>20</Gold>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_GoldenStatuary</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- Glory of the Grand Casino: the Grand Casino ending's reward (GrandCasino.cs), delivered minified next to the
+       cashbox where the casino is claimed. Can't be built. Huge beauty; every colonist on its map gets a mood bonus
+       (BG_Thought_GloryOfTheGrandCasino, ThoughtWorker_GloryOfTheGrandCasino). -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_GloryOfTheGrandCasino</defName>
+    <label>Glory of the Grand Casino</label>
+    <description>A towering gold statue once mounted on the Grand Casino's dome. A crowned bunnygirl raises her arms above a cascade of gold chips. The Union presents it to the house that reclaims the palace. Its presence is a source of pride for the entire colony.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Joy/GoldenBunnyStatue</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3.06,4.26)</drawSize>
+    </graphicData>
+    <size>(3,3)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>0.5</fillPercent>
+    <rotatable>false</rotatable>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsArt</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MaxHitPoints>3000</MaxHitPoints>
+      <Mass>120</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>1500</Beauty>
+      <MarketValue>30000</MarketValue>
+      <WorkToBuild>1</WorkToBuild>
+    </statBases>
+    <building>
+      <isInert>true</isInert>
+    </building>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_RitualOutcome_GrandGamble.description>의식의 품질에 따라, 참여자들은 {MOODDAYS}일 동안 {MINMOOD}~{MAXMOOD}의 기분 보너스를 얻습니다.</BG_RitualOutcome_GrandGamble.description>
+  <BG_RitualOutcome_GrandGamble.comps.0.label>테이블에 선 하이 딜러</BG_RitualOutcome_GrandGamble.comps.0.label>
+  <BG_RitualOutcome_GrandGamble.comps.1.label>참가자 수</BG_RitualOutcome_GrandGamble.comps.1.label>
+  <BG_RitualOutcome_GrandGamble.comps.2.label>방 인상</BG_RitualOutcome_GrandGamble.comps.2.label>
+  <BG_RitualOutcome_GrandGamble.comps.3.label>로얄 또는 퀸 룰렛에서 진행</BG_RitualOutcome_GrandGamble.comps.3.label>
+  <BG_RitualOutcome_GrandGamble.comps.3.expectedThingLabelTip>로얄 또는 퀸 룰렛</BG_RitualOutcome_GrandGamble.comps.3.expectedThingLabelTip>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.0.label>쪽박</BG_RitualOutcome_GrandGamble.outcomeChances.0.label>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.0.description>{0}(은)는 완전히 쪽박을 찼습니다. 공은 아무도 걸지 않은 단 하나의 숫자에 멈춰 섰는데, 하이 딜러는 벌써 샴페인을 주문해 둔 뒤였습니다.</BG_RitualOutcome_GrandGamble.outcomeChances.0.description>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.0.potentialExtraOutcomeDesc>하우스가 판돈을 가져갑니다.</BG_RitualOutcome_GrandGamble.outcomeChances.0.potentialExtraOutcomeDesc>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.1.label>하우스 승리</BG_RitualOutcome_GrandGamble.outcomeChances.1.label>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.1.description>{0}에서 하우스가 이겼습니다. 늘 그렇듯 말입니다. 다들 아슬아슬했다고 입을 모았지만, 사실 전혀 아슬아슬하지 않았습니다.</BG_RitualOutcome_GrandGamble.outcomeChances.1.description>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.1.potentialExtraOutcomeDesc>하우스가 판돈을 가져갑니다.</BG_RitualOutcome_GrandGamble.outcomeChances.1.potentialExtraOutcomeDesc>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.2.label>본전</BG_RitualOutcome_GrandGamble.outcomeChances.2.label>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.2.description>{0}(은)는 본전으로 끝났습니다. 레이디 럭이 칩을 고스란히 돌려주었고, 아무것도 따지 못하고도 이토록 기뻐한 사람들은 일찍이 없었습니다.</BG_RitualOutcome_GrandGamble.outcomeChances.2.description>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.2.potentialExtraOutcomeDesc>판돈을 돌려받습니다.</BG_RitualOutcome_GrandGamble.outcomeChances.2.potentialExtraOutcomeDesc>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.3.label>잭팟</BG_RitualOutcome_GrandGamble.outcomeChances.3.label>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.3.description>잭팟! 공이 하이 딜러가 짚은 바로 그 자리에 떨어졌고, {0}(은)는 토끼 귀와 칩과 포옹이 뒤엉킨 축제판이 되었습니다.</BG_RitualOutcome_GrandGamble.outcomeChances.3.description>
+  <BG_RitualOutcome_GrandGamble.outcomeChances.3.potentialExtraOutcomeDesc>판돈의 세 배를 지급받으며, 참여자들은 3일 동안 연승의 기운을 얻습니다.</BG_RitualOutcome_GrandGamble.outcomeChances.3.potentialExtraOutcomeDesc>
+
+</LanguageData>

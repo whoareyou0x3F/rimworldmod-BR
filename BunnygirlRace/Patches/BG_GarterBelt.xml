@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- The bunny garter belt (Defs/ThingDefs/Apparel_Inner.xml): only bunnygirls wear it. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="BG_Race_Bunnygirl"]/alienRace/raceRestriction/apparelList</xpath>
+    <value>
+      <li>BG_Apparel_GarterBelt</li>
+    </value>
+  </Operation>
+
+  <!-- The Union's traders: every list that can hold the bodystocking can hold the garter belt instead, so no trader carries more
+       goods than before. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef/stockGenerators/li[thingDefs/li="BG_Apparel_Bodystocking"]/thingDefs</xpath>
+    <value>
+      <li>BG_Apparel_GarterBelt</li>
+    </value>
+  </Operation>
+
+  <!-- Two on-skin pieces are drawn in the order they were put on. Legwear always goes just below the rest of the body's apparel
+       (which starts at 20), so the garter belt's straps and clips lie on the stockings whichever was put on first. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="BG_Apparel_NeoClothStockings" or defName="BG_Apparel_MedSilkStockings" or defName="BG_Apparel_RoyalStockings" or defName="BG_Apparel_WaTabiStockings" or defName="BG_Apparel_QueenStockings" or defName="BG_Apparel_AngelicStockings" or defName="BG_Apparel_HighQueenPhaseStockings" or defName="BG_Apparel_SantaStockings" or defName="BG_Apparel_NeoPantyhose" or defName="BG_Apparel_MedLacePantyhose" or defName="BG_Apparel_RoyalPantyhose" or defName="BG_Apparel_WaTabiPantyhose" or defName="BG_Apparel_QueenPantyhose" or defName="BG_Apparel_AngelicPantyhose" or defName="BG_Apparel_HighQueenPhasePantyhose"]/apparel</xpath>
+    <value>
+      <drawData>
+        <defaultData>
+          <layer>19.5</layer>
+        </defaultData>
+      </drawData>
+    </value>
+  </Operation>
+
+</Patch>

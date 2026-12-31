@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Race_Bunnygirl.label>兔女郎</BG_Race_Bunnygirl.label>
+  <BG_Race_Bunnygirl.description>兔女郎步履輕快、天生迷人，靈動長兔耳和棉花般柔軟的尾巴讓人一眼認出。她們是昔日閃耀世界賭場財團員工與藝人的後裔，將對霓虹、高額賭局和熱鬧人群的熱愛帶到了邊緣世界。但為秀場培育的生理結構，讓她們難以承受寒夜與酷熱。</BG_Race_Bunnygirl.description>
+  <BG_Race_Bunnygirl.tools.left_fist.label>左拳</BG_Race_Bunnygirl.tools.left_fist.label>
+  <BG_Race_Bunnygirl.tools.left_fist.labelNoLocation>拳頭</BG_Race_Bunnygirl.tools.left_fist.labelNoLocation>
+  <BG_Race_Bunnygirl.tools.right_fist.label>右拳</BG_Race_Bunnygirl.tools.right_fist.label>
+  <BG_Race_Bunnygirl.tools.right_fist.labelNoLocation>拳頭</BG_Race_Bunnygirl.tools.right_fist.labelNoLocation>
+  <BG_Race_Bunnygirl.tools.teeth.label>牙齒</BG_Race_Bunnygirl.tools.teeth.label>
+  <BG_Race_Bunnygirl.tools.head.label>頭部</BG_Race_Bunnygirl.tools.head.label>
+
+</LanguageData>

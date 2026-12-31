@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_RoastedCarrotsBulk.label>ローストキャロットを作る x4</BG_Recipe_RoastedCarrotsBulk.label>
+  <BG_Recipe_RoastedCarrotsBulk.description>丸ごとのニンジンを強火で焼き上げ、自然な甘みを引き出した手軽な食事を一度に4皿作ります。</BG_Recipe_RoastedCarrotsBulk.description>
+  <BG_Recipe_RoastedCarrotsBulk.jobString>ニンジンを焼いている。</BG_Recipe_RoastedCarrotsBulk.jobString>
+  <BG_Recipe_CarrotStewBulk.label>ニンジンシチューを作る x4</BG_Recipe_CarrotStewBulk.label>
+  <BG_Recipe_CarrotStewBulk.description>ぶつ切りにしたニンジンをコクのあるスープで柔らかく煮込み、ニンジンシチューを一度に4杯作ります。</BG_Recipe_CarrotStewBulk.description>
+  <BG_Recipe_CarrotStewBulk.jobString>ニンジンシチューを作っている。</BG_Recipe_CarrotStewBulk.jobString>
+  <BG_Recipe_CarrotCakeBulk.label>キャロットケーキを作る x4</BG_Recipe_CarrotCakeBulk.label>
+  <BG_Recipe_CarrotCakeBulk.description>すりおろしたニンジンでしっとり焼き上げたシュガーグレーズ仕立てのキャロットケーキを、一度に4つ作ります。</BG_Recipe_CarrotCakeBulk.description>
+  <BG_Recipe_CarrotCakeBulk.jobString>キャロットケーキを焼いている。</BG_Recipe_CarrotCakeBulk.jobString>
+  <BG_Recipe_CasinoSnackBulk.label>カジノのスナック盛り合わせを作る x4</BG_Recipe_CasinoSnackBulk.label>
+  <BG_Recipe_CasinoSnackBulk.description>ニンジンをパリッとしたスティックや一口サイズのおつまみに仕立てます。食事ではなく勝負の合間に摘まむ娯楽用の軽食で、一度に4皿用意します。</BG_Recipe_CasinoSnackBulk.description>
+  <BG_Recipe_CasinoSnackBulk.jobString>カジノのスナックを用意している。</BG_Recipe_CasinoSnackBulk.jobString>
+  <BG_Recipe_GlazedBlowCarrotBulk.label>ブローキャロットのグラッセを作る x4</BG_Recipe_GlazedBlowCarrotBulk.label>
+  <BG_Recipe_GlazedBlowCarrotBulk.description>ブローキャロットを普通のニンジンと一緒に濃厚なシュガーシロップで照り焼きにし、一度に4皿作ります。熱でアルカロイドが分解されるため、依存性は残りません。</BG_Recipe_GlazedBlowCarrotBulk.description>
+  <BG_Recipe_GlazedBlowCarrotBulk.jobString>ブローキャロットのグラッセを作っている。</BG_Recipe_GlazedBlowCarrotBulk.jobString>
+  <BG_Recipe_BlowCarrotCanapeBulk.label>ブローキャロットのカナッペを作る x4</BG_Recipe_BlowCarrotCanapeBulk.label>
+  <BG_Recipe_BlowCarrotCanapeBulk.description>照りのあるブローキャロットをリボン状にのせた一口サイズのカナッペを、一度に4皿作ります。</BG_Recipe_BlowCarrotCanapeBulk.description>
+  <BG_Recipe_BlowCarrotCanapeBulk.jobString>ブローキャロットのカナッペを作っている。</BG_Recipe_BlowCarrotCanapeBulk.jobString>
+  <BG_Recipe_BlowCarrotPlatterBulk.label>ハイローラーのパーティープレートを作る x4</BG_Recipe_BlowCarrotPlatterBulk.label>
+  <BG_Recipe_BlowCarrotPlatterBulk.description>ブローキャロットのタルトレット、砂糖漬けの根菜、プティフールを盛ったハウス自慢のプレートを、一度に4つ仕立てます。</BG_Recipe_BlowCarrotPlatterBulk.description>
+  <BG_Recipe_BlowCarrotPlatterBulk.jobString>ハイローラーのパーティープレートを作っている。</BG_Recipe_BlowCarrotPlatterBulk.jobString>
+
+</LanguageData>

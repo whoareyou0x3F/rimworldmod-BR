@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Trader_CasinoCaravan.label>카지노 유니온 상단</BG_Trader_CasinoCaravan.label>
+  <BG_Trader_UnionSettlement.label>카지노 유니온 정착지</BG_Trader_UnionSettlement.label>
+
+  <BG_Trader_ChipTrader.label>칩 상인</BG_Trader_ChipTrader.label>
+  <BG_Trader_UnionTributeCollector.label>유니온 공물 징수인</BG_Trader_UnionTributeCollector.label>
+
+  <BG_Trader_SplinterChipTrader.label>암시장 칩 상인</BG_Trader_SplinterChipTrader.label>
+</LanguageData>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Name suggestions for the Casino Survivors (House Rules player faction) and its settlements: Casino Union
+       style houses, clubs and lounges. -->
+
+  <RulePackDef>
+    <defName>BG_NamerFactionCasino</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name(p=3)->[prefix] [house]</li>
+        <li>r_name->The [prefix] [house]</li>
+        <li>r_name->House of the [card]</li>
+
+        <li>prefix->Velvet</li>
+        <li>prefix->Golden Ear</li>
+        <li>prefix->Lucky Rabbit</li>
+        <li>prefix->Royal Flush</li>
+        <li>prefix->Silver Tail</li>
+        <li>prefix->Jackpot</li>
+        <li>prefix->High Roller</li>
+        <li>prefix->Moonlit</li>
+        <li>prefix->Crimson Chip</li>
+        <li>prefix->Black Chip</li>
+        <li>prefix->Gold Chip</li>
+        <li>prefix->Bunny Hop</li>
+        <li>prefix->Midnight Carrot</li>
+        <li>prefix->Satin Bow</li>
+
+        <li>house->Casino Union</li>
+        <li>house->Bunny House</li>
+        <li>house->Casino</li>
+        <li>house->Card Club</li>
+        <li>house->Rabbit Lodge</li>
+        <li>house->Chip Syndicate</li>
+        <li>house->Hostess Club</li>
+        <li>house->Gaming House</li>
+        <li>house->Bunny Union</li>
+        <li>house->Rabbit Syndicate</li>
+        <li>house->Velvet Rope Society</li>
+        <li>house->Showgirl Guild</li>
+        <li>house->Roulette League</li>
+        <li>house->Dealers' Circle</li>
+
+        <li>card->Ace of Hearts</li>
+        <li>card->Lucky Seven</li>
+        <li>card->Golden Rabbit</li>
+        <li>card->Last Chip</li>
+        <li>card->Spinning Wheel</li>
+        <li>card->Queen of Spades</li>
+        <li>card->Royal Flush</li>
+        <li>card->Double Down</li>
+        <li>card->Full House</li>
+        <li>card->Wild Card</li>
+        <li>card->Loaded Dice</li>
+        <li>card->Blue Carrot</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <RulePackDef>
+    <defName>BG_NamerSettlementCasino</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name(p=3)->[prefix] [venue]</li>
+        <li>r_name->The [venue] at [place]</li>
+
+        <li>prefix->Velvet</li>
+        <li>prefix->Golden Ear</li>
+        <li>prefix->Lucky Rabbit</li>
+        <li>prefix->Royal Flush</li>
+        <li>prefix->Silver Tail</li>
+        <li>prefix->Jackpot</li>
+        <li>prefix->High Roller</li>
+        <li>prefix->Moonlit</li>
+        <li>prefix->Crimson Chip</li>
+        <li>prefix->Bunny Hop</li>
+        <li>prefix->Blue Carrot</li>
+        <li>prefix->Satin Bow</li>
+        <li>prefix->Black Chip</li>
+        <li>prefix->Gold Chip</li>
+
+        <li>venue->Casino</li>
+        <li>venue->Lounge</li>
+        <li>venue->Hotel</li>
+        <li>venue->Card Room</li>
+        <li>venue->Roulette Hall</li>
+        <li>venue->Rabbit Hole</li>
+        <li>venue->Carrot Bar</li>
+        <li>venue->Burrow</li>
+        <li>venue->Showroom</li>
+        <li>venue->Grand Hall</li>
+        <li>venue->Cabaret</li>
+        <li>venue->Supper Club</li>
+        <li>venue->Chip Vault</li>
+        <li>venue->Carrot Garden</li>
+
+        <li>place->Lucky Hill</li>
+        <li>place->Moon Creek</li>
+        <li>place->Carrot Fields</li>
+        <li>place->Seven Pines</li>
+        <li>place->Jackpot Ridge</li>
+        <li>place->Velvet Hollow</li>
+        <li>place->Ace Valley</li>
+        <li>place->Rabbit Springs</li>
+        <li>place->Silver Dunes</li>
+        <li>place->Neon Point</li>
+        <li>place->Starlight Bay</li>
+        <li>place->Clover Heights</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+</Defs>

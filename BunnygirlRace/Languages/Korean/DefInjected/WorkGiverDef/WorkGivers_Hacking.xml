@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_InstallHackModule.label>해킹 모듈 설치</BG_InstallHackModule.label>
+  <BG_InstallHackModule.verb>해킹 모듈 설치하기</BG_InstallHackModule.verb>
+  <BG_InstallHackModule.gerund>해킹 모듈 설치하는 중</BG_InstallHackModule.gerund>
+  <BG_InstallHackModuleBasic.label>해킹 모듈 설치</BG_InstallHackModuleBasic.label>
+  <BG_InstallHackModuleBasic.verb>해킹 모듈 설치하기</BG_InstallHackModuleBasic.verb>
+  <BG_InstallHackModuleBasic.gerund>해킹 모듈 설치하는 중</BG_InstallHackModuleBasic.gerund>
+
+</LanguageData>

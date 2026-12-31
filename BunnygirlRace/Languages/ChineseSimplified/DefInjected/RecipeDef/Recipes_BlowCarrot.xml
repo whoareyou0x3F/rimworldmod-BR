@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_GrindBlowCarrot.label>研磨嗨萝卜</BG_Recipe_GrindBlowCarrot.label>
+  <BG_Recipe_GrindBlowCarrot.description>将一根干燥嗨萝卜磨成四份细腻的蓝色嗨粉。</BG_Recipe_GrindBlowCarrot.description>
+  <BG_Recipe_GrindBlowCarrot.jobString>正在研磨嗨萝卜。</BG_Recipe_GrindBlowCarrot.jobString>
+  <BG_Recipe_GrindBlowCarrotBulk.label>研磨嗨萝卜x4</BG_Recipe_GrindBlowCarrotBulk.label>
+  <BG_Recipe_GrindBlowCarrotBulk.description>一次将四根干燥嗨萝卜磨成十六份细腻的蓝色嗨粉。</BG_Recipe_GrindBlowCarrotBulk.description>
+  <BG_Recipe_GrindBlowCarrotBulk.jobString>正在研磨嗨萝卜。</BG_Recipe_GrindBlowCarrotBulk.jobString>
+  <BG_Recipe_BlowPowderYayo.label>用嗨粉制作呀呦粉</BG_Recipe_BlowPowderYayo.label>
+  <BG_Recipe_BlowPowderYayo.description>将四份嗨粉洗炼结晶，制成一份纯净呀呦粉。</BG_Recipe_BlowPowderYayo.description>
+  <BG_Recipe_BlowPowderYayo.jobString>正在将嗨粉精炼成呀呦粉。</BG_Recipe_BlowPowderYayo.jobString>
+  <BG_Recipe_BlowCarrotCanape.label>制作嗨萝卜小点</BG_Recipe_BlowCarrotCanape.label>
+  <BG_Recipe_BlowCarrotCanape.description>将一口大小的小点摆上银盘，顶端点缀糖渍嗨萝卜薄片。</BG_Recipe_BlowCarrotCanape.description>
+  <BG_Recipe_BlowCarrotCanape.jobString>正在制作嗨萝卜小点。</BG_Recipe_BlowCarrotCanape.jobString>
+  <BG_Recipe_BlowCarrotPlatter.label>制作豪客派对拼盘</BG_Recipe_BlowCarrotPlatter.label>
+  <BG_Recipe_BlowCarrotPlatter.description>制作赌场的招牌多层拼盘，盛满嗨萝卜小挞、蜜饯根茎和法式小蛋糕。</BG_Recipe_BlowCarrotPlatter.description>
+  <BG_Recipe_BlowCarrotPlatter.jobString>正在制作豪客派对拼盘。</BG_Recipe_BlowCarrotPlatter.jobString>
+  <BG_Recipe_GlazedBlowCarrot.label>制作糖渍嗨萝卜</BG_Recipe_GlazedBlowCarrot.label>
+  <BG_Recipe_GlazedBlowCarrot.description>将嗨萝卜与甘甜的普通胡萝卜放入浓糖汁中慢炖。加热会分解生物碱，使料理不再致瘾。</BG_Recipe_GlazedBlowCarrot.description>
+  <BG_Recipe_GlazedBlowCarrot.jobString>正在制作糖渍嗨萝卜。</BG_Recipe_GlazedBlowCarrot.jobString>
+
+</LanguageData>

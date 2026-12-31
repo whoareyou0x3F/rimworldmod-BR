@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_DoBillsGamble.label>在賭場賭桌下注</BG_DoBillsGamble.label>
+  <BG_DoBillsGamble.verb>下注</BG_DoBillsGamble.verb>
+  <BG_DoBillsGamble.gerund>正在下注</BG_DoBillsGamble.gerund>
+  <BG_DoBillsChipExchange.label>兌換賭場籌碼</BG_DoBillsChipExchange.label>
+  <BG_DoBillsChipExchange.verb>兌換籌碼</BG_DoBillsChipExchange.verb>
+  <BG_DoBillsChipExchange.gerund>正在兌換籌碼</BG_DoBillsChipExchange.gerund>
+  <BG_DoBillsChipMint.label>鑄造賭場籌碼</BG_DoBillsChipMint.label>
+  <BG_DoBillsChipMint.verb>鑄造籌碼</BG_DoBillsChipMint.verb>
+  <BG_DoBillsChipMint.gerund>正在鑄造籌碼</BG_DoBillsChipMint.gerund>
+  <BG_DoBillsPrizeCounter.label>在獎品櫃檯下單</BG_DoBillsPrizeCounter.label>
+  <BG_DoBillsPrizeCounter.verb>下單</BG_DoBillsPrizeCounter.verb>
+  <BG_DoBillsPrizeCounter.gerund>正在下單</BG_DoBillsPrizeCounter.gerund>
+
+</LanguageData>

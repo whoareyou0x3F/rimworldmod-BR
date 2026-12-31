@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Jirai-kei's third source (Ideology): the hermetic crates of ancient compounds - the relic hunt's "acquisition"
+       subquests (ancient compound, ferried ancient compound) and the other ancient complex quests - can hold one
+       jirai-kei piece. Rare: weight 0.1 of about 8.5 in a plain compound's crate loot (about one crate in 85), 0.2 in the
+       loot complexes' better table. -->
+  <Operation Class="PatchOperationAdd" MayRequire="Ludeon.RimWorld.Ideology">
+    <xpath>Defs/ThingSetMakerDef[defName="MapGen_AncientComplexRoomLoot_Default"]/root/options</xpath>
+    <value>
+      <li>
+        <weight>0.1</weight>
+        <thingSetMaker Class="ThingSetMaker_StackCount">
+          <fixedParams>
+            <filter>
+              <thingDefs>
+                <li>BG_Apparel_JiraiSuit</li>
+                <li>BG_Apparel_JiraiDress</li>
+                <li>BG_Apparel_JiraiMaidDress</li>
+              </thingDefs>
+            </filter>
+            <countRange>1~1</countRange>
+          </fixedParams>
+        </thingSetMaker>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="Ludeon.RimWorld.Ideology">
+    <xpath>Defs/ThingSetMakerDef[defName="MapGen_AncientComplexRoomLoot_Better"]/root/options</xpath>
+    <value>
+      <li>
+        <weight>0.2</weight>
+        <thingSetMaker Class="ThingSetMaker_StackCount">
+          <fixedParams>
+            <filter>
+              <thingDefs>
+                <li>BG_Apparel_JiraiSuit</li>
+                <li>BG_Apparel_JiraiDress</li>
+                <li>BG_Apparel_JiraiMaidDress</li>
+              </thingDefs>
+            </filter>
+            <countRange>1~1</countRange>
+          </fixedParams>
+        </thingSetMaker>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

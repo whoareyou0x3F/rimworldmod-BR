@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_InstallHackModule.label>ハッキングモジュールを取り付ける</BG_InstallHackModule.label>
+  <BG_InstallHackModule.verb>ハッキングモジュールを取り付ける</BG_InstallHackModule.verb>
+  <BG_InstallHackModule.gerund>ハッキングモジュールを取り付け中</BG_InstallHackModule.gerund>
+  <BG_InstallHackModuleBasic.label>ハッキングモジュールを取り付ける</BG_InstallHackModuleBasic.label>
+  <BG_InstallHackModuleBasic.verb>ハッキングモジュールを取り付ける</BG_InstallHackModuleBasic.verb>
+  <BG_InstallHackModuleBasic.gerund>ハッキングモジュールを取り付け中</BG_InstallHackModuleBasic.gerund>
+
+</LanguageData>

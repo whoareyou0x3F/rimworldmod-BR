@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Psy_PokerFace.label>扑克脸</BG_Psy_PokerFace.label>
+  <BG_Psy_PokerFace.description>心灵能力使表情保持平稳，也更容易看出他人紧张时的小动作。</BG_Psy_PokerFace.description>
+  <BG_Psy_Marked.label>已被标记</BG_Psy_Marked.label>
+  <BG_Psy_Marked.description>心灵目标锁定让装甲的每条缝隙都暴露无遗，引导刀刃和子弹直取要害。</BG_Psy_Marked.description>
+  <BG_Psy_Tranquilized.label>心灵镇静</BG_Psy_Tranquilized.label>
+  <BG_Psy_Tranquilized.description>被心灵镇静脉冲击倒，感官沉入无梦的深眠。</BG_Psy_Tranquilized.description>
+
+</LanguageData>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_NeoShuriken.label>바니 수리검</BG_Weapon_NeoShuriken.label>
+  <BG_Weapon_NeoShuriken.description>강철판을 찍어 만든 수수한 수리검 주머니. 장식 없이 가벼워 바니 수트 안감에 몰래 숨겼다가 어두운 골목에서 재빠르게 꺼내 던지기 좋다.</BG_Weapon_NeoShuriken.description>
+  <BG_Weapon_NeoShuriken.tools.edge.label>날</BG_Weapon_NeoShuriken.tools.edge.label>
+  <BG_Shuriken_Neo.label>바니 수리검</BG_Shuriken_Neo.label>
+  <BG_Weapon_NeoCombatKnife.label>바니 컴뱃 나이프</BG_Weapon_NeoCombatKnife.label>
+  <BG_Weapon_NeoCombatKnife.description>손잡이에 끈을 감은 실용적인 강철 단검이다. 부츠 안쪽에 묶어 둘 만큼 짧아, 총을 홀스터에서 미처 뽑기도 전에 벌어지는 근접 난투에서 빛을 발한다.</BG_Weapon_NeoCombatKnife.description>
+  <BG_Weapon_NeoCombatKnife.tools.blade.label>칼날</BG_Weapon_NeoCombatKnife.tools.blade.label>
+  <BG_Weapon_NeoCombatKnife.tools.point.label>칼끝</BG_Weapon_NeoCombatKnife.tools.point.label>
+
+  <BG_Weapon_MedShuriken.label>노블 바니 수리검</BG_Weapon_MedShuriken.label>
+  <BG_Weapon_MedShuriken.description>중심 고리에 금빛 상감을 넣은 정교한 균형의 강철 수리검이다. 노블 바니 가문의 호위무사들이 애용하며, 촛불 밝힌 회랑을 소리 없이 수평으로 가로지른다.</BG_Weapon_MedShuriken.description>
+  <BG_Weapon_MedShuriken.tools.edge.label>날</BG_Weapon_MedShuriken.tools.edge.label>
+  <BG_Shuriken_Med.label>노블 바니 수리검</BG_Shuriken_Med.label>
+  <BG_Weapon_MedCombatKnife.label>노블 바니 컴뱃 나이프</BG_Weapon_MedCombatKnife.label>
+  <BG_Weapon_MedCombatKnife.description>뒤로 휘어진 금빛 코등이를 단 예리한 단검. 노블 하우스 수행원들은 붐비는 방에서도 꺼낼 수 있도록 등허리에 찬다.</BG_Weapon_MedCombatKnife.description>
+  <BG_Weapon_MedCombatKnife.tools.blade.label>칼날</BG_Weapon_MedCombatKnife.tools.blade.label>
+  <BG_Weapon_MedCombatKnife.tools.point.label>칼끝</BG_Weapon_MedCombatKnife.tools.point.label>
+
+  <BG_Weapon_RoyalShuriken.label>로얄 바니 수리검</BG_Weapon_RoyalShuriken.label>
+  <BG_Weapon_RoyalShuriken.description>카지노 샹들리에 불빛에 반사되지 않도록 무광 코팅을 입힌, 검은 날의 녹색 경비용 수리검이다. 숙련된 손목 스냅 한 번이면 표적의 사각지대로 바람을 가르며 날아간다.</BG_Weapon_RoyalShuriken.description>
+  <BG_Weapon_RoyalShuriken.tools.edge.label>날</BG_Weapon_RoyalShuriken.tools.edge.label>
+  <BG_Shuriken_Royal.label>로얄 바니 수리검</BG_Shuriken_Royal.label>
+  <BG_Weapon_RoyalCombatKnife.label>로얄 바니 컴뱃 나이프</BG_Weapon_RoyalCombatKnife.label>
+  <BG_Weapon_RoyalCombatKnife.description>무광 흑색 몸체에 서늘한 은빛 날이 선 전술 나이프로, 카지노 유니온의 플로어 집행관들이 붐비는 복도에서 조용히 문제를 처리할 때 지급받는다.</BG_Weapon_RoyalCombatKnife.description>
+  <BG_Weapon_RoyalCombatKnife.tools.blade.label>칼날</BG_Weapon_RoyalCombatKnife.tools.blade.label>
+  <BG_Weapon_RoyalCombatKnife.tools.point.label>칼끝</BG_Weapon_RoyalCombatKnife.tools.point.label>
+
+  <BG_Weapon_QueenShuriken.label>퀸 바니 수리검</BG_Weapon_QueenShuriken.label>
+  <BG_Weapon_QueenShuriken.description>거울처럼 닦아낸 몸체에 수정처럼 푸른 단분자 날을 세운 수리검이다. 손가락 사이에 끼워 한 번에 두 개씩 날리며, 방탄 조끼나 외골격 갑피도 깔끔하게 파고든다.</BG_Weapon_QueenShuriken.description>
+  <BG_Weapon_QueenShuriken.tools.edge.label>날</BG_Weapon_QueenShuriken.tools.edge.label>
+  <BG_Shuriken_Queen.label>퀸 바니 수리검</BG_Shuriken_Queen.label>
+  <BG_Weapon_QueenCombatKnife.label>퀸 바니 컴뱃 나이프</BG_Weapon_QueenCombatKnife.label>
+  <BG_Weapon_QueenCombatKnife.description>예장용에 가까울 만큼 매끈한 컴뱃 나이프로, 수정빛 푸른 칼날이 미세한 분자 진동을 일으켜 장갑판의 틈새를 수술용 메스처럼 파고든다.</BG_Weapon_QueenCombatKnife.description>
+  <BG_Weapon_QueenCombatKnife.tools.blade.label>칼날</BG_Weapon_QueenCombatKnife.tools.blade.label>
+  <BG_Weapon_QueenCombatKnife.tools.point.label>칼끝</BG_Weapon_QueenCombatKnife.tools.point.label>
+
+  <BG_Weapon_HighQueenShuriken.label>엠프레스 바니 수리검</BG_Weapon_HighQueenShuriken.label>
+  <BG_Weapon_HighQueenShuriken.description>중심에 붉은 보석을 박은 금상감 수리검. 엠프레스 친위대를 위해 만들었으며, 한 쌍씩 던져 장갑 틈새를 노리도록 무게중심을 정밀하게 맞췄다.</BG_Weapon_HighQueenShuriken.description>
+  <BG_Weapon_HighQueenShuriken.tools.edge.label>날</BG_Weapon_HighQueenShuriken.tools.edge.label>
+  <BG_Shuriken_HighQueen.label>엠프레스 바니 수리검</BG_Shuriken_HighQueen.label>
+  <BG_Weapon_HighQueenCombatKnife.label>엠프레스 바니 컴뱃 나이프</BG_Weapon_HighQueenCombatKnife.label>
+  <BG_Weapon_HighQueenCombatKnife.description>자루 끝에 진홍빛 보석을 박고 금실 상감을 수놓은 스틸레토 단검이다. 궁정 장신구 같은 화려함 이면에는 손목의 속도조차 늦추지 않고 중장갑을 갈라버리는 초고밀도 칼날이 숨어 있다.</BG_Weapon_HighQueenCombatKnife.description>
+  <BG_Weapon_HighQueenCombatKnife.tools.blade.label>칼날</BG_Weapon_HighQueenCombatKnife.tools.blade.label>
+  <BG_Weapon_HighQueenCombatKnife.tools.point.label>칼끝</BG_Weapon_HighQueenCombatKnife.tools.point.label>
+
+</LanguageData>

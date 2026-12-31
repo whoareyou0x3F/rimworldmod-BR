@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Mech_Maid.label>바니 메이드 메크</BG_Mech_Maid.label>
+  <BG_Mech_HeadMaid.label>바니 헤드 메이드 메크</BG_Mech_HeadMaid.label>
+  <BG_Mech_Secret.label>바니 시크릿 메크</BG_Mech_Secret.label>
+
+  <BG_Mech_Ace.label>바니 에이스 메크</BG_Mech_Ace.label>
+  <BG_Mech_Breacher.label>바니 브리처 메크</BG_Mech_Breacher.label>
+  <BG_Mech_Suppressor.label>바니 서프레서 메크</BG_Mech_Suppressor.label>
+  <BG_Mech_Overwatch.label>바니 오버워치 메크</BG_Mech_Overwatch.label>
+  <BG_Mech_QueensBlade.label>퀸즈 블레이드 메크</BG_Mech_QueensBlade.label>
+
+  <BG_Mech_SecretAgent.label>바니 시크릿 에이전트 메크</BG_Mech_SecretAgent.label>
+
+</LanguageData>

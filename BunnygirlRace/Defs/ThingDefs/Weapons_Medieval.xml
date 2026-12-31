@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== MEDIEVAL: noble 바니 WEAPONS ===== -->
+  <!-- Crafted at the prize counter. Requires BG_Research_NobleGear (BG_Research_CarrotWeapons for the carrot weapons). -->
+  <!-- Playing cards are eltex-infused and require prize counter. -->
+
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_MedCarrotPike</defName>
+    <label>noble bunny carrot pike</label>
+    <description>A long ash-wood pike tipped with a spearhead of alchemically vitrified carrot crystal. Honed to a translucent orange point, it gives noble house guards the reach to keep charging beasts and raiders well clear of the velvet ropes.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/MedCarrotPike</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-25</equippedAngleOffset>
+    <smeltable>false</smeltable>
+    <statBases>
+      <WorkToMake>6000</WorkToMake>
+      <Mass>1.8</Mass>
+      <MarketValue>170</MarketValue>
+    </statBases>
+    <costList>
+      <BG_Item_Carrot>18</BG_Item_Carrot>
+      <WoodLog>20</WoodLog>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_CarrotWeapons</researchPrerequisite>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>shaft</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>10</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+      <li>
+        <label>tip</label>
+        <capacities><li>Stab</li></capacities>
+        <power>20</power>
+        <cooldownTime>2.2</cooldownTime>
+        <chanceFactor>0.5</chanceFactor>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_NobleMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_MedCarrotGreatsword</defName>
+    <label>noble bunny carrot greatsword</label>
+    <description>A two-handed greatsword forged from a single slab of amber-clear carrot crystal, mounted on a gilded crossguard. Heavy enough to cleave through mail and bone in one theatrical arc, it gleams like stained glass when swung.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/MedCarrotGreatsword</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <smeltable>false</smeltable>
+    <statBases>
+      <WorkToMake>7000</WorkToMake>
+      <Mass>1.6</Mass>
+      <MarketValue>200</MarketValue>
+    </statBases>
+    <costList>
+      <BG_Item_Carrot>20</BG_Item_Carrot>
+      <Steel>20</Steel>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_CarrotWeapons</researchPrerequisite>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>blade</label>
+        <capacities><li>Cut</li></capacities>
+        <power>17</power>
+        <cooldownTime>2.2</cooldownTime>
+      </li>
+      <li>
+        <label>tip</label>
+        <capacities><li>Stab</li></capacities>
+        <power>16</power>
+        <cooldownTime>2.4</cooldownTime>
+        <chanceFactor>0.5</chanceFactor>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_NobleMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_MedCarrotWhip</defName>
+    <label>noble bunny carrot whip</label>
+    <description>A braided lash of resin-cured carrot fiber that cracks like a pistol shot. Old-world pit bosses kept one coiled at the hip to break up brawls and remind unruly debtors who owned the floor.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/MedCarrotWhip</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <smeltable>false</smeltable>
+    <statBases>
+      <WorkToMake>4000</WorkToMake>
+      <Mass>0.8</Mass>
+      <MarketValue>190</MarketValue>
+    </statBases>
+    <costList>
+      <BG_Item_Carrot>12</BG_Item_Carrot>
+      <Leather_Plain>20</Leather_Plain>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_CarrotWeapons</researchPrerequisite>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>lash</label>
+        <capacities><li>Cut</li></capacities>
+        <power>12</power>
+        <cooldownTime>1.6</cooldownTime>
+      </li>
+      <li>
+        <label>handle</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>7</power>
+        <cooldownTime>1.4</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_NobleMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <!-- Eltex playing card — thrown ranged weapon, made at prize counter -->
+  <!-- the playing card weapons and the card launcher throw cards, not bullets: a bullet's numbers (10 damage, speed 55,
+       0.15 armor penetration) as a cutting card edge -->
+  <ThingDef Name="BG_ProjectileCardBase" ParentName="BaseProjectileNeolithic">
+    <defName>BG_Projectile_Card</defName>
+    <label>playing card</label>
+    <graphicData>
+      <texPath>Things/Projectile/BG_Card</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>RangedStab</damageDef>
+      <damageAmountBase>11</damageAmountBase>
+      <armorPenetrationBase>0.15</armorPenetrationBase>
+      <stoppingPower>0.5</stoppingPower>
+      <speed>55</speed>
+    </projectile>
+  </ThingDef>
+
+  <!-- the higher tiers' decks cut deeper: royal 12 / 0.20, queen 14 / 0.30, empress 17 / 0.45 -->
+  <ThingDef ParentName="BG_ProjectileCardBase">
+    <defName>BG_Projectile_CardRoyal</defName>
+    <label>royal playing card</label>
+    <projectile>
+      <damageAmountBase>12</damageAmountBase>
+      <armorPenetrationBase>0.20</armorPenetrationBase>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BG_ProjectileCardBase">
+    <defName>BG_Projectile_CardQueen</defName>
+    <label>queen playing card</label>
+    <projectile>
+      <damageAmountBase>14</damageAmountBase>
+      <armorPenetrationBase>0.30</armorPenetrationBase>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BG_ProjectileCardBase">
+    <defName>BG_Projectile_CardHighQueen</defName>
+    <label>empress playing card</label>
+    <projectile>
+      <damageAmountBase>17</damageAmountBase>
+      <armorPenetrationBase>0.45</armorPenetrationBase>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>BG_Weapon_MedPlayingCard</defName>
+    <label>noble bunny playing card</label>
+    <description>Stiffened parchment cards dusted with raw eltex powder and edged in gilt leaf. Even a novice thrower can feel the deck tugging toward the mark, clearing the mind and guiding each flick of the fingers.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/MedPlayingCard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Revolver</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.75</AccuracyTouch>
+      <AccuracyShort>0.65</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.25</AccuracyLong>
+      <WorkToMake>5000</WorkToMake>
+      <Mass>0.2</Mass>
+      <MarketValue>120</MarketValue>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Cloth>20</Cloth>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_NobleGear</researchPrerequisite>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>BG_Projectile_Card</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>18</range>
+        <soundCast>Interact_BeatFire</soundCast>
+        <muzzleFlashScale>1</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>edge</label>
+        <capacities><li>Cut</li></capacities>
+        <power>9</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_NobleRanged</li>
+      <li>BG_NobleCard</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_MedCeremonialRapier</defName>
+    <label>noble bunny ceremonial rapier</label>
+    <description>A slender court rapier with a filigree basket hilt shaped like curling rabbit ears. Though worn as a badge of office by noble bunny magistrates, its needle-fine steel point was made for dueling, not just dress parades.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/MedCeremonialRapier</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <smeltable>false</smeltable>
+    <statBases>
+      <WorkToMake>6500</WorkToMake>
+      <Mass>0.7</Mass>
+      <MarketValue>140</MarketValue>
+    </statBases>
+    <costList>
+      <Steel>20</Steel>
+      <BG_Item_ChipRed>2</BG_Item_ChipRed>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_NobleGear</researchPrerequisite>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>blade</label>
+        <capacities><li>Cut</li></capacities>
+        <power>11</power>
+        <cooldownTime>1.6</cooldownTime>
+      </li>
+      <li>
+        <label>tip</label>
+        <capacities><li>Stab</li></capacities>
+        <power>15</power>
+        <cooldownTime>1.6</cooldownTime>
+        <chanceFactor>0.5</chanceFactor>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_NobleMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+</Defs>

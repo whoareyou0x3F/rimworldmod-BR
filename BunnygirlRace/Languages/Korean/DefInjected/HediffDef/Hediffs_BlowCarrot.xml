@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BG_BlowCarrotGlow.label>푸른 반짝임</BG_BlowCarrotGlow.label>
+  <BG_BlowCarrotGlow.labelNoun>푸른 반짝임</BG_BlowCarrotGlow.labelNoun>
+  <BG_BlowCarrotGlow.description>신선한 블로우 당근이 안겨 주는 별빛처럼 톡 쏘는 도취감. 눈꺼풀 뒤로 은은한 온기가 번지며 세상 모든 것이 한결 환해 보인다.</BG_BlowCarrotGlow.description>
+  <BG_BlowCarrotAddiction.label>블로우 당근 의존</BG_BlowCarrotAddiction.label>
+  <BG_BlowCarrotAddiction.description>블로우 당근을 찾게 되는 후천적 중독. 먹지 않으면 초조해지지만, 일반적인 중독은 며칠 끊으면 가라앉는다.</BG_BlowCarrotAddiction.description>
+  <BG_BlowCarrotAddiction.stages.1.label>갈망</BG_BlowCarrotAddiction.stages.1.label>
+</LanguageData>

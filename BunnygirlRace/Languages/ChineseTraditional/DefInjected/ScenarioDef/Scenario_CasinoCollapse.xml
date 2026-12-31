@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Scenario_CasinoCollapse.label>莊家規矩</BG_Scenario_CasinoCollapse.label>
+  <BG_Scenario_CasinoCollapse.description>數十年來，兔女郎賭場聯盟一直是邊緣世界最耀眼的霓虹王冠。直到某一夜，金庫見底，帝國瞬間崩塌。三名兔女郎從後勤通道逃出生天，幾乎一無所有。\n\n如今，她們降落在一顆未知的邊緣星球，帶著一袋賭場白銀、一臺搶救出的輪盤，以及一條不可動搖的信念：莊家總是贏家。\n\n從灰燼中建立新的賭場帝國。</BG_Scenario_CasinoCollapse.description>
+  <BG_Scenario_CasinoCollapse.scenario.name>莊家規矩</BG_Scenario_CasinoCollapse.scenario.name>
+  <BG_Scenario_CasinoCollapse.scenario.summary>三名兔女郎倖存者白手起家，重建陷落的賭場帝國。工業時代開局。</BG_Scenario_CasinoCollapse.scenario.summary>
+  <BG_Scenario_CasinoCollapse.scenario.description>數十年來，兔女郎賭場聯盟一直是邊緣世界最耀眼的霓虹王冠。直到某一夜，金庫見底，帝國瞬間崩塌。三名兔女郎從後勤通道逃出生天，幾乎一無所有。\n\n如今，她們降落在一顆未知的邊緣星球，帶著一袋賭場白銀、一臺搶救出的輪盤，以及一條不可動搖的信念：莊家總是贏家。\n\n從灰燼中建立新的賭場帝國。</BG_Scenario_CasinoCollapse.scenario.description>
+  <BG_Scenario_CasinoCollapse.scenario.parts.GameStartDialog.text>公告發出時，輪盤不過剛轉了一圈。\n\n邊緣世界最耀眼的娛樂財團——兔女郎賭場公司，毫無徵兆地宣告徹底破產。安保權限被清空，賭局尚未結束，帳戶就已凍結，所有大賭場的吊燈在同一刻熄滅。\n\n債權人的僱傭兵衝進大堂前，只有你們三個趕上了逃生艙。在這裡，舊日等級毫無意義，能依靠的只有膽量、運氣，以及身上的衣服。\n\n你們落地時，帶著一臺輪盤、一大袋白銀，還有一筆要清算的舊帳。\n\n莊家總是贏家。該開一家新的了。</BG_Scenario_CasinoCollapse.scenario.parts.GameStartDialog.text>
+
+</LanguageData>

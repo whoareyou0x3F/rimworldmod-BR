@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Item_ChipWhite.label>흰 칩</BG_Item_ChipWhite.label>
+  <BG_Item_ChipWhite.description>환전 창구에서 은으로 교환하는 소액권 흰색 카지노 칩. 기본 룰렛과 카드 테이블에서 판돈으로 걸거나 다시 은으로 환전할 수 있다.</BG_Item_ChipWhite.description>
+
+  <BG_Item_ChipRed.label>빨간 칩</BG_Item_ChipRed.label>
+  <BG_Item_ChipRed.description>환전 창구에서 은으로 사는 빨간 카지노 칩. 노블 룰렛과 카드 테이블의 판돈으로 쓰이며, 경품 교환소에서 노블 바니 장비를 주문할 때 필요하다.</BG_Item_ChipRed.description>
+
+  <BG_Item_ChipGreen.label>초록 칩</BG_Item_ChipGreen.label>
+  <BG_Item_ChipGreen.description>환전 창구에서 교환하는 고액권 초록 카지노 칩. 로얄 룰렛과 카드 테이블에 걸 수 있으며, 경품 교환소에서 로얄 바니 장비를 주문하는 데 쓰인다.</BG_Item_ChipGreen.description>
+
+  <BG_Item_ChipBlack.label>검은 칩</BG_Item_ChipBlack.label>
+  <BG_Item_ChipBlack.description>유니온 보안 표식이 내장된 묵직한 검은 VIP 칩. 은으로 살 수 없다. 상류층 호텔 손님, 유니온 임무와 금고 지원으로 얻거나 환전 허가증을 써서 초록 칩을 바꾸어 마련한다. 퀸 룰렛, 카드 게임, 퀸 장비 주문에 쓴다.</BG_Item_ChipBlack.description>
+
+  <BG_Item_ChipGold.label>황금 칩</BG_Item_ChipGold.label>
+  <BG_Item_ChipGold.description>유니온에서 액면가가 가장 높은 카지노 칩. 은으로 살 수 없다. 최고위층 호텔 손님에게서 받거나, 황금 칩 연구 후 환전 허가증으로 검은 칩을 바꾸어 얻는다. 룰렛과 카드의 최고액 베팅, 엠프레스 장비 주문에 쓴다.</BG_Item_ChipGold.description>
+
+  <BG_Item_ExchangePermit.label>유니온 환전 허가증</BG_Item_ExchangePermit.label>
+  <BG_Item_ExchangePermit.description>카지노 유니온의 도장과 붉은 봉랍이 찍힌 허가증. 환전 창구에서 상위 액면가의 칩으로 바꿀 때 소모한다. 유니온 거래상, 임무, 금고 지원으로 얻을 수 있다.</BG_Item_ExchangePermit.description>
+
+</LanguageData>

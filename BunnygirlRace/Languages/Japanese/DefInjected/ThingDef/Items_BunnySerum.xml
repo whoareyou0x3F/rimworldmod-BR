@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Item_BunnySerum.label>バニー血清</BG_Item_BunnySerum.label>
+  <BG_Item_BunnySerum.description>旧カジノ企業の遺伝学者がブローキャロットをもとに開発した遺伝子改変注射器。まだバニーガールでない人間に投与すると女性のバニーガールへ作り変え、欠損部位や傷・傷跡・病気を癒やし、最近の感情記憶や捕虜の抵抗、奴隷の意志、思想への信仰度を消し去る。昏睡は起こさず、揺るぎない忠誠心は消えない。\n\n後遺症として永久的なブローキャロット依存と頻繁なニンジン渇望が残り、ヒーラーシーラムのような特殊な治療でしか取り除けない。</BG_Item_BunnySerum.description>
+  <BG_Item_BunnySerum.comps.CompUsable.useLabel>{0_label}に注射する</BG_Item_BunnySerum.comps.CompUsable.useLabel>
+
+</LanguageData>

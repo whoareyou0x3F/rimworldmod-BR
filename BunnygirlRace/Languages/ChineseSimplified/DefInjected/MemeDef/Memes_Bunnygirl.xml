@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Meme_House.label>庄家</BG_Meme_House.label>
+  <BG_Meme_House.description>幸运是有生命的，而赌场正是她的圣殿。幸运女神向敢于入局者微笑，庄家永远是赢家。赌博即是祈祷，首席荷官在牌桌上解读她的旨意。</BG_Meme_House.description>
+  <BG_Meme_House.worshipRoomLabel>赌场大厅</BG_Meme_House.worshipRoomLabel>
+  <BG_Meme_House.fixedDeityNameTypes.0.name>幸运女神</BG_Meme_House.fixedDeityNameTypes.0.name>
+  <BG_Meme_House.fixedDeityNameTypes.0.type>财运女神</BG_Meme_House.fixedDeityNameTypes.0.type>
+  <BG_Meme_House.fixedDeityNameTypes.1.name>福尔图娜</BG_Meme_House.fixedDeityNameTypes.1.name>
+  <BG_Meme_House.fixedDeityNameTypes.1.type>机运女神</BG_Meme_House.fixedDeityNameTypes.1.type>
+  <BG_Meme_House.fixedDeityNameTypes.2.name>黄金野兔</BG_Meme_House.fixedDeityNameTypes.2.name>
+  <BG_Meme_House.fixedDeityNameTypes.2.type>连胜之灵</BG_Meme_House.fixedDeityNameTypes.2.type>
+  <BG_Meme_House.fixedDeityNameTypes.3.name>机缘夫人</BG_Meme_House.fixedDeityNameTypes.3.name>
+  <BG_Meme_House.fixedDeityNameTypes.3.type>轮盘主母</BG_Meme_House.fixedDeityNameTypes.3.type>
+  <BG_Meme_House.fixedDeityNameTypes.4.name>幸运七</BG_Meme_House.fixedDeityNameTypes.4.name>
+  <BG_Meme_House.fixedDeityNameTypes.4.type>头奖庇护者</BG_Meme_House.fixedDeityNameTypes.4.type>
+  <BG_Meme_House.fixedDeityNameTypes.5.name>银月玉兔</BG_Meme_House.fixedDeityNameTypes.5.name>
+  <BG_Meme_House.fixedDeityNameTypes.5.type>夜桌守护者</BG_Meme_House.fixedDeityNameTypes.5.type>
+  <BG_Meme_House.fixedDeityNameTypes.6.name>红桃皇后</BG_Meme_House.fixedDeityNameTypes.6.name>
+  <BG_Meme_House.fixedDeityNameTypes.6.type>魅力女神</BG_Meme_House.fixedDeityNameTypes.6.type>
+  <BG_Meme_House.fixedDeityNameTypes.7.name>永恒荷官</BG_Meme_House.fixedDeityNameTypes.7.name>
+  <BG_Meme_House.fixedDeityNameTypes.7.type>庄家守望者</BG_Meme_House.fixedDeityNameTypes.7.type>
+  <BG_Meme_House.symbolPacks.0.ideoName>庄家之信</BG_Meme_House.symbolPacks.0.ideoName>
+  <BG_Meme_House.symbolPacks.0.theme>幸运</BG_Meme_House.symbolPacks.0.theme>
+  <BG_Meme_House.symbolPacks.0.adjective>幸运的</BG_Meme_House.symbolPacks.0.adjective>
+  <BG_Meme_House.symbolPacks.0.member>牌客</BG_Meme_House.symbolPacks.0.member>
+  <BG_Meme_House.symbolPacks.1.ideoName>幸运女神教会</BG_Meme_House.symbolPacks.1.ideoName>
+  <BG_Meme_House.symbolPacks.1.theme>好运</BG_Meme_House.symbolPacks.1.theme>
+  <BG_Meme_House.symbolPacks.1.adjective>鸿运的</BG_Meme_House.symbolPacks.1.adjective>
+  <BG_Meme_House.symbolPacks.1.member>赌徒</BG_Meme_House.symbolPacks.1.member>
+  <BG_Meme_House.generalRules.rulesStrings>
+    <li>memeHyphenPrefix-&gt;幸运</li>
+    <li>memeHyphenPrefix-&gt;财运</li>
+    <li>memeCreed-&gt;赌场</li>
+    <li>memeAdjective-&gt;幸运的</li>
+    <li>memeAdjective-&gt;黄金的</li>
+    <li>memeConcept-&gt;幸运</li>
+    <li>memeConcept-&gt;赌场</li>
+    <li>memeConcept-&gt;轮盘</li>
+    <li>memeLeaderNoun(p=4)-&gt;荷官</li>
+    <li>memeLeaderNoun-&gt;司筹</li>
+    <li>memeLeaderAdjective(p=4)-&gt;首席</li>
+    <li>memeLeaderAdjective-&gt;黄金</li>
+    <li>memeMoralist(p=4)-&gt;修女</li>
+    <li>memeMoralist-&gt;告解师</li>
+  </BG_Meme_House.generalRules.rulesStrings>
+  <BG_Meme_Club.label>俱乐部</BG_Meme_Club.label>
+  <BG_Meme_Club.description>悉心款待他人便是虔诚。陪侍的魅力是命运的馈赠，每一位满怀笑意离开的客人都会将好运带回世间。俱乐部永不打烊，客人也绝不容伤害。</BG_Meme_Club.description>
+  <BG_Meme_Club.generalRules.rulesStrings>
+    <li>memeCreed-&gt;俱乐部</li>
+    <li>memeAdjective-&gt;迷人的</li>
+    <li>memeAdjective-&gt;优雅的</li>
+    <li>memeConcept-&gt;款待</li>
+    <li>memeConcept-&gt;俱乐部</li>
+    <li>memeConcept-&gt;香槟</li>
+    <li>memeHyphenPrefix-&gt;会所</li>
+    <li>memeLeaderNoun-&gt;东家</li>
+    <li>memeMoralist-&gt;修女</li>
+  </BG_Meme_Club.generalRules.rulesStrings>
+
+</LanguageData>

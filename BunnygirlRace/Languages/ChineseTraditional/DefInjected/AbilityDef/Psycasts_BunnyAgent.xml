@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Psycast_PokerFace.label>撲克臉</BG_Psycast_PokerFace.label>
+  <BG_Psycast_PokerFace.description>收斂施術者外露的情緒，並加強對他人的觀察。持續半天，使交談與交易更加順利，也更能承受壓力。\n\n企業秘密特工的第一課——她們曾偽裝成客人坐在豪客牌桌旁。守不住表情的兔女郎，也守不住秘密。</BG_Psycast_PokerFace.description>
+  <BG_Psycast_Mark.label>弱點標記</BG_Psycast_Mark.label>
+  <BG_Psycast_Mark.description>用心靈信號標出目標的弱點，短時間內增加其受到的所有傷害。\n\n秘密特工曾用無聲的心靈信號標記出千者，通報大廳守衛。崩塌之夜，同樣的標記引導著兔女郎的槍口對準債主的傭兵。</BG_Psycast_Mark.description>
+  <BG_Psycast_SmokeAndMirrors.label>煙幕障眼</BG_Psycast_SmokeAndMirrors.label>
+  <BG_Psycast_SmokeAndMirrors.description>將塵土躍遷到目標位置，形成濃雲。雲中的視線受到干擾，砲塔也無法保持目標鎖定。\n\n名字來自賭場裡調侃莊家優勢的老笑話。特工們曾用它掩護貴賓撤離，後來又掩護了那些成為斯普林特兔幫的金庫職員出逃。</BG_Psycast_SmokeAndMirrors.description>
+  <BG_Psycast_ShadowStep.label>暗影步</BG_Psycast_ShadowStep.label>
+  <BG_Psycast_ShadowStep.description>讓施術者或盟友穿過短暫的空間折疊，移動到附近可見的位置，可用於進入掩體或穿越敵方火線。\n\n特工們曾借助客人從未見過的後勤通道穿行於賭場各層。心靈版本則連通道都不需要。</BG_Psycast_ShadowStep.description>
+  <BG_Psycast_AgentCloak.label>特工隱身</BG_Psycast_AgentCloak.label>
+  <BG_Psycast_AgentCloak.description>扭曲附近所有人的視覺感知，使施法者在關鍵的幾秒內完全無法被察覺。\n\n這曾是監視豪客包廂的特工的標準配備。聯盟至今仍在每張大賭桌旁安插一名隱身的兔女郎——當然，從沒有人見過她們。</BG_Psycast_AgentCloak.description>
+  <BG_Psycast_Tranquilizer.label>鎮靜針</BG_Psycast_Tranquilizer.label>
+  <BG_Psycast_Tranquilizer.description>擾亂近旁目標的神經系統，使其深度昏迷一至兩小時。必須近距離使用，對機械族和心靈障壁者無效。\n\n特工們不動聲色地請走麻煩客人的手法：在脖頸輕輕一碰，客人便悄然倒下，再被當作「喝醉了」扶回房間。它只在近距離生效，所以特工們先學會了隱身。</BG_Psycast_Tranquilizer.description>
+  <BG_Psycast_GhostProtocol.label>幽靈協議</BG_Psycast_GhostProtocol.label>
+  <BG_Psycast_GhostProtocol.description>使目標區域內的盟友短暫脫離敵人的感知，持續數秒，可趁機撤退或準備伏擊。\n\n崩塌之夜下達的緊急命令：消失、集合、撤離。每一隻從後勤隧道逃出的兔女郎都記得它。聯盟只把它傳授給最信任的人。</BG_Psycast_GhostProtocol.description>
+
+</LanguageData>

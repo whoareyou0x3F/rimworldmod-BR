@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== BUNNYGIRL MECH GESTATION ===== -->
+  <!-- Light mechs gestate in both gestators; medium ones need the large gestator (matches vanilla). -->
+
+  <RecipeDef Name="BG_LightMechRecipe" ParentName="BaseMechanoidRecipe" Abstract="True" MayRequire="Ludeon.RimWorld.Biotech">
+    <recipeUsers>
+      <li>MechGestator</li>
+      <li>LargeMechGestator</li>
+    </recipeUsers>
+    <displayPriority>150</displayPriority>
+  </RecipeDef>
+
+  <!-- ===== MAID MECHS ===== -->
+
+  <RecipeDef ParentName="BG_LightMechRecipe" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Recipe_GestateMechMaid</defName>
+    <label>gestate bunny maid mech</label>
+    <description>Gestate a bunny maid mech in the mech gestator.</description>
+    <researchPrerequisite>BG_Research_MechMaid</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>50</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>SubcoreBasic</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipGreen</li></thingDefs></filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <products>
+      <BG_Race_MechMaid>1</BG_Race_MechMaid>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>BG_Race_MechMaid</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BaseMechanoidRecipe" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Recipe_GestateMechHeadMaid</defName>
+    <label>gestate bunny head maid mech</label>
+    <description>Gestate a bunny head maid mech in the mech gestator.</description>
+    <gestationCycles>2</gestationCycles>
+    <displayPriority>150</displayPriority>
+    <recipeUsers>
+      <li>LargeMechGestator</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechHeadMaid</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>80</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>30</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>SubcoreRegular</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipBlack</li></thingDefs></filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <products>
+      <BG_Race_MechHeadMaid>1</BG_Race_MechHeadMaid>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>BG_Race_MechHeadMaid</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BaseMechanoidRecipe" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Recipe_GestateMechSecret</defName>
+    <label>gestate bunny secret mech</label>
+    <description>Gestate a bunny secret mech in the mech gestator.</description>
+    <gestationCycles>2</gestationCycles>
+    <displayPriority>150</displayPriority>
+    <recipeUsers>
+      <li>LargeMechGestator</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechSecret</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>90</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>40</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+        <count>3</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>SubcoreRegular</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipBlack</li></thingDefs></filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <products>
+      <BG_Race_MechSecret>1</BG_Race_MechSecret>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>BG_Race_MechSecret</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+
+  <!-- ===== SECURITY MECHS ===== -->
+
+  <RecipeDef ParentName="BG_LightMechRecipe" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Recipe_GestateMechAce</defName>
+    <label>gestate bunny ace mech</label>
+    <description>Gestate a bunny ace mech in the mech gestator.</description>
+    <researchPrerequisite>BG_Research_MechGuard</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>60</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>SubcoreBasic</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipGreen</li></thingDefs></filter>
+        <count>6</count>
+      </li>
+    </ingredients>
+    <products>
+      <BG_Race_MechAce>1</BG_Race_MechAce>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>BG_Race_MechAce</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BaseMechanoidRecipe" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Recipe_GestateMechBreacher</defName>
+    <label>gestate bunny breacher mech</label>
+    <description>Gestate a bunny breacher mech in the mech gestator.</description>
+    <gestationCycles>2</gestationCycles>
+    <displayPriority>250</displayPriority>
+    <recipeUsers>
+      <li>LargeMechGestator</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechGuard</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>100</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>40</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+        <count>3</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>SubcoreRegular</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipGreen</li></thingDefs></filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <products>
+      <BG_Race_MechBreacher>1</BG_Race_MechBreacher>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>BG_Race_MechBreacher</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BaseMechanoidRecipe" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Recipe_GestateMechSuppressor</defName>
+    <label>gestate bunny suppressor mech</label>
+    <description>Gestate a bunny suppressor mech in the mech gestator.</description>
+    <gestationCycles>2</gestationCycles>
+    <displayPriority>250</displayPriority>
+    <recipeUsers>
+      <li>LargeMechGestator</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechHeavySecurity</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>120</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>60</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+        <count>4</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>SubcoreRegular</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipBlack</li></thingDefs></filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <products>
+      <BG_Race_MechSuppressor>1</BG_Race_MechSuppressor>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>BG_Race_MechSuppressor</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BaseMechanoidRecipe" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Recipe_GestateMechOverwatch</defName>
+    <label>gestate bunny overwatch mech</label>
+    <description>Gestate a bunny overwatch mech in the mech gestator.</description>
+    <gestationCycles>2</gestationCycles>
+    <displayPriority>250</displayPriority>
+    <recipeUsers>
+      <li>LargeMechGestator</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechHeavySecurity</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>80</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>50</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+        <count>4</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>SubcoreRegular</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipBlack</li></thingDefs></filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <products>
+      <BG_Race_MechOverwatch>1</BG_Race_MechOverwatch>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>BG_Race_MechOverwatch</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BaseMechanoidRecipe" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Recipe_GestateMechQueensBlade</defName>
+    <label>gestate queen's blade mech</label>
+    <description>Gestate a queen's blade mech in the mech gestator.</description>
+    <gestationCycles>3</gestationCycles>
+    <displayPriority>250</displayPriority>
+    <recipeUsers>
+      <li>LargeMechGestator</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechQueensBlade</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>150</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>SubcoreHigh</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipGold</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <BG_Race_MechQueensBlade>1</BG_Race_MechQueensBlade>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>BG_Race_MechQueensBlade</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BaseMechanoidRecipe" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>BG_Recipe_GestateMechSecretAgent</defName>
+    <label>gestate bunny secret agent mech</label>
+    <description>Gestate a bunny secret agent mech in the mech gestator.</description>
+    <gestationCycles>2</gestationCycles>
+    <displayPriority>250</displayPriority>
+    <recipeUsers>
+      <li>LargeMechGestator</li>
+    </recipeUsers>
+    <researchPrerequisite>BG_Research_MechSecretAgent</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>60</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>80</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+        <count>4</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>SubcoreRegular</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>BG_Item_ChipBlack</li></thingDefs></filter>
+        <count>6</count>
+      </li>
+    </ingredients>
+    <products>
+      <BG_Race_MechSecretAgent>1</BG_Race_MechSecretAgent>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>BG_Race_MechSecretAgent</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+
+</Defs>

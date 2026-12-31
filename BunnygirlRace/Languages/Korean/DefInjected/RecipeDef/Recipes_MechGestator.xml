@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Recipe_GestateMechMaid.label>바니 메이드 메크 배양</BG_Recipe_GestateMechMaid.label>
+  <BG_Recipe_GestateMechMaid.description>메카노이드 배양기에서 바니 메이드 메크를 배양합니다.</BG_Recipe_GestateMechMaid.description>
+  <BG_Recipe_GestateMechMaid.jobString>메카노이드 배양 중.</BG_Recipe_GestateMechMaid.jobString>
+  <BG_Recipe_GestateMechHeadMaid.label>바니 헤드 메이드 메크 배양</BG_Recipe_GestateMechHeadMaid.label>
+  <BG_Recipe_GestateMechHeadMaid.description>메카노이드 배양기에서 바니 헤드 메이드 메크를 배양합니다.</BG_Recipe_GestateMechHeadMaid.description>
+  <BG_Recipe_GestateMechHeadMaid.jobString>메카노이드 배양 중.</BG_Recipe_GestateMechHeadMaid.jobString>
+  <BG_Recipe_GestateMechSecret.label>바니 시크릿 메크 배양</BG_Recipe_GestateMechSecret.label>
+  <BG_Recipe_GestateMechSecret.description>메카노이드 배양기에서 바니 시크릿 메크를 배양합니다.</BG_Recipe_GestateMechSecret.description>
+  <BG_Recipe_GestateMechSecret.jobString>메카노이드 배양 중.</BG_Recipe_GestateMechSecret.jobString>
+
+  <BG_Recipe_GestateMechAce.label>바니 에이스 메크 배양</BG_Recipe_GestateMechAce.label>
+  <BG_Recipe_GestateMechAce.description>메카노이드 배양기에서 바니 에이스 메크를 배양합니다.</BG_Recipe_GestateMechAce.description>
+  <BG_Recipe_GestateMechAce.jobString>메카노이드 배양 중.</BG_Recipe_GestateMechAce.jobString>
+  <BG_Recipe_GestateMechBreacher.label>바니 브리처 메크 배양</BG_Recipe_GestateMechBreacher.label>
+  <BG_Recipe_GestateMechBreacher.description>메카노이드 배양기에서 바니 브리처 메크를 배양합니다.</BG_Recipe_GestateMechBreacher.description>
+  <BG_Recipe_GestateMechBreacher.jobString>메카노이드 배양 중.</BG_Recipe_GestateMechBreacher.jobString>
+  <BG_Recipe_GestateMechSuppressor.label>바니 서프레서 메크 배양</BG_Recipe_GestateMechSuppressor.label>
+  <BG_Recipe_GestateMechSuppressor.description>메카노이드 배양기에서 바니 서프레서 메크를 배양합니다.</BG_Recipe_GestateMechSuppressor.description>
+  <BG_Recipe_GestateMechSuppressor.jobString>메카노이드 배양 중.</BG_Recipe_GestateMechSuppressor.jobString>
+  <BG_Recipe_GestateMechOverwatch.label>바니 오버워치 메크 배양</BG_Recipe_GestateMechOverwatch.label>
+  <BG_Recipe_GestateMechOverwatch.description>메카노이드 배양기에서 바니 오버워치 메크를 배양합니다.</BG_Recipe_GestateMechOverwatch.description>
+  <BG_Recipe_GestateMechOverwatch.jobString>메카노이드 배양 중.</BG_Recipe_GestateMechOverwatch.jobString>
+  <BG_Recipe_GestateMechQueensBlade.label>퀸즈 블레이드 메크 배양</BG_Recipe_GestateMechQueensBlade.label>
+  <BG_Recipe_GestateMechQueensBlade.description>메카노이드 배양기에서 퀸즈 블레이드 메크를 배양합니다.</BG_Recipe_GestateMechQueensBlade.description>
+  <BG_Recipe_GestateMechQueensBlade.jobString>메카노이드 배양 중.</BG_Recipe_GestateMechQueensBlade.jobString>
+
+  <BG_Recipe_GestateMechSecretAgent.label>바니 시크릿 에이전트 메크 배양</BG_Recipe_GestateMechSecretAgent.label>
+  <BG_Recipe_GestateMechSecretAgent.description>메카노이드 배양기에서 바니 시크릿 에이전트 메크를 배양합니다.</BG_Recipe_GestateMechSecretAgent.description>
+  <BG_Recipe_GestateMechSecretAgent.jobString>메카노이드 배양 중.</BG_Recipe_GestateMechSecretAgent.jobString>
+
+</LanguageData>

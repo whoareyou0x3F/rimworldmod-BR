@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_Bikini.label>バニービキニ</BG_Apparel_Bikini.label>
+  <BG_Apparel_Bikini.description>どんなバニー衣装の下に着てもラインが響かないよう仕立てられた、シンプルなストラップレスビキニ。暑い日にはこれだけで水辺に出ることもできる。</BG_Apparel_Bikini.description>
+  <BG_Apparel_Underwear.label>バニーの下着</BG_Apparel_Underwear.label>
+  <BG_Apparel_Underwear.description>スカラップレースで縁取ったストラップレスブラとショーツのセット。ハイレグのバニーレオタードから覗かないよう計算して裁断されている。</BG_Apparel_Underwear.description>
+  <BG_Apparel_QueenSwimwear.label>クイーンのリゾート水着</BG_Apparel_QueenSwimwear.label>
+  <BG_Apparel_QueenSwimwear.description>VIP用の屋上プールに向けた、縫い目のないハイカットのサテン水着。厚みを抑えた防弾裏地が外から見えないように仕込まれている。</BG_Apparel_QueenSwimwear.description>
+  <BG_Apparel_QueenInnerwear.label>クイーンのシルクインナー</BG_Apparel_QueenInnerwear.label>
+  <BG_Apparel_QueenInnerwear.description>大胆なイブニングドレスの下にもすっきり収まる、繊細なレース縁のシルクサテン・ランジェリー。シルエットを損なわずに密かな防護力を与える強化繊維の裏地が織り込まれている。</BG_Apparel_QueenInnerwear.description>
+  <BG_Apparel_Bodystocking.label>バニーボディストッキング</BG_Apparel_Bodystocking.label>
+  <BG_Apparel_Bodystocking.description>襟元から足首まで体に密着する合成メッシュの衣服。下着とストッキングの代わりになり、全身の防護を増すが、動きは少し鈍る。</BG_Apparel_Bodystocking.description>
+  <BG_Apparel_GarterBelt.label>バニーガーターベルト</BG_Apparel_GarterBelt.label>
+  <BG_Apparel_GarterBelt.description>下着の代わりに身に着ける、バルコネットブラとショーツ、サテンのガーターベルトの揃い。4本のストラップの先には小さなカジノチップ形のクリップが付き、サイハイストッキングならどれでも留められる。ストッキングなしではクリップの仕事は何もないが、何もしていない姿も実に様になる。</BG_Apparel_GarterBelt.description>
+
+</LanguageData>

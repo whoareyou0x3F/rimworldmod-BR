@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Hostess.labelShort>호스티스</BG_Hostess.labelShort>
+  <BG_Hostess.pawnLabel>호스티스</BG_Hostess.pawnLabel>
+  <BG_Hostess.gerundLabel>접객</BG_Hostess.gerundLabel>
+  <BG_Hostess.description>메이드 카페 카운터나 바니 바, VIP 호스티스 라운지를 지키며 말동무를 찾아 들른 이들에게 잔을 채워 주고 기분을 북돋아 줍니다. 고급 좌석일수록 더 세련된 사교 기술이 요구됩니다.</BG_Hostess.description>
+  <BG_Hostess.verb>접객</BG_Hostess.verb>
+
+</LanguageData>

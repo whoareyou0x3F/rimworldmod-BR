@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Permit_PartySupplies.label>派對物資</BG_Permit_PartySupplies.label>
+  <BG_Permit_PartySupplies.description>向聯盟倉庫申請軌道空投20根嗨蘿蔔與60根新鮮胡蘿蔔。</BG_Permit_PartySupplies.description>
+  <BG_Permit_ChipTrader.label>呼叫籌碼商人</BG_Permit_ChipTrader.label>
+  <BG_Permit_ChipTrader.description>召來持照的賭場聯盟籌碼商隊，一天內抵達。免收通常的呼叫費，且有安全通行保障，不會遭遇劫匪。</BG_Permit_ChipTrader.description>
+  <BG_Permit_UnionMaids.label>呼叫聯盟女僕</BG_Permit_UnionMaids.label>
+  <BG_Permit_UnionMaids.description>借調3名聯盟女僕，協助殖民地工作3天。她們受你直接指揮，負責一般家務與搬運；聯盟要求她們毫發無傷地返回。</BG_Permit_UnionMaids.description>
+  <BG_Permit_UnionGuards.label>呼叫聯盟衛隊</BG_Permit_UnionGuards.label>
+  <BG_Permit_UnionGuards.description>召來一支4人的賭場聯盟安保小隊，在戰鬥中增援防線。</BG_Permit_UnionGuards.description>
+  <BG_Permit_TreasuryRed.label>金庫空投：紅籌碼</BG_Permit_TreasuryRed.label>
+  <BG_Permit_TreasuryRed.description>從聯盟金庫領取3枚紅籌碼和一張聯盟兌換許可證，由運輸艙送達。</BG_Permit_TreasuryRed.description>
+  <BG_Permit_TreasuryGreen.label>金庫空投：綠籌碼</BG_Permit_TreasuryGreen.label>
+  <BG_Permit_TreasuryGreen.description>從聯盟金庫領取3枚綠籌碼和一張聯盟兌換許可證，由運輸艙送達。</BG_Permit_TreasuryGreen.description>
+  <BG_Permit_TreasuryBlack.label>金庫空投：黑籌碼</BG_Permit_TreasuryBlack.label>
+  <BG_Permit_TreasuryBlack.description>從聯盟金庫領取2枚黑籌碼和一張聯盟兌換許可證，由運輸艙送達。</BG_Permit_TreasuryBlack.description>
+  <BG_Permit_LuxuryService.label>奢華款待</BG_Permit_LuxuryService.label>
+  <BG_Permit_LuxuryService.description>訂購VIP餐飲空投：6杯奢華胡蘿蔔雞尾酒、3瓶豪客珍藏酒，以及2份豪客派對拼盤。</BG_Permit_LuxuryService.description>
+  <BG_Permit_PitBossSquad.label>呼叫賭廳主管小隊</BG_Permit_PitBossSquad.label>
+  <BG_Permit_PitBossSquad.description>部署4名資深賭場聯盟賭廳主管，在戰場上恢復秩序。</BG_Permit_PitBossSquad.description>
+  <BG_Permit_UnionPorters.label>呼叫聯盟搬運隊</BG_Permit_UnionPorters.label>
+  <BG_Permit_UnionPorters.description>召來6名聯盟搬運工，在殖民地工作5天。他們由你直接指揮，負責一般勞動，其安全也由你負責。</BG_Permit_UnionPorters.description>
+  <BG_Permit_HouseGuard.label>呼叫賭場親衛</BG_Permit_HouseGuard.label>
+  <BG_Permit_HouseGuard.description>賭場女王派出她絲絨手套裡的鐵拳：6名精英賭廳主管直接空投戰場。</BG_Permit_HouseGuard.description>
+
+</LanguageData>

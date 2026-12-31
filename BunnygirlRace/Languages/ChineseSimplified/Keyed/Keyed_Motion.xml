@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Settings_Motion>兔女郎动作幅度：{0}</BG_Settings_Motion>
+  <BG_Settings_MotionOff>关闭</BG_Settings_MotionOff>
+  <BG_Settings_MotionTip>拉近镜头时，兔女郎会呼吸、抖动耳朵，头发也会轻轻摆动。拖动滑块调节幅度（60%较轻，100%适中，180%较强），设为0%即可关闭。</BG_Settings_MotionTip>
+
+</LanguageData>

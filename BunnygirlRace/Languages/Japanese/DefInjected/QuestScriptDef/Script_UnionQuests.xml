@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Quest_SplinterCamp.questNameRules.rulesStrings>
+    <li>questName-&gt;[splinter]の[camp]</li>
+    <li>questName-&gt;[asker_nameDef]と[camp]</li>
+    <li>questName-&gt;[debt]の清算</li>
+    <li>camp-&gt;巣窟</li>
+    <li>camp-&gt;隠れ家</li>
+    <li>camp-&gt;裏路地</li>
+    <li>camp-&gt;賭場</li>
+    <li>splinter-&gt;スプリンター</li>
+    <li>splinter-&gt;裏切り者</li>
+    <li>splinter-&gt;カードシャーク</li>
+    <li>splinter-&gt;高利貸し</li>
+    <li>debt-&gt;古い借金</li>
+    <li>debt-&gt;ハウスの借金</li>
+    <li>debt-&gt;借用書</li>
+  </BG_Quest_SplinterCamp.questNameRules.rulesStrings>
+  <BG_Quest_SplinterCamp.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_faction_name]の[asker_faction_leaderTitle]、[asker_nameFull]から秘匿回線で連絡が入りました。\n\nかつてのカジノ複合企業が崩壊した夜、裏切った従業員の一団が金庫を破って闇へと消えました。今や[siteFaction_name]を名乗る連中は[map_definite]の近くにねぐらを構え、ユニオンのキャラバンを襲っては、ハウスから盗み出した借用書台帳を裏市場で売りさばいています。\n\n[asker_nameDef]はその古いツケを血と硝煙で清算してほしいと望んでいます。現地の無法者とタレットをひとつ残らず一掃してください。[asker_label]の情報によれば、[sitePart0_description]。</li>
+  </BG_Quest_SplinterCamp.questDescriptionRules.rulesStrings>
+  <BG_Quest_SplinterCamp.root.nodes.11.node.nodes.0.label.slateRef>クエスト期限切れ: [resolvedQuestName]</BG_Quest_SplinterCamp.root.nodes.11.node.nodes.0.label.slateRef>
+  <BG_Quest_SplinterCamp.root.nodes.11.node.nodes.0.text.slateRef>ならず者たちは野営地をたたみ、新たな狩場へと姿を消しました。クエスト「[resolvedQuestName]」は期限切れになりました。</BG_Quest_SplinterCamp.root.nodes.11.node.nodes.0.text.slateRef>
+  <BG_Quest_SplinterCamp.root.nodes.12.node.nodes.0.label.slateRef>クエスト失敗: [resolvedQuestName]</BG_Quest_SplinterCamp.root.nodes.12.node.nodes.0.label.slateRef>
+  <BG_Quest_SplinterCamp.root.nodes.12.node.nodes.0.text.slateRef>こちらの動きを察知したギャングは、散り散りに逃げ去りました。クエスト「[resolvedQuestName]」は終了しました。</BG_Quest_SplinterCamp.root.nodes.12.node.nodes.0.text.slateRef>
+  <BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.customLetterLabel.slateRef>報酬到着</BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.customLetterLabel.slateRef>
+  <BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.customLetterText.slateRef>スプリンターのねぐらは灰燼に帰し、ハウスの古い帳尻はきっちりと合わされました。\n\n[asker_faction_name]から約束の報酬が届いています。</BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.customLetterText.slateRef>
+  <BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.nodeIfChosenPawnSignalUsed.label.slateRef>[asker_faction_royalFavorLabel]</BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.nodeIfChosenPawnSignalUsed.label.slateRef>
+  <BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.nodeIfChosenPawnSignalUsed.text.slateRef>クエスト「[resolvedQuestName]」でハウスの宿怨を晴らす働きを見せた入植者たちです。[asker_definite]は、この功績に対する[asker_faction_royalFavorLabel][royalFavorReward_amount]を誰の名義に記すべきか尋ねています。</BG_Quest_SplinterCamp.root.nodes.13.node.nodes.1.nodeIfChosenPawnSignalUsed.text.slateRef>
+  <BG_Quest_UnionCourier.questNameRules.rulesStrings>
+    <li>questName-&gt;[courier][down]</li>
+    <li>questName-&gt;[asker_nameDef]の[ledger]</li>
+    <li>questName-&gt;[ledger]輸送作戦</li>
+    <li>courier-&gt;運び屋</li>
+    <li>courier-&gt;チップ輸送</li>
+    <li>courier-&gt;ユニオンシャトル</li>
+    <li>down-&gt;墜落</li>
+    <li>down-&gt;不時着</li>
+    <li>down-&gt;緊急事態</li>
+    <li>ledger-&gt;ハウスの帳簿</li>
+    <li>ledger-&gt;クイーンの鞄</li>
+    <li>ledger-&gt;借用書の帳簿</li>
+  </BG_Quest_UnionCourier.questNameRules.rulesStrings>
+  <BG_Quest_UnionCourier.questDescriptionAndNameRules.rulesStrings>
+    <li>pawnLabel-&gt;ユニオンのバニー</li>
+    <li>pawnLabelPlural-&gt;ユニオンのバニーたち</li>
+  </BG_Quest_UnionCourier.questDescriptionAndNameRules.rulesStrings>
+  <BG_Quest_UnionCourier.questDescriptionRules.rulesStrings>
+    <li>pawnLabelSingleOrPlural(civilians_count==1)-&gt;[pawnLabel]</li>
+    <li>pawnLabelSingleOrPlural(civilians_count&gt;=2)-&gt;[pawnLabelPlural]</li>
+    <li>questDescription-&gt;カジノ・ユニオンの運び屋のシャトルがエンジンに被弾し、緊急着陸できる場所を探しています。搭乗している運び屋の[asker_nameDef]は、かつてのカジノが崩壊した際にユニオンが守り抜いた借金と借用書の台帳――ハウスクイーンの封印帳簿――を抱えており、[map_definite]への着陸許可を求めています。\n\n[enemyFaction_name]の[enemyFaction_pawnsPlural]がその帳簿を奪おうと黒煙を追っており、墜落現場へ押し寄せてくるはずです。バニーたちを守り抜かなければなりません。\n\nシャトルには[asker_nameDef][andOtherCivilians]と、護衛の[soldierCountKinds]が乗っています。運び屋[andCivilians]は必ず生還させなければなりませんが、戦況が厳しければ[soldiers0_kindPlural]は犠牲になっても構いません。\n\n[rescueDelay_duration]後、ユニオンの回収シャトルが生存者を迎えに降下します。[leaveDelay_duration]以内に全員を搭乗させてください。</li>
+    <li>andOtherCivilians(civilians_count==1)-&gt;</li>
+    <li>andOtherCivilians(civilians_count==2)-&gt;、もう1人の[pawnLabel]</li>
+    <li>andOtherCivilians(civilians_count&gt;=3)-&gt;、ほか[civilianCountMinusOne]人の[pawnLabelSingleOrPlural]</li>
+    <li>andCivilians(civilians_count==1)-&gt;</li>
+    <li>andCivilians(civilians_count==2)-&gt;と[pawnLabel]</li>
+    <li>andCivilians(civilians_count&gt;=3)-&gt;と[pawnLabelPlural]</li>
+    <li>soldierCountKinds(soldiers_count==1)-&gt;[soldiers0_kind][soldiers_count]人</li>
+    <li>soldierCountKinds(soldiers_count&gt;1)-&gt;[soldiers0_kindPlural][soldiers_count]人</li>
+  </BG_Quest_UnionCourier.questDescriptionRules.rulesStrings>
+  <BG_Quest_UnionCourier.questContentRules.rulesStrings>
+    <li>failLetterEndingCommon-&gt;クエスト「[resolvedQuestName]」に失敗しました。</li>
+    <li>successLetterEndingCommon-&gt;クエスト「[resolvedQuestName]」を達成しました。</li>
+    <li>goodwillSomeCiviliansLost-&gt;[pawnLabelPlural]の全員を救出することはできませんでした。取り残された1人につき、[asker_faction_name]との友好度が低下しました。</li>
+    <li>goodwillAllCiviliansLost-&gt;[pawnLabelPlural]を1人も救出できませんでした。取り残された1人につき、[asker_faction_name]との友好度が低下しました。</li>
+    <li>courierDesc-&gt;[map_definite]に不時着したユニオンの運び屋、[asker_nameDef]</li>
+    <li>shuttleCrashedLetterLabel-&gt;ユニオンのシャトルが墜落</li>
+    <li>shuttleCrashedLetterText-&gt;カジノ・ユニオンの運び屋のシャトルが地面に激しく不時着しました。回収シャトルが到着するまでバニーたちの周囲を固めてください。</li>
+    <li>raidArrivedLetterLabel-&gt;襲撃: [enemyFaction_name]</li>
+    <li>raidArrivedLetterText-&gt;[enemyFaction_name]の[enemyFaction_pawnsPlural]が、残骸からハウスクイーンの帳簿を奪い取ろうと押し寄せてきました。[map_definite]に不時着したバニーたちに襲いかかります。\n\n[rescueShuttleAfterRaidDelay_duration]後に回収シャトルが着陸するまで防衛線を維持してください。</li>
+    <li>rescueShuttleArrivedLetterLabel-&gt;ユニオンのシャトルが到着</li>
+    <li>rescueShuttleArrivedLetterText-&gt;カジノ・ユニオンの回収シャトルが着陸しました。[leaveDelay_duration]後に離陸するまでに、次のバニーたちを乗せてください:\n\n[civilians]</li>
+    <li>questCompletedSuccessLetterLabel-&gt;クエスト達成: [resolvedQuestName]</li>
+    <li>questCompletedSuccessLetterText-&gt;[courierDesc]は封印帳簿を守り抜き、無事に帰途につきました。ハウスクイーンはこの働きを忘れないでしょう。\n\n[successLetterEndingCommon]</li>
+    <li>questCompletedCiviliansLostSuccessLetterLabel-&gt;クエスト達成: [resolvedQuestName]</li>
+    <li>questCompletedCiviliansLostSuccessLetterText-&gt;[courierDesc]は犠牲を出しながらも、帳簿を持って脱出しました。\n\n[goodwillSomeCiviliansLost]\n\n[successLetterEndingCommon]</li>
+    <li>askerLostLetterLabel-&gt;クエスト失敗: [resolvedQuestName]</li>
+    <li>askerLostLetterText-&gt;シャトルが離陸した際、[courierDesc]は地上に取り残されていました。\n\n[goodwillSomeCiviliansLost]\n\n[failLetterEndingCommon]</li>
+    <li>allLostLetterLabel-&gt;クエスト失敗: [resolvedQuestName]</li>
+    <li>allLostLetterText-&gt;ユニオンのシャトルは、不時着したバニーを1人も乗せないまま離陸しました。\n\n[goodwillAllCiviliansLost]\n\n[failLetterEndingCommon]</li>
+    <li>askerDiedLetterLabel-&gt;クエスト失敗: [resolvedQuestName]</li>
+    <li>askerDiedLetterText-&gt;[courierDesc]が死亡しました。\n\n[failLetterEndingCommon]</li>
+    <li>civilianDiedLetterLabel-&gt;クエスト失敗: [resolvedQuestName]</li>
+    <li>civilianDiedLetterText-&gt;ユニオンのバニーの1人が死亡しました。\n\n[failLetterEndingCommon]</li>
+    <li>shuttleDestroyedLetterLabel-&gt;クエスト失敗: [resolvedQuestName]</li>
+    <li>shuttleDestroyedLetterText-&gt;ユニオンの回収シャトルが破壊されました。生き残ったバニーたちは徒歩で立ち去ります。\n\n[failLetterEndingCommon]</li>
+    <li>shuttleLeftBehindLetterLabel-&gt;クエスト失敗: [resolvedQuestName]</li>
+    <li>shuttleLeftBehindLetterText-&gt;ユニオンの回収シャトルが置き去りにされました。生き残ったバニーたちは徒歩で立ち去ります。\n\n[failLetterEndingCommon]</li>
+    <li>mapRemovedLetterLabel-&gt;クエスト失敗: [resolvedQuestName]</li>
+    <li>mapRemovedLetterText-&gt;バニーたちを回収する前に現場が放棄されました。生き残ったバニーたちは徒歩で立ち去ります。\n\n[failLetterEndingCommon]</li>
+  </BG_Quest_UnionCourier.questContentRules.rulesStrings>
+  <BG_Quest_UnionTithe.questNameRules.rulesStrings>
+    <li>questName-&gt;[queen]の[tithe]</li>
+    <li>questName-&gt;ハウスへの[tithe]</li>
+    <li>questName-&gt;[asker_nameDef]の[tithe]</li>
+    <li>queen-&gt;ハウスクイーン</li>
+    <li>queen-&gt;クイーン</li>
+    <li>tithe-&gt;十分の一税</li>
+    <li>tithe-&gt;献上金</li>
+    <li>tithe-&gt;会費</li>
+    <li>tithe-&gt;ハウスの取り分</li>
+  </BG_Quest_UnionTithe.questNameRules.rulesStrings>
+  <BG_Quest_UnionTithe.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_faction_name]の[asker_faction_leaderTitle]、[asker_nameFull]がハウスの分担金を集めています。ユニオンの各カジノは、グランドカジノを取り戻すための資金を出し合っています。\n\n引き受けると、ユニオンの貨物シャトルが[map_definite]に着陸し、[titheDays]日間、以下の物資を待ちます。\n[titheList]\n\nカジノでの換算額はおよそ[titheValue]です。すべて積み込むとシャトルは直ちに出発します。納品を終えれば、ユニオン両替許可証2枚もドロップポッドで届きます。空荷で帰すとハウスとの関係が悪化します。</li>
+  </BG_Quest_UnionTithe.questDescriptionRules.rulesStrings>
+  <BG_Quest_UnionTithe.questContentRules.rulesStrings>
+    <li>titheShuttleArrivedLetterLabel-&gt;ユニオンのシャトルが到着</li>
+    <li>titheShuttleArrivedLetterText-&gt;ユニオンの十分の一税の輸送シャトルが着陸しました。[titheDays]日以内に次の献上品を貨物室へ積み込んでください:\n\n[titheList]</li>
+    <li>titheExpiredLetterLabel-&gt;十分の一税の未納: [resolvedQuestName]</li>
+    <li>titheExpiredLetterText-&gt;ユニオンの十分の一税のシャトルは、ハウスクイーンへの献上品を積まないまま離陸しました。[asker_faction_name]はこの不義理を心に留めています。</li>
+  </BG_Quest_UnionTithe.questContentRules.rulesStrings>
+  <BG_Quest_UnionVip.questNameRules.rulesStrings>
+    <li>questName-&gt;ハウスのための[night]</li>
+    <li>questName-&gt;クイーンの[guest]</li>
+    <li>questName-&gt;スイートの[guest]</li>
+    <li>night-&gt;一夜</li>
+    <li>night-&gt;週末</li>
+    <li>night-&gt;シーズン</li>
+    <li>guest-&gt;客</li>
+    <li>guest-&gt;ハイローラー</li>
+    <li>guest-&gt;使節</li>
+  </BG_Quest_UnionVip.questNameRules.rulesStrings>
+  <BG_Quest_UnionVip.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_faction_name]の[asker_faction_leaderTitle]、[asker_nameFull]が私たちのホテルを見定めたいと考えています。引き受けると、ハウスから[vipClass]の客が[vipNights]泊しに訪れます。\n\n客の等級に見合う空きベッドを用意し、食事、娯楽、安全を確保してください。満足度60%以上でチェックアウトすれば、ユニオン両替許可証1枚がドロップポッドで届きます。\n\n客が不満を抱いて帰ったり、ここで命を落としたりすれば、ハウスとの関係が悪化します。</li>
+  </BG_Quest_UnionVip.questDescriptionRules.rulesStrings>
+  <BG_Quest_UnionVip.questContentRules.rulesStrings>
+    <li>vipSatisfiedLetterLabel-&gt;クエスト達成: [resolvedQuestName]</li>
+    <li>vipSatisfiedLetterText-&gt;ハウスの賓客は、私たちのホテルのもてなしを絶賛してチェックアウトしました。[asker_nameDef]も上機嫌です。</li>
+    <li>vipUnsatisfiedLetterLabel-&gt;クエスト失敗: [resolvedQuestName]</li>
+    <li>vipUnsatisfiedLetterText-&gt;ハウスの賓客は冷ややかな評価を残してチェックアウトしました。一部始終が[asker_nameDef]の耳に入るでしょう。</li>
+    <li>vipLostLetterLabel-&gt;クエスト失敗: [resolvedQuestName]</li>
+    <li>vipLostLetterText-&gt;ハウスの賓客は滞在を全うできませんでした。途中で逃げ出したか、傷ついたか、行方知れずになったか、あるいは迎えるベッドすら用意されていませんでした。[asker_faction_name]は激怒しています。</li>
+  </BG_Quest_UnionVip.questContentRules.rulesStrings>
+
+</LanguageData>

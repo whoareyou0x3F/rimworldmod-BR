@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== ULTRA: Empress 바니 WEAPONS ===== -->
+  <!-- Ranged: BG_Research_HighQueenFirearms. Melee: BG_Research_HighQueenMelee. -->
+  <!-- All crafted at the prize counter with gold chips. -->
+
+  <ThingDef ParentName="BaseGun">
+    <defName>BG_Weapon_HighQueenPlasmaPistol</defName>
+    <label>empress bunny plasma pistol</label>
+    <description>A compact plasma pistol with gold filigree and crimson focusing lenses. Carried by the Empress's enforcers, it fires superheated bolts capable of melting light armor.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/HighQueenPlasmaPistol</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Revolver</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.82</AccuracyTouch>
+      <AccuracyShort>0.78</AccuracyShort>
+      <AccuracyMedium>0.60</AccuracyMedium>
+      <AccuracyLong>0.45</AccuracyLong>
+      <WorkToMake>65000</WorkToMake>
+      <Mass>1.0</Mass>
+      <MarketValue>3400</MarketValue>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Plasteel>60</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_HighQueenFirearms</researchPrerequisite>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>BG_Bullet_HighQueenPlasma</defaultProjectile>
+        <warmupTime>0.3</warmupTime>
+        <range>28</range>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>grip</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>10</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_HighQueenRanged</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseGun">
+    <defName>BG_Weapon_HighQueenPulseCarbine</defName>
+    <label>empress bunny pulse carbine</label>
+    <description>A gold-trimmed pulse carbine used by the Empress's assault teams. The mechanism gives a low, even hum as it fires tight bursts of phased energy. Effective against powered armor.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/HighQueenPulseCarbine</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.75</AccuracyShort>
+      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <WorkToMake>80000</WorkToMake>
+      <Mass>3.2</Mass>
+      <MarketValue>3600</MarketValue>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Plasteel>60</Plasteel>
+      <ComponentSpacer>4</ComponentSpacer>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_HighQueenFirearms</researchPrerequisite>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>BG_Bullet_HighQueenPulse</defaultProjectile>
+        <warmupTime>0.9</warmupTime>
+        <range>33</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>9</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_HighQueenRanged</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseGun">
+    <defName>BG_Weapon_HighQueenDisintegratorRifle</defName>
+    <label>empress bunny disintegrator rifle</label>
+    <description>An ornate rifle whose gold-chip resonator coils break atomic bonds along a narrow beam. A direct hit leaves little recognizable tissue behind, only fine warm ash.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/HighQueenDisintegratorRifle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.85</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.75</AccuracyLong>
+      <WorkToMake>95000</WorkToMake>
+      <Mass>5.5</Mass>
+      <MarketValue>3800</MarketValue>
+      <RangedWeapon_Cooldown>2.4</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Plasteel>60</Plasteel>
+      <ComponentSpacer>5</ComponentSpacer>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_HighQueenFirearms</researchPrerequisite>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>BG_Bullet_HighQueenDisintegrator</defaultProjectile>
+        <warmupTime>1.5</warmupTime>
+        <range>38</range>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>9</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_HighQueenRanged</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <ThingDef ParentName="BaseGun">
+    <defName>BG_Weapon_HighQueenHeavyLance</defName>
+    <label>empress bunny heavy particle lance</label>
+    <description>A gold-clad, shoulder-fired particle cannon issued to the Empress's palace guard. Charged capacitors discharge through a narrow emitter, producing a beam intended to defeat vault defenses and heavy mech shielding.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/HighQueenHeavyLance</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.45</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.90</AccuracyMedium>
+      <AccuracyLong>0.92</AccuracyLong>
+      <WorkToMake>120000</WorkToMake>
+      <Mass>8.0</Mass>
+      <MarketValue>4000</MarketValue>
+      <RangedWeapon_Cooldown>3.8</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Plasteel>80</Plasteel>
+      <ComponentSpacer>6</ComponentSpacer>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_HighQueenFirearms</researchPrerequisite>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>BG_Bullet_HighQueenLance</defaultProjectile>
+        <warmupTime>3</warmupTime>
+        <range>50</range>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>frame</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>12</power>
+        <cooldownTime>2.5</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_HighQueenHeavy</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <!-- Melee: BG_Research_HighQueenMelee -->
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp">
+    <defName>BG_Weapon_HighQueenPhaseWhip</defName>
+    <label>empress bunny phase whip</label>
+    <description>A jeweled gold grip projects a flexible strand of phase-shifted light. The Empress's court executioners use it to pass through solid armor before restoring the strand to physical contact beneath.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/HighQueenPhaseWhip</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <smeltable>false</smeltable>
+    <statBases>
+      <WorkToMake>70000</WorkToMake>
+      <Mass>0.6</Mass>
+      <MarketValue>2800</MarketValue>
+    </statBases>
+    <costList>
+      <Plasteel>20</Plasteel>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_HighQueenMelee</researchPrerequisite>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>lash</label>
+        <capacities><li>Cut</li></capacities>
+        <power>25</power>
+        <cooldownTime>1.8</cooldownTime>
+        <armorPenetration>0.4</armorPenetration>
+      </li>
+      <li>
+        <label>handle</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>12</power>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_HighQueenMelee</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+  <!-- Eltex playing card — ultra tier, prize counter -->
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>BG_Weapon_HighQueenPlayingCard</defName>
+    <label>empress bunny playing card</label>
+    <description>Cards cut from crystalline eltex and coated in superconducting gold. They ring faintly when separated. A psychically sensitive thrower can guide them around cover toward a target.</description>
+    <graphicData>
+      <texPath>Things/Item/Weapon/HighQueenPlayingCard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <soundInteract>Interact_Revolver</soundInteract>
+    <statBases>
+      <AccuracyTouch>0.82</AccuracyTouch>
+      <AccuracyShort>0.75</AccuracyShort>
+      <AccuracyMedium>0.53</AccuracyMedium>
+      <AccuracyLong>0.36</AccuracyLong>
+      <WorkToMake>80000</WorkToMake>
+      <Mass>0.2</Mass>
+      <MarketValue>2800</MarketValue>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Plasteel>20</Plasteel>
+      <BG_Item_ChipGold>2</BG_Item_ChipGold>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <recipeUsers Inherit="False">
+        <li>BG_Building_PrizeCounter</li>
+      </recipeUsers>
+      <researchPrerequisite>BG_Research_HighQueenEltex</researchPrerequisite>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>BG_Projectile_CardHighQueen</defaultProjectile>
+        <warmupTime>0.4</warmupTime>
+        <range>30</range>
+        <soundCast>Interact_BeatFire</soundCast>
+        <muzzleFlashScale>4</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>edge</label>
+        <capacities><li>Cut</li></capacities>
+        <power>10</power>
+        <cooldownTime>2.0</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags>
+      <li>BG_HighQueenRanged</li>
+      <li>BG_HighQueenCard</li>
+    </weaponTags>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+
+  <!-- ===== ULTRA PROJECTILES ===== -->
+  <!-- Each ultra gun has its own shot, scaling past the vanilla charge rifle (16 dmg / 0.35 AP)
+       and charge lance (30 dmg) up to the heavy particle lance. -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>BG_Bullet_HighQueenPlasma</defName>
+    <label>plasma bolt</label>
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>24</damageAmountBase>
+      <armorPenetrationBase>0.5</armorPenetrationBase>
+      <stoppingPower>1</stoppingPower>
+      <speed>80</speed>
+    </projectile>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>BG_Bullet_HighQueenPulse</defName>
+    <label>pulse shot</label>
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>1.1</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>15</damageAmountBase>
+      <armorPenetrationBase>0.45</armorPenetrationBase>
+      <stoppingPower>1</stoppingPower>
+      <speed>85</speed>
+    </projectile>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>BG_Bullet_HighQueenDisintegrator</defName>
+    <label>disintegrator beam</label>
+    <graphicData>
+      <texPath>Things/Projectile/ChargeLanceShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>1.5</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>44</damageAmountBase>
+      <armorPenetrationBase>0.6</armorPenetrationBase>
+      <stoppingPower>2</stoppingPower>
+      <speed>130</speed>
+    </projectile>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>BG_Bullet_HighQueenLance</defName>
+    <label>particle lance beam</label>
+    <graphicData>
+      <texPath>Things/Projectile/ChargeLanceShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>2.2</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>55</damageAmountBase>
+      <armorPenetrationBase>0.85</armorPenetrationBase>
+      <stoppingPower>3</stoppingPower>
+      <speed>150</speed>
+    </projectile>
+ <comps>
+    <li>
+      <compClass>CompQuality</compClass>
+    </li>
+  </comps>
+</ThingDef>
+
+</Defs>

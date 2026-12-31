@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== NEOLITHIC: BUNNY APPAREL ===== -->
+  <!-- All crafted at the prize counter from any fabric or leather. No chip required. -->
+  <!-- Every suit, dress, bodysuit and leotard is in the main outfit slot (Middle): one at a time. Stockings are OnSkin (legs), ears, hairbands and hats Overhead. -->
+
+  <!-- Suit: main outfit slot (Middle) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_NeoLeatherSuit</defName>
+    <label>bunny leather suit</label>
+    <description>The timeless strapless bunny leotard: high-cut at the hip, tailored with room for the tail, and finished with a detached bow-tie collar. Offers light, unencumbering protection.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/NeoLeatherSuit/NeoLeatherSuit</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <statBases>
+      <Beauty>0</Beauty>
+      <WorkToMake>4000</WorkToMake>
+      <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>120</MarketValue>
+      <Mass>2.0</Mass>
+      <ArmorRating_Blunt>0.10</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.18</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.10</ArmorRating_Heat>
+      <Insulation_Cold>2</Insulation_Cold>
+      <Insulation_Heat>2</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.25</PawnBeauty>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>60</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/NeoLeatherSuit/NeoLeatherSuit</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NeoApparel</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+      <recipeUsers Inherit="False">
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <modExtensions>
+      <!-- always glossy black latex as painted: the leather sets its stats, not its colour (the texture's dyed grey
+           times its recorded default colour, tools/sprite_forge/dye_state.json, gives back the painted black) -->
+      <li Class="BunnygirlRace.UntintedApparel">
+        <color>(0.3137, 0.3137, 0.3137)</color>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- Dress: main outfit slot (Middle) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_NeoLeatherDress</defName>
+    <label>bunny leather dress</label>
+    <description>A straightforward strapless bunny dress with a short flared skirt, waist bow, and detached collar—the traditional everyday look of the old warren districts.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/NeoLeatherDress/NeoLeatherDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <statBases>
+      <Beauty>0</Beauty>
+      <WorkToMake>3500</WorkToMake>
+      <MaxHitPoints>85</MaxHitPoints>
+      <MarketValue>90</MarketValue>
+      <Mass>1.5</Mass>
+      <ArmorRating_Blunt>0.09</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.09</ArmorRating_Heat>
+      <Insulation_Cold>1</Insulation_Cold>
+      <Insulation_Heat>3</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.25</PawnBeauty>
+      <SocialImpact>0.04</SocialImpact>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>45</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/NeoLeatherDress/NeoLeatherDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NeoApparel</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+      <recipeUsers Inherit="False">
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <!-- has see-through parts (lace, sheer panels): worn, it is drawn blended, dyed, with the trim in its own colours
+         (TranslucentApparel.cs; the worn masks are written for that shader by tools/sprite_forge/dye_masks.py, SEE_THROUGH) -->
+    <modExtensions>
+      <li Class="BunnygirlRace.TranslucentApparel">
+        <tinted>true</tinted>
+        <trims>true</trims>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- Stockings: Inner layer, Legs -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_NeoClothStockings</defName>
+    <label>bunny cloth stockings</label>
+    <description>Plain cloth stockings reaching above the knee. A common part of everyday bunnygirl dress.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/NeoClothStockings/NeoClothStockings</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <statBases>
+      <Beauty>0</Beauty>
+      <WorkToMake>1500</WorkToMake>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>30</MarketValue>
+      <Mass>0.3</Mass>
+      <ArmorRating_Blunt>0.02</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.03</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.02</ArmorRating_Heat>
+      <Insulation_Cold>2</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.30</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/NeoClothStockings/NeoClothStockings</wornGraphicPath>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NeoApparel</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+      <recipeUsers Inherit="False">
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <!-- Headgear: Overhead -->
+  <ThingDef ParentName="ApparelBase">
+    <!-- the basic tier's ear headband (defName kept from the old hood so saves and recipes keep working) -->
+    <defName>BG_Apparel_NeoEarHood</defName>
+    <label>bunny ear headband</label>
+    <description>A plain satin headband topped with upright rabbit ears—the stripped-down, unmistakable silhouette of a classic bunnygirl.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/NeoEarHood/NeoEarHood</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <statBases>
+      <Beauty>0</Beauty>
+      <WorkToMake>1500</WorkToMake>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>30</MarketValue>
+      <Mass>0.2</Mass>
+      <ArmorRating_Blunt>0.02</ArmorRating_Blunt>
+      <Insulation_Cold>1</Insulation_Cold>
+      <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>15</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/NeoEarHood/NeoEarHood</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <!-- like the other ear headbands: drawn in place of the bunny's own ears -->
+      <renderSkipFlags>
+        <li>BG_BunnyEars</li>
+      </renderSkipFlags>
+      <drawData>
+        <defaultData>
+          <layer>95</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>55</layer>
+        </dataNorth>
+      </drawData>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NeoApparel</li>
+        <li>BunnyEars</li>
+      </tags>
+    </apparel>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+      <recipeUsers Inherit="False">
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <!-- bunny gala dress: role apparel for Ideology leaders (tag BG_LeaderDress, Patches/BG_RoleApparel.xml) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_NeoGalaDress</defName>
+    <label>bunny gala dress</label>
+    <description>A minimalist strapless gala gown cut on a bold diagonal—sweeping the ankle on one side and slit high up the thigh on the other. Though unsuited for battle, its clean lines lend natural authority in trade and negotiation, and it can be worn as role apparel by an ideoligion's leader.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/NeoGalaDress/NeoGalaDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <statBases>
+      <Beauty>0.5</Beauty>
+      <WorkToMake>4400</WorkToMake>
+      <MaxHitPoints>85</MaxHitPoints>
+      <MarketValue>140</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.5</Mass>
+      <ArmorRating_Blunt>0.06</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.11</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.06</ArmorRating_Heat>
+      <Insulation_Cold>1</Insulation_Cold>
+      <Insulation_Heat>3</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.40</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.30</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.5</PawnBeauty>
+      <SocialImpact>0.09</SocialImpact>
+      <NegotiationAbility>0.04</NegotiationAbility>
+      <TradePriceImprovement>0.02</TradePriceImprovement>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <costStuffCount>45</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/NeoGalaDress/NeoGalaDress</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NeoApparel</li>
+        <li>BG_LeaderDress</li>
+      </tags>
+    </apparel>
+    <costList>
+      <BG_Item_ChipWhite>2</BG_Item_ChipWhite>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+      <recipeUsers Inherit="False">
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <!-- bunny sheer cardigan: a sheer outer layer (Shell) - warmth both ways, beauty, a little armor and casino-hostess trade
+       bonuses; drawn see-through (TranslucentApparel, tinted by dye or material) -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>BG_Apparel_NeoSheerCardigan</defName>
+    <label>bunny sheer cardigan</label>
+    <description>A cropped cardigan of sheer black fabric, traditionally slipped on over a bunny suit for the late-night walk home after shift. It lets the outfit underneath show through while taking the edge off outdoor weather and lending a touch of after-hours charm to any deal.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/NeoSheerCardigan/NeoSheerCardigan</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+    <statBases>
+      <Beauty>0.5</Beauty>
+      <WorkToMake>3520</WorkToMake>
+      <MaxHitPoints>59</MaxHitPoints>
+      <MarketValue>112</MarketValue>
+      <SellPriceFactor>0.15</SellPriceFactor>
+      <Mass>1.0</Mass>
+      <ArmorRating_Blunt>0.03</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.04</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.03</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold>
+      <Insulation_Heat>3</Insulation_Heat>
+      <StuffEffectMultiplierArmor>0.20</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.20</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.20</StuffEffectMultiplierInsulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <PawnBeauty>0.25</PawnBeauty>
+      <SocialImpact>0.02</SocialImpact>
+      <NegotiationAbility>0.02</NegotiationAbility>
+      <TradePriceImprovement>0.01</TradePriceImprovement>
+    </equippedStatOffsets>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <costStuffCount>40</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/NeoSheerCardigan/NeoSheerCardigan</wornGraphicPath>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <shellRenderedBehindHead>true</shellRenderedBehindHead>
+      <tags>
+        <li>BunnyUnion</li>
+        <li>NeoApparel</li>
+      </tags>
+    </apparel>
+    <costList>
+      <BG_Item_ChipWhite>1</BG_Item_ChipWhite>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+      <recipeUsers Inherit="False">
+        <li>HandTailoringBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <modExtensions>
+      <li Class="BunnygirlRace.TranslucentApparel">
+        <tinted>true</tinted>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>
+

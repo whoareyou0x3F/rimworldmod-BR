@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Item_BunnySerum.label>兔女郎血清</BG_Item_BunnySerum.label>
+  <BG_Item_BunnySerum.description>舊賭場企業遺傳學家以嗨蘿蔔研發的一次性基因改造注射器。對尚未成為兔女郎的人類使用，會將其重塑為女性兔女郎，再生殘肢並治癒傷病疤痕，同時清除近期情緒記憶、囚犯抵抗、奴隸意志與理念感悟。使用後不會昏迷，但無法消除愚忠。\n\n使用後會留下永久的嗨蘿蔔依賴與頻繁的胡蘿蔔渴求，唯有痊癒機械液一類的特殊手段才能根除。</BG_Item_BunnySerum.description>
+  <BG_Item_BunnySerum.comps.CompUsable.useLabel>注射{0_label}</BG_Item_BunnySerum.comps.CompUsable.useLabel>
+
+</LanguageData>

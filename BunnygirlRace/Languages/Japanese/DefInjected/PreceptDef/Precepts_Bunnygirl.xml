@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Gambling_Abhorrent.label>忌避</BG_Gambling_Abhorrent.label>
+  <BG_Gambling_Abhorrent.description>ギャンブルは病だ。手にした財産を運に委ねるのは、まっとうな労働への裏切りである。</BG_Gambling_Abhorrent.description>
+  <BG_Gambling_Disapproved.label>非難</BG_Gambling_Disapproved.label>
+  <BG_Gambling_Disapproved.description>ギャンブルは悪癖だ。たまの気晴らしなら許せるが、習慣にしてはならない。</BG_Gambling_Disapproved.description>
+  <BG_Gambling_Respected.label>尊重</BG_Gambling_Respected.label>
+  <BG_Gambling_Respected.description>テーブルでの一勝負は結構なことだ。レディ・ラックは遊ぶ者を見守っている。</BG_Gambling_Respected.description>
+  <BG_Gambling_Sacred.label>神聖</BG_Gambling_Sacred.label>
+  <BG_Gambling_Sacred.description>ギャンブルは祈りだ。ルーレットが回るたびレディ・ラックと語らうのであり、誰も遊ばぬハウスは彼女の前で沈黙したも同然である。</BG_Gambling_Sacred.description>
+  <BG_HostessWork_Disrespected.label>軽蔑</BG_HostessWork_Disrespected.label>
+  <BG_HostessWork_Disrespected.description>笑顔を売る仕事は我々の品格にそぐわない。ホステスは見知らぬ者への奉公人にすぎない。</BG_HostessWork_Disrespected.description>
+  <BG_HostessWork_Honorable.label>名誉</BG_HostessWork_Honorable.label>
+  <BG_HostessWork_Honorable.description>ホステスの魅力は天の恵みだ。客を心を込めてもてなすことは、誇りあるまっとうな仕事である。</BG_HostessWork_Honorable.description>
+  <BG_HostessWork_Sacred.label>神聖</BG_HostessWork_Sacred.label>
+  <BG_HostessWork_Sacred.description>人をもてなすことは帰依だ。笑顔でクラブを去る客はみな世界へ小さな幸運を運ぶ――そしてホステスの立たぬクラブは罪である。</BG_HostessWork_Sacred.description>
+  <BG_Guests_Respected.label>尊重</BG_Guests_Respected.label>
+  <BG_Guests_Respected.description>我々の屋根の下にいる客は、我々の庇護の下にある。客の満足は幸運であり、客の死は恥辱だ。</BG_Guests_Respected.description>
+  <BG_Guests_Sacred.label>神聖</BG_Guests_Sacred.label>
+  <BG_Guests_Sacred.description>客は神聖な存在だ。その喜びは我らの祝福であり、この屋根の下で客を死なせることはハウスにとって最悪の失態である。</BG_Guests_Sacred.description>
+  <BG_Carrots_Preferred.label>選好</BG_Carrots_Preferred.label>
+  <BG_Carrots_Preferred.description>ニンジンは祝福だ。ニンジンの入った食事こそ良い食事である。</BG_Carrots_Preferred.description>
+  <BG_Carrots_Required.label>必須</BG_Carrots_Required.label>
+  <BG_Carrots_Required.description>ニンジンは聖なる食物だ。ニンジンのない食事は不浄である。</BG_Carrots_Required.description>
+  <BG_BunnyAttire_Desired.label>推奨</BG_BunnyAttire_Desired.label>
+  <BG_BunnyAttire_Desired.description>バニースーツは信仰の法衣だ。身にまとっていると心が落ち着く。</BG_BunnyAttire_Desired.description>
+  <BG_BunnyAttire_Required.label>必須</BG_BunnyAttire_Required.label>
+  <BG_BunnyAttire_Required.description>信者はつねにバニー姿でなければならない。脱いでしまえば、自分たちが何者かを忘れることになる。</BG_BunnyAttire_Required.description>
+  <BG_Bunnification_Abhorrent.label>忌避</BG_Bunnification_Abhorrent.label>
+  <BG_Bunnification_Abhorrent.description>バニー血清で人の体も記憶も意志も書き換えてしまうなど、おぞましい冒涜だ。</BG_Bunnification_Abhorrent.description>
+  <BG_Bunnification_Honorable.label>名誉</BG_Bunnification_Honorable.label>
+  <BG_Bunnification_Honorable.description>誰もがバニーになるに値する。血清によって生まれる新しい姉妹はみな、世界への贈り物だ。</BG_Bunnification_Honorable.description>
+  <BG_Gambling_Sacred.comps.2.description>5日間誰もギャンブルをしていない</BG_Gambling_Sacred.comps.2.description>
+  <BG_HostessWork_Sacred.comps.1.description>4日間ホステスが接客していない（コロニーに接客設備がある場合）</BG_HostessWork_Sacred.comps.1.description>
+  <BG_BunnyAttire_Desired.comps.0.description>バニー衣装を着ている</BG_BunnyAttire_Desired.comps.0.description>
+  <BG_BunnyAttire_Required.comps.0.description>バニー衣装を着ているかどうか</BG_BunnyAttire_Required.comps.0.description>
+  <BG_IdeoRole_ClubMadam.label>クラブマダム</BG_IdeoRole_ClubMadam.label>
+  <BG_IdeoRole_ClubMadam.description>クラブを取り仕切る女主人。ホステスたちの魅力を最大限に引き出し、彼女がいる間コロニーのホステス料金が25%上がります。あらゆる会話で魅了しますが、荒仕事は他人に任せます。</BG_IdeoRole_ClubMadam.description>
+  <BG_IdeoRole_ClubMadam.roleApparelRequirements.0.requirement.groupLabel>バニーガラドレス</BG_IdeoRole_ClubMadam.roleApparelRequirements.0.requirement.groupLabel>
+
+</LanguageData>

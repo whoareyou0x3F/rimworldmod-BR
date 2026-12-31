@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 음식 -->
+  <BG_Item_CarrotCake.label>당근 케이크</BG_Item_CarrotCake.label>
+  <BG_Item_CarrotCake.description>향신료를 넣은 촉촉한 당근 케이크에 아이싱을 두껍게 올렸다. 카지노 제과실의 익숙한 간식이며, 긴 근무를 마치고 먹으면 더 반갑다.</BG_Item_CarrotCake.description>
+
+  <BG_Item_CarrotStew.label>당근 스튜</BG_Item_CarrotStew.label>
+  <BG_Item_CarrotStew.description>당근을 향긋한 허브와 함께 푹 끓인 요리. 카지노 직원 식당에서 흔히 내는 든든한 일상식이다.</BG_Item_CarrotStew.description>
+
+  <BG_Item_CasinoSnack.label>카지노 스낵</BG_Item_CasinoSnack.label>
+  <BG_Item_CasinoSnack.description>카드 테이블 곁에 내는 당근 스틱과 작은 안주. 초콜릿처럼 기분을 내기 위해 먹는다. 영양은 재료인 생당근 3개만큼뿐이라 식사를 대신하기 어렵다.</BG_Item_CasinoSnack.description>
+
+  <!-- 주류 -->
+  <BG_Item_CarrotLiquor.label>당근 술</BG_Item_CarrotLiquor.label>
+  <BG_Item_CarrotLiquor.description>발효한 당근을 증류한 맑은 술. 싸게 만들 수 있고 목 넘김도 부드러워 비번 직원들이 모이는 술집에서 흔히 마신다.</BG_Item_CarrotLiquor.description>
+
+  <BG_Item_BunnyPunch.label>바니 펀치</BG_Item_BunnyPunch.label>
+  <BG_Item_BunnyPunch.description>단맛에 비해 도수가 높은 과일 펀치. 중급 카지노 바에서 인기 있으며, 자신감을 북돋아 대화를 쉽게 만든다.</BG_Item_BunnyPunch.description>
+
+  <BG_Item_CarrotCocktail.label>당근 칵테일</BG_Item_CarrotCocktail.label>
+  <BG_Item_CarrotCocktail.description>숙성한 당근 증류주에 시트러스 비터스를 넣은 하우스 칵테일. 유니온 카지노에서 널리 낸다.</BG_Item_CarrotCocktail.description>
+
+  <BG_Item_LuxuryCarrotCocktail.label>고급 당근 칵테일</BG_Item_LuxuryCarrotCocktail.label>
+  <BG_Item_LuxuryCarrotCocktail.description>희귀한 당근 에센스와 향초를 넣은 VIP 칵테일. 기분을 크게 높이고 초집중 회복을 돕는다.</BG_Item_LuxuryCarrotCocktail.description>
+
+  <BG_Item_HighRollerReserve.label>하이롤러 리저브</BG_Item_HighRollerReserve.label>
+  <BG_Item_HighRollerReserve.description>그을린 당근 목재 통에서 숙성하고 유니온의 최상위 고객을 위해 블렌딩한 오래된 술. 기분과 초집중을 크게 높이지만 몸에 주는 부담도 크다.</BG_Item_HighRollerReserve.description>
+
+  <BG_Item_DealerSpecial.label>딜러 스페셜</BG_Item_DealerSpecial.label>
+  <BG_Item_DealerSpecial.description>긴 교대를 마친 딜러에게 내주던 순한 마무리 술. 말이 꼬이지 않으면서 긴장을 풀고 사교를 돕는다.</BG_Item_DealerSpecial.description>
+
+  <BG_Item_HouseMoonshine.label>하우스 밀주</BG_Item_HouseMoonshine.label>
+  <BG_Item_HouseMoonshine.description>스플린터 갱단이 뒷골목 증류기에서 빚은 무허가 술. 싸고 독하며, 강한 고양감과 함께 운동 능력과 판단력을 떨어뜨린다. 중독 위험도 높다.</BG_Item_HouseMoonshine.description>
+
+  <BG_Item_RoastedCarrots.label>당근 구이</BG_Item_RoastedCarrots.label>
+  <BG_Item_RoastedCarrots.description>당분이 캐러멜로 변할 때까지 구운 당근 다섯 개. 생당근과 영양은 같지만 맛은 훨씬 낫다.</BG_Item_RoastedCarrots.description>
+
+</LanguageData>

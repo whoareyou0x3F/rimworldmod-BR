@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_RoyalSuit.label>로얄 바니 수트</BG_Apparel_RoyalSuit.label>
+  <BG_Apparel_RoyalSuit.description>이음매 없이 매끈한 고광택 페이턴트 레오타드에 오프숄더 프릴, 보타이 칼라, 광택 버클을 매치했다. 현대 화기에 대비한 방탄 패널이 내장되어 있으며, 카지노 유니온 간부와 선임 플로어 직원의 표준 제복으로 쓰인다.</BG_Apparel_RoyalSuit.description>
+
+  <BG_Apparel_RoyalDress.label>로얄 바니 드레스</BG_Apparel_RoyalDress.label>
+  <BG_Apparel_RoyalDress.description>플레어 플리츠 스커트와 깔끔한 파이핑, 오프숄더 프릴이 어우러진 광택 카지노 호스티스 드레스. 원단에 엮어 넣은 엘텍스 섬유가 카지노 유니온의 공식 석상에 어울리는 정신적 기품을 더해 준다.</BG_Apparel_RoyalDress.description>
+
+  <BG_Apparel_RoyalStockings.label>로얄 바니 스타킹</BG_Apparel_RoyalStockings.label>
+  <BG_Apparel_RoyalStockings.description>기하학무늬를 짜 넣은 오버니 스타킹. 겉감 아래에 얇은 방탄 직물을 덧댔다.</BG_Apparel_RoyalStockings.description>
+
+  <BG_Apparel_RoyalBulletproofBodysuit.label>로얄 바니 방탄 바디수트</BG_Apparel_RoyalBulletproofBodysuit.label>
+  <BG_Apparel_RoyalBulletproofBodysuit.description>충격 흡수 패딩과 튼튼한 버클, 목을 보호하는 하이 칼라에 바니 특유의 오프숄더 프릴을 더한 중장갑 경비 바디수트. 플로어에 소란이 벌어졌을 때 카지노 유니온 경호대와 진압반이 착용한다.</BG_Apparel_RoyalBulletproofBodysuit.description>
+
+  <BG_Apparel_RoyalSecurityHat.label>로얄 바니 경호 모자</BG_Apparel_RoyalSecurityHat.label>
+  <BG_Apparel_RoyalSecurityHat.description>보강된 챙과 유니온 배지, 그리고 쫑긋한 귀가 자연스럽게 빠져나오는 트임 구멍을 갖춘 경비대 정모. 카지노 유니온 경호대의 표준 모자다.</BG_Apparel_RoyalSecurityHat.description>
+
+  <BG_Apparel_RoyalMaidDress.label>로얄 바니 메이드 드레스</BG_Apparel_RoyalMaidDress.label>
+  <BG_Apparel_RoyalMaidDress.description>몸에 꼭 맞는 보디스와 꼬리 트임이 있는 짧은 플리츠 스커트, 파이핑 장식 앞치마로 구성된 세련된 카지노 메이드복. 분주한 유니온 홀을 누비며 음료와 칩을 나르는 플로어 직원들의 제복이다.</BG_Apparel_RoyalMaidDress.description>
+
+  <BG_Apparel_RoyalGalaDress.label>로얄 바니 갈라 드레스</BG_Apparel_RoyalGalaDress.label>
+  <BG_Apparel_RoyalGalaDress.description>엘텍스 실을 섞어 짠 고광택 페이턴트 원단에 파이핑과 오프숄더 프릴을 더한 비대칭 갈라 드레스. 한쪽은 발목까지 내려오고 반대쪽은 허벅지 높이까지 깊게 트여 있다. 총격전보다는 사교계의 권위를 위해 만들어진 옷으로, 거래와 협상에서 존재감을 높여 주며 사상 지도자의 역할 의상으로도 알맞다.</BG_Apparel_RoyalGalaDress.description>
+
+  <BG_Apparel_RoyalSheerBolero.label>로얄 시스루 볼레로</BG_Apparel_RoyalSheerBolero.label>
+  <BG_Apparel_RoyalSheerBolero.description>퍼프 소매와 파이핑 테두리, 옷깃의 작은 리본이 달린 짧은 시스루 볼레로. 바니 수트가 그대로 드러나도록 앞을 열어 걸치며, 더위와 추위를 막아 주는 동시에 베테랑 딜러다운 여유로운 카리스마를 더해 준다.</BG_Apparel_RoyalSheerBolero.description>
+
+</LanguageData>

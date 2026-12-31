@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared content (Defs, Patches, Textures, Languages...) is in the mod's root; each game version loads only its own
+     DLL: 1.7 runs on .NET 10, 1.6 on Unity's Mono (Source/BunnygirlRaceMod builds the 1.7 one, Source/BunnygirlRaceMod16 the 1.6 one). -->
+<loadFolders>
+  <v1.6>
+    <li>/</li>
+    <li>1.6</li>
+  </v1.6>
+  <v1.7>
+    <li>/</li>
+    <li>1.7</li>
+  </v1.7>
+</loadFolders>

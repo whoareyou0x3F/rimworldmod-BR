@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Weapon_RoyalPistol.label>로얄 바니 권총</BG_Weapon_RoyalPistol.label>
+  <BG_Weapon_RoyalPistol.description>손잡이 패널에 금빛 스페이드를 상감한 녹색과 금색의 반자동 권총이다. 뽑아 드는 감각이 경쾌하고 네온 불빛 아래에서 멋스럽게 빛나, 유니온 플로어 간부들의 기본 제식 화기로 쓰인다.</BG_Weapon_RoyalPistol.description>
+
+  <BG_Weapon_RoyalSMG.label>로얄 바니 SMG</BG_Weapon_RoyalSMG.label>
+  <BG_Weapon_RoyalSMG.description>금고 경비원과 VIP 호위대를 위해 제작된 접이식 개머리판 기관단총으로, 총구 제퇴기가 토끼 귀 실루엣으로 깎여 있다. 좁은 복도에서 맹렬한 연사력으로 순식간에 길을 뚫어 준다.</BG_Weapon_RoyalSMG.description>
+
+  <BG_Weapon_RoyalAssaultRifle.label>로얄 바니 돌격소총</BG_Weapon_RoyalAssaultRifle.label>
+  <BG_Weapon_RoyalAssaultRifle.description>카드 테이블의 녹색과 하우스 골드로 마감된 가스 작동식 돌격소총으로, 카지노 유니온 무장 대응팀의 주력 화기다. 먼지와 연기, 깨진 유리 파편이 나뒹구는 현장에서도 고장 없이 중거리에서 안정적인 점사를 퍼붓는다.</BG_Weapon_RoyalAssaultRifle.description>
+
+  <BG_Weapon_RoyalSniperRifle.label>로얄 바니 저격소총</BG_Weapon_RoyalSniperRifle.label>
+  <BG_Weapon_RoyalSniperRifle.description>유니온 옥상 경비대가 쓰는 중총열 정밀 소총. 녹색 래커를 칠한 개머리판에 황동 룰렛 문양을 새겼다.</BG_Weapon_RoyalSniperRifle.description>
+
+  <BG_Weapon_RoyalMinigun.label>로얄 바니 미니건</BG_Weapon_RoyalMinigun.label>
+  <BG_Weapon_RoyalMinigun.description>금고 털이가 공성전으로 번졌을 때 투입되는 6총신 회전식 기관포다. 모터가 날카로운 소리를 내며 최고 속도로 회전하기 시작하면 벽과 테이블, 중장갑 습격자를 가리지 않고 갈아엎으며 카지노 중앙 홀을 탄피와 납탄의 폭풍으로 뒤덮는다.</BG_Weapon_RoyalMinigun.description>
+
+  <BG_Weapon_RoyalBaton.label>로얄 바니 진압봉</BG_Weapon_RoyalBaton.label>
+  <BG_Weapon_RoyalBaton.description>카펫에 피를 묻히지 않고 소란을 잠재우기 위해 플로어 보안요원들이 차고 다니는 묵직한 강철 진압봉이다. 카드를 세거나 패배를 인정하지 않고 행패를 부리는 손님은 대개 뒤쪽 계단실에서 이 몽둥이와 먼저 마주하게 된다.</BG_Weapon_RoyalBaton.description>
+
+  <BG_Weapon_RoyalPlayingCard.label>로얄 바니 플레잉 카드</BG_Weapon_RoyalPlayingCard.label>
+  <BG_Weapon_RoyalPlayingCard.description>미세한 엘텍스 원사를 직조해 카지노 규격 공차로 정밀하게 압착한 면도날처럼 빳빳한 플레잉 카드다. 감응력이 뛰어난 딜러가 쥐면 희미한 정신 공명이 손목을 잡아 주어, 던져진 카드가 표적의 방어 빈틈을 향해 절묘하게 휘어 날아간다.</BG_Weapon_RoyalPlayingCard.description>
+
+  <BG_Weapon_RoyalPistol.tools.grip.label>손잡이</BG_Weapon_RoyalPistol.tools.grip.label>
+  <BG_Weapon_RoyalSMG.tools.stock.label>개머리판</BG_Weapon_RoyalSMG.tools.stock.label>
+  <BG_Weapon_RoyalAssaultRifle.tools.stock.label>개머리판</BG_Weapon_RoyalAssaultRifle.tools.stock.label>
+  <BG_Weapon_RoyalSniperRifle.tools.stock.label>개머리판</BG_Weapon_RoyalSniperRifle.tools.stock.label>
+  <BG_Weapon_RoyalMinigun.tools.barrel.label>총열</BG_Weapon_RoyalMinigun.tools.barrel.label>
+  <BG_Weapon_RoyalBaton.tools.handle.label>자루</BG_Weapon_RoyalBaton.tools.handle.label>
+  <BG_Weapon_RoyalBaton.tools.tip.label>끝</BG_Weapon_RoyalBaton.tools.tip.label>
+  <BG_Weapon_RoyalPlayingCard.tools.edge.label>날</BG_Weapon_RoyalPlayingCard.tools.edge.label>
+  <BG_Weapon_RoyalPistol.verbs.Verb_Shoot.label>로얄 바니 권총</BG_Weapon_RoyalPistol.verbs.Verb_Shoot.label>
+  <BG_Weapon_RoyalSMG.verbs.Verb_Shoot.label>로얄 바니 SMG</BG_Weapon_RoyalSMG.verbs.Verb_Shoot.label>
+  <BG_Weapon_RoyalAssaultRifle.verbs.Verb_Shoot.label>로얄 바니 돌격소총</BG_Weapon_RoyalAssaultRifle.verbs.Verb_Shoot.label>
+  <BG_Weapon_RoyalSniperRifle.verbs.Verb_Shoot.label>로얄 바니 저격소총</BG_Weapon_RoyalSniperRifle.verbs.Verb_Shoot.label>
+  <BG_Weapon_RoyalMinigun.verbs.Verb_Shoot.label>로얄 바니 미니건</BG_Weapon_RoyalMinigun.verbs.Verb_Shoot.label>
+  <BG_Weapon_RoyalPlayingCard.verbs.Verb_Shoot.label>로얄 바니 플레잉 카드</BG_Weapon_RoyalPlayingCard.verbs.Verb_Shoot.label>
+
+</LanguageData>

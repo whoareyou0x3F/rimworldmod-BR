@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Permit_PartySupplies.label>パーティー用品</BG_Permit_PartySupplies.label>
+  <BG_Permit_PartySupplies.description>ユニオンの倉庫へ要請し、ブローキャロット20本と新鮮なニンジン60本をポッド投下させます。</BG_Permit_PartySupplies.description>
+  <BG_Permit_ChipTrader.label>チップ商人を呼ぶ</BG_Permit_ChipTrader.label>
+  <BG_Permit_ChipTrader.description>カジノ・ユニオン公認のチップ商人キャラバンを呼び寄せます。通常の呼び出し料は免除され、追い剥ぎに襲われる危険もなく1日以内に到着します。</BG_Permit_ChipTrader.description>
+  <BG_Permit_UnionMaids.label>ユニオンのメイドを呼ぶ</BG_Permit_UnionMaids.label>
+  <BG_Permit_UnionMaids.description>ユニオンのメイド3人を3日間借り受け、コロニーの雑務を手伝わせます。一般労働のみ可能で自軍の入植者と同様に指示を出せますが、彼女たちの安全を守る義務があります。</BG_Permit_UnionMaids.description>
+  <BG_Permit_UnionGuards.label>ユニオンの警備員を呼ぶ</BG_Permit_UnionGuards.label>
+  <BG_Permit_UnionGuards.description>カジノ・ユニオンの警備員4人を呼び寄せ、戦闘の援護に当たらせます。</BG_Permit_UnionGuards.description>
+  <BG_Permit_TreasuryRed.label>金庫からの投下: 赤チップ</BG_Permit_TreasuryRed.label>
+  <BG_Permit_TreasuryRed.description>ユニオンの金庫から赤チップ3枚とユニオン両替許可証1枚を引き出し、ポッド投下させます。</BG_Permit_TreasuryRed.description>
+  <BG_Permit_TreasuryGreen.label>金庫からの投下: 緑チップ</BG_Permit_TreasuryGreen.label>
+  <BG_Permit_TreasuryGreen.description>ユニオンの金庫から緑チップ3枚とユニオン両替許可証1枚を引き出し、ポッド投下させます。</BG_Permit_TreasuryGreen.description>
+  <BG_Permit_TreasuryBlack.label>金庫からの投下: 黒チップ</BG_Permit_TreasuryBlack.label>
+  <BG_Permit_TreasuryBlack.description>ユニオンの金庫から黒チップ2枚とユニオン両替許可証1枚を引き出し、ポッド投下させます。</BG_Permit_TreasuryBlack.description>
+  <BG_Permit_LuxuryService.label>ラグジュアリーサービス</BG_Permit_LuxuryService.label>
+  <BG_Permit_LuxuryService.description>高級キャロットカクテル6杯、ハイローラーリザーブ3本、ハイローラーのパーティープレート2皿からなるVIPケータリングを投下させます。</BG_Permit_LuxuryService.description>
+  <BG_Permit_PitBossSquad.label>ピットボス分隊を呼ぶ</BG_Permit_PitBossSquad.label>
+  <BG_Permit_PitBossSquad.description>修羅場をくぐり抜けたカジノ・ユニオンのピットボス4人組を派遣させ、戦場を制圧します。</BG_Permit_PitBossSquad.description>
+  <BG_Permit_UnionPorters.label>ユニオンのポーター隊を呼ぶ</BG_Permit_UnionPorters.label>
+  <BG_Permit_UnionPorters.description>ユニオンのポーター6人を5日間呼び寄せ、コロニーの一般労働に当たらせます。自軍の入植者と同様に操作できますが、彼らの安全を守る責任を負います。</BG_Permit_UnionPorters.description>
+  <BG_Permit_HouseGuard.label>ハウスの親衛隊を呼ぶ</BG_Permit_HouseGuard.label>
+  <BG_Permit_HouseGuard.description>ハウスクイーンが直属の親衛隊を差し向けます。最精鋭のピットボス6人が戦場に降下し、戦いを支援します。</BG_Permit_HouseGuard.description>
+
+</LanguageData>

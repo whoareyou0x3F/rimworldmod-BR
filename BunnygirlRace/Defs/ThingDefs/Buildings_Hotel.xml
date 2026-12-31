@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ===== BUNNY HOTEL (Hotel.cs) ===== -->
+  <!-- While a front desk is open and guest beds are free, civilian guests from friendly factions check in for 1-3 nights.
+       They never work: they sleep in the guest beds, play at the casino tables, visit the hostesses and pay at checkout. -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_HotelDesk</defName>
+    <label>hotel front desk</label>
+    <description>A reception desk with a guest ledger, key rack, and brass bell. While open, visitors from friendly factions arrive to stay in vacant guest beds.\n\nGuests do no colony labor. They eat from your food stocks and enjoy the casino and hostess facilities before settling their bill into a nearby cashbox at checkout. Finer suites attract wealthier guests, and happy stays raise hotel reputation and faction goodwill. Open or close the hotel with the desk's command.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Joy/HotelDesk</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3.58,1.6)</drawSize>
+    </graphicData>
+    <size>(3,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <castEdgeShadows>true</castEdgeShadows>
+    <designationCategory>Joy</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>3000</WorkToBuild>
+      <Mass>40</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>5</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>60</WoodLog>
+      <Steel>20</Steel>
+      <Gold>5</Gold>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_Hospitality</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="BunnygirlRace.CompProperties_HotelDesk" />
+    </comps>
+    <uiOrder>2250</uiOrder>
+  </ThingDef>
+
+  <!-- A room with this marker is the guests' shelter: they gather there while hostiles threaten the map (Hotel.cs). -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>BG_Building_GuestShelter</defName>
+    <label>guest shelter marker</label>
+    <description>An illuminated sign marking a room as the hotel's shelter. Guests go there when ordered to evacuate from the front desk, and remain until given the all-clear. Place it in a secure enclosed room away from combat. Without a shelter, guests evacuate to their own bedrooms.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Joy/GuestShelter</texPath>
+      <drawSize>(1.06,1.06)</drawSize>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <size>(1,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <fillPercent>0.2</fillPercent>
+    <designationCategory>Joy</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsFurniture</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>800</WorkToBuild>
+      <Mass>5</Mass>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList>
+      <Steel>15</Steel>
+    </costList>
+    <researchPrerequisites>
+      <li>BG_Research_Hospitality</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(120,255,140,0)</glowColor>
+      </li>
+    </comps>
+    <uiOrder>2012</uiOrder>
+  </ThingDef>
+
+  <ThingDef ParentName="Bed">
+    <defName>BG_Building_GuestBed</defName>
+    <label>guest bed</label>
+    <description>A bed reserved for paying hotel guests. Each bed adds one guest space and cannot be used by colonists. An impressive private room raises the rate and attracts wealthier guests. VIPs take the best available suite.</description>
+    <designationHotKey />
+    <!-- Retired: any bed can be set "for guests" now, so this one is no longer built (it stays defined so guest beds
+         in existing saves keep working). -->
+    <designationCategory IsNull="True" />
+    <researchPrerequisites Inherit="False">
+      <li>BG_Research_Hospitality</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="BunnygirlRace.CompProperties_GuestBed" />
+    </comps>
+    <uiOrder>2011</uiOrder>
+  </ThingDef>
+
+  <JobDef>
+    <defName>BG_Job_HotelSleep</defName>
+    <driverClass>JobDriver_LayDown</driverClass>
+    <reportString>sleeping in a guest room.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <!-- the guests' day (HotelRoutine.cs): a short stay at a seat or spot in each place -->
+  <JobDef>
+    <defName>BG_Job_HotelDine</defName>
+    <driverClass>BunnygirlRace.JobDriver_HotelActivity</driverClass>
+    <reportString>having a meal in the dining room.</reportString>
+    <casualInterruptible>true</casualInterruptible>
+  </JobDef>
+
+  <JobDef>
+    <defName>BG_Job_HotelBar</defName>
+    <driverClass>BunnygirlRace.JobDriver_HotelActivity</driverClass>
+    <reportString>having a drink at the bar.</reportString>
+    <casualInterruptible>true</casualInterruptible>
+  </JobDef>
+
+  <JobDef>
+    <defName>BG_Job_HotelLounge</defName>
+    <driverClass>BunnygirlRace.JobDriver_HotelActivity</driverClass>
+    <reportString>relaxing in the rec room.</reportString>
+    <casualInterruptible>true</casualInterruptible>
+  </JobDef>
+
+  <JobDef>
+    <defName>BG_Job_HotelLobby</defName>
+    <driverClass>BunnygirlRace.JobDriver_HotelActivity</driverClass>
+    <reportString>lounging in the lobby.</reportString>
+    <casualInterruptible>true</casualInterruptible>
+  </JobDef>
+
+  <JobDef>
+    <defName>BG_Job_HotelRoom</defName>
+    <driverClass>BunnygirlRace.JobDriver_HotelActivity</driverClass>
+    <reportString>resting in their room.</reportString>
+    <casualInterruptible>true</casualInterruptible>
+  </JobDef>
+
+  <JobDef>
+    <defName>BG_Job_HotelStroll</defName>
+    <driverClass>BunnygirlRace.JobDriver_HotelActivity</driverClass>
+    <reportString>taking a stroll.</reportString>
+    <casualInterruptible>true</casualInterruptible>
+  </JobDef>
+
+  <DutyDef>
+    <defName>BG_HotelGuest</defName>
+    <!-- checked before the vanilla needs, so sleepy guests go to their guest bed instead of the floor -->
+    <constantThinkNode Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="BunnygirlRace.JobGiver_HotelShelter" />
+        <li Class="BunnygirlRace.JobGiver_HotelSleep" />
+      </subNodes>
+    </constantThinkNode>
+    <!-- recreation when it runs low, otherwise the guest's day: meals in the dining room, evenings at the bar and in the
+         rec room, rest in their room, the lobby, a stroll (HotelRoutine.cs) -->
+    <thinkNode Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="ThinkNode_ConditionalNeedPercentageAbove">
+          <need>Joy</need>
+          <threshold>0.55</threshold>
+          <invert>true</invert>
+          <subNodes>
+            <li Class="JobGiver_GetJoy" />
+          </subNodes>
+        </li>
+        <li Class="BunnygirlRace.JobGiver_HotelActivity" />
+        <li Class="JobGiver_GetJoy" />
+        <li Class="JobGiver_WanderNearDutyLocation">
+          <wanderRadius>10</wanderRadius>
+        </li>
+      </subNodes>
+    </thinkNode>
+  </DutyDef>
+
+</Defs>

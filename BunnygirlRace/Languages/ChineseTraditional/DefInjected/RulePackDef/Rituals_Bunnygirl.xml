@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_NamerRitualGrandGamble.rulePack.rulesStrings>
+    <li>r_ritualName(p=3)-&gt;豪賭盛典</li>
+    <li>r_ritualName-&gt;[keyDeity]的豪賭盛典</li>
+    <li>r_ritualName-&gt;[keyDeity]的狂歡之夜</li>
+    <li>r_ritualName-&gt;[memeAdjective]輪盤之夜</li>
+    <li>r_ritualName-&gt;[memeAdjective]豪賭</li>
+    <li>r_ritualName-&gt;孤注一擲之夜</li>
+  </BG_NamerRitualGrandGamble.rulePack.rulesStrings>
+
+</LanguageData>

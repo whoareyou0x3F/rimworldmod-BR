@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <BG_Apparel_NeoLeatherSuit.label>바니 가죽 수트</BG_Apparel_NeoLeatherSuit.label>
+  <BG_Apparel_NeoLeatherSuit.description>하이컷 다리선과 꼬리 여유분, 분리형 보타이 칼라를 갖춘 가장 고전적인 스트랩리스 바니 레오타드. 움직임을 전혀 방해하지 않으면서 가벼운 보호력을 제공한다.</BG_Apparel_NeoLeatherSuit.description>
+
+  <BG_Apparel_NeoLeatherDress.label>바니 가죽 드레스</BG_Apparel_NeoLeatherDress.label>
+  <BG_Apparel_NeoLeatherDress.description>짧은 플레어 스커트와 허리 리본, 분리형 보타이 칼라로 이루어진 간결한 스트랩리스 바니 드레스. 옛 굴 지구에서부터 전해 내려오는 전통적인 바니 스타일이다.</BG_Apparel_NeoLeatherDress.description>
+
+  <BG_Apparel_NeoClothStockings.label>바니 천 스타킹</BG_Apparel_NeoClothStockings.label>
+  <BG_Apparel_NeoClothStockings.description>무릎 위까지 올라오는 평범한 천 스타킹. 바니걸의 일상복에서 흔히 볼 수 있다.</BG_Apparel_NeoClothStockings.description>
+
+  <BG_Apparel_NeoEarHood.label>바니 귀 머리띠</BG_Apparel_NeoEarHood.label>
+  <BG_Apparel_NeoEarHood.description>곧게 선 토끼 귀 한 쌍이 달린 심플한 새틴 머리띠. 군더더기 없는 클래식 바니걸의 상징이다.</BG_Apparel_NeoEarHood.description>
+
+  <BG_Apparel_NeoGalaDress.label>바니 갈라 드레스</BG_Apparel_NeoGalaDress.label>
+  <BG_Apparel_NeoGalaDress.description>매끈한 스트랩리스 보디스에 치마 한쪽은 발목까지, 다른 쪽은 허벅지 높이까지 과감하게 재단한 클래식 비대칭 갈라 드레스. 전투 방호력은 기대하기 어렵지만 간결한 실루엣이 협상과 거래에서 당당한 존재감을 만들어 주며, 사상 지도자의 역할 의상으로도 입을 수 있다.</BG_Apparel_NeoGalaDress.description>
+
+  <BG_Apparel_NeoSheerCardigan.label>바니 시스루 카디건</BG_Apparel_NeoSheerCardigan.label>
+  <BG_Apparel_NeoSheerCardigan.description>야간 근무를 마치고 집으로 돌아가는 길에 바니 수트 위에 가볍게 걸치던 검은 시스루 크롭 카디건. 안쪽 옷이 비치는 얇은 소재지만 바깥 날씨로부터 몸을 보호해 주며, 테이블과 거래 자리에서 노련한 호스티스의 매력을 은은하게 풍긴다.</BG_Apparel_NeoSheerCardigan.description>
+
+</LanguageData>
